@@ -1,0 +1,340 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+.siteHeader {
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-5);
+}
+
+.headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.brandMark {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-primary);
+}
+
+.headerNav {
+  display: flex;
+  gap: var(--space-5);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.headerNav a:hover {
+  color: var(--ink-primary);
+}
+
+.breadcrumb {
+  padding: var(--space-4) 0 0;
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+}
+
+.breadcrumb a:hover {
+  color: var(--ink-primary);
+  text-decoration: underline;
+}
+
+.seoHero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: var(--space-8);
+  padding: var(--space-6) 0 var(--space-10);
+  align-items: center;
+}
+
+.seoHero > * {
+  min-width: 0;
+}
+
+.zonePill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--sage-soft);
+  color: var(--sage-primary);
+  padding: 5px var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  margin-bottom: var(--space-3);
+}
+
+.seoHero h1 {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 0 0 var(--space-3);
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  margin: 0 0 var(--space-5);
+  color: var(--ink-secondary);
+}
+
+.uploadStrip {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.primaryBtn {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 var(--space-4);
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--accent-primary);
+  color: var(--ink-inverse);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.primaryBtn:hover {
+  background: var(--accent-hover);
+}
+
+.stripNote {
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+  text-align: center;
+}
+
+.heroImg {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.section {
+  padding: var(--space-10) 0;
+  border-top: 1px solid var(--border-default);
+}
+
+.section h2 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 500;
+  margin: 0 0 var(--space-3);
+}
+
+.sectionLead {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  max-width: 760px;
+}
+
+.plantGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.plantGrid > * {
+  min-width: 0;
+}
+
+.plantBox {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.plantBox strong {
+  display: block;
+  font-size: var(--text-base);
+}
+
+.plantBox em {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.plantMetaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.metaTag {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.plantBox p {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.disclaimerNote {
+  margin-top: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+}
+
+/* Comparison table (for vs pages) */
+.compareTableWrap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+}
+
+.compareTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.compareTable th,
+.compareTable td {
+  text-align: left;
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--border-default);
+  vertical-align: top;
+}
+
+.compareTable thead th {
+  background: var(--bg-subtle);
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.compareTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.trueyardCol {
+  background: var(--sage-soft);
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+/* FAQ list */
+.faqList {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.faqItem {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.faqItem h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.faqItem p {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.internalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+.linkChip {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  padding: 7px var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.linkChip:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.siteFooter {
+  border-top: 1px solid var(--border-default);
+  padding: var(--space-8) 0;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.footerInner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .container {
+    padding: 0 var(--space-4);
+  }
+
+  .seoHero,
+  .plantGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .seoHero h1 {
+    font-size: 32px;
+  }
+}

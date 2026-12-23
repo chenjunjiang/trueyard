@@ -70,13 +70,13 @@ db/migrations/001_init.sql         # Neon Postgres 全部建表与 CHECK/UNIQUE 
 
 ## 批次 3 · 支付、隐私闭环与核心前端页（3 条并行线 `[P]`，依赖批次 2）
 
-- [ ] **T5 [P]** `lib/waffo.ts`, `app/api/checkout/route.ts`, `app/api/webhooks/waffo/route.ts`, `app/api/projects/refund/route.ts`, `app/api/projects/delete/route.ts`, `tests/waffo-privacy.test.ts` : 复用 `take_test` 经验接入 Waffo Pancake 一次性结账、Webhook 幂等入账 + R2 保护迁移、14 天 0 消耗自动秒退与 `DELETE` 二次确认永久删图（test-first） <- T1, T3, T4 -> AC-005, AC-009
+- [x] **T5 [P]** `lib/waffo.ts`, `app/api/checkout/route.ts`, `app/api/webhooks/waffo/route.ts`, `app/api/projects/refund/route.ts`, `app/api/projects/delete/route.ts`, `tests/waffo-privacy.test.ts` : 复用 `take_test` 经验接入 Waffo Pancake 一次性结账、Webhook 幂等入账 + R2 保护迁移、14 天 0 消耗自动秒退与 `DELETE` 二次确认永久删图（test-first） <- T1, T3, T4 -> AC-005, AC-009
   - 判据：`npm test -- tests/waffo-privacy.test.ts` 全绿（同一 Webhook 重放 2 次只入账 1 次；0 消耗退款成功冻结并调用退款；输入非 `DELETE` 拒绝删图，输入 `DELETE` 后 R2 图片清零且匿名订单保留）。
 
-- [ ] **T6 [P]** `app/page.tsx`, `app/studio/page.tsx`, `components/BeforeAfterSlider.tsx` : 严格按 `design/pages/index.html` 与 `studio.html` 落盘首页（单动作上传 + 自动演示/点按切换滑块 + 390px 首屏闭环）与工作台（邮编即时解析 + 横向缩略风格卡 + 6 格自动跳焦 OTP + 手机吸底栏） <- T1, T2, T3 -> AC-001, AC-002, AC-003
+- [x] **T6 [P]** `app/page.tsx`, `app/studio/page.tsx`, `components/BeforeAfterSlider.tsx` : 严格按 `design/pages/index.html` 与 `studio.html` 落盘首页（单动作上传 + 自动演示/点按切换滑块 + 390px 首屏闭环）与工作台（邮编即时解析 + 横向缩略风格卡 + 6 格自动跳焦 OTP + 手机吸底栏） <- T1, T2, T3 -> AC-001, AC-002, AC-003
   - 判据：`check-design.mjs code app docs/sdd/trueyard/design/tokens.css` 退出码 0；390px 与 1440px 真浏览器截图与 `design/shots/index-*.png`、`studio-*.png` 并排核对无偏移溢出、0 控制台错误。
 
-- [ ] **T7 [P]** `app/result/[id]/page.tsx`, `app/pricing/page.tsx`, `app/projects/page.tsx`, `app/[slug]/page.tsx`, `app/privacy/page.tsx`, `app/llms.txt/route.ts` : 严格按 `design/pages/result*.html`、`pricing.html`、`projects.html`、`seo-zone.html`、`legal.html` 落盘结果页全 5 态（付费墙吸底条/高清解锁/加载/失败/空态）、定价选档页、订单隐私页、程序化气候带 SEO 落地页与 `/llms.txt` + `robots.txt` <- T1, T2, T4 -> AC-004, AC-005, AC-006, AC-007, AC-008, AC-009
+- [x] **T7 [P]** `app/result/[id]/page.tsx`, `app/pricing/page.tsx`, `app/projects/page.tsx`, `app/[slug]/page.tsx`, `app/privacy/page.tsx`, `app/llms.txt/route.ts` : 严格按 `design/pages/result*.html`、`pricing.html`、`projects.html`、`seo-zone.html`、`legal.html` 落盘结果页全 5 态（付费墙吸底条/高清解锁/加载/失败/空态）、定价选档页、订单隐私页、程序化气候带 SEO 落地页与 `/llms.txt` + `robots.txt` <- T1, T2, T4 -> AC-004, AC-005, AC-006, AC-007, AC-008, AC-009
   - 判据：`check-design.mjs code app docs/sdd/trueyard/design/tokens.css` 退出码 0；`/backyard-design-zone-8b` 与 `/llms.txt` 返回 200 且含独立 Title/JSON-LD；390px 与 1440px 截图与 `design/shots/` 并排核对通过。
 
 ---
