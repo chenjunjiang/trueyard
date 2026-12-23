@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { trackFunnelEvent } from "@/lib/analytics";
 import styles from "./projects.module.css";
 
 interface OrderItemDto {
@@ -365,6 +366,7 @@ export default function ProjectsPage() {
       setRefundNotice(
         data.message || "Full refund issued automatically. A receipt has been emailed to you."
       );
+      trackFunnelEvent("refund_requested", { outcome: "succeeded" });
       await loadProjects();
     } catch {
       setRefundError("Network error processing refund. Please try again.");

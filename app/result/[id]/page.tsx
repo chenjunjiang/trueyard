@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
+import { trackFunnelEvent } from "@/lib/analytics";
 import styles from "./result.module.css";
 
 interface PlantItemDto {
@@ -128,6 +129,8 @@ function ResultPageContent() {
   const [compareCards, setCompareCards] = useState<Compare4Card[]>([]);
 
   const pollTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const trackedPreviewRef = useRef(false);
+  const trackedPaymentRef = useRef(false);
 
   const fetchRenderOnce = useCallback(async (id: string) => {
     const res = await fetch(`/api/renders/${encodeURIComponent(id)}`, {
@@ -173,6 +176,30 @@ function ResultPageContent() {
 
         setRender(result.data);
         setViewState("ready");
+
+        if (
+          result.data.status === "succeeded" &&
+          !result.data.isUnlocked &&
+          !trackedPreviewRef.current
+        ) {
+          trackedPreviewRef.current = true;
+          trackFunnelEvent("free_preview_generated", {
+            usda_zone: result.data.usdaZone,
+            space_type: result.data.spaceType,
+            style_slug: result.data.styleSlug,
+          });
+        }
+        if (
+          isCheckoutSuccess &&
+          result.data.isUnlocked &&
+          !trackedPaymentRef.current
+        ) {
+          trackedPaymentRef.current = true;
+          trackFunnelEvent("payment_completed", {
+            usda_zone: result.data.usdaZone,
+            space_type: result.data.spaceType,
+          });
+        }
 
         if (result.data.status === "queued" || result.data.status === "processing") {
           const delay = POLL_BACKOFF_MS[Math.min(attempt, POLL_BACKOFF_MS.length - 1)];
@@ -226,6 +253,13 @@ function ResultPageContent() {
         if (result.kind === "ok") {
           setRender(result.data);
           if (result.data.isUnlocked) {
+            if (!trackedPaymentRef.current) {
+              trackedPaymentRef.current = true;
+              trackFunnelEvent("payment_completed", {
+                usda_zone: result.data.usdaZone,
+                space_type: result.data.spaceType,
+              });
+            }
             return;
           }
         }
@@ -327,6 +361,11 @@ function ResultPageContent() {
       }
       const redirectUrl = data.checkoutUrl || data.url;
       if (redirectUrl) {
+        trackFunnelEvent("checkout_started", {
+          plan_code: planCode,
+          usda_zone: render.usdaZone,
+          space_type: render.spaceType,
+        });
         window.location.href = redirectUrl;
       } else {
         setCheckoutError("Checkout link was not returned. Please try again.");

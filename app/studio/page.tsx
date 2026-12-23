@@ -8,6 +8,7 @@ import {
   lookupUsdaZoneByZip,
   type UsdaZone,
 } from "@/lib/usda/filter";
+import { trackFunnelEvent } from "@/lib/analytics";
 import styles from "./studio.module.css";
 
 type SpaceType = "backyard" | "front_yard" | "patio" | "garden";
@@ -486,6 +487,10 @@ function StudioContent() {
       setUploadState("ready");
       // 更换新照片时重置幂等键
       idempotencyKeyRef.current = null;
+      trackFunnelEvent("photo_uploaded", {
+        file_size_kb: Math.round(blob.size / 1024),
+        space_type: spaceType,
+      });
     } catch (err) {
       setUploadState("error");
       setUploadError(
