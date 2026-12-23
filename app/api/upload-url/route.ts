@@ -89,20 +89,6 @@ export async function handleUploadUrlRequest(
   deps: UploadUrlDeps = {},
   meta: UploadUrlMeta = {}
 ): Promise<UploadUrlResult> {
-  if (deps.checkAndRecordIpRateLimit) {
-    const now = (deps.now ?? (() => new Date()))();
-    const ipKeyHash = hashClientKey(`upload_ip:${meta.ip?.trim() || "unknown"}`);
-    const rateLimit = await deps.checkAndRecordIpRateLimit(ipKeyHash, now);
-    if (!rateLimit.allowed) {
-      return {
-        status: 429,
-        body: {
-          code: "RATE_LIMITED",
-          message: "Too many upload requests from this network. Please try again later.",
-        },
-      };
-    }
-  }
   if (!body || typeof body !== "object") {
     return {
       status: 400,
@@ -147,6 +133,21 @@ export async function handleUploadUrlRequest(
         message: `This photo is ${sizeMb} MB. Please upload a JPG, PNG, or WebP under 20 MB.`,
       },
     };
+  }
+
+  if (deps.checkAndRecordIpRateLimit) {
+    const now = (deps.now ?? (() => new Date()))();
+    const ipKeyHash = hashClientKey(`upload_ip:${meta.ip?.trim() || "unknown"}`);
+    const rateLimit = await deps.checkAndRecordIpRateLimit(ipKeyHash, now);
+    if (!rateLimit.allowed) {
+      return {
+        status: 429,
+        body: {
+          code: "RATE_LIMITED",
+          message: "Too many upload requests from this network. Please try again later.",
+        },
+      };
+    }
   }
 
   const ext = MIME_TO_EXT[contentType] ?? "jpg";

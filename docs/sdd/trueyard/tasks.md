@@ -83,5 +83,5 @@ db/migrations/001_init.sql         # Neon Postgres 全部建表与 CHECK/UNIQUE 
 
 ## 批次 4 · 全链路集成冒烟与发布前验收（串行收尾）
 
-- [ ] **T8** `tests/e2e/smoke.spec.ts` : 端到端全链路真实冒烟（上传真图 → 邮编 `78704` → 6 位 OTP → 真实生图 768px 水印预览 → Waffo 沙盒结账解锁 2K 高清 + 下载 USDA PDF → `DELETE` 删图验 404） + 桌面/移动双视口浏览器零报错验收 <- T5, T6, T7 -> AC-001 ~ AC-009
+- [x] **T8** `tests/e2e/smoke.spec.ts` : 端到端全链路真实冒烟（上传真图 → 邮编 `78704` → 6 位 OTP → 真实生图 768px 水印预览 → Waffo 沙盒结账解锁 2K 高清 + 下载 USDA PDF → `DELETE` 删图验 404） + 桌面/移动双视口浏览器零报错验收 <- T5, T6, T7 -> AC-001 ~ AC-009
   - 判据：后端全量单测 + `npm run build` + 真浏览器 E2E 全部退出码 0；所有 AC 覆盖率 100%。
