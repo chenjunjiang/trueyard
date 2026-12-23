@@ -18,6 +18,7 @@ export interface OrderRow {
   user_id: string;
   mor_provider: string;
   mor_order_id: string;
+  merchant_external_id?: string | null;
   plan_code: PlanCode;
   amount_cents: number;
   designs_total: number;
@@ -31,6 +32,8 @@ export interface RenderRow {
   id: string;
   user_id: string;
   order_id: string | null;
+  parent_render_id?: string | null;
+  credit_charged?: boolean;
   idempotency_key: string;
   is_free_preview: boolean;
   zip_code: string;
@@ -133,7 +136,10 @@ export async function deductOrderDesignsAtomic(
 
 /**
  * 生图失败/超时原子退还额度：
- * 将指定任务标记为 failed、清零 cost_micros，并在同一事务中退回付费次数或重置免费预览标记。
+ * 将指定任务标记为 failed、清零 cost_micros，并在同一事务中：
+ * - 若 credit_charged = TRUE 且有 order_id，退回 1 次付费额度；
+ * - 若 credit_charged = FALSE 且有 parent_render_id（偏移重跑失败），仅回滚父记录 free_rerender_used = FALSE，绝不误加付费次数；
+ * - 若为免费预览，重置 users.free_preview_used = FALSE。
  */
 export async function markRenderFailedAndRefundCredit(
   renderId: string,
@@ -145,6 +151,8 @@ export async function markRenderFailedAndRefundCredit(
       user_id: string;
       order_id: string | null;
       is_free_preview: boolean;
+      parent_render_id: string | null;
+      credit_charged: boolean;
     }>(
       `
       UPDATE renders
@@ -154,7 +162,7 @@ export async function markRenderFailedAndRefundCredit(
           updated_at = NOW()
       WHERE id = $1
         AND status IN ('queued', 'processing')
-      RETURNING user_id, order_id, is_free_preview
+      RETURNING user_id, order_id, is_free_preview, parent_render_id, credit_charged
       `,
       [renderId, errorCode]
     );
@@ -163,14 +171,26 @@ export async function markRenderFailedAndRefundCredit(
     }
     const row = res.rows[0];
     if (row.order_id) {
-      await client.query(
-        `
-        UPDATE orders
-        SET designs_remaining = LEAST(designs_total, designs_remaining + 1)
-        WHERE id = $1 AND status = 'paid'
-        `,
-        [row.order_id]
-      );
+      if (row.credit_charged) {
+        await client.query(
+          `
+          UPDATE orders
+          SET designs_remaining = LEAST(designs_total, designs_remaining + 1)
+          WHERE id = $1 AND status = 'paid'
+          `,
+          [row.order_id]
+        );
+      } else if (row.parent_render_id) {
+        await client.query(
+          `
+          UPDATE renders
+          SET free_rerender_used = FALSE,
+              updated_at = NOW()
+          WHERE id = $1
+          `,
+          [row.parent_render_id]
+        );
+      }
     } else if (row.is_free_preview) {
       await client.query(
         `

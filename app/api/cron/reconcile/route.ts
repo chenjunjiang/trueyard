@@ -4,6 +4,7 @@ import { deleteObjectKeys } from "../../../../lib/r2.ts";
 
 export interface ExpiredFreeRenderRecord {
   id: string;
+  user_id?: string;
   order_id: string | null;
   source_r2_key: string;
   preview_r2_key: string | null;
@@ -15,6 +16,7 @@ export interface ReconcileDeps {
   findStaleRenders: () => Promise<Array<{ id: string }>>;
   markRenderFailedAndRefundCredit: (renderId: string, errorCode: string) => Promise<boolean>;
   findExpiredUnpaidRenders: () => Promise<ExpiredFreeRenderRecord[]>;
+  findReferencedKeys?: (keys: string[], excludeRenderIds: string[]) => Promise<Set<string>>;
   deleteR2Objects: (keys: string[]) => Promise<number>;
   markRendersDeleted: (renderIds: string[]) => Promise<number>;
 }
@@ -48,11 +50,12 @@ function createDefaultReconcileDeps(): ReconcileDeps {
   return {
     async findStaleRenders() {
       const sql = getSql();
+      // 7 分钟阈值严格大于 Worker maxDuration (300s)，避免误杀仍在运行的合法生图任务
       const rows = await sql`
         SELECT id
         FROM renders
         WHERE status IN ('queued', 'processing')
-          AND updated_at < NOW() - INTERVAL '5 minutes'
+          AND updated_at < NOW() - INTERVAL '7 minutes'
           AND deleted_at IS NULL
         ORDER BY updated_at ASC
         LIMIT 100
@@ -64,7 +67,7 @@ function createDefaultReconcileDeps(): ReconcileDeps {
       const sql = getSql();
       // DB 驱动安全删图唯一事实源：严格要求 order_id IS NULL AND deleted_at IS NULL AND expires_at < NOW()
       const rows = await sql`
-        SELECT id, order_id, source_r2_key, preview_r2_key, hd_r2_key, pdf_r2_key
+        SELECT id, user_id, order_id, source_r2_key, preview_r2_key, hd_r2_key, pdf_r2_key
         FROM renders
         WHERE order_id IS NULL
           AND deleted_at IS NULL
@@ -75,12 +78,41 @@ function createDefaultReconcileDeps(): ReconcileDeps {
       `;
       return rows.map((row) => ({
         id: String(row.id),
+        user_id: row.user_id ? String(row.user_id) : undefined,
         order_id: row.order_id ? String(row.order_id) : null,
         source_r2_key: String(row.source_r2_key),
         preview_r2_key: row.preview_r2_key ? String(row.preview_r2_key) : null,
         hd_r2_key: row.hd_r2_key ? String(row.hd_r2_key) : null,
         pdf_r2_key: row.pdf_r2_key ? String(row.pdf_r2_key) : null,
       }));
+    },
+    async findReferencedKeys(keys, excludeRenderIds) {
+      const uniqueKeys = [...new Set(keys.filter(Boolean))];
+      if (!uniqueKeys.length) return new Set();
+      const sql = getSql();
+      const rows = await sql`
+        SELECT source_r2_key, preview_r2_key, hd_r2_key, pdf_r2_key
+        FROM renders
+        WHERE deleted_at IS NULL
+          AND NOT (id = ANY(${excludeRenderIds}::uuid[]))
+          AND (
+            source_r2_key = ANY(${uniqueKeys}::text[])
+            OR preview_r2_key = ANY(${uniqueKeys}::text[])
+            OR hd_r2_key = ANY(${uniqueKeys}::text[])
+            OR pdf_r2_key = ANY(${uniqueKeys}::text[])
+          )
+      `;
+      const referenced = new Set<string>();
+      const candidateSet = new Set(uniqueKeys);
+      for (const row of rows) {
+        for (const col of ["source_r2_key", "preview_r2_key", "hd_r2_key", "pdf_r2_key"] as const) {
+          const val = row[col];
+          if (typeof val === "string" && candidateSet.has(val)) {
+            referenced.add(val);
+          }
+        }
+      }
+      return referenced;
     },
     deleteR2Objects: deleteObjectKeys,
     async markRendersDeleted(renderIds) {
@@ -124,16 +156,34 @@ export async function handleReconcile(
   let expiredRendersCleaned = 0;
 
   if (safeExpired.length > 0) {
-    const keysToDelete: string[] = [];
+    const expiredIds = safeExpired.map((r) => r.id);
+    const candidateKeys: string[] = [];
     for (const row of safeExpired) {
-      if (row.source_r2_key) keysToDelete.push(row.source_r2_key);
-      if (row.preview_r2_key) keysToDelete.push(row.preview_r2_key);
-      if (row.hd_r2_key) keysToDelete.push(row.hd_r2_key);
-      if (row.pdf_r2_key) keysToDelete.push(row.pdf_r2_key);
+      const rowKeys = [row.source_r2_key, row.preview_r2_key, row.hd_r2_key, row.pdf_r2_key];
+      for (const key of rowKeys) {
+        if (!key) continue;
+        // 严禁在免费过期清理中误删任何 paid/ 前缀对象或其他用户的 free/<otherUid>/ 前缀对象
+        if (key.startsWith("paid/")) continue;
+        if (
+          row.user_id &&
+          key.startsWith("free/") &&
+          !key.startsWith("free/tmp/") &&
+          !key.startsWith(`free/${row.user_id}/`)
+        ) {
+          continue;
+        }
+        candidateKeys.push(key);
+      }
     }
 
-    r2ObjectsDeleted = await deps.deleteR2Objects(keysToDelete);
-    expiredRendersCleaned = await deps.markRendersDeleted(safeExpired.map((r) => r.id));
+    const referencedKeys =
+      candidateKeys.length && deps.findReferencedKeys
+        ? await deps.findReferencedKeys(candidateKeys, expiredIds)
+        : new Set<string>();
+    const keysToDelete = candidateKeys.filter((k) => !referencedKeys.has(k));
+
+    r2ObjectsDeleted = keysToDelete.length ? await deps.deleteR2Objects(keysToDelete) : 0;
+    expiredRendersCleaned = await deps.markRendersDeleted(expiredIds);
   }
 
   return {

@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import sharp from "sharp";
+import { createUploadToken } from "../lib/auth.ts";
 import type { OrderRow, RenderRow, SpaceType } from "../lib/db.ts";
 import { createWatermarkedPreview, stripExifMetadata } from "../lib/r2.ts";
 import {
@@ -17,7 +18,11 @@ import {
   type CreateRenderDeps,
   type SessionPayload,
 } from "../app/api/renders/route.ts";
-import { processRenderJob, type WorkerDeps } from "../app/api/renders/worker/route.ts";
+import {
+  processRenderJob,
+  verifyQStashSignatureIfConfigured,
+  type WorkerDeps,
+} from "../app/api/renders/worker/route.ts";
 import { handleGetRender, type GetRenderDeps } from "../app/api/renders/[id]/route.ts";
 import { handleRerender, type RerenderDeps } from "../app/api/renders/[id]/rerender/route.ts";
 import { handleCompare4, type Compare4Deps } from "../app/api/renders/[id]/compare4/route.ts";
@@ -98,9 +103,16 @@ function createInMemoryPipelineStore() {
     row.updated_at = new Date().toISOString();
 
     if (row.order_id) {
-      const order = orders.get(row.order_id);
-      if (order && order.status === "paid") {
-        order.designs_remaining = Math.min(order.designs_total, order.designs_remaining + 1);
+      if (row.credit_charged !== false) {
+        const order = orders.get(row.order_id);
+        if (order && order.status === "paid") {
+          order.designs_remaining = Math.min(order.designs_total, order.designs_remaining + 1);
+        }
+      } else if (row.parent_render_id) {
+        const parent = renders.get(row.parent_render_id);
+        if (parent) {
+          parent.free_rerender_used = false;
+        }
       }
     } else if (row.is_free_preview) {
       const user = users.get(row.user_id);
@@ -274,19 +286,30 @@ function createInMemoryPipelineStore() {
       async putObjectBuffer(input) {
         r2Objects.set(input.key, input.body);
       },
+      async deleteObjectKeys(keys) {
+        let count = 0;
+        for (const k of keys) {
+          if (r2Objects.delete(k)) count++;
+        }
+        return count;
+      },
       async recordDailyCost(tier, costMicros) {
         if (tier === "free") ledger.freeCostMicros += costMicros;
         else ledger.paidCostMicros += costMicros;
       },
       async markRenderSucceeded(params) {
         const row = renders.get(params.renderId);
-        if (!row) return;
+        if (!row || row.deleted_at !== null) return false;
         row.status = "succeeded";
+        if (params.sourceR2Key) {
+          row.source_r2_key = params.sourceR2Key;
+        }
         row.hd_r2_key = params.hdR2Key;
         row.preview_r2_key = params.previewR2Key;
         row.cost_micros = params.costMicros;
         row.error_code = null;
         row.updated_at = new Date().toISOString();
+        return true;
       },
       async markRenderFailedAndRefundCredit(renderId, errorCode) {
         return markRenderFailedAndRefundCredit(renderId, errorCode);
@@ -392,17 +415,50 @@ test("ImageProvider Prompt 显式锁定房屋、门窗、木栅栏、gates 与 d
   assert.ok(result.imageBuffer.length > 0);
 });
 
-test("POST /api/renders 重复 idempotencyKey 幂等只建 1 条任务，绝不重复扣费或入队", async () => {
+test("POST /api/renders 重复 idempotencyKey 幂等只建 1 条任务，绝不重复扣费或入队，且拦截伪造 sourceKey", async () => {
   const store = createInMemoryPipelineStore();
   const session = store.addUser("dup@example.com");
   const order = store.addOrder(session.userId, "start_999", 15);
   const deps = store.makeCreateRenderDeps();
   const key = `idem-${randomUUID()}`;
+  const validSourceKey = `free/tmp/${randomUUID()}.jpg`;
+  const validUploadToken = createUploadToken(validSourceKey);
+
+  // 伪造他人 paid/ 前缀或缺失 uploadToken 必须返回 403 INVALID_SOURCE_KEY
+  const forgedPrefixRes = await handleCreateRender(
+    {
+      idempotencyKey: `forged-${randomUUID()}`,
+      sourceKey: `paid/other-user/secret.jpg`,
+      uploadToken: validUploadToken,
+      zipCode: "78704",
+      spaceType: "backyard",
+      styleSlug: "native-cottage",
+    },
+    session,
+    deps
+  );
+  assert.equal(forgedPrefixRes.status, 403);
+  assert.equal(forgedPrefixRes.body.code, "INVALID_SOURCE_KEY");
+
+  const missingTokenRes = await handleCreateRender(
+    {
+      idempotencyKey: `notok-${randomUUID()}`,
+      sourceKey: validSourceKey,
+      zipCode: "78704",
+      spaceType: "backyard",
+      styleSlug: "native-cottage",
+    },
+    session,
+    deps
+  );
+  assert.equal(missingTokenRes.status, 403);
+  assert.equal(missingTokenRes.body.code, "INVALID_SOURCE_KEY");
 
   const first = await handleCreateRender(
     {
       idempotencyKey: key,
-      sourceKey: `free/${session.userId}/yard.jpg`,
+      sourceKey: validSourceKey,
+      uploadToken: validUploadToken,
       zipCode: "78704",
       spaceType: "backyard",
       styleSlug: "native-cottage",
@@ -414,7 +470,8 @@ test("POST /api/renders 重复 idempotencyKey 幂等只建 1 条任务，绝不�
   const second = await handleCreateRender(
     {
       idempotencyKey: key,
-      sourceKey: `free/${session.userId}/yard.jpg`,
+      sourceKey: validSourceKey,
+      uploadToken: validUploadToken,
       zipCode: "78704",
       spaceType: "backyard",
       styleSlug: "native-cottage",
@@ -441,11 +498,14 @@ test("分层日熔断：免费层超 $10/天 仅拦免费预览（503），绝�
   const paidSession = store.addUser("paid-user@example.com");
   const paidOrder = store.addOrder(paidSession.userId, "start_999", 15);
   const deps = store.makeCreateRenderDeps({ freeBudgetLimitMicros: 10_000_000 });
+  const freeSrcKey = `free/tmp/${randomUUID()}.jpg`;
+  const paidSrcKey = `free/tmp/${randomUUID()}.jpg`;
 
   const freeRes = await handleCreateRender(
     {
       idempotencyKey: `free-${randomUUID()}`,
-      sourceKey: `free/${freeSession.userId}/src.jpg`,
+      sourceKey: freeSrcKey,
+      uploadToken: createUploadToken(freeSrcKey),
       zipCode: "78704",
       spaceType: "backyard",
       styleSlug: "native-cottage",
@@ -460,7 +520,8 @@ test("分层日熔断：免费层超 $10/天 仅拦免费预览（503），绝�
   const paidRes = await handleCreateRender(
     {
       idempotencyKey: `paid-${randomUUID()}`,
-      sourceKey: `paid/${paidSession.userId}/src.jpg`,
+      sourceKey: paidSrcKey,
+      uploadToken: createUploadToken(paidSrcKey),
       zipCode: "78704",
       spaceType: "front_yard",
       styleSlug: "modern-minimalist",
@@ -515,9 +576,11 @@ test("GET /api/renders/[id] 强校验属主（跨用户 403）并按未付费/�
     { id: "p5", name: "Autumn Sage" },
   ];
 
+  let currentOrderStatus: "paid" | "refunded" | null = null;
   const getDeps: GetRenderDeps = {
     async findRenderById(id) {
-      return store.renders.get(id) ?? null;
+      const found = store.renders.get(id);
+      return found ? { ...found, order_status: currentOrderStatus } : null;
     },
     async createSignedGetUrl(key, opts) {
       assert.equal(opts?.expiresInSec, 900, "R2 签名 URL 必须为 15 分钟（900s）短时链接");
@@ -542,8 +605,17 @@ test("GET /api/renders/[id] 强校验属主（跨用户 403）并按未付费/�
   assert.equal((freeView.body.plants as unknown[]).length, 2);
   assert.equal(freeView.body.plantsTotal, 5);
 
-  // 3. 属主已付费态 -> 2K 无水印图 + 下载 URL + 完整 5 条植物
+  // 3. 属主已付费但订单已退款 -> 严禁再暴露高清下载 URL（堵死退款套利）
   baseRender.order_id = randomUUID();
+  currentOrderStatus = "refunded";
+  const refundedView = await handleGetRender(renderId, owner, getDeps);
+  assert.equal(refundedView.status, 200);
+  assert.equal(refundedView.body.isUnlocked, false);
+  assert.equal(refundedView.body.hdDownloadUrl, null);
+  assert.match(String(refundedView.body.afterUrl), /_preview\.jpg$/);
+
+  // 4. 属主已付费且订单为 paid -> 2K 无水印图 + 下载 URL + 完整 5 条植物
+  currentOrderStatus = "paid";
   const paidView = await handleGetRender(renderId, owner, getDeps);
   assert.equal(paidView.status, 200);
   assert.equal(paidView.body.isUnlocked, true);
@@ -560,13 +632,14 @@ test("Worker 成功流剥离 EXIF、静默重试 1 次后保存 2K + 768px 水�
   // 场景 A：第 1 次上游失败、静默重试第 2 次成功
   const okUser = store.addUser("retry-ok@example.com");
   const okDeps = store.makeCreateRenderDeps();
-  const srcKey = `free/${okUser.userId}/input.jpg`;
+  const srcKey = `free/tmp/${randomUUID()}.jpg`;
   store.r2Objects.set(srcKey, srcWithExif);
 
   const createdOk = await handleCreateRender(
     {
       idempotencyKey: `idem-ok-${randomUUID()}`,
       sourceKey: srcKey,
+      uploadToken: createUploadToken(srcKey),
       zipCode: "78704",
       spaceType: "backyard",
       styleSlug: "native-cottage",
@@ -605,6 +678,14 @@ test("Worker 成功流剥离 EXIF、静默重试 1 次后保存 2K + 768px 水�
   assert.equal(store.emailsSent.length, 1);
 
   const succeededRow = store.renders.get(okRenderId)!;
+  assert.equal(
+    succeededRow.source_r2_key,
+    `free/${okUser.userId}/${okRenderId}_src.jpg`,
+    "Worker 必须将剥离 EXIF 后的源图写回隔离目录并更新 source_r2_key"
+  );
+  assert.equal(store.r2Objects.has(srcKey), false, "临时 free/tmp/ 原图应被清理");
+  const storedCleanSrcMeta = await sharp(store.r2Objects.get(succeededRow.source_r2_key)!).metadata();
+  assert.equal(storedCleanSrcMeta.exif, undefined, "写回 R2 的源图必须无 EXIF");
   assert.ok(succeededRow.hd_r2_key && store.r2Objects.has(succeededRow.hd_r2_key));
   assert.ok(succeededRow.preview_r2_key && store.r2Objects.has(succeededRow.preview_r2_key));
   const previewMeta = await sharp(store.r2Objects.get(succeededRow.preview_r2_key)!).metadata();
@@ -612,12 +693,13 @@ test("Worker 成功流剥离 EXIF、静默重试 1 次后保存 2K + 768px 水�
 
   // 场景 B：免费预览上游连续超时 -> 自动退还 free_preview_used = false
   const failFreeUser = store.addUser("fail-free@example.com");
-  const failFreeKey = `free/${failFreeUser.userId}/input.jpg`;
+  const failFreeKey = `free/tmp/${randomUUID()}.jpg`;
   store.r2Objects.set(failFreeKey, srcWithExif);
   const createdFailFree = await handleCreateRender(
     {
       idempotencyKey: `idem-fail-free-${randomUUID()}`,
       sourceKey: failFreeKey,
+      uploadToken: createUploadToken(failFreeKey),
       zipCode: "78704",
       spaceType: "patio",
       styleSlug: "japanese-zen",
@@ -650,13 +732,14 @@ test("Worker 成功流剥离 EXIF、静默重试 1 次后保存 2K + 768px 水�
   // 场景 C：付费任务上游连续失败 -> 自动退还 orders.designs_remaining + 1
   const failPaidUser = store.addUser("fail-paid@example.com");
   const paidOrder = store.addOrder(failPaidUser.userId, "start_999", 10);
-  const failPaidKey = `paid/${failPaidUser.userId}/input.jpg`;
+  const failPaidKey = `free/tmp/${randomUUID()}.jpg`;
   store.r2Objects.set(failPaidKey, srcWithExif);
 
   const createdFailPaid = await handleCreateRender(
     {
       idempotencyKey: `idem-fail-paid-${randomUUID()}`,
       sourceKey: failPaidKey,
+      uploadToken: createUploadToken(failPaidKey),
       zipCode: "90210",
       spaceType: "garden",
       styleSlug: "mediterranean-drought",
@@ -711,20 +794,26 @@ test("POST /api/renders/[id]/rerender 仅已付费图可免费重跑 1 次且不
 
   const rerenderDeps: RerenderDeps = {
     async findRenderById(id) {
-      return store.renders.get(id) ?? null;
+      const found = store.renders.get(id);
+      if (!found) return null;
+      const ord = found.order_id ? store.orders.get(found.order_id) : null;
+      return { ...found, order_status: ord?.status ?? null };
     },
     async claimFreeRerenderAtomic(params) {
       const orig = store.renders.get(params.originalRenderId);
       if (!orig || orig.user_id !== params.userId || orig.deleted_at) {
         return { ok: false, reason: "NOT_FOUND" };
       }
-      if (!orig.order_id) return { ok: false, reason: "UNLOCK_REQUIRED" };
+      const ord = orig.order_id ? store.orders.get(orig.order_id) : null;
+      if (!orig.order_id || ord?.status !== "paid") return { ok: false, reason: "UNLOCK_REQUIRED" };
       if (orig.free_rerender_used) return { ok: false, reason: "ALREADY_USED" };
       orig.free_rerender_used = true;
       const newId = randomUUID();
       store.renders.set(newId, {
         ...orig,
         id: newId,
+        parent_render_id: orig.id,
+        credit_charged: false,
         idempotency_key: params.newIdempotencyKey,
         status: "queued",
         free_rerender_used: true,
@@ -737,6 +826,13 @@ test("POST /api/renders/[id]/rerender 仅已付费图可免费重跑 1 次且不
     async rollbackRerenderOnQueueFailure() {},
   };
 
+  // 若订单已退款，严禁允许免费偏移重跑
+  order.status = "refunded";
+  const blockedOnRefund = await handleRerender(paidRenderId, user, rerenderDeps);
+  assert.equal(blockedOnRefund.status, 402);
+  assert.equal(blockedOnRefund.body.code, "UNLOCK_REQUIRED");
+  order.status = "paid";
+
   const first = await handleRerender(paidRenderId, user, rerenderDeps);
   assert.equal(first.status, 202);
   assert.equal(order.designs_remaining, 12, "免费偏移重跑绝不能扣减订单剩余次数");
@@ -745,6 +841,13 @@ test("POST /api/renders/[id]/rerender 仅已付费图可免费重跑 1 次且不
   const second = await handleRerender(paidRenderId, user, rerenderDeps);
   assert.equal(second.status, 409);
   assert.equal(second.body.code, "RERENDER_ALREADY_USED");
+
+  // 偏移重跑任务失败时，绝不误加 orders.designs_remaining，而是回滚父记录 free_rerender_used = false
+  const rerenderedId = String(first.body.renderId);
+  const refunded = store.markRenderFailedAndRefundCredit(rerenderedId, "UPSTREAM_TIMEOUT");
+  assert.equal(refunded, true);
+  assert.equal(order.designs_remaining, 12, "rerender 失败绝不能误退付费次数");
+  assert.equal(store.renders.get(paidRenderId)?.free_rerender_used, false, "rerender 失败应回滚父记录标记");
 });
 
 test("POST /api/renders/[id]/compare4 原子扣 4 次拆 4 条独立子任务，额度不足 4 拒绝不扣费且单张失败只退 1 次", async () => {
@@ -852,6 +955,85 @@ test("POST /api/renders/[id]/compare4 原子扣 4 次拆 4 条独立子任务，
   assert.equal(new Set(renderIds).size, 4, "4 条子任务必须拥有独立 renderId");
   assert.equal(completeOrder.designs_remaining, 7, "扣 4 次后单张失败应只退回 1 次（10 - 4 + 1 = 7）");
   assert.equal(okRes.body.designsRemaining, 7);
+
+  // 3. 若原图仍在 free/ 前缀，compare4 必须先迁移至 paid/<uid>/<id>_src.jpg 再建 4 条子任务
+  const copiedPairs: Array<{ src: string; dest: string }> = [];
+  const freeBaseId = randomUUID();
+  store.renders.set(freeBaseId, {
+    ...store.renders.get(baseId)!,
+    id: freeBaseId,
+    source_r2_key: `free/${user.userId}/free_src.jpg`,
+  });
+  let capturedSourceKey = "";
+  const freeCompareRes = await handleCompare4(
+    freeBaseId,
+    {},
+    user,
+    {
+      ...compareDeps,
+      copyObjectWithVerify: async (src, dest) => {
+        copiedPairs.push({ src, dest });
+        return { verified: true, contentLength: 1024 };
+      },
+      createCompare4TasksAtomic: async (params) => {
+        capturedSourceKey = params.original.source_r2_key;
+        return compareDeps.createCompare4TasksAtomic(params);
+      },
+    }
+  );
+  assert.equal(freeCompareRes.status, 202);
+  assert.deepEqual(copiedPairs, [
+    {
+      src: `free/${user.userId}/free_src.jpg`,
+      dest: `paid/${user.userId}/${freeBaseId}_src.jpg`,
+    },
+  ]);
+  assert.equal(capturedSourceKey, `paid/${user.userId}/${freeBaseId}_src.jpg`);
+});
+
+test("QStash Worker 生产环境未配置签名密钥时 Fail-Closed 拒绝；Cron 删图跳过被引用的 key", async () => {
+  const prevCurr = process.env.QSTASH_CURRENT_SIGNING_KEY;
+  const prevNext = process.env.QSTASH_NEXT_SIGNING_KEY;
+  const prevEnv = process.env.NODE_ENV;
+  delete process.env.QSTASH_CURRENT_SIGNING_KEY;
+  delete process.env.QSTASH_NEXT_SIGNING_KEY;
+  try {
+    (process.env as Record<string, string | undefined>).NODE_ENV = "production";
+    const req = new Request("https://trueyardai.com/api/renders/worker", { method: "POST" });
+    assert.equal(await verifyQStashSignatureIfConfigured(req, "{}"), false);
+  } finally {
+    if (prevCurr !== undefined) process.env.QSTASH_CURRENT_SIGNING_KEY = prevCurr;
+    if (prevNext !== undefined) process.env.QSTASH_NEXT_SIGNING_KEY = prevNext;
+    if (prevEnv === undefined) delete (process.env as Record<string, string | undefined>).NODE_ENV;
+    else (process.env as Record<string, string | undefined>).NODE_ENV = prevEnv;
+  }
+
+  // Cron 删图时跳过仍被其他活跃记录引用的 key 及 paid/ 前缀 key
+  const deletedKeys: string[] = [];
+  const sharedSrcKey = "free/tmp/shared-source.jpg";
+  const cronRes = await handleReconcile({
+    findStaleRenders: async () => [],
+    markRenderFailedAndRefundCredit: async () => false,
+    findExpiredUnpaidRenders: async () => [
+      {
+        id: randomUUID(),
+        user_id: "u1",
+        order_id: null,
+        source_r2_key: sharedSrcKey,
+        preview_r2_key: "free/u1/expired_preview.jpg",
+        hd_r2_key: "paid/u2/never_delete.jpg",
+        pdf_r2_key: null,
+      },
+    ],
+    findReferencedKeys: async () => new Set([sharedSrcKey]),
+    deleteR2Objects: async (keys) => {
+      deletedKeys.push(...keys);
+      return keys.length;
+    },
+    markRendersDeleted: async (ids) => ids.length,
+  });
+  assert.equal(cronRes.expiredRendersCleaned, 1);
+  assert.deepEqual(deletedKeys, ["free/u1/expired_preview.jpg"]);
 });
 
 test("Cron reconcile：鉴权校验、5 分钟僵死任务退额，以及 DB 驱动清理严格只删无订单过期图", async () => {

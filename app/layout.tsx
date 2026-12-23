@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AnalyticsScripts } from "@/components/AnalyticsScripts";
 import "./globals.css";
 
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.trueyard.app").replace(/\/+$/, "");
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://trueyardai.com").replace(/\/+$/, "");
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

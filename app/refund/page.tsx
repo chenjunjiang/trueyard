@@ -5,7 +5,7 @@ import styles from "../legal.module.css";
 export const metadata: Metadata = {
   title: "14-Day Refund Policy — TrueYard",
   description:
-    "TrueYard 14-day instant refund policy for unused one-time packs (0 HD designs generated), plus automatic credit protection on failed renders and free alignment re-renders.",
+    "TrueYard 14-day instant refund policy for unused one-time packs (0 HD designs generated), plus automatic design allowance protection on failed renders and free alignment re-renders.",
 };
 
 export default function RefundPage() {

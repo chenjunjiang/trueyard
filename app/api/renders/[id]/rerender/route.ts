@@ -1,9 +1,19 @@
 import { randomUUID } from "node:crypto";
-import { getSql, isValidUuid, withTransaction, type RenderRow } from "../../../../../lib/db.ts";
+import {
+  getSql,
+  isValidUuid,
+  withTransaction,
+  type OrderStatus,
+  type RenderRow,
+} from "../../../../../lib/db.ts";
 import { enqueueRenderJobDefault, type SessionPayload } from "../../route.ts";
 
+export interface RerenderTargetRow extends RenderRow {
+  order_status?: OrderStatus | null;
+}
+
 export interface RerenderDeps {
-  findRenderById: (renderId: string) => Promise<RenderRow | null>;
+  findRenderById: (renderId: string) => Promise<RerenderTargetRow | null>;
   claimFreeRerenderAtomic: (params: {
     originalRenderId: string;
     userId: string;
@@ -26,11 +36,13 @@ function createDefaultRerenderDeps(): RerenderDeps {
     async findRenderById(renderId) {
       const sql = getSql();
       const rows = await sql`
-        SELECT * FROM renders
-        WHERE id = ${renderId}
+        SELECT r.*, o.status AS order_status
+        FROM renders r
+        LEFT JOIN orders o ON o.id = r.order_id
+        WHERE r.id = ${renderId}
         LIMIT 1
       `;
-      return rows.length ? (rows[0] as unknown as RenderRow) : null;
+      return rows.length ? (rows[0] as unknown as RerenderTargetRow) : null;
     },
     async claimFreeRerenderAtomic(params) {
       return withTransaction(async (client) => {
@@ -42,6 +54,11 @@ function createDefaultRerenderDeps(): RerenderDeps {
           WHERE id = $1
             AND user_id = $2
             AND order_id IS NOT NULL
+            AND EXISTS (
+              SELECT 1 FROM orders o
+              WHERE o.id = renders.order_id
+                AND o.status = 'paid'
+            )
             AND free_rerender_used = FALSE
             AND deleted_at IS NULL
           RETURNING *
@@ -51,16 +68,22 @@ function createDefaultRerenderDeps(): RerenderDeps {
         if (!lock.rows.length) {
           const check = await client.query<{
             order_id: string | null;
+            order_status: OrderStatus | null;
             free_rerender_used: boolean;
             deleted_at: string | null;
           }>(
-            `SELECT order_id, free_rerender_used, deleted_at FROM renders WHERE id = $1 AND user_id = $2`,
+            `
+            SELECT r.order_id, o.status AS order_status, r.free_rerender_used, r.deleted_at
+            FROM renders r
+            LEFT JOIN orders o ON o.id = r.order_id
+            WHERE r.id = $1 AND r.user_id = $2
+            `,
             [params.originalRenderId, params.userId]
           );
           if (!check.rows.length || check.rows[0].deleted_at !== null) {
             return { ok: false as const, reason: "NOT_FOUND" as const };
           }
-          if (!check.rows[0].order_id) {
+          if (!check.rows[0].order_id || check.rows[0].order_status !== "paid") {
             return { ok: false as const, reason: "UNLOCK_REQUIRED" as const };
           }
           return { ok: false as const, reason: "ALREADY_USED" as const };
@@ -70,22 +93,25 @@ function createDefaultRerenderDeps(): RerenderDeps {
         const inserted = await client.query<{ id: string }>(
           `
           INSERT INTO renders (
-            user_id, order_id, idempotency_key, is_free_preview,
+            user_id, order_id, parent_render_id, credit_charged,
+            idempotency_key, is_free_preview,
             zip_code, usda_zone, space_type, style_slug,
             low_maintenance, diy_budget, showcase_opt_in,
             source_r2_key, free_rerender_used, status, expires_at
           )
           VALUES (
             $1, $2, $3, FALSE,
-            $4, $5, $6, $7,
-            $8, $9, $10,
-            $11, TRUE, 'queued', $12
+            $4, FALSE,
+            $5, $6, $7, $8,
+            $9, $10, $11,
+            $12, TRUE, 'queued', $13
           )
           RETURNING id
           `,
           [
             original.user_id,
             original.order_id,
+            original.id,
             params.newIdempotencyKey,
             original.zip_code,
             original.usda_zone,
@@ -182,7 +208,7 @@ export async function handleRerender(
     };
   }
 
-  if (!original.order_id) {
+  if (!original.order_id || original.order_status !== "paid") {
     return {
       status: 402,
       body: {

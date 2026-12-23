@@ -1,5 +1,5 @@
 import { Resend } from "resend";
-import { getSql, isValidUuid, type PlanCode } from "../../../../lib/db.ts";
+import { getSql, isValidUuid, withTransaction, type PlanCode } from "../../../../lib/db.ts";
 import { copyObjectWithVerify } from "../../../../lib/r2.ts";
 import {
   PAID_ORDER_RETENTION_DAYS,
@@ -34,10 +34,13 @@ export interface InsertedOrderRecord {
 export interface RenderMigrationTarget {
   id: string;
   user_id: string;
+  order_id?: string | null;
   source_r2_key: string;
   preview_r2_key: string | null;
   hd_r2_key: string | null;
 }
+
+export type RefundWebhookUpdateResult = boolean | "updated" | "already_refunded" | "not_found";
 
 export interface WaffoWebhookDeps {
   verifySignature?: (
@@ -48,11 +51,13 @@ export interface WaffoWebhookDeps {
   insertOrderIdempotent?: (input: {
     userId: string;
     morOrderId: string;
+    merchantExternalId?: string | null;
     planCode: PlanCode;
     amountCents: number;
     designsTotal: number;
     expiresAt: Date;
   }) => Promise<InsertedOrderRecord | null>;
+  findOrderByMorId?: (morOrderId: string) => Promise<InsertedOrderRecord | null>;
   findRenderForMigration?: (
     renderId: string,
     userId: string
@@ -79,7 +84,7 @@ export interface WaffoWebhookDeps {
     designsTotal: number;
     projectsUrl: string;
   }) => Promise<void>;
-  markOrderRefundedIdempotent?: (morOrderId: string) => Promise<boolean>;
+  markOrderRefundedIdempotent?: (morOrderId: string) => Promise<RefundWebhookUpdateResult>;
   now?: () => Date;
   siteUrl?: string;
 }
@@ -104,10 +109,11 @@ export function mapFreeKeyToPaidKey(key: string, userId: string): string {
   return `paid/${userId}/${rest}`;
 }
 
-/** 默认幂等入账实现：按 mor_order_id 唯一约束执行 ON CONFLICT DO NOTHING。 */
+/** 默认幂等入账实现：按 mor_order_id 唯一约束执行 ON CONFLICT DO NOTHING，同时持久化 merchant_external_id。 */
 async function defaultInsertOrderIdempotent(input: {
   userId: string;
   morOrderId: string;
+  merchantExternalId?: string | null;
   planCode: PlanCode;
   amountCents: number;
   designsTotal: number;
@@ -119,6 +125,7 @@ async function defaultInsertOrderIdempotent(input: {
       user_id,
       mor_provider,
       mor_order_id,
+      merchant_external_id,
       plan_code,
       amount_cents,
       designs_total,
@@ -130,6 +137,7 @@ async function defaultInsertOrderIdempotent(input: {
       ${input.userId},
       'waffo',
       ${input.morOrderId},
+      ${input.merchantExternalId ?? null},
       ${input.planCode},
       ${input.amountCents},
       ${input.designsTotal},
@@ -156,6 +164,28 @@ async function defaultInsertOrderIdempotent(input: {
   };
 }
 
+/** 按 mor_order_id 回查已有订单，供 Webhook 重放时幂等续跑未完成的 R2 迁移。 */
+async function defaultFindOrderByMorId(morOrderId: string): Promise<InsertedOrderRecord | null> {
+  const sql = getSql();
+  const rows = await sql`
+    SELECT id, user_id, mor_order_id, plan_code, amount_cents, designs_total, expires_at
+    FROM orders
+    WHERE mor_order_id = ${morOrderId}
+    LIMIT 1
+  `;
+  if (!rows.length) return null;
+  const row = rows[0];
+  return {
+    id: String(row.id),
+    userId: String(row.user_id),
+    morOrderId: String(row.mor_order_id),
+    planCode: row.plan_code as PlanCode,
+    amountCents: Number(row.amount_cents),
+    designsTotal: Number(row.designs_total),
+    expiresAt: new Date(row.expires_at as string).toISOString(),
+  };
+}
+
 /** 查询待迁移至 paid/ 前缀的生图记录（强制校验归属用户且未删除）。 */
 async function defaultFindRenderForMigration(
   renderId: string,
@@ -164,7 +194,7 @@ async function defaultFindRenderForMigration(
   if (!isValidUuid(renderId) || !isValidUuid(userId)) return null;
   const sql = getSql();
   const rows = await sql`
-    SELECT id, user_id, source_r2_key, preview_r2_key, hd_r2_key
+    SELECT id, user_id, order_id, source_r2_key, preview_r2_key, hd_r2_key
     FROM renders
     WHERE id = ${renderId}
       AND user_id = ${userId}
@@ -176,13 +206,17 @@ async function defaultFindRenderForMigration(
   return {
     id: String(r.id),
     user_id: String(r.user_id),
+    order_id: r.order_id ? String(r.order_id) : null,
     source_r2_key: String(r.source_r2_key),
     preview_r2_key: r.preview_r2_key ? String(r.preview_r2_key) : null,
     hd_r2_key: r.hd_r2_key ? String(r.hd_r2_key) : null,
   };
 }
 
-/** 更新已迁移的生图记录为付费解锁态与 180 天保留期。 */
+/**
+ * 幂等绑定并解锁免费图为付费态（仅当 order_id IS NULL 时更新），
+ * 同步扣减该订单 1 次 designs_remaining，杜绝“免费图解锁 0 消耗后秒退”套利。
+ */
 async function defaultMarkRenderPaid(input: {
   renderId: string;
   userId: string;
@@ -192,19 +226,44 @@ async function defaultMarkRenderPaid(input: {
   hdR2Key: string | null;
   expiresAt: Date;
 }): Promise<void> {
-  const sql = getSql();
-  await sql`
-    UPDATE renders
-    SET order_id = ${input.orderId},
-        is_free_preview = FALSE,
-        source_r2_key = ${input.sourceR2Key},
-        preview_r2_key = ${input.previewR2Key},
-        hd_r2_key = ${input.hdR2Key},
-        expires_at = ${input.expiresAt.toISOString()}::timestamptz,
-        updated_at = NOW()
-    WHERE id = ${input.renderId}
-      AND user_id = ${input.userId}
-  `;
+  await withTransaction(async (client) => {
+    const updated = await client.query<{ id: string }>(
+      `
+      UPDATE renders
+      SET order_id = $3,
+          is_free_preview = FALSE,
+          source_r2_key = $4,
+          preview_r2_key = $5,
+          hd_r2_key = $6,
+          expires_at = $7::timestamptz,
+          updated_at = NOW()
+      WHERE id = $1
+        AND user_id = $2
+        AND order_id IS NULL
+      RETURNING id
+      `,
+      [
+        input.renderId,
+        input.userId,
+        input.orderId,
+        input.sourceR2Key,
+        input.previewR2Key,
+        input.hdR2Key,
+        input.expiresAt.toISOString(),
+      ]
+    );
+    if (updated.rows.length > 0) {
+      await client.query(
+        `
+        UPDATE orders
+        SET designs_remaining = GREATEST(0, designs_remaining - 1)
+        WHERE id = $1
+          AND status = 'paid'
+        `,
+        [input.orderId]
+      );
+    }
+  });
 }
 
 /** 查询用户邮箱用于发送收据邮件。 */
@@ -234,7 +293,7 @@ async function defaultSendReceiptEmail(input: {
     return;
   }
 
-  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <hello@trueyard.app>";
+  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <noreply@trueyardai.com>";
   const amountFormatted = `$${(input.amountCents / 100).toFixed(2)}`;
   const resend = new Resend(apiKey);
 
@@ -261,10 +320,12 @@ async function defaultSendReceiptEmail(input: {
   }
 }
 
-/** 幂等标记订单为已退款并清零剩余额度。 */
-async function defaultMarkOrderRefundedIdempotent(morOrderId: string): Promise<boolean> {
+/** 幂等标记订单为已退款并清零剩余额度；若订单尚未入账则返回 not_found 以触发上游退避重试。 */
+async function defaultMarkOrderRefundedIdempotent(
+  morOrderId: string
+): Promise<"updated" | "already_refunded" | "not_found"> {
   const sql = getSql();
-  const rows = await sql`
+  const updated = await sql`
     UPDATE orders
     SET status = 'refunded',
         designs_remaining = 0
@@ -272,7 +333,43 @@ async function defaultMarkOrderRefundedIdempotent(morOrderId: string): Promise<b
       AND status <> 'refunded'
     RETURNING id
   `;
-  return rows.length > 0;
+  if (updated.length > 0) {
+    return "updated";
+  }
+  const existing = await sql`
+    SELECT status FROM orders
+    WHERE mor_order_id = ${morOrderId}
+    LIMIT 1
+  `;
+  if (!existing.length) {
+    return "not_found";
+  }
+  return "already_refunded";
+}
+
+/** 解析支付回调中的实付金额（兼容 amountCents 整数美分与 amount 美元小数/美分整数）。 */
+function parsePaidAmountCents(
+  data: Record<string, unknown>,
+  payload: Record<string, unknown>
+): number | null {
+  const rawCents = data.amountCents ?? payload.amountCents;
+  if (rawCents !== undefined && rawCents !== null && rawCents !== "") {
+    const parsed = Number(rawCents);
+    return Number.isFinite(parsed) ? Math.round(parsed) : Number.NaN;
+  }
+  const rawAmount = data.amount ?? payload.amount;
+  if (rawAmount !== undefined && rawAmount !== null && rawAmount !== "") {
+    const parsed = Number(rawAmount);
+    if (!Number.isFinite(parsed)) return Number.NaN;
+    if (
+      (typeof rawAmount === "string" && rawAmount.includes(".")) ||
+      (typeof rawAmount === "number" && !Number.isInteger(rawAmount))
+    ) {
+      return Math.round(parsed * 100);
+    }
+    return Math.round(parsed);
+  }
+  return null;
 }
 
 /** 将单个 R2 对象由 free/ 迁移至 paid/ 并强制执行 HEAD 校验。 */
@@ -383,6 +480,36 @@ export async function handleWaffoWebhook(
     }
 
     const plan = PLAN_CATALOG[planCodeRaw];
+
+    // 校验支付币种（若回调携带 currency 则必须为 USD）
+    const rawCurrency = data.currency ?? payload.currency;
+    if (rawCurrency !== undefined && rawCurrency !== null && rawCurrency !== "") {
+      if (typeof rawCurrency !== "string" || rawCurrency.trim().toUpperCase() !== "USD") {
+        return {
+          status: 400,
+          body: {
+            code: "INVALID_CURRENCY",
+            message: "Webhook payment currency must be USD.",
+          },
+        };
+      }
+    }
+
+    // 校验实付金额（若回调携带 amount / amountCents 则不得低于套餐定价）
+    const paidAmountCents = parsePaidAmountCents(data, payload);
+    if (
+      paidAmountCents !== null &&
+      (!Number.isFinite(paidAmountCents) || paidAmountCents < plan.amountCents)
+    ) {
+      return {
+        status: 400,
+        body: {
+          code: "AMOUNT_MISMATCH",
+          message: "Webhook payment amount is below the expected pack price.",
+        },
+      };
+    }
+
     const expiresAt = new Date(
       now.getTime() + PAID_ORDER_RETENTION_DAYS * 24 * 60 * 60 * 1000
     );
@@ -391,29 +518,39 @@ export async function handleWaffoWebhook(
     const inserted = await insertOrder({
       userId,
       morOrderId,
+      merchantExternalId: externalId || null,
       planCode: plan.planCode,
       amountCents: plan.amountCents,
       designsTotal: plan.designsTotal,
       expiresAt,
     });
 
-    // 同一 Webhook 重放时 ON CONFLICT DO NOTHING 返回 null，直接幂等返回 200
-    if (!inserted) {
-      return {
-        status: 200,
-        body: {
-          ok: true,
-          duplicate: true,
-          morOrderId,
-        },
-      };
+    const isDuplicate = !inserted;
+    let activeOrder: InsertedOrderRecord | null = inserted;
+    if (!activeOrder) {
+      const findOrder =
+        deps.findOrderByMorId ??
+        (deps.insertOrderIdempotent ? undefined : defaultFindOrderByMorId);
+      activeOrder = findOrder ? await findOrder(morOrderId) : null;
+      if (!activeOrder) {
+        return {
+          status: 200,
+          body: {
+            ok: true,
+            duplicate: true,
+            morOrderId,
+          },
+        };
+      }
     }
 
+    const orderExpiresAt = new Date(activeOrder.expiresAt);
     let migratedRenderId: string | null = null;
     if (renderIdRaw && isValidUuid(renderIdRaw)) {
       const findRender = deps.findRenderForMigration ?? defaultFindRenderForMigration;
       const render = await findRender(renderIdRaw, userId);
-      if (render) {
+      // 仅当该图尚未绑定 order_id 时执行 R2 迁移与绑定（支持订单已落库但上次迁移中途失败时的幂等续跑）
+      if (render && !render.order_id) {
         const copyFn = deps.copyObjectWithVerify ?? copyObjectWithVerify;
         const newSourceKey = await migrateSingleR2Key(
           render.source_r2_key,
@@ -431,14 +568,27 @@ export async function handleWaffoWebhook(
         await markPaid({
           renderId: render.id,
           userId,
-          orderId: inserted.id,
+          orderId: activeOrder.id,
           sourceR2Key: newSourceKey ?? render.source_r2_key,
           previewR2Key: newPreviewKey,
           hdR2Key: newHdKey,
-          expiresAt,
+          expiresAt: orderExpiresAt,
         });
         migratedRenderId = render.id;
       }
+    }
+
+    if (isDuplicate) {
+      return {
+        status: 200,
+        body: {
+          ok: true,
+          duplicate: true,
+          orderId: activeOrder.id,
+          morOrderId,
+          migratedRenderId,
+        },
+      };
     }
 
     const findEmail = deps.findUserEmail ?? defaultFindUserEmail;
@@ -452,17 +602,21 @@ export async function handleWaffoWebhook(
       const siteUrl = (
         deps.siteUrl ||
         process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
-        "https://www.trueyard.app"
+        "https://trueyardai.com"
       ).replace(/\/+$/, "");
       const sendReceipt = deps.sendReceiptEmail ?? defaultSendReceiptEmail;
-      await sendReceipt({
-        to: recipientEmail,
-        morOrderId,
-        planName: plan.name,
-        amountCents: plan.amountCents,
-        designsTotal: plan.designsTotal,
-        projectsUrl: `${siteUrl}/projects`,
-      });
+      try {
+        await sendReceipt({
+          to: recipientEmail,
+          morOrderId,
+          planName: plan.name,
+          amountCents: plan.amountCents,
+          designsTotal: plan.designsTotal,
+          projectsUrl: `${siteUrl}/projects`,
+        });
+      } catch {
+        // 收据邮件瞬时失败绝不阻断 Webhook 200 应答，避免上游无效重放
+      }
     }
 
     return {
@@ -470,7 +624,7 @@ export async function handleWaffoWebhook(
       body: {
         ok: true,
         duplicate: false,
-        orderId: inserted.id,
+        orderId: activeOrder.id,
         morOrderId,
         migratedRenderId,
       },
@@ -493,7 +647,17 @@ export async function handleWaffoWebhook(
 
     const markRefunded =
       deps.markOrderRefundedIdempotent ?? defaultMarkOrderRefundedIdempotent;
-    const updated = await markRefunded(morOrderId);
+    const refundOutcome = await markRefunded(morOrderId);
+
+    if (refundOutcome === "not_found") {
+      return {
+        status: 500,
+        body: {
+          code: "ORDER_NOT_FOUND_RETRY",
+          message: "Order not yet recorded; retry later.",
+        },
+      };
+    }
 
     return {
       status: 200,
@@ -501,7 +665,7 @@ export async function handleWaffoWebhook(
         ok: true,
         eventType,
         morOrderId,
-        refunded: updated,
+        refunded: refundOutcome === true || refundOutcome === "updated",
       },
     };
   }

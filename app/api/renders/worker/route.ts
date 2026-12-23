@@ -14,6 +14,7 @@ import {
 } from "../../../../lib/image-provider.ts";
 import {
   createWatermarkedPreview,
+  deleteObjectKeys,
   getObjectBuffer,
   putObjectBuffer,
   stripExifMetadata,
@@ -33,13 +34,15 @@ export interface WorkerDeps {
     body: Buffer;
     contentType: string;
   }) => Promise<void>;
+  deleteObjectKeys?: (keys: string[]) => Promise<number>;
   recordDailyCost: (tier: "free" | "paid", costMicros: number) => Promise<unknown>;
   markRenderSucceeded: (params: {
     renderId: string;
+    sourceR2Key?: string;
     hdR2Key: string;
     previewR2Key: string;
     costMicros: number;
-  }) => Promise<void>;
+  }) => Promise<boolean | void>;
   markRenderFailedAndRefundCredit: (renderId: string, errorCode: string) => Promise<boolean>;
   getUserEmail: (userId: string) => Promise<string | null>;
   sendReadyEmail: (params: {
@@ -82,8 +85,8 @@ async function sendPreviewReadyEmailDefault(params: {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey) return;
 
-  const from = process.env.RESEND_FROM_EMAIL?.trim() || "hello@trueyard.app";
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.trueyard.app")
+  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <noreply@trueyardai.com>";
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://trueyardai.com")
     .trim()
     .replace(/\/+$/, "");
   const resultUrl = `${siteUrl}/result/${params.renderId}`;
@@ -120,12 +123,14 @@ function createDefaultWorkerDeps(): WorkerDeps {
     imageProvider: createImageProvider(),
     createWatermarkedPreview,
     putObjectBuffer,
+    deleteObjectKeys,
     recordDailyCost: (tier, costMicros) => recordDailyCostAtomic(tier, costMicros),
     async markRenderSucceeded(params) {
       const sql = getSql();
-      await sql`
+      const rows = await sql`
         UPDATE renders
         SET status = 'succeeded',
+            source_r2_key = COALESCE(${params.sourceR2Key ?? null}, source_r2_key),
             hd_r2_key = ${params.hdR2Key},
             preview_r2_key = ${params.previewR2Key},
             cost_micros = ${params.costMicros},
@@ -133,7 +138,10 @@ function createDefaultWorkerDeps(): WorkerDeps {
             updated_at = NOW()
         WHERE id = ${params.renderId}
           AND status = 'processing'
+          AND deleted_at IS NULL
+        RETURNING id
       `;
+      return rows.length > 0;
     },
     markRenderFailedAndRefundCredit,
     async getUserEmail(userId) {
@@ -165,9 +173,17 @@ export async function processRenderJob(
   }
 
   try {
-    // 1. 拉取 R2 原图并立即剥离 EXIF/GPS 元数据
-    const rawSource = await deps.getObjectBuffer(render.source_r2_key);
+    // 1. 拉取 R2 原图并立即剥离 EXIF/GPS 元数据，写回用户隔离目录
+    const originalSourceKey = render.source_r2_key;
+    const rawSource = await deps.getObjectBuffer(originalSourceKey);
     const cleanSource = await deps.stripExifMetadata(rawSource);
+    const prefix = render.order_id ? "paid" : "free";
+    const cleanSourceKey = `${prefix}/${render.user_id}/${render.id}_src.jpg`;
+    await deps.putObjectBuffer({
+      key: cleanSourceKey,
+      body: cleanSource,
+      contentType: "image/jpeg",
+    });
 
     // 2. 调用 ImageProvider，失败静默重试 1 次（单次调用内已含主 -> 备降级）
     let generated;
@@ -193,7 +209,6 @@ export async function processRenderJob(
     }
 
     // 3. 保存 2K 高清原图与 768px 轻水印预览图到私有桶
-    const prefix = render.order_id ? "paid" : "free";
     const hdR2Key = `${prefix}/${render.user_id}/${render.id}_hd.jpg`;
     const previewR2Key = `${prefix}/${render.user_id}/${render.id}_preview.jpg`;
     const previewBuffer = await deps.createWatermarkedPreview(generated.imageBuffer);
@@ -211,14 +226,33 @@ export async function processRenderJob(
       }),
     ]);
 
-    // 4. 记入分层日费用账本并更新任务为 succeeded
+    // 4. 记入分层日费用账本并更新任务为 succeeded（校验 deleted_at IS NULL）
     await deps.recordDailyCost(render.is_free_preview ? "free" : "paid", generated.costMicros);
-    await deps.markRenderSucceeded({
+    const marked = await deps.markRenderSucceeded({
       renderId: render.id,
+      sourceR2Key: cleanSourceKey,
       hdR2Key,
       previewR2Key,
       costMicros: generated.costMicros,
     });
+
+    // 剥 EXIF 写回成功后，尽力清理 free/tmp/ 临时原图（失败不阻断）
+    if (
+      originalSourceKey.startsWith("free/tmp/") &&
+      originalSourceKey !== cleanSourceKey &&
+      deps.deleteObjectKeys
+    ) {
+      try {
+        await deps.deleteObjectKeys([originalSourceKey]);
+      } catch {
+        // 临时文件清理失败由 Cron 兜底
+      }
+    }
+
+    // 若任务在处理期间已被 CCPA 删号标记删除，则跳过发信
+    if (marked === false) {
+      return { ok: true, skipped: true };
+    }
 
     // 5. 发送就绪通知邮件（邮件失败不影响生图成功态）
     try {
@@ -243,8 +277,8 @@ export async function processRenderJob(
   }
 }
 
-/** 校验 Upstash QStash 签名（配置了 signing keys 时强制验签）。 */
-async function verifyQStashSignatureIfConfigured(
+/** 校验 Upstash QStash 签名（生产环境未配置密钥时 Fail-Closed 拒绝）。 */
+export async function verifyQStashSignatureIfConfigured(
   req: Request,
   rawBody: string
 ): Promise<boolean> {
@@ -252,7 +286,7 @@ async function verifyQStashSignatureIfConfigured(
   const nextSigningKey = process.env.QSTASH_NEXT_SIGNING_KEY?.trim();
 
   if (!currentSigningKey && !nextSigningKey) {
-    return true;
+    return process.env.NODE_ENV !== "production";
   }
 
   const signature = req.headers.get("upstash-signature") || "";

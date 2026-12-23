@@ -7,6 +7,7 @@ import {
   type OrderRow,
   type RenderRow,
 } from "../../../../../lib/db.ts";
+import { copyObjectWithVerify } from "../../../../../lib/r2.ts";
 import { enqueueRenderJobDefault, type SessionPayload } from "../../route.ts";
 
 const DEFAULT_COMPARE4_STYLES = [
@@ -34,6 +35,10 @@ export interface Compare4Deps {
     userId: string,
     preferredOrderId: string | null
   ) => Promise<OrderRow | null>;
+  copyObjectWithVerify?: (
+    sourceKey: string,
+    destinationKey: string
+  ) => Promise<{ verified: boolean; contentLength: number }>;
   createCompare4TasksAtomic: (params: {
     original: RenderRow;
     orderId: string;
@@ -120,6 +125,7 @@ function createDefaultCompare4Deps(): Compare4Deps {
       `;
       return rows.length ? (rows[0] as unknown as OrderRow) : null;
     },
+    copyObjectWithVerify,
     async createCompare4TasksAtomic(params) {
       return withTransaction(async (client) => {
         // 原子一次性扣减 4 次，绝不出现不足 4 次却扣费的情况
@@ -269,6 +275,27 @@ export async function handleCompare4(
     };
   }
 
+  // 若原图的源图仍位于 free/ 前缀，先迁移到受 180 天保护的 paid/ 前缀再派生 4 条子任务
+  let effectiveOriginal = original;
+  if (original.source_r2_key.startsWith("free/")) {
+    const paidSourceKey = `paid/${original.user_id}/${original.id}_src.jpg`;
+    const copyFn = deps.copyObjectWithVerify ?? copyObjectWithVerify;
+    const copyRes = await copyFn(original.source_r2_key, paidSourceKey);
+    if (!copyRes.verified) {
+      return {
+        status: 500,
+        body: {
+          code: "SOURCE_MIGRATION_FAILED",
+          message: "Unable to prepare your yard photo for 4-style comparison. Please try again.",
+        },
+      };
+    }
+    effectiveOriginal = {
+      ...original,
+      source_r2_key: paidSourceKey,
+    };
+  }
+
   const styles = resolveFourStyles(body.styles, original.style_slug);
   const batchId = randomUUID();
   const idempotencyKeys: [string, string, string, string] = [
@@ -279,7 +306,7 @@ export async function handleCompare4(
   ];
 
   const created = await deps.createCompare4TasksAtomic({
-    original,
+    original: effectiveOriginal,
     orderId: order.id,
     styles,
     idempotencyKeys,

@@ -14,12 +14,14 @@ export interface RefundOrderRecord {
   id: string;
   user_id: string;
   mor_order_id: string;
+  merchant_external_id?: string | null;
   plan_code: PlanCode;
   amount_cents: number;
   designs_total: number;
   designs_remaining: number;
   status: OrderStatus;
   created_at: string;
+  has_bound_renders?: boolean;
 }
 
 export interface RefundDeps {
@@ -59,7 +61,7 @@ export interface RefundHandlerResult {
 }
 
 /**
- * 原子冻结符合 14 天 0 消耗条件的订单，防止并发双退或边退边用。
+ * 原子冻结符合 14 天 0 消耗且未解锁绑定任何生图条件的订单，防止并发双退或免费图解锁后零消耗秒退。
  */
 async function defaultFreezeOrderForRefundAtomic(
   orderId: string,
@@ -77,7 +79,10 @@ async function defaultFreezeOrderForRefundAtomic(
       AND status = 'paid'
       AND designs_remaining = designs_total
       AND created_at >= ${cutoffIso}::timestamptz
-    RETURNING id, user_id, mor_order_id, plan_code, amount_cents, designs_total, designs_remaining, status, created_at
+      AND NOT EXISTS (
+        SELECT 1 FROM renders r WHERE r.order_id = orders.id
+      )
+    RETURNING id, user_id, mor_order_id, merchant_external_id, plan_code, amount_cents, designs_total, designs_remaining, status, created_at
   `;
   if (!rows.length) return null;
   const r = rows[0];
@@ -85,6 +90,7 @@ async function defaultFreezeOrderForRefundAtomic(
     id: String(r.id),
     user_id: String(r.user_id),
     mor_order_id: String(r.mor_order_id),
+    merchant_external_id: r.merchant_external_id ? String(r.merchant_external_id) : null,
     plan_code: r.plan_code as PlanCode,
     amount_cents: Number(r.amount_cents),
     designs_total: Number(r.designs_total),
@@ -101,10 +107,21 @@ async function defaultFindOrderByIdForUser(
 ): Promise<RefundOrderRecord | null> {
   const sql = getSql();
   const rows = await sql`
-    SELECT id, user_id, mor_order_id, plan_code, amount_cents, designs_total, designs_remaining, status, created_at
-    FROM orders
-    WHERE id = ${orderId}
-      AND user_id = ${userId}
+    SELECT
+      o.id,
+      o.user_id,
+      o.mor_order_id,
+      o.merchant_external_id,
+      o.plan_code,
+      o.amount_cents,
+      o.designs_total,
+      o.designs_remaining,
+      o.status,
+      o.created_at,
+      EXISTS (SELECT 1 FROM renders r WHERE r.order_id = o.id) AS has_bound_renders
+    FROM orders o
+    WHERE o.id = ${orderId}
+      AND o.user_id = ${userId}
     LIMIT 1
   `;
   if (!rows.length) return null;
@@ -113,12 +130,14 @@ async function defaultFindOrderByIdForUser(
     id: String(r.id),
     user_id: String(r.user_id),
     mor_order_id: String(r.mor_order_id),
+    merchant_external_id: r.merchant_external_id ? String(r.merchant_external_id) : null,
     plan_code: r.plan_code as PlanCode,
     amount_cents: Number(r.amount_cents),
     designs_total: Number(r.designs_total),
     designs_remaining: Number(r.designs_remaining),
     status: r.status as OrderStatus,
     created_at: new Date(r.created_at as string).toISOString(),
+    has_bound_renders: Boolean(r.has_bound_renders),
   };
 }
 
@@ -163,7 +182,7 @@ async function defaultSendRefundReceiptEmail(input: {
     return;
   }
 
-  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <hello@trueyard.app>";
+  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <noreply@trueyardai.com>";
   const amountFormatted = `$${(input.amountCents / 100).toFixed(2)}`;
   const resend = new Resend(apiKey);
 
@@ -271,7 +290,7 @@ export async function handleRefundRequest(
       };
     }
 
-    if (existing.designs_remaining < existing.designs_total) {
+    if (existing.designs_remaining < existing.designs_total || existing.has_bound_renders) {
       return {
         status: 409,
         body: {
@@ -310,7 +329,7 @@ export async function handleRefundRequest(
   let refundRes: CreateWaffoRefundResult;
   try {
     refundRes = await callWaffoRefund({
-      orderMerchantExternalId: frozen.mor_order_id,
+      orderMerchantExternalId: frozen.merchant_external_id || frozen.mor_order_id,
       morOrderId: frozen.mor_order_id,
       reason: refundReason,
     });
@@ -322,7 +341,7 @@ export async function handleRefundRequest(
       body: {
         code: "REFUND_PROVIDER_ERROR",
         message:
-          "Unable to process refund with our payment provider right now. Your credits have been restored.",
+          "Unable to process refund with our payment provider right now. Your remaining designs have been restored.",
       },
     };
   }
@@ -331,12 +350,16 @@ export async function handleRefundRequest(
   await markRefunded(frozen.id);
 
   const sendRefundEmail = deps.sendRefundReceiptEmail ?? defaultSendRefundReceiptEmail;
-  await sendRefundEmail({
-    to: session.email,
-    morOrderId: frozen.mor_order_id,
-    amountCents: frozen.amount_cents,
-    refundId: refundRes.refundId,
-  });
+  try {
+    await sendRefundEmail({
+      to: session.email,
+      morOrderId: frozen.mor_order_id,
+      amountCents: frozen.amount_cents,
+      refundId: refundRes.refundId,
+    });
+  } catch {
+    // 退款凭证邮件失败绝不阻断已完成的退款 200 响应
+  }
 
   return {
     status: 200,

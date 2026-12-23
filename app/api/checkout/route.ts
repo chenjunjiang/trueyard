@@ -125,7 +125,7 @@ export async function handleCheckoutRequest(
   const siteUrl = (
     deps.siteUrl ||
     process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
-    "https://www.trueyard.app"
+    "https://trueyardai.com"
   ).replace(/\/+$/, "");
 
   const successUrl = validatedRenderId

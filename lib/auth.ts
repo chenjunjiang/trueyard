@@ -6,6 +6,9 @@ export const SESSION_COOKIE_NAME = "ty_session";
 /** 默认会话有效期：30 天（秒）。 */
 export const DEFAULT_SESSION_TTL_SEC = 60 * 60 * 24 * 30;
 
+/** 默认上传凭证有效期：1 小时（秒）。 */
+export const DEFAULT_UPLOAD_TOKEN_TTL_SEC = 60 * 60;
+
 /** 开发环境兜底签名密钥（生产环境必须通过 SESSION_SECRET 注入）。 */
 const DEV_FALLBACK_SESSION_SECRET = "trueyard-dev-session-secret-do-not-use-in-prod";
 
@@ -320,9 +323,74 @@ export function buildSessionCookieHeader(
 }
 
 /**
+ * 签发绑定 sourceKey 与过期时间的 HMAC-SHA256 上传凭证，
+ * 防止攻击者伪造他人 R2 key 提交给 /api/renders。
+ */
+export function createUploadToken(
+  sourceKey: string,
+  ttlSec = DEFAULT_UPLOAD_TOKEN_TTL_SEC
+): string {
+  const safeTtl =
+    Number.isFinite(ttlSec) && ttlSec > 0 ? Math.floor(ttlSec) : DEFAULT_UPLOAD_TOKEN_TTL_SEC;
+  const payload = {
+    sourceKey,
+    exp: Math.floor(Date.now() / 1000) + safeTtl,
+  };
+  const encodedPayload = Buffer.from(JSON.stringify(payload), "utf8").toString("base64url");
+  const signature = createHmac("sha256", getSessionSecret())
+    .update(`upload:${encodedPayload}`)
+    .digest("base64url");
+  return `${encodedPayload}.${signature}`;
+}
+
+/** 校验上传凭证是否由服务端签发、与 sourceKey 精确绑定且未过期。 */
+export function verifyUploadToken(
+  sourceKey: string,
+  token: string | undefined | null
+): boolean {
+  if (!sourceKey || !token || typeof token !== "string") return false;
+  const parts = token.split(".");
+  if (parts.length !== 2) return false;
+
+  const [encodedPayload, providedSig] = parts;
+  if (!encodedPayload || !providedSig) return false;
+
+  try {
+    const expectedSigBuf = createHmac("sha256", getSessionSecret())
+      .update(`upload:${encodedPayload}`)
+      .digest();
+    const providedSigBuf = Buffer.from(providedSig, "base64url");
+
+    if (expectedSigBuf.length !== providedSigBuf.length) {
+      return false;
+    }
+    if (!timingSafeEqual(expectedSigBuf, providedSigBuf)) {
+      return false;
+    }
+
+    const decoded = JSON.parse(
+      Buffer.from(encodedPayload, "base64url").toString("utf8")
+    ) as { sourceKey?: unknown; exp?: unknown };
+
+    if (
+      typeof decoded.sourceKey !== "string" ||
+      decoded.sourceKey !== sourceKey ||
+      typeof decoded.exp !== "number" ||
+      !Number.isFinite(decoded.exp)
+    ) {
+      return false;
+    }
+
+    return decoded.exp > Math.floor(Date.now() / 1000);
+  } catch {
+    return false;
+  }
+}
+
+/**
  * 校验 Cloudflare Turnstile 令牌：
- * - 配置了 TURNSTILE_SECRET_KEY 时调用 Cloudflare siteverify 接口验证；
- * - 未配置且非生产环境时放行；生产环境未配置时默认拒绝。
+ * - 配置了 TURNSTILE_SECRET_KEY 时强制调用 Cloudflare siteverify 接口验证；
+ * - 未配置时优雅降级放行，由 IP/邮箱限流兜底。
  */
 export async function verifyTurnstileToken(
   token: string | undefined,
@@ -330,7 +398,7 @@ export async function verifyTurnstileToken(
 ): Promise<boolean> {
   const secret = process.env.TURNSTILE_SECRET_KEY?.trim();
   if (!secret) {
-    return process.env.NODE_ENV !== "production";
+    return true;
   }
   const cleanToken = token?.trim();
   if (!cleanToken) {

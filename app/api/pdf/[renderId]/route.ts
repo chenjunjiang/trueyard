@@ -1,4 +1,5 @@
 import React from "react";
+import sharp from "sharp";
 import {
   Document,
   Image as PdfImage,
@@ -264,11 +265,30 @@ function stripCurrencySymbols(value: string): string {
   return value.replace(/\$/g, "");
 }
 
-function toDataUri(buf: Buffer | null | undefined): string | null {
+/**
+ * 将图片 Buffer 转为 @react-pdf/renderer 可直接嵌入的 data URI；
+ * 对非 JPEG/PNG 格式（如 WebP）使用 sharp 自动转码为 JPEG 兜底，避免 PDF 渲染崩溃。
+ */
+async function toDataUri(buf: Buffer | null | undefined): Promise<string | null> {
   if (!buf || buf.length === 0) return null;
-  const isPng = buf.length >= 4 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47;
-  const mime = isPng ? "image/png" : "image/jpeg";
-  return `data:${mime};base64,${buf.toString("base64")}`;
+  const isPng =
+    buf.length >= 4 &&
+    buf[0] === 0x89 &&
+    buf[1] === 0x50 &&
+    buf[2] === 0x4e &&
+    buf[3] === 0x47;
+  if (isPng) {
+    return `data:image/png;base64,${buf.toString("base64")}`;
+  }
+
+  const isJpeg =
+    buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff;
+  if (isJpeg) {
+    return `data:image/jpeg;base64,${buf.toString("base64")}`;
+  }
+
+  const converted = await sharp(buf).jpeg({ quality: 88 }).toBuffer();
+  return `data:image/jpeg;base64,${converted.toString("base64")}`;
 }
 
 /**
@@ -283,8 +303,10 @@ export async function renderPlantGuidePdfBuffer(
     input.tempRangeF ??
     (isValidUsdaZone(normalizedZone) ? getTempRangeFForZone(normalizedZone) : "");
   const plants = input.plants.slice(0, 6);
-  const beforeUri = toDataUri(input.beforeImageBuffer);
-  const afterUri = toDataUri(input.afterImageBuffer);
+  const [beforeUri, afterUri] = await Promise.all([
+    toDataUri(input.beforeImageBuffer),
+    toDataUri(input.afterImageBuffer),
+  ]);
   const dateLabel = (input.generatedAt ?? new Date().toISOString()).slice(0, 10);
 
   const doc = React.createElement(

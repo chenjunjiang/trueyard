@@ -41,7 +41,7 @@ interface ComparisonSeoConfig {
 
 type SeoPageConfig = ZoneSeoConfig | ComparisonSeoConfig;
 
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.trueyard.app").replace(/\/+$/, "");
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://trueyardai.com").replace(/\/+$/, "");
 
 const ZONE_PAGES: ZoneSeoConfig[] = [
   {

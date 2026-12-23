@@ -1,9 +1,13 @@
-import { getSql, isValidUuid, type RenderRow } from "../../../../lib/db.ts";
+import { getSql, isValidUuid, type OrderStatus, type RenderRow } from "../../../../lib/db.ts";
 import { createSignedGetUrl, DEFAULT_SIGNED_GET_EXPIRES_SEC } from "../../../../lib/r2.ts";
 import type { SessionPayload } from "../route.ts";
 
+export interface RenderWithOrderStatus extends RenderRow {
+  order_status?: OrderStatus | null;
+}
+
 export interface GetRenderDeps {
-  findRenderById: (renderId: string) => Promise<RenderRow | null>;
+  findRenderById: (renderId: string) => Promise<RenderWithOrderStatus | null>;
   createSignedGetUrl: (
     key: string,
     options?: { expiresInSec?: number; downloadFilename?: string }
@@ -30,11 +34,13 @@ function createDefaultGetRenderDeps(usdaMod: {
     async findRenderById(renderId) {
       const sql = getSql();
       const rows = await sql`
-        SELECT * FROM renders
-        WHERE id = ${renderId}
+        SELECT r.*, o.status AS order_status
+        FROM renders r
+        LEFT JOIN orders o ON o.id = r.order_id
+        WHERE r.id = ${renderId}
         LIMIT 1
       `;
-      return rows.length ? (rows[0] as unknown as RenderRow) : null;
+      return rows.length ? (rows[0] as unknown as RenderWithOrderStatus) : null;
     },
     createSignedGetUrl,
     filterPlantsForZone: usdaMod.filterPlantsForZone,
@@ -101,7 +107,8 @@ export async function handleGetRender(
     };
   }
 
-  const isUnlocked = Boolean(render.order_id);
+  // 仅当关联订单处于 paid 状态时才算已解锁，彻底封堵退款后继续下高清的套利路径
+  const isUnlocked = Boolean(render.order_id) && render.order_status === "paid";
   const beforeUrl = await resolvedDeps.createSignedGetUrl(render.source_r2_key, {
     expiresInSec: DEFAULT_SIGNED_GET_EXPIRES_SEC,
   });

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { inflateSync } from "node:zlib";
+import sharp from "sharp";
 import {
   type PlantItem,
   filterPlantsForZone,
@@ -210,4 +211,25 @@ test("真实调用 @react-pdf/renderer 渲染 1 页 PDF Buffer：合法、含非
 
   // 校验解压后的文本指令中不包含任何美元价格（如 $9.99 / $19.99 / $50）
   assert.equal(/\$\s*\d/.test(extracted), false, "PDF 严禁包含任何美元金额或造价估算");
+
+  // 校验 WebP 源图自动通过 sharp 兜底转码为 JPEG 嵌入 PDF，不崩溃
+  const webpBuf = await sharp({
+    create: { width: 120, height: 90, channels: 3, background: { r: 80, g: 120, b: 70 } },
+  })
+    .webp({ quality: 80 })
+    .toBuffer();
+
+  const pdfWithWebp = await renderPlantGuidePdfBuffer({
+    renderId: "550e8400-e29b-41d4-a716-446655440001",
+    zipCode: "78704",
+    usdaZone: "8b",
+    spaceType: "backyard",
+    styleSlug: "native-cottage",
+    lowMaintenance: true,
+    plants,
+    beforeImageBuffer: webpBuf,
+    afterImageBuffer: webpBuf,
+  });
+  assert.equal(pdfWithWebp.subarray(0, 5).toString("ascii"), "%PDF-");
+  assert.ok(pdfWithWebp.length > pdfBuffer.length, "嵌入 WebP 转码图后的 PDF 应包含图像数据");
 });

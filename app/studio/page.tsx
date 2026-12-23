@@ -125,6 +125,35 @@ const ALL_USDA_ZONES: UsdaZone[] = [
 const ALLOWED_MIME_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
 const MAX_UPLOAD_BYTES = 20 * 1024 * 1024;
 const PENDING_PHOTO_KEY = "trueyard_pending_photo";
+const TURNSTILE_SITE_KEY = (
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || ""
+).trim();
+const TURNSTILE_SCRIPT_ID = "trueyard-cf-turnstile-script";
+
+const VALID_SPACE_TYPES = new Set<SpaceType>(
+  SPACE_OPTIONS.map((opt) => opt.value)
+);
+const VALID_STYLE_SLUGS = new Set<string>(
+  STYLE_OPTIONS.map((opt) => opt.slug)
+);
+const VALID_USDA_ZONES = new Set<UsdaZone>(ALL_USDA_ZONES);
+
+interface TurnstileApi {
+  render: (
+    container: HTMLElement,
+    options: {
+      sitekey: string;
+      theme?: "light" | "dark" | "auto";
+      callback?: (token: string) => void;
+      "expired-callback"?: () => void;
+      "error-callback"?: () => void;
+    }
+  ) => string;
+  reset: (widgetId?: string) => void;
+  remove: (widgetId?: string) => void;
+}
+
+type WindowWithTurnstile = Window & { turnstile?: TurnstileApi };
 
 function formatFileSize(bytes: number): string {
   if (bytes >= 1024 * 1024) {
@@ -185,10 +214,38 @@ function StudioContent() {
       ? planParam
       : null;
 
+  // 解析并校验 URL 预填参数（?zip= / ?zone= / ?space= / ?style=）
+  const rawZipParam = (searchParams.get("zip") || "").trim();
+  const rawZoneParam = (searchParams.get("zone") || "").trim().toLowerCase();
+  const rawSpaceParam = (searchParams.get("space") || "").trim();
+  const rawStyleParam = (searchParams.get("style") || "").trim();
+
+  const manualZoneFromZip = rawZipParam.startsWith("manual:")
+    ? rawZipParam.slice("manual:".length).toLowerCase()
+    : "";
+  const resolvedZoneParam = VALID_USDA_ZONES.has(rawZoneParam as UsdaZone)
+    ? (rawZoneParam as UsdaZone)
+    : VALID_USDA_ZONES.has(manualZoneFromZip as UsdaZone)
+      ? (manualZoneFromZip as UsdaZone)
+      : null;
+  const initialZip = /^\d{5}$/.test(rawZipParam) ? rawZipParam : "78704";
+  const initialUseManualZone = resolvedZoneParam !== null;
+  const initialManualZone: UsdaZone = resolvedZoneParam ?? "8b";
+  const initialSpaceType: SpaceType = VALID_SPACE_TYPES.has(
+    rawSpaceParam as SpaceType
+  )
+    ? (rawSpaceParam as SpaceType)
+    : "backyard";
+  const initialStyleSlug = VALID_STYLE_SLUGS.has(rawStyleParam)
+    ? rawStyleParam
+    : "native-cottage";
+
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const otpInputRefs = useRef<Array<HTMLInputElement | null>>([]);
   const lastCompressedBlobRef = useRef<Blob | null>(null);
   const idempotencyKeyRef = useRef<string | null>(null);
+  const turnstileContainerRef = useRef<HTMLDivElement | null>(null);
+  const turnstileWidgetIdRef = useRef<string | null>(null);
 
   // 照片上传状态
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
@@ -196,6 +253,7 @@ function StudioContent() {
     null
   );
   const [sourceKey, setSourceKey] = useState<string | null>(null);
+  const [uploadToken, setUploadToken] = useState<string | null>(null);
   const [uploadState, setUploadState] = useState<
     "idle" | "uploading" | "ready" | "error"
   >("idle");
@@ -203,19 +261,22 @@ function StudioContent() {
   const [isDragging, setIsDragging] = useState(false);
 
   // 邮编与 USDA Zone 状态
-  const [zipCode, setZipCode] = useState<string>("78704");
-  const [useManualZone, setUseManualZone] = useState<boolean>(false);
-  const [manualZone, setManualZone] = useState<UsdaZone>("8b");
+  const [zipCode, setZipCode] = useState<string>(initialZip);
+  const [useManualZone, setUseManualZone] = useState<boolean>(
+    initialUseManualZone
+  );
+  const [manualZone, setManualZone] = useState<UsdaZone>(initialManualZone);
 
   // 空间、风格与开关状态
-  const [spaceType, setSpaceType] = useState<SpaceType>("backyard");
-  const [styleSlug, setStyleSlug] = useState<string>("native-cottage");
+  const [spaceType, setSpaceType] = useState<SpaceType>(initialSpaceType);
+  const [styleSlug, setStyleSlug] = useState<string>(initialStyleSlug);
   const [lowMaintenance, setLowMaintenance] = useState<boolean>(true);
   const [diyBudget, setDiyBudget] = useState<boolean>(true);
   const [showcaseOptIn, setShowcaseOptIn] = useState<boolean>(false);
 
-  // 邮箱与 6 格 OTP 状态
+  // 邮箱、Turnstile 与 6 格 OTP 状态
   const [email, setEmail] = useState<string>("");
+  const [turnstileToken, setTurnstileToken] = useState<string>("");
   const [otpDigits, setOtpDigits] = useState<string[]>([
     "",
     "",
@@ -255,11 +316,134 @@ function StudioContent() {
     return () => window.clearInterval(timer);
   }, [resendCooldown]);
 
+  // 挂载时自动探测现有登录态 Session，已登录/付费用户无需重复收发 OTP
+  useEffect(() => {
+    let cancelled = false;
+    void fetch("/api/projects", {
+      cache: "no-store",
+      credentials: "include",
+    })
+      .then(async (res) => {
+        if (!res.ok || cancelled) return;
+        const data = (await res.json().catch(() => ({}))) as {
+          email?: string;
+        };
+        if (!cancelled && typeof data.email === "string" && data.email.trim()) {
+          setEmail(data.email.trim());
+          setIsEmailVerified(true);
+          setOtpSentMessage(null);
+          setOtpError(null);
+        }
+      })
+      .catch(() => {
+        // 静默忽略，未登录用户正常走 OTP 验证
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // 修改邮编/气候带/空间/风格等生成参数时重置幂等键
+  useEffect(() => {
+    idempotencyKeyRef.current = null;
+  }, [
+    zipCode,
+    useManualZone,
+    manualZone,
+    spaceType,
+    styleSlug,
+    lowMaintenance,
+    diyBudget,
+  ]);
+
+  // 按需动态加载并渲染 Cloudflare Turnstile 托管校验框
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY || isEmailVerified) {
+      setTurnstileToken("");
+      return;
+    }
+
+    let cancelled = false;
+    const win = window as WindowWithTurnstile;
+
+    const mountWidget = () => {
+      if (cancelled || !turnstileContainerRef.current || !win.turnstile) return;
+      if (turnstileWidgetIdRef.current) {
+        try {
+          win.turnstile.remove(turnstileWidgetIdRef.current);
+        } catch {
+          // 忽略已移除的 widget
+        }
+        turnstileWidgetIdRef.current = null;
+      }
+      turnstileWidgetIdRef.current = win.turnstile.render(
+        turnstileContainerRef.current,
+        {
+          sitekey: TURNSTILE_SITE_KEY,
+          theme: "light",
+          callback: (token) => {
+            if (!cancelled) setTurnstileToken(token);
+          },
+          "expired-callback": () => {
+            if (!cancelled) setTurnstileToken("");
+          },
+          "error-callback": () => {
+            if (!cancelled) setTurnstileToken("");
+          },
+        }
+      );
+    };
+
+    if (win.turnstile) {
+      mountWidget();
+    } else {
+      let script = document.getElementById(
+        TURNSTILE_SCRIPT_ID
+      ) as HTMLScriptElement | null;
+      if (!script) {
+        script = document.createElement("script");
+        script.id = TURNSTILE_SCRIPT_ID;
+        script.src =
+          "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+        script.async = true;
+        script.defer = true;
+        document.head.appendChild(script);
+      }
+      const handleLoad = () => mountWidget();
+      script.addEventListener("load", handleLoad);
+      return () => {
+        cancelled = true;
+        script?.removeEventListener("load", handleLoad);
+        if (turnstileWidgetIdRef.current && win.turnstile) {
+          try {
+            win.turnstile.remove(turnstileWidgetIdRef.current);
+          } catch {
+            // 忽略
+          }
+          turnstileWidgetIdRef.current = null;
+        }
+      };
+    }
+
+    return () => {
+      cancelled = true;
+      if (turnstileWidgetIdRef.current && win.turnstile) {
+        try {
+          win.turnstile.remove(turnstileWidgetIdRef.current);
+        } catch {
+          // 忽略
+        }
+        turnstileWidgetIdRef.current = null;
+      }
+    };
+  }, [isEmailVerified]);
+
   /** 将已压缩的 JPEG Blob 直传至 R2。 */
   const uploadBlobToR2 = useCallback(async (blob: Blob) => {
     setUploadState("uploading");
     setUploadError(null);
     setSourceKey(null);
+    setUploadToken(null);
     lastCompressedBlobRef.current = blob;
 
     try {
@@ -274,6 +458,7 @@ function StudioContent() {
       const signData = (await signRes.json().catch(() => ({}))) as {
         uploadUrl?: string;
         sourceKey?: string;
+        uploadToken?: string;
         message?: string;
       };
 
@@ -297,6 +482,7 @@ function StudioContent() {
       }
 
       setSourceKey(signData.sourceKey);
+      setUploadToken(signData.uploadToken ?? null);
       setUploadState("ready");
       // 更换新照片时重置幂等键
       idempotencyKeyRef.current = null;
@@ -412,12 +598,22 @@ function StudioContent() {
       return;
     }
 
+    if (TURNSTILE_SITE_KEY && !turnstileToken) {
+      setOtpError(
+        "Please complete the security check below before requesting a code."
+      );
+      return;
+    }
+
     setOtpSending(true);
     try {
       const res = await fetch("/api/otp/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: trimmedEmail }),
+        body: JSON.stringify({
+          email: trimmedEmail,
+          ...(turnstileToken ? { turnstileToken } : {}),
+        }),
       });
       const data = (await res.json().catch(() => ({}))) as {
         ok?: boolean;
@@ -441,6 +637,15 @@ function StudioContent() {
       setOtpError("Network error while sending code. Please try again.");
     } finally {
       setOtpSending(false);
+      if (TURNSTILE_SITE_KEY && turnstileWidgetIdRef.current) {
+        const win = window as WindowWithTurnstile;
+        try {
+          win.turnstile?.reset(turnstileWidgetIdRef.current);
+        } catch {
+          // 忽略重置异常
+        }
+        setTurnstileToken("");
+      }
     }
   };
 
@@ -610,6 +815,7 @@ function StudioContent() {
         body: JSON.stringify({
           idempotencyKey: idempotencyKeyRef.current,
           sourceKey,
+          ...(uploadToken ? { uploadToken } : {}),
           zipCode: usingManual ? "" : zipMatch?.zip ?? "",
           manualZone: usingManual ? manualZone : null,
           spaceType,
@@ -627,6 +833,8 @@ function StudioContent() {
       };
 
       if (!res.ok || !data.renderId) {
+        // 非 2xx 失败时重置幂等键，防止重试命中旧失败记录
+        idempotencyKeyRef.current = null;
         if (
           res.status === 402 ||
           data.code === "FREE_PREVIEW_USED" ||
@@ -647,6 +855,7 @@ function StudioContent() {
         : `/result/${data.renderId}`;
       router.push(nextUrl);
     } catch {
+      idempotencyKeyRef.current = null;
       setSubmitError(
         "Network error while starting your redesign. Please try again."
       );
@@ -1067,40 +1276,50 @@ function StudioContent() {
                   <circle cx="12" cy="12" r="9" />
                   <path d="m8.5 12.5 2.5 2.5 4.5-5" />
                 </svg>
-                Email verified
+                {email
+                  ? `Signed in as ${email} · Ready to generate`
+                  : "Email verified · Ready to generate"}
                 {freePreviewUsed
-                  ? " · Paid pack required if free preview was already used"
-                  : " · Ready to generate"}
+                  ? " (Paid pack required if free preview was already used)"
+                  : ""}
               </div>
             ) : (
-              <div className={styles.otpRow}>
-                <div className={styles.otpBoxes} aria-label="6-digit code">
-                  {otpDigits.map((digit, index) => (
-                    <input
-                      key={index}
-                      ref={(el) => {
-                        otpInputRefs.current[index] = el;
-                      }}
-                      className={styles.otpBox}
-                      type="text"
-                      maxLength={6}
-                      inputMode="numeric"
-                      autoComplete={index === 0 ? "one-time-code" : "off"}
-                      aria-label={`Verification digit ${index + 1}`}
-                      value={digit}
-                      disabled={otpVerifying}
-                      onChange={(e) => handleOtpChange(index, e.target.value)}
-                      onKeyDown={(e) => handleOtpKeyDown(index, e)}
-                      onPaste={handleOtpPaste}
-                    />
-                  ))}
+              <>
+                {TURNSTILE_SITE_KEY ? (
+                  <div
+                    ref={turnstileContainerRef}
+                    style={{ marginTop: "var(--space-3)" }}
+                  />
+                ) : null}
+                <div className={styles.otpRow}>
+                  <div className={styles.otpBoxes} aria-label="6-digit code">
+                    {otpDigits.map((digit, index) => (
+                      <input
+                        key={index}
+                        ref={(el) => {
+                          otpInputRefs.current[index] = el;
+                        }}
+                        className={styles.otpBox}
+                        type="text"
+                        maxLength={6}
+                        inputMode="numeric"
+                        autoComplete={index === 0 ? "one-time-code" : "off"}
+                        aria-label={`Verification digit ${index + 1}`}
+                        value={digit}
+                        disabled={otpVerifying}
+                        onChange={(e) => handleOtpChange(index, e.target.value)}
+                        onKeyDown={(e) => handleOtpKeyDown(index, e)}
+                        onPaste={handleOtpPaste}
+                      />
+                    ))}
+                  </div>
+                  <span className={styles.hintSmall}>
+                    {otpVerifying
+                      ? "Verifying code..."
+                      : "Paste 6-digit code — we'll also email your preview link when ready."}
+                  </span>
                 </div>
-                <span className={styles.hintSmall}>
-                  {otpVerifying
-                    ? "Verifying code..."
-                    : "Paste 6-digit code — we'll also email your preview link when ready."}
-                </span>
-              </div>
+              </>
             )}
 
             {otpError ? (

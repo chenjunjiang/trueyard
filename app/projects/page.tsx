@@ -35,6 +35,28 @@ interface ProjectsPayload {
   renders?: ProjectRenderDto[];
 }
 
+const TURNSTILE_SITE_KEY = (
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || ""
+).trim();
+const TURNSTILE_SCRIPT_ID = "trueyard-cf-turnstile-script";
+
+interface TurnstileApi {
+  render: (
+    container: HTMLElement,
+    options: {
+      sitekey: string;
+      theme?: "light" | "dark" | "auto";
+      callback?: (token: string) => void;
+      "expired-callback"?: () => void;
+      "error-callback"?: () => void;
+    }
+  ) => string;
+  reset: (widgetId?: string) => void;
+  remove: (widgetId?: string) => void;
+}
+
+type WindowWithTurnstile = Window & { turnstile?: TurnstileApi };
+
 function formatLabel(value: string): string {
   return value
     .replace(/[_-]+/g, " ")
@@ -69,12 +91,15 @@ export default function ProjectsPage() {
 
   // OTP 找回状态
   const [emailInput, setEmailInput] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
   const [otpSent, setOtpSent] = useState(false);
   const [otpDigits, setOtpDigits] = useState<string[]>(["", "", "", "", "", ""]);
   const [otpBusy, setOtpBusy] = useState(false);
   const [otpMessage, setOtpMessage] = useState<string | null>(null);
   const [otpError, setOtpError] = useState<string | null>(null);
   const otpRefs = useRef<Array<HTMLInputElement | null>>([]);
+  const turnstileContainerRef = useRef<HTMLDivElement | null>(null);
+  const turnstileWidgetIdRef = useRef<string | null>(null);
 
   // 退款 & 删除状态
   const [refundBusyId, setRefundBusyId] = useState<string | null>(null);
@@ -115,10 +140,98 @@ export default function ProjectsPage() {
     loadProjects();
   }, [loadProjects]);
 
+  // 按需动态加载并渲染 Cloudflare Turnstile 托管校验框
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY || signedInEmail) {
+      setTurnstileToken("");
+      return;
+    }
+
+    let cancelled = false;
+    const win = window as WindowWithTurnstile;
+
+    const mountWidget = () => {
+      if (cancelled || !turnstileContainerRef.current || !win.turnstile) return;
+      if (turnstileWidgetIdRef.current) {
+        try {
+          win.turnstile.remove(turnstileWidgetIdRef.current);
+        } catch {
+          // 忽略已移除的 widget
+        }
+        turnstileWidgetIdRef.current = null;
+      }
+      turnstileWidgetIdRef.current = win.turnstile.render(
+        turnstileContainerRef.current,
+        {
+          sitekey: TURNSTILE_SITE_KEY,
+          theme: "light",
+          callback: (token) => {
+            if (!cancelled) setTurnstileToken(token);
+          },
+          "expired-callback": () => {
+            if (!cancelled) setTurnstileToken("");
+          },
+          "error-callback": () => {
+            if (!cancelled) setTurnstileToken("");
+          },
+        }
+      );
+    };
+
+    if (win.turnstile) {
+      mountWidget();
+    } else {
+      let script = document.getElementById(
+        TURNSTILE_SCRIPT_ID
+      ) as HTMLScriptElement | null;
+      if (!script) {
+        script = document.createElement("script");
+        script.id = TURNSTILE_SCRIPT_ID;
+        script.src =
+          "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+        script.async = true;
+        script.defer = true;
+        document.head.appendChild(script);
+      }
+      const handleLoad = () => mountWidget();
+      script.addEventListener("load", handleLoad);
+      return () => {
+        cancelled = true;
+        script?.removeEventListener("load", handleLoad);
+        if (turnstileWidgetIdRef.current && win.turnstile) {
+          try {
+            win.turnstile.remove(turnstileWidgetIdRef.current);
+          } catch {
+            // 忽略
+          }
+          turnstileWidgetIdRef.current = null;
+        }
+      };
+    }
+
+    return () => {
+      cancelled = true;
+      if (turnstileWidgetIdRef.current && win.turnstile) {
+        try {
+          win.turnstile.remove(turnstileWidgetIdRef.current);
+        } catch {
+          // 忽略
+        }
+        turnstileWidgetIdRef.current = null;
+      }
+    };
+  }, [signedInEmail]);
+
   async function handleSendOtp(e: React.FormEvent) {
     e.preventDefault();
     const email = emailInput.trim();
     if (!email || otpBusy) return;
+    if (TURNSTILE_SITE_KEY && !turnstileToken) {
+      setOtpError(
+        "Please complete the security check below before requesting a code."
+      );
+      return;
+    }
     setOtpBusy(true);
     setOtpError(null);
     setOtpMessage(null);
@@ -126,7 +239,10 @@ export default function ProjectsPage() {
       const res = await fetch("/api/otp/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({
+          email,
+          ...(turnstileToken ? { turnstileToken } : {}),
+        }),
       });
       const data = (await res.json().catch(() => ({}))) as { message?: string };
       if (!res.ok) {
@@ -141,6 +257,15 @@ export default function ProjectsPage() {
       setOtpError("Network error sending code. Please try again.");
     } finally {
       setOtpBusy(false);
+      if (TURNSTILE_SITE_KEY && turnstileWidgetIdRef.current) {
+        const win = window as WindowWithTurnstile;
+        try {
+          win.turnstile?.reset(turnstileWidgetIdRef.current);
+        } catch {
+          // 忽略重置异常
+        }
+        setTurnstileToken("");
+      }
     }
   }
 
@@ -267,6 +392,8 @@ export default function ProjectsPage() {
       }
       setRenders([]);
       setOrders([]);
+      setSignedInEmail(null);
+      setOtpSent(false);
       setDeleteConfirmText("");
       setDeleteNotice(
         "All uploaded yard photos and generated designs have been permanently erased from storage."
@@ -323,6 +450,12 @@ export default function ProjectsPage() {
                   {otpBusy ? "Sending…" : otpSent ? "Resend Code" : "Send 6-Digit Code"}
                 </button>
               </div>
+              {TURNSTILE_SITE_KEY ? (
+                <div
+                  ref={turnstileContainerRef}
+                  style={{ marginTop: "var(--space-3)" }}
+                />
+              ) : null}
             </form>
 
             {otpSent ? (
@@ -443,8 +576,10 @@ export default function ProjectsPage() {
                         {formatLabel(item.spaceType)} · {formatLabel(item.styleSlug)}
                       </strong>
                       <span>
-                        ZIP {item.zipCode} · USDA Zone {item.usdaZone} ·{" "}
-                        {formatDate(item.createdAt)}
+                        {item.zipCode.startsWith("manual:")
+                          ? `USDA Zone ${item.usdaZone}`
+                          : `ZIP ${item.zipCode} · USDA Zone ${item.usdaZone}`}{" "}
+                        · {formatDate(item.createdAt)}
                       </span>
                       <div className={styles.projLinks}>
                         <Link href={`/result/${item.id}`}>Open HD &amp; Slider</Link>

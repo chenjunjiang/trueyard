@@ -4,6 +4,7 @@ import {
   SESSION_COOKIE_NAME,
   buildSessionCookieHeader,
   createSessionToken,
+  createUploadToken,
   generateSixDigitOtp,
   getSessionFromRequest,
   hashClientKey,
@@ -13,6 +14,7 @@ import {
   normalizeEmail,
   verifySessionToken,
   verifyTurnstileToken,
+  verifyUploadToken,
 } from "../lib/auth.ts";
 import { handleUploadUrlRequest } from "../app/api/upload-url/route.ts";
 import { handleOtpSendRequest } from "../app/api/otp/send/route.ts";
@@ -69,9 +71,31 @@ test("POST /api/upload-url：合法图片返回 200 及 free/tmp/<uuid>.<ext> �
     res.body.uploadUrl,
     "https://r2.example.com/presigned/free/tmp/11111111-2222-3333-4444-555555555555.webp"
   );
+  assert.equal(verifyUploadToken(res.body.sourceKey, res.body.uploadToken), true);
+  assert.equal(verifyUploadToken("paid/other/stolen.jpg", res.body.uploadToken), false);
   assert.equal(captured.length, 1);
   assert.equal(captured[0].contentType, "image/webp");
   assert.equal(captured[0].contentLength, 1240000);
+});
+
+test("POST /api/upload-url：触发 IP 限频返回 429，且 uploadToken 防篡改与过期校验生效", async () => {
+  const limited = await handleUploadUrlRequest(
+    { contentType: "image/jpeg", fileSize: 1024 * 100 },
+    {
+      checkAndRecordIpRateLimit: async () => ({ allowed: false }),
+    },
+    { ip: "203.0.113.88" }
+  );
+  assert.equal(limited.status, 429);
+  assert.ok("code" in limited.body && limited.body.code === "RATE_LIMITED");
+
+  const validKey = "free/tmp/11111111-2222-3333-4444-555555555555.jpg";
+  const token = createUploadToken(validKey, 600);
+  assert.equal(verifyUploadToken(validKey, token), true);
+  assert.equal(verifyUploadToken("free/tmp/99999999-2222-3333-4444-555555555555.jpg", token), false);
+  assert.equal(verifyUploadToken(validKey, `${token}tamper`), false);
+  assert.equal(verifyUploadToken(validKey, null), false);
+  assert.equal(verifyUploadToken(validKey, undefined), false);
 });
 
 test("POST /api/otp/send：一次性临时邮箱 test@mailinator.com 返回 400 INVALID_EMAIL_DOMAIN", async () => {
@@ -301,14 +325,22 @@ test("Session Token 签发、验签、篡改拒绝、过期拒绝及辅助哈希
   assert.equal(hashClientKey("1.2.3.4"), hashClientKey(" 1.2.3.4 "));
   assert.equal(hashOtpCode("123456").length, 64);
 
-  // 未配置 TURNSTILE_SECRET_KEY 且非生产环境时放行
+  // 未配置 TURNSTILE_SECRET_KEY 时优雅降级放行（即使 NODE_ENV=production 也不误阻断）
   const prevSecret = process.env.TURNSTILE_SECRET_KEY;
+  const prevNodeEnv = process.env.NODE_ENV;
   delete process.env.TURNSTILE_SECRET_KEY;
   try {
+    assert.equal(await verifyTurnstileToken(undefined), true);
+    (process.env as Record<string, string | undefined>).NODE_ENV = "production";
     assert.equal(await verifyTurnstileToken(undefined), true);
   } finally {
     if (prevSecret !== undefined) {
       process.env.TURNSTILE_SECRET_KEY = prevSecret;
+    }
+    if (prevNodeEnv === undefined) {
+      delete (process.env as Record<string, string | undefined>).NODE_ENV;
+    } else {
+      (process.env as Record<string, string | undefined>).NODE_ENV = prevNodeEnv;
     }
   }
 });

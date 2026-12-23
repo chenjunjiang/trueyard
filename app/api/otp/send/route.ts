@@ -96,7 +96,7 @@ async function defaultSendOtpEmail(input: {
     return;
   }
 
-  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <noreply@trueyard.ai>";
+  const from = process.env.RESEND_FROM_EMAIL?.trim() || "TrueYard <noreply@trueyardai.com>";
   const resend = new Resend(apiKey);
   const minutes = Math.round(input.expiresInSec / 60);
 

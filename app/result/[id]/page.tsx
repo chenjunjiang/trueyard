@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useParams, useRouter } from "next/navigation";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
 import styles from "./result.module.css";
 
@@ -50,6 +50,8 @@ interface Compare4Card {
 type PlanCode = "complete_1999" | "start_999";
 
 const POLL_BACKOFF_MS = [3000, 5000, 8000];
+const CHECKOUT_UNLOCK_POLL_MS = 2000;
+const CHECKOUT_UNLOCK_MAX_ATTEMPTS = 15;
 
 const DEFAULT_SAMPLE_BOARD = [
   { label: "Native Cottage", src: "/samples/sample-fence-after.jpg" },
@@ -76,15 +78,43 @@ function formatCareSummary(plant: PlantItemDto): string {
   return "Zone-Adapted";
 }
 
-export default function ResultPage() {
+function isManualZip(zipCode: string): boolean {
+  return zipCode.startsWith("manual:");
+}
+
+function formatLocationLabel(zipCode: string, usdaZone: string): string {
+  return isManualZip(zipCode)
+    ? `USDA Zone ${usdaZone}`
+    : `Zone ${usdaZone} (${zipCode})`;
+}
+
+function buildStudioHref(
+  zipCode: string,
+  usdaZone: string,
+  spaceType: string,
+  styleSlug?: string
+): string {
+  const locationParam = isManualZip(zipCode)
+    ? `zone=${encodeURIComponent(usdaZone)}`
+    : `zip=${encodeURIComponent(zipCode)}`;
+  const stylePart = styleSlug ? `&style=${encodeURIComponent(styleSlug)}` : "";
+  return `/studio?${locationParam}&space=${encodeURIComponent(spaceType)}${stylePart}`;
+}
+
+function ResultPageContent() {
   const params = useParams<{ id: string }>();
   const router = useRouter();
+  const searchParams = useSearchParams();
   const renderId = typeof params?.id === "string" ? params.id : "";
+  const isCheckoutSuccess = searchParams.get("checkout") === "success";
+  const initialPlan: PlanCode =
+    searchParams.get("plan") === "start_999" ? "start_999" : "complete_1999";
 
   const [render, setRender] = useState<RenderResponseDto | null>(null);
   const [viewState, setViewState] = useState<"loading" | "ready" | "empty" | "unauthorized">("loading");
   const [pollStep, setPollStep] = useState(0);
-  const [selectedPlan, setSelectedPlan] = useState<PlanCode>("complete_1999");
+  const [selectedPlan, setSelectedPlan] = useState<PlanCode>(initialPlan);
+  const [unlockPollExhausted, setUnlockPollExhausted] = useState(false);
 
   const [checkoutBusy, setCheckoutBusy] = useState(false);
   const [checkoutError, setCheckoutError] = useState<string | null>(null);
@@ -168,6 +198,63 @@ export default function ResultPage() {
       }
     };
   }, [renderId, fetchRenderOnce]);
+
+  // 支付回调 ?checkout=success 竞态兜底：2s 间隔最多轮询 15 次（30s）等待 Webhook 解锁
+  useEffect(() => {
+    if (
+      !isCheckoutSuccess ||
+      !renderId ||
+      viewState !== "ready" ||
+      !render ||
+      render.status !== "succeeded" ||
+      render.isUnlocked
+    ) {
+      return;
+    }
+
+    let cancelled = false;
+    let attempts = 0;
+    let timerId: ReturnType<typeof setTimeout> | null = null;
+    setUnlockPollExhausted(false);
+
+    const pollUnlock = async () => {
+      if (cancelled) return;
+      attempts += 1;
+      try {
+        const result = await fetchRenderOnce(renderId);
+        if (cancelled) return;
+        if (result.kind === "ok") {
+          setRender(result.data);
+          if (result.data.isUnlocked) {
+            return;
+          }
+        }
+      } catch {
+        // 忽略偶发网络抖动，继续下一次轮询
+      }
+
+      if (attempts >= CHECKOUT_UNLOCK_MAX_ATTEMPTS) {
+        if (!cancelled) setUnlockPollExhausted(true);
+        return;
+      }
+
+      timerId = setTimeout(pollUnlock, CHECKOUT_UNLOCK_POLL_MS);
+    };
+
+    timerId = setTimeout(pollUnlock, CHECKOUT_UNLOCK_POLL_MS);
+
+    return () => {
+      cancelled = true;
+      if (timerId) clearTimeout(timerId);
+    };
+  }, [
+    isCheckoutSuccess,
+    renderId,
+    viewState,
+    render?.status,
+    render?.isUnlocked,
+    fetchRenderOnce,
+  ]);
 
   // 轮询 4 风格对比板子任务状态
   useEffect(() => {
@@ -444,7 +531,11 @@ export default function ResultPage() {
                 </svg>
                 <span>
                   Filtered native plants for{" "}
-                  {render ? `ZIP ${render.zipCode} (USDA Zone ${render.usdaZone})` : "your USDA Zone"}
+                  {render
+                    ? isManualZip(render.zipCode)
+                      ? `USDA Zone ${render.usdaZone}`
+                      : `ZIP ${render.zipCode} (USDA Zone ${render.usdaZone})`
+                    : "your USDA Zone"}
                 </span>
               </li>
               <li className={`${styles.stepItem} ${styles.stepActive}`}>
@@ -494,9 +585,12 @@ export default function ResultPage() {
             <div className={styles.stateActions}>
               <Link
                 className={styles.primaryBtn}
-                href={`/studio?zip=${encodeURIComponent(render.zipCode)}&space=${encodeURIComponent(
-                  render.spaceType
-                )}&style=${encodeURIComponent(render.styleSlug)}`}
+                href={buildStudioHref(
+                  render.zipCode,
+                  render.usdaZone,
+                  render.spaceType,
+                  render.styleSlug
+                )}
               >
                 Retry Render Now
               </Link>
@@ -542,9 +636,23 @@ export default function ResultPage() {
 
         <main className={`${styles.container} ${styles.paywallGrid}`}>
           <section>
+            {isCheckoutSuccess ? (
+              <div
+                className={styles.infoBanner}
+                role="status"
+                aria-live="polite"
+                style={{ marginTop: 0, marginBottom: "var(--space-4)" }}
+              >
+                {unlockPollExhausted
+                  ? "Payment received — your 2K HD unlock is still syncing. Refresh in a moment or check My Projects."
+                  : "Confirming your payment & unlocking 2K HD…"}
+              </div>
+            ) : null}
+
             <div className={styles.stageHead}>
               <h1>
-                Your {spaceTitle} Preview · Zone {render.usdaZone} ({render.zipCode})
+                Your {spaceTitle} Preview ·{" "}
+                {formatLocationLabel(render.zipCode, render.usdaZone)}
               </h1>
               <p>
                 Inspect your house and fence first. Unlock the 2K watermark-free image only if you
@@ -580,7 +688,11 @@ export default function ResultPage() {
                   Your USDA Zone {render.usdaZone} Plant Guide ({Math.max(4, render.plantsTotal)}{" "}
                   plants)
                 </strong>
-                <span className={styles.zoneChip}>ZIP {render.zipCode}</span>
+                <span className={styles.zoneChip}>
+                  {isManualZip(render.zipCode)
+                    ? `USDA Zone ${render.usdaZone}`
+                    : `ZIP ${render.zipCode}`}
+                </span>
               </div>
 
               {visibleTopTwo.map((plant, idx) => (
@@ -629,7 +741,11 @@ export default function ResultPage() {
 
           <aside className={styles.paywallCard} id="checkout-card">
             <div className={styles.hookTag}>
-              Ready for ZIP {render.zipCode} · Instant 2K HD Unlock
+              Ready for{" "}
+              {isManualZip(render.zipCode)
+                ? `USDA Zone ${render.usdaZone}`
+                : `ZIP ${render.zipCode}`}{" "}
+              · Instant 2K HD Unlock
             </div>
             <h2>Remove watermark &amp; compare 4 styles on your yard</h2>
             <p className={styles.paywallLead}>
@@ -780,7 +896,8 @@ export default function ResultPage() {
         <div className={styles.pageHead}>
           <div>
             <h1>
-              Your {spaceTitle} Ideas · Zone {render.usdaZone} ({render.zipCode})
+              Your {spaceTitle} Ideas ·{" "}
+              {formatLocationLabel(render.zipCode, render.usdaZone)}
             </h1>
             <div className={styles.pageSub}>
               {styleTitle}
@@ -790,9 +907,7 @@ export default function ResultPage() {
           <div className={styles.headActions}>
             <Link
               className={styles.secondaryBtn}
-              href={`/studio?zip=${encodeURIComponent(render.zipCode)}&space=${encodeURIComponent(
-                render.spaceType
-              )}`}
+              href={buildStudioHref(render.zipCode, render.usdaZone, render.spaceType)}
             >
               Try Another Style
             </Link>
@@ -854,7 +969,9 @@ export default function ResultPage() {
             <div className={styles.plantHead}>
               <h2>USDA Plant Guide</h2>
               <span className={styles.zoneChip}>
-                Zone {render.usdaZone} · {render.zipCode}
+                {isManualZip(render.zipCode)
+                  ? `USDA Zone ${render.usdaZone}`
+                  : `Zone ${render.usdaZone} · ${render.zipCode}`}
               </span>
             </div>
             {render.plants.map((plant, idx) => (
@@ -944,5 +1061,13 @@ export default function ResultPage() {
         </section>
       </main>
     </div>
+  );
+}
+
+export default function ResultPage() {
+  return (
+    <Suspense fallback={null}>
+      <ResultPageContent />
+    </Suspense>
   );
 }

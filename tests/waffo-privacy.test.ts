@@ -487,16 +487,76 @@ test("POST /api/webhooks/waffo：同一支付 Webhook 重放 2 次仅入账 1 �
   assert.equal(refundEventRes.status, 200);
   assert.equal(refundEventRes.body.refunded, true);
   assert.equal(refundUpdateCount, 1);
+
+  // P0-3：Webhook 重放时若订单已存在但 render 尚未绑定，应幂等续跑 R2 迁移；收据邮件失败不阻断 200
+  let resumedMigrationCalled = false;
+  const replayResumeRes = await handleWaffoWebhook(rawBody, sigHeader, {
+    ...deps,
+    findOrderByMorId: async (morId) => ordersByMorId.get(morId) ?? null,
+    findRenderForMigration: async () => ({
+      id: TEST_RENDER_ID,
+      user_id: TEST_USER_ID,
+      order_id: null,
+      source_r2_key: `free/${TEST_USER_ID}/${TEST_RENDER_ID}_src.jpg`,
+      preview_r2_key: null,
+      hd_r2_key: null,
+    }),
+    markRenderPaid: async () => {
+      resumedMigrationCalled = true;
+    },
+  });
+  assert.equal(replayResumeRes.status, 200);
+  assert.equal(replayResumeRes.body.duplicate, true);
+  assert.equal(replayResumeRes.body.migratedRenderId, TEST_RENDER_ID);
+  assert.equal(resumedMigrationCalled, true);
+
+  // P1-1：非 USD 币种与低价篡改金额必须 400 拒绝；乱序先到的 refund.succeeded 返回 500 触发重试
+  const eurBody = JSON.stringify({
+    event: "order.completed",
+    data: {
+      orderId: "wfo_eur_001",
+      orderMerchantExternalId: externalId,
+      currency: "EUR",
+      amountCents: 999,
+    },
+  });
+  const eurSig = signTestWebhook(eurBody, webhookKeys.privateKeyPem, fixedNow.getTime());
+  const eurRes = await handleWaffoWebhook(eurBody, eurSig, deps);
+  assert.equal(eurRes.status, 400);
+  assert.equal(eurRes.body.code, "INVALID_CURRENCY");
+
+  const underpaidBody = JSON.stringify({
+    event: "order.completed",
+    data: {
+      orderId: "wfo_cheap_001",
+      orderMerchantExternalId: externalId,
+      currency: "USD",
+      amountCents: 100,
+    },
+  });
+  const underpaidSig = signTestWebhook(underpaidBody, webhookKeys.privateKeyPem, fixedNow.getTime());
+  const underpaidRes = await handleWaffoWebhook(underpaidBody, underpaidSig, deps);
+  assert.equal(underpaidRes.status, 400);
+  assert.equal(underpaidRes.body.code, "AMOUNT_MISMATCH");
+
+  const outOfOrderRefundRes = await handleWaffoWebhook(refundWebhookBody, refundSig, {
+    verifySignature: (b, s, ms) => waffoVerifyWebhook(b, s, webhookKeys.publicKeyPem, ms),
+    now: () => fixedNow,
+    markOrderRefundedIdempotent: async () => "not_found",
+  });
+  assert.equal(outOfOrderRefundRes.status, 500);
+  assert.equal(outOfOrderRefundRes.body.code, "ORDER_NOT_FOUND_RETRY");
 });
 
 test("POST /api/projects/refund：14 天 0 消耗自动秒退成功；已消耗 1 次或超 14 天拒绝；上游失败回滚", async () => {
   const now = new Date("2026-12-23T12:00:00.000Z");
 
-  // 场景 A：14 天内且 0 消耗 -> 原子冻结 -> 调 Waffo Refund -> 置 refunded + 发凭证邮件
+  // 场景 A：14 天内且 0 消耗 -> 原子冻结 -> 调 Waffo Refund（优先 merchant_external_id）-> 置 refunded + 发凭证邮件
   const orderA: RefundOrderRecord = {
     id: TEST_ORDER_ID,
     user_id: TEST_USER_ID,
     mor_order_id: "wfo_ord_unused_001",
+    merchant_external_id: "ty.chk123.start_999.uid1",
     plan_code: "start_999",
     amount_cents: 999,
     designs_total: 15,
@@ -526,6 +586,7 @@ test("POST /api/projects/refund：14 天 0 消耗自动秒退成功；已消耗 
     },
     sendRefundReceiptEmail: async (input) => {
       callTrace.push(`email:${input.to}:${input.refundId}`);
+      throw new Error("Resend transient error"); // 邮件失败绝不阻断 200
     },
   });
 
@@ -541,7 +602,7 @@ test("POST /api/projects/refund：14 天 0 消耗自动秒退成功；已消耗 
   assert.equal(orderA.status, "refunded");
   assert.deepEqual(callTrace, [
     "freeze",
-    "waffo:wfo_ord_unused_001",
+    "waffo:ty.chk123.start_999.uid1",
     "mark_refunded",
     "email:sarah@example.com:rf_waffo_777",
   ]);
@@ -678,14 +739,18 @@ test("POST /api/projects/delete：非 DELETE 拒绝删图；输入 DELETE 后清
 
   const deletedPrefixes: string[] = [];
   const deletedExtraKeys: string[] = [];
+  const execOrder: string[] = [];
 
   const okRes = await handleDeleteAccountRequest({ confirmText: "DELETE" }, TEST_SESSION, {
     listUserRenderKeys: async () => [
       `free/${TEST_USER_ID}/r1_src.jpg`,
       `paid/${TEST_USER_ID}/r2_hd.jpg`,
       "free/tmp/legacy-upload.jpg",
+      "paid/other-user/keep-me.jpg", // 模拟恶意混入他人前缀 key，必须被拦截
     ],
+    findReferencedKeysByOtherActiveRenders: async () => new Set(),
     deleteObjectsByPrefix: async (prefix) => {
+      execOrder.push(`r2:${prefix}`);
       deletedPrefixes.push(prefix);
       let count = 0;
       for (const key of [...r2Bucket]) {
@@ -697,6 +762,7 @@ test("POST /api/projects/delete：非 DELETE 拒绝删图；输入 DELETE 后清
       return count;
     },
     deleteObjectKeys: async (keys) => {
+      execOrder.push("r2:extra");
       deletedExtraKeys.push(...keys);
       let count = 0;
       for (const key of keys) {
@@ -705,6 +771,7 @@ test("POST /api/projects/delete：非 DELETE 拒绝删图；输入 DELETE 后清
       return count;
     },
     markAccountDeletedInTransaction: async () => {
+      execOrder.push("db_tx");
       const deletedIso = new Date().toISOString();
       dbState.user.deleted_at = deletedIso;
       for (const r of dbState.renders) r.deleted_at = deletedIso;
@@ -724,6 +791,7 @@ test("POST /api/projects/delete：非 DELETE 拒绝删图；输入 DELETE 后清
   });
 
   assert.equal(okRes.status, 200);
+  assert.equal(execOrder[0], "db_tx", "CCPA 删号必须先提交 DB 软删事务再清理 R2");
   assert.deepEqual(okRes.body, {
     ok: true,
     deletedObjectsCount: 5,

@@ -1,7 +1,9 @@
 import { Client as QStashClient } from "@upstash/qstash";
+import { verifyUploadToken } from "../../../lib/auth.ts";
 import {
   checkFreeDailyBudget,
   getSql,
+  getUtcDateKey,
   isValidUuid,
   markRenderFailedAndRefundCredit,
   withTransaction,
@@ -19,6 +21,7 @@ export interface SessionPayload {
 export interface CreateRenderBody {
   idempotencyKey?: string;
   sourceKey?: string;
+  uploadToken?: string;
   zipCode?: string;
   manualZone?: string | null;
   spaceType?: string;
@@ -37,6 +40,7 @@ export interface CreateRenderResult {
 export interface CreateRenderDeps {
   /** 从请求头或测试注入客户端 IP 哈希，用于免费层 24h 防刷限流。 */
   clientIpHash?: string;
+  verifyUploadToken?: (sourceKey: string, token: string | undefined | null) => boolean;
   lookupUsdaZoneByZip: (
     zipCode: string
   ) => { zip: string; zone: string; tempRangeF: string } | null;
@@ -72,7 +76,7 @@ export interface CreateRenderDeps {
     sourceR2Key: string;
   }) => Promise<
     | { ok: true; renderId: string }
-    | { ok: false; reason: "FREE_PREVIEW_USED" | "RATE_LIMITED" }
+    | { ok: false; reason: "FREE_PREVIEW_USED" | "RATE_LIMITED" | "DAILY_BUDGET_CAP" }
   >;
   enqueueRender: (renderId: string) => Promise<void>;
   refundOnQueueFailure: (renderId: string, errorCode: string) => Promise<boolean>;
@@ -80,11 +84,19 @@ export interface CreateRenderDeps {
 
 const ALLOWED_SPACE_TYPES = new Set<SpaceType>(["backyard", "front_yard", "patio", "garden"]);
 const DEFAULT_MAX_FREE_PER_IP_24H = Number(process.env.FREE_IP_DAILY_LIMIT || 3);
+const FREE_UPLOAD_SOURCE_KEY_RE = /^free\/tmp\/[0-9a-f-]{36}\.(jpg|png|webp)$/;
+const FREE_RENDER_RESERVE_MICROS = Math.max(
+  1,
+  Number(process.env.FREE_RENDER_RESERVE_MICROS || 30_000)
+);
 
-function isSafeSourceKey(key: string): boolean {
-  if (!key || key.length > 512) return false;
-  if (key.includes("..") || key.startsWith("/") || key.includes("\\")) return false;
-  return true;
+function isPgUniqueViolation(err: unknown): boolean {
+  return Boolean(
+    err &&
+      typeof err === "object" &&
+      "code" in err &&
+      (err as { code?: unknown }).code === "23505"
+  );
 }
 
 /**
@@ -211,7 +223,36 @@ function createDefaultDbDeps(
       });
     },
     async createFreeRenderAtomic(params) {
+      const limitMicros = Number(process.env.FREE_DAILY_BUDGET_MICROS || 10_000_000);
+      const utcDate = getUtcDateKey();
+
       return withTransaction(async (client) => {
+        // 原子校验并预占当日免费层预算，防止并发免费请求穿透 $10/天 熔断上限
+        if (limitMicros <= 0) {
+          return { ok: false as const, reason: "DAILY_BUDGET_CAP" as const };
+        }
+        await client.query(
+          `
+          INSERT INTO daily_cost_ledger (utc_date, free_cost_micros, paid_cost_micros)
+          VALUES ($1::date, 0, 0)
+          ON CONFLICT (utc_date) DO NOTHING
+          `,
+          [utcDate]
+        );
+        const budgetReserve = await client.query<{ free_cost_micros: string }>(
+          `
+          UPDATE daily_cost_ledger
+          SET free_cost_micros = free_cost_micros + $2
+          WHERE utc_date = $1::date
+            AND free_cost_micros + $2 <= $3
+          RETURNING free_cost_micros
+          `,
+          [utcDate, FREE_RENDER_RESERVE_MICROS, limitMicros]
+        );
+        if (!budgetReserve.rows.length) {
+          return { ok: false as const, reason: "DAILY_BUDGET_CAP" as const };
+        }
+
         // 检查 IP 24 小时免费限流窗口
         if (params.clientIpHash) {
           const guardRes = await client.query<{ free_count: number; expired: boolean }>(
@@ -337,12 +378,17 @@ export async function handleCreateRender(
       },
     };
   }
-  if (!isSafeSourceKey(sourceKey)) {
+  const resolvedDeps =
+    deps ??
+    createDefaultDbDeps(await import("@/lib/usda/filter"), "");
+
+  const verifyToken = resolvedDeps.verifyUploadToken ?? verifyUploadToken;
+  if (!FREE_UPLOAD_SOURCE_KEY_RE.test(sourceKey) || !verifyToken(sourceKey, body.uploadToken)) {
     return {
-      status: 400,
+      status: 403,
       body: {
         code: "INVALID_SOURCE_KEY",
-        message: "Please upload a yard photo before generating a redesign.",
+        message: "Invalid or expired upload key. Please upload your yard photo again.",
       },
     };
   }
@@ -364,10 +410,6 @@ export async function handleCreateRender(
       },
     };
   }
-
-  const resolvedDeps =
-    deps ??
-    createDefaultDbDeps(await import("@/lib/usda/filter"), "");
 
   // 1. 幂等查重：若该 idempotencyKey 已建单，直接返回原 renderId，绝不重复扣费或入队
   const existing = await resolvedDeps.findRenderByIdempotencyKey(idempotencyKey);
@@ -436,19 +478,46 @@ export async function handleCreateRender(
 
   if (activeOrder) {
     // 付费生图：绝不受免费层 $10/天 熔断阻断！
-    const paidRes = await resolvedDeps.createPaidRenderAtomic({
-      userId: session.userId,
-      orderId: activeOrder.id,
-      idempotencyKey,
-      zipCode: normalizedZip,
-      usdaZone,
-      spaceType,
-      styleSlug,
-      lowMaintenance,
-      diyBudget,
-      showcaseOptIn,
-      sourceR2Key: sourceKey,
-    });
+    let paidRes: { ok: true; renderId: string } | { ok: false; reason: "NO_CREDITS" };
+    try {
+      paidRes = await resolvedDeps.createPaidRenderAtomic({
+        userId: session.userId,
+        orderId: activeOrder.id,
+        idempotencyKey,
+        zipCode: normalizedZip,
+        usdaZone,
+        spaceType,
+        styleSlug,
+        lowMaintenance,
+        diyBudget,
+        showcaseOptIn,
+        sourceR2Key: sourceKey,
+      });
+    } catch (err) {
+      if (isPgUniqueViolation(err)) {
+        const raced = await resolvedDeps.findRenderByIdempotencyKey(idempotencyKey);
+        if (raced) {
+          if (raced.user_id !== session.userId) {
+            return {
+              status: 403,
+              body: {
+                code: "FORBIDDEN",
+                message: "Idempotency key belongs to another account.",
+              },
+            };
+          }
+          return {
+            status: 202,
+            body: {
+              renderId: raced.id,
+              status: raced.status,
+              usdaZone: raced.usda_zone,
+            },
+          };
+        }
+      }
+      throw err;
+    }
     if (!paidRes.ok) {
       return {
         status: 402,
@@ -460,7 +529,7 @@ export async function handleCreateRender(
     }
     renderId = paidRes.renderId;
   } else {
-    // 免费预览：先查免费层日熔断（默认 $10/天），再原子锁定免费资格与 IP 限流
+    // 免费预览：先查免费层日熔断（默认 $10/天），再原子预占并锁定免费资格与 IP 限流
     const budget = await resolvedDeps.checkFreeDailyBudget();
     if (!budget.allowed) {
       return {
@@ -472,21 +541,59 @@ export async function handleCreateRender(
       };
     }
 
-    const freeRes = await resolvedDeps.createFreeRenderAtomic({
-      userId: session.userId,
-      clientIpHash: resolvedDeps.clientIpHash ?? "",
-      maxFreePerIp24h: DEFAULT_MAX_FREE_PER_IP_24H,
-      idempotencyKey,
-      zipCode: normalizedZip,
-      usdaZone,
-      spaceType,
-      styleSlug,
-      lowMaintenance,
-      diyBudget,
-      showcaseOptIn,
-      sourceR2Key: sourceKey,
-    });
+    let freeRes:
+      | { ok: true; renderId: string }
+      | { ok: false; reason: "FREE_PREVIEW_USED" | "RATE_LIMITED" | "DAILY_BUDGET_CAP" };
+    try {
+      freeRes = await resolvedDeps.createFreeRenderAtomic({
+        userId: session.userId,
+        clientIpHash: resolvedDeps.clientIpHash ?? "",
+        maxFreePerIp24h: DEFAULT_MAX_FREE_PER_IP_24H,
+        idempotencyKey,
+        zipCode: normalizedZip,
+        usdaZone,
+        spaceType,
+        styleSlug,
+        lowMaintenance,
+        diyBudget,
+        showcaseOptIn,
+        sourceR2Key: sourceKey,
+      });
+    } catch (err) {
+      if (isPgUniqueViolation(err)) {
+        const raced = await resolvedDeps.findRenderByIdempotencyKey(idempotencyKey);
+        if (raced) {
+          if (raced.user_id !== session.userId) {
+            return {
+              status: 403,
+              body: {
+                code: "FORBIDDEN",
+                message: "Idempotency key belongs to another account.",
+              },
+            };
+          }
+          return {
+            status: 202,
+            body: {
+              renderId: raced.id,
+              status: raced.status,
+              usdaZone: raced.usda_zone,
+            },
+          };
+        }
+      }
+      throw err;
+    }
     if (!freeRes.ok) {
+      if (freeRes.reason === "DAILY_BUDGET_CAP") {
+        return {
+          status: 503,
+          body: {
+            code: "DAILY_BUDGET_CAP",
+            message: "High demand today — please try again shortly.",
+          },
+        };
+      }
       if (freeRes.reason === "RATE_LIMITED") {
         return {
           status: 429,
@@ -516,7 +623,7 @@ export async function handleCreateRender(
       status: 503,
       body: {
         code: "QUEUE_UNAVAILABLE",
-        message: "Our rendering queue is temporarily busy. Your credit was not used — please retry.",
+        message: "Our rendering queue is temporarily busy. No design was used — please retry.",
       },
     };
   }
