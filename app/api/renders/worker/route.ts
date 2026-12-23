@@ -1,0 +1,307 @@
+import { Receiver } from "@upstash/qstash";
+import { Resend } from "resend";
+import {
+  getSql,
+  isValidUuid,
+  markRenderFailedAndRefundCredit,
+  recordDailyCostAtomic,
+  type RenderRow,
+} from "../../../../lib/db.ts";
+import {
+  createImageProvider,
+  ImageProviderError,
+  type ImageProvider,
+} from "../../../../lib/image-provider.ts";
+import {
+  createWatermarkedPreview,
+  getObjectBuffer,
+  putObjectBuffer,
+  stripExifMetadata,
+} from "../../../../lib/r2.ts";
+
+/** Vercel Fluid Compute 最大运行时间 300s，保障长耗时生图与静默重试不被实例回收打断。 */
+export const maxDuration = 300;
+
+export interface WorkerDeps {
+  claimQueuedRender: (renderId: string) => Promise<RenderRow | null>;
+  getObjectBuffer: (key: string) => Promise<Buffer>;
+  stripExifMetadata: (buffer: Buffer) => Promise<Buffer>;
+  imageProvider: ImageProvider;
+  createWatermarkedPreview: (buffer: Buffer, label?: string) => Promise<Buffer>;
+  putObjectBuffer: (input: {
+    key: string;
+    body: Buffer;
+    contentType: string;
+  }) => Promise<void>;
+  recordDailyCost: (tier: "free" | "paid", costMicros: number) => Promise<unknown>;
+  markRenderSucceeded: (params: {
+    renderId: string;
+    hdR2Key: string;
+    previewR2Key: string;
+    costMicros: number;
+  }) => Promise<void>;
+  markRenderFailedAndRefundCredit: (renderId: string, errorCode: string) => Promise<boolean>;
+  getUserEmail: (userId: string) => Promise<string | null>;
+  sendReadyEmail: (params: {
+    email: string;
+    renderId: string;
+    usdaZone: string;
+    isFreePreview: boolean;
+  }) => Promise<void>;
+}
+
+export interface ProcessRenderJobResult {
+  ok: boolean;
+  skipped?: boolean;
+  status?: "succeeded" | "failed";
+  errorCode?: string;
+}
+
+/** 将内部异常收敛为脱敏错误码，绝不将第三方供应商原始堆栈写入 DB 或暴露给用户。 */
+function toSanitizedErrorCode(err: unknown): string {
+  if (err instanceof ImageProviderError) {
+    return err.code;
+  }
+  if (err instanceof Error) {
+    if (err.name === "TimeoutError" || err.name === "AbortError" || /timeout/i.test(err.message)) {
+      return "UPSTREAM_TIMEOUT";
+    }
+    if (/R2 object|NoSuchKey|empty/i.test(err.message)) {
+      return "SOURCE_IMAGE_ERROR";
+    }
+  }
+  return "RENDER_PROCESSING_FAILED";
+}
+
+async function sendPreviewReadyEmailDefault(params: {
+  email: string;
+  renderId: string;
+  usdaZone: string;
+  isFreePreview: boolean;
+}): Promise<void> {
+  const apiKey = process.env.RESEND_API_KEY?.trim();
+  if (!apiKey) return;
+
+  const from = process.env.RESEND_FROM_EMAIL?.trim() || "hello@trueyard.app";
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.trueyard.app")
+    .trim()
+    .replace(/\/+$/, "");
+  const resultUrl = `${siteUrl}/result/${params.renderId}`;
+  const resend = new Resend(apiKey);
+
+  await resend.emails.send({
+    from,
+    to: params.email,
+    subject: params.isFreePreview
+      ? `Your TrueYard Zone ${params.usdaZone} preview is ready`
+      : `Your TrueYard Zone ${params.usdaZone} HD redesign is ready`,
+    html: `<p>Your landscape redesign for USDA Zone <strong>${params.usdaZone}</strong> is ready to view.</p><p><a href="${resultUrl}">Open your TrueYard result</a></p>`,
+  });
+}
+
+function createDefaultWorkerDeps(): WorkerDeps {
+  return {
+    async claimQueuedRender(renderId) {
+      if (!isValidUuid(renderId)) return null;
+      const sql = getSql();
+      const rows = await sql`
+        UPDATE renders
+        SET status = 'processing',
+            updated_at = NOW()
+        WHERE id = ${renderId}
+          AND status = 'queued'
+          AND deleted_at IS NULL
+        RETURNING *
+      `;
+      return rows.length ? (rows[0] as unknown as RenderRow) : null;
+    },
+    getObjectBuffer,
+    stripExifMetadata,
+    imageProvider: createImageProvider(),
+    createWatermarkedPreview,
+    putObjectBuffer,
+    recordDailyCost: (tier, costMicros) => recordDailyCostAtomic(tier, costMicros),
+    async markRenderSucceeded(params) {
+      const sql = getSql();
+      await sql`
+        UPDATE renders
+        SET status = 'succeeded',
+            hd_r2_key = ${params.hdR2Key},
+            preview_r2_key = ${params.previewR2Key},
+            cost_micros = ${params.costMicros},
+            error_code = NULL,
+            updated_at = NOW()
+        WHERE id = ${params.renderId}
+          AND status = 'processing'
+      `;
+    },
+    markRenderFailedAndRefundCredit,
+    async getUserEmail(userId) {
+      const sql = getSql();
+      const rows = await sql`
+        SELECT email FROM users
+        WHERE id = ${userId} AND deleted_at IS NULL
+        LIMIT 1
+      `;
+      return rows.length ? String(rows[0].email) : null;
+    },
+    sendReadyEmail: sendPreviewReadyEmailDefault,
+  };
+}
+
+/**
+ * 可测核心 Worker：
+ * 原子抢占 queued -> processing；剥离 EXIF；调 ImageProvider（静默重试 1 次）；
+ * 保存 2K 高清图 + 768px 水印预览图；记成本账本；置 succeeded 并发送就绪邮件；
+ * 若最终失败则自动退还免费资格或付费次数。
+ */
+export async function processRenderJob(
+  renderId: string,
+  deps: WorkerDeps = createDefaultWorkerDeps()
+): Promise<ProcessRenderJobResult> {
+  const render = await deps.claimQueuedRender(renderId);
+  if (!render) {
+    return { ok: true, skipped: true };
+  }
+
+  try {
+    // 1. 拉取 R2 原图并立即剥离 EXIF/GPS 元数据
+    const rawSource = await deps.getObjectBuffer(render.source_r2_key);
+    const cleanSource = await deps.stripExifMetadata(rawSource);
+
+    // 2. 调用 ImageProvider，失败静默重试 1 次（单次调用内已含主 -> 备降级）
+    let generated;
+    let lastErr: unknown;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        generated = await deps.imageProvider.generateRedesign({
+          imageBuffer: cleanSource,
+          usdaZone: render.usda_zone,
+          spaceType: render.space_type,
+          styleSlug: render.style_slug,
+          lowMaintenance: render.low_maintenance,
+          diyBudget: render.diy_budget,
+          variationSeed: render.free_rerender_used ? attempt + 2 : undefined,
+        });
+        break;
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    if (!generated) {
+      throw lastErr ?? new Error("Image generation failed after retry");
+    }
+
+    // 3. 保存 2K 高清原图与 768px 轻水印预览图到私有桶
+    const prefix = render.order_id ? "paid" : "free";
+    const hdR2Key = `${prefix}/${render.user_id}/${render.id}_hd.jpg`;
+    const previewR2Key = `${prefix}/${render.user_id}/${render.id}_preview.jpg`;
+    const previewBuffer = await deps.createWatermarkedPreview(generated.imageBuffer);
+
+    await Promise.all([
+      deps.putObjectBuffer({
+        key: hdR2Key,
+        body: generated.imageBuffer,
+        contentType: "image/jpeg",
+      }),
+      deps.putObjectBuffer({
+        key: previewR2Key,
+        body: previewBuffer,
+        contentType: "image/jpeg",
+      }),
+    ]);
+
+    // 4. 记入分层日费用账本并更新任务为 succeeded
+    await deps.recordDailyCost(render.is_free_preview ? "free" : "paid", generated.costMicros);
+    await deps.markRenderSucceeded({
+      renderId: render.id,
+      hdR2Key,
+      previewR2Key,
+      costMicros: generated.costMicros,
+    });
+
+    // 5. 发送就绪通知邮件（邮件失败不影响生图成功态）
+    try {
+      const email = await deps.getUserEmail(render.user_id);
+      if (email) {
+        await deps.sendReadyEmail({
+          email,
+          renderId: render.id,
+          usdaZone: render.usda_zone,
+          isFreePreview: render.is_free_preview,
+        });
+      }
+    } catch {
+      // 忽略邮件瞬时故障，用户仍可通过轮询与 /projects 找回结果
+    }
+
+    return { ok: true, status: "succeeded" };
+  } catch (err) {
+    const errorCode = toSanitizedErrorCode(err);
+    await deps.markRenderFailedAndRefundCredit(render.id, errorCode);
+    return { ok: false, status: "failed", errorCode };
+  }
+}
+
+/** 校验 Upstash QStash 签名（配置了 signing keys 时强制验签）。 */
+async function verifyQStashSignatureIfConfigured(
+  req: Request,
+  rawBody: string
+): Promise<boolean> {
+  const currentSigningKey = process.env.QSTASH_CURRENT_SIGNING_KEY?.trim();
+  const nextSigningKey = process.env.QSTASH_NEXT_SIGNING_KEY?.trim();
+
+  if (!currentSigningKey && !nextSigningKey) {
+    return true;
+  }
+
+  const signature = req.headers.get("upstash-signature") || "";
+  if (!signature) return false;
+
+  const receiver = new Receiver({
+    currentSigningKey: currentSigningKey || nextSigningKey || "",
+    nextSigningKey: nextSigningKey || currentSigningKey || "",
+  });
+
+  try {
+    return await receiver.verify({
+      signature,
+      body: rawBody,
+      url: req.url,
+    });
+  } catch {
+    return false;
+  }
+}
+
+export async function POST(req: Request): Promise<Response> {
+  const rawBody = await req.text();
+  const signatureOk = await verifyQStashSignatureIfConfigured(req, rawBody);
+  if (!signatureOk) {
+    return Response.json(
+      { code: "INVALID_SIGNATURE", message: "Unauthorized worker request." },
+      { status: 401 }
+    );
+  }
+
+  let payload: { renderId?: string };
+  try {
+    payload = JSON.parse(rawBody) as { renderId?: string };
+  } catch {
+    return Response.json(
+      { code: "INVALID_JSON", message: "Invalid JSON payload." },
+      { status: 400 }
+    );
+  }
+
+  const renderId = (payload.renderId ?? "").trim();
+  if (!isValidUuid(renderId)) {
+    return Response.json(
+      { code: "INVALID_RENDER_ID", message: "Invalid renderId." },
+      { status: 400 }
+    );
+  }
+
+  const result = await processRenderJob(renderId);
+  return Response.json(result, { status: 200 });
+}

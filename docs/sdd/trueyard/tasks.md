@@ -57,13 +57,13 @@ db/migrations/001_init.sql         # Neon Postgres 全部建表与 CHECK/UNIQUE 
 
 ## 批次 2 · 后端核心引擎（3 条并行线 `[P]`，文件完全不相交）
 
-- [ ] **T2 [P]** `lib/usda/zip-zones.json`, `lib/usda/plants.json`, `lib/usda/filter.ts`, `app/api/pdf/[renderId]/route.ts`, `tests/usda-filter.test.ts` : 实现静态邮编查 USDA Zone、代码级植物筛选与 `@react-pdf/renderer` 1 页 PDF 导出（test-first） -> AC-002, AC-007
+- [x] **T2 [P]** `lib/usda/zip-zones.json`, `lib/usda/plants.json`, `lib/usda/filter.ts`, `app/api/pdf/[renderId]/route.ts`, `tests/usda-filter.test.ts` : 实现静态邮编查 USDA Zone、代码级植物筛选与 `@react-pdf/renderer` 1 页 PDF 导出（test-first） -> AC-002, AC-007
   - 判据：`npm test -- tests/usda-filter.test.ts` 全绿（输入 `78704` 返回 `8b`；输入 `55401` 返回 `4b` 且绝不含热带植物；PDF 不含任何美元造价且带非施工图声明）。
 
-- [ ] **T3 [P]** `lib/auth.ts`, `app/api/upload-url/route.ts`, `app/api/otp/send/route.ts`, `app/api/otp/verify/route.ts`, `tests/auth-upload.test.ts` : 实现 R2 直传预签名校验（≤20MB 白名单）、Turnstile + 一次性邮箱拦截 + Gmail `+alias` 归一化 + 6 位 OTP 核销（test-first） -> AC-001, AC-003
+- [x] **T3 [P]** `lib/auth.ts`, `app/api/upload-url/route.ts`, `app/api/otp/send/route.ts`, `app/api/otp/verify/route.ts`, `tests/auth-upload.test.ts` : 实现 R2 直传预签名校验（≤20MB 白名单）、Turnstile + 一次性邮箱拦截 + Gmail `+alias` 归一化 + 6 位 OTP 核销（test-first） -> AC-001, AC-003
   - 判据：`npm test -- tests/auth-upload.test.ts` 全绿（25MB 文件返回 400 `FILE_TOO_LARGE`；`test@mailinator.com` 返回 400；`a+1@gmail.com` 与 `a@gmail.com` 归一化为同一账号；错误 OTP 返回 401）。
 
-- [ ] **T4 [P]** `lib/image-provider.ts`, `app/api/renders/route.ts`, `app/api/renders/worker/route.ts`, `app/api/renders/[id]/route.ts`, `app/api/renders/[id]/rerender/route.ts`, `app/api/renders/[id]/compare4/route.ts`, `app/api/cron/reconcile/route.ts`, `tests/renders-pipeline.test.ts` : 实现可插拔双通道 `ImageProvider`、上传剥 EXIF、QStash 持久异步生图、`sharp` 768px 轻水印、分层日熔断（仅熔免费层 $10/天）、属主校验轮询、偏移重跑、4 风格子任务与 5 分钟僵死巡检（test-first） -> AC-003, AC-004, AC-006
+- [x] **T4 [P]** `lib/image-provider.ts`, `app/api/renders/route.ts`, `app/api/renders/worker/route.ts`, `app/api/renders/[id]/route.ts`, `app/api/renders/[id]/rerender/route.ts`, `app/api/renders/[id]/compare4/route.ts`, `app/api/cron/reconcile/route.ts`, `tests/renders-pipeline.test.ts` : 实现可插拔双通道 `ImageProvider`、上传剥 EXIF、QStash 持久异步生图、`sharp` 768px 轻水印、分层日熔断（仅熔免费层 $10/天）、属主校验轮询、偏移重跑、4 风格子任务与 5 分钟僵死巡检（test-first） -> AC-003, AC-004, AC-006
   - 判据：`npm test -- tests/renders-pipeline.test.ts` 全绿（重复 `idempotencyKey` 只建 1 条任务；免费超日 $10 熔断仅拦免费不拦付费；跨用户访问 `GET /api/renders/[id]` 返回 403/404；上游超时自动退还额度）。
 
 ---
