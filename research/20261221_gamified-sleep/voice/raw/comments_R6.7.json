@@ -1,0 +1,283 @@
+{
+ "code": 200,
+ "request_id": "afd276d6-a76b-4c19-9208-d2000a529871",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:51:03",
+ "time_stamp": 1797850263,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/afd276d6-a76b-4c19-9208-d2000a529871?sign=a98d8559722c1fab149fe5defde31e01a0cefc22500870173fe1b9f79e500b1d",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1yp3y8g",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 5,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 4,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/93ff74d2-7791-463e-83c7-6e47d5e66d08-headshot.png?width=50&height=50&auto=webp&s=1e27b93ab7e17af380345c7ab3041e70ee54cc92"
+        },
+        "id": "t2_2tafzcwc4t",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "BackHurtsAgainnn",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/93ff74d2-7791-463e-83c7-6e47d5e66d08-headshot.png?auto=webp&s=7da757480a82cdb1dc60692ec3c7eb5c59235330"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/93ff74d2-7791-463e-83c7-6e47d5e66d08.png"
+        }
+       },
+       "content": {
+        "markdown": "Only thing that stuck for me is getting up same time every day, weekends too. My son put a sleep app called Cotton on my phone and my wife picked the wake up time in it, so no arguing lol. Bedtime reminders I just ignore honestly",
+        "preview": "Only thing that stuck for me is getting up same time every day, weekends too. My son put a sleep app called Cotton on my phone and my wife picked the wake up time in it, so no arguing lol. Bedtime reminders I just ignore honestly",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Only thing that stuck for me is getting up same time every day, weekends too. My son put a sleep app called Cotton on my phone and my wife picked the wake up time in it, so no arguing lol. Bedtime reminders I just ignore honestly\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-20T05:23:03.496000+0000",
+       "id": "t1_19ue5lb6tjn2a",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/19ue5lb6tjn2a/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_lewrgm/styles/profileIcon_k8kcmdad6g8i1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=8c7c230eb856f75a260c1887bfff5886e4f7cf1d"
+        },
+        "id": "t2_2tcql0vqc5",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "YourHealthLessNoise",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_lewrgm/styles/profileIcon_k8kcmdad6g8i1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=755408a05469119360cfbfe1aac86ecc8e6f0d2b"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I only use an audio file of a rain from my phone. Drowns out the outside noises that could wake me up.",
+        "preview": "I only use an audio file of a rain from my phone. Drowns out the outside noises that could wake me up.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I only use an audio file of a rain from my phone. Drowns out the outside noises that could wake me up.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-20T09:57:33.817000+0000",
+       "id": "t1_19uehu2zy6f7o",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/19uehu2zy6f7o/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_jnj12i/styles/profileIcon_6xoff7jmcnlh1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=28c67c890739252004c6ecd7b06ecd496d1bad3c"
+        },
+        "id": "t2_2lfndedlsk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "6thMinder",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_jnj12i/styles/profileIcon_6xoff7jmcnlh1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=7227e796de03ac1354e3672db13d32a80d97f395"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "The first reply is the interesting one. The app didn't change his habit, his wife did, by picking the wake time in it so there was nothing to argue about at bedtime. Reminders he can swipe away did nothing. Is yours going to decide anything, or just ask?",
+        "preview": "The first reply is the interesting one. The app didn't change his habit, his wife did, by picking the wake time in it so there was nothing to argue about at bedtime. Reminders he can swipe away did nothing. Is yours going to decide anything, or just ask?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The first reply is the interesting one. The app didn't change his habit, his wife did, by picking the wake time in it so there was nothing to argue about at bedtime. Reminders he can swipe away did nothing. Is yours going to decide anything, or just ask?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-12-20T14:37:58.245000+0000",
+       "id": "t1_19ueucbylbp1c",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/19ueucbylbp1c/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_1xx77s/styles/profileIcon_xcey4ea9h7ch1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0b7feccb3d1cdcfcba83474ee12604140649db3f"
+        },
+        "id": "t2_7w8qz",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "coreyjf",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_1xx77s/styles/profileIcon_xcey4ea9h7ch1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=970259e0fc3c169e6394b7f8c114e3c6570caa53"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I use Lull Player (iOS)  every night, though full disclosure, I’m also the developer. I listen to a familiar audiobook or podcast while falling asleep, then it fades into sleep sounds using either a timer or sleep detection through an Apple Watch or supported AirPods.\n\nThe whole point for me is not having to look at a screen. My book or podcast transitions to sleep sounds on its own, so I don’t have to pick up my phone again. It also saves my place so I can go back to where I fell asleep. ",
+        "preview": "I use Lull Player (iOS) every night, though full disclosure, I’m also the developer. I listen to a familiar audiobook or podcast while falling asleep, then it fades into sleep sounds using either a timer or sleep detection through an Apple Watch or supported AirPods. The whole point for me is not ha",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I use Lull Player (iOS)  every night, though full disclosure, I\\u2019m also the developer. I listen to a familiar audiobook or podcast while falling asleep, then it fades into sleep sounds using either a timer or sleep detection through an Apple Watch or supported AirPods.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The whole point for me is not having to look at a screen. My book or podcast transitions to sleep sounds on its own, so I don\\u2019t have to pick up my phone again. It also saves my place so I can go back to where I fell asleep.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-21T00:00:23.341000+0000",
+       "id": "t1_19ufjfelqoold",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/19ufjfelqoold/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1yp3y8g",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2qpyn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "sleep",
+    "prefixedName": "r/sleep"
+   },
+   "title": "Do you use an app to help with your sleep habits? What do you like or dislike about it?"
+  }
+ }
+}

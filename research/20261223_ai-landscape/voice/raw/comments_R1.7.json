@@ -1,0 +1,508 @@
+{
+ "code": 200,
+ "request_id": "2e976ddb-8bc9-426a-9110-4a1498694a30",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:31",
+ "time_stamp": 1797999991,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/2e976ddb-8bc9-426a-9110-4a1498694a30?sign=e669c20ab147434379848d65120f47268e8886459fa6296711a6c7604ed93a78",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1n1cdga",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 17,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 12,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_cbcf5qkr",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "GreenJAM60107",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I tried [https://landscapedesignsai.com/](https://landscapedesignsai.com/) (paid $19) and it was just kinda meh... the first 'go-around' wasn't so bad, and got the gist of what I was going for but when I wanted to use that updated image to change 1 feature it went kinda haywire- I told it to add a pergola and suddenly there's an image of a full-size van with a roof in my backyard?? \n\nSo far I've had better luck with ChatGPT.  Still not great tho",
+        "preview": "I tried https://landscapedesignsai.com/ (paid $19) and it was just kinda meh... the first 'go-around' wasn't so bad, and got the gist of what I was going for but when I wanted to use that updated image to change 1 feature it went kinda haywire- I told it to add a pergola and suddenly there's an imag",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I tried \"},{\"e\":\"link\",\"t\":\"https://landscapedesignsai.com/\",\"u\":\"https://landscapedesignsai.com/\"},{\"e\":\"text\",\"t\":\" (paid $19) and it was just kinda meh... the first 'go-around' wasn't so bad, and got the gist of what I was going for but when I wanted to use that updated image to change 1 feature it went kinda haywire- I told it to add a pergola and suddenly there's an image of a full-size van with a roof in my backyard??\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So far I've had better luck with ChatGPT.  Still not great tho\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-08-28T05:12:38.226000+0000",
+       "id": "t1_nb2xwjx",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/nb2xwjx/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7e82f03f-1f0d-4d25-abdc-7110c4f250a2-headshot.png?width=50&height=50&auto=webp&s=65689f9e050bf24d3edef67379c5f985545dd899"
+        },
+        "id": "t2_jkicw952",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "One_Creme1410",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7e82f03f-1f0d-4d25-abdc-7110c4f250a2-headshot.png?auto=webp&s=3af8950417d64c846d975d273331dd038e25cb43"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7e82f03f-1f0d-4d25-abdc-7110c4f250a2.png"
+        }
+       },
+       "content": {
+        "markdown": "I think somewhere on here I saw someone recommending Garden.ly or something like that. Tried it out and hated it. I canceled the subscription (maybe $9?), it was just bad to use and the ai never did what I needed it to do. 0/10 would not recommend. \n\nDefinitely have had better luck with ChatGPT(free version), but I also haven’t tried anything else.",
+        "preview": "I think somewhere on here I saw someone recommending Garden.ly or something like that. Tried it out and hated it. I canceled the subscription (maybe $9?), it was just bad to use and the ai never did what I needed it to do. 0/10 would not recommend. Definitely have had better luck with ChatGPT(free v",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I think somewhere on here I saw someone recommending Garden.ly or something like that. Tried it out and hated it. I canceled the subscription (maybe $9?), it was just bad to use and the ai never did what I needed it to do. 0/10 would not recommend.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Definitely have had better luck with ChatGPT(free version), but I also haven\\u2019t tried anything else.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-08-28T05:43:42.552000+0000",
+       "id": "t1_nb31he3",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/nb31he3/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nb2xwjx"
+     },
+     {
+      "childCount": 3,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_b93jg/styles/profileIcon_lkcedow79bqd1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0f0eb5f279b299e091653e5ddd11736ade9774e1"
+        },
+        "id": "t2_d39yb",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "wannapreneur",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_b93jg/styles/profileIcon_lkcedow79bqd1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d190e0557f03ccd840483e5aff53f56f2e1a8385"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I am working on something, It's a work in progress and currently not looking to make money with it but just to improve it.\n\nI want to focus more on the small and precise touch ups. Other apps have mask drawing features, but I added something where you select an rectangle and say what to add there(this way context won't be lost). Currently it's hard to use for specific pathways or gazebo shapes, hope to fix it this week.\n\nSo if anyone is interested in beta testing the link is [ProScapeAI.com](http://ProScapeAI.com) , and send me a DM and I will increase your trial till the end of the year and even more if necessary since feedback is more important at this moment.",
+        "preview": "I am working on something, It's a work in progress and currently not looking to make money with it but just to improve it. I want to focus more on the small and precise touch ups. Other apps have mask drawing features, but I added something where you select an rectangle and say what to add there(thi",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I am working on something, It's a work in progress and currently not looking to make money with it but just to improve it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I want to focus more on the small and precise touch ups. Other apps have mask drawing features, but I added something where you select an rectangle and say what to add there(this way context won't be lost). Currently it's hard to use for specific pathways or gazebo shapes, hope to fix it this week.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So if anyone is interested in beta testing the link is \"},{\"e\":\"link\",\"t\":\"ProScapeAI.com\",\"u\":\"http://ProScapeAI.com\"},{\"e\":\"text\",\"t\":\" , and send me a DM and I will increase your trial till the end of the year and even more if necessary since feedback is more important at this moment.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-08-28T06:44:18.622000+0000",
+       "id": "t1_nb380wi",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/nb380wi/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/3a21b405-a43c-4519-ba13-61ff3b4e8168-headshot.png?width=50&height=50&auto=webp&s=eac4c09aa2b058bfcb0919567d41dfc7d950b4c6"
+        },
+        "id": "t2_1ak06yrkul",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "southernbelle4prez",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/3a21b405-a43c-4519-ba13-61ff3b4e8168-headshot.png?auto=webp&s=ca0f5ce71698df8b1eaa8c604fb9056ed59b77e2"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/3a21b405-a43c-4519-ba13-61ff3b4e8168.png"
+        }
+       },
+       "content": {
+        "markdown": "Message sent",
+        "preview": "Message sent",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Message sent\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-09-11T23:28:46.988000+0000",
+       "id": "t1_ndq336u",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/ndq336u/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nb380wi"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_g296qo758",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MilfMastr",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        }
+       },
+       "content": {
+        "markdown": "Have you used it yet and how has it worked?",
+        "preview": "Have you used it yet and how has it worked?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Have you used it yet and how has it worked?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T13:24:58.777000+0000",
+       "id": "t1_njsiytf",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/njsiytf/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_ndq336u"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_txori0bhn",
+        "name": "Dapper-Web-1262"
+       },
+       "content": {
+        "markdown": "Message message sent",
+        "preview": "Message message sent",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Message message sent\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-08-28T08:24:45.644000+0000",
+       "id": "t1_nb3ijpj",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/nb3ijpj/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nb380wi"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_d9y6j",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "dabears75",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I tried Neighborbrite and seems decent. Will follow the post to see any better suggestions come through",
+        "preview": "I tried Neighborbrite and seems decent. Will follow the post to see any better suggestions come through",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I tried Neighborbrite and seems decent. Will follow the post to see any better suggestions come through\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-08-27T21:34:38.066000+0000",
+       "id": "t1_nb0uk82",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/nb0uk82/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_1ulkf8eegq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "misomisopepin",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "[https://www.easylandscapedesign.com/](https://www.easylandscapedesign.com/) actually recommends usable plants",
+        "preview": "https://www.easylandscapedesign.com/ actually recommends usable plants",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"link\",\"t\":\"https://www.easylandscapedesign.com/\",\"u\":\"https://www.easylandscapedesign.com/\"},{\"e\":\"text\",\"t\":\" actually recommends usable plants\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-04-03T17:47:59.950000+0000",
+       "id": "t1_oe40v91",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/oe40v91/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 4,
+      "depth": 0,
+      "more": {
+       "count": 4,
+       "cursor": "commenttree:ecf09e5e,::0:ex:(=31R#:%a:%DI\\XYFATJ1D",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1n1cdga",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Best ai app for landscape design from a photo"
+  }
+ }
+}

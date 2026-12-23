@@ -1,0 +1,1070 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>TrueYard 30张真图盲测报告 — doubao-seedream-5-5-261028</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:#0f172a; color:#e2e8f0; margin:0; padding:24px; }
+  .topbar { position:sticky; top:0; z-index:20; background:#1e293b; border:1px solid #334155; border-radius:12px; padding:16px 20px; margin-bottom:24px; display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; }
+  .stat { font-size:14px; color:#cbd5e1; }
+  .stat strong { color:#38bdf8; font-size:18px; }
+  .pass-rate { font-size:18px; font-weight:700; padding:6px 12px; border-radius:8px; background:#0f172a; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(560px, 1fr)); gap:20px; }
+  .card { background:#1e293b; border:1px solid #334155; border-radius:12px; padding:14px; }
+  .card.graded-pass { border-color:#22c55e; }
+  .card.graded-fail { border-color:#ef4444; }
+  .card-head { display:flex; justify-content:space-between; gap:12px; margin-bottom:10px; font-size:13px; }
+  .tag { background:#334155; padding:2px 7px; border-radius:6px; font-size:12px; }
+  .post-title { color:#94a3b8; margin-top:4px; font-size:12px; }
+  .meta-right { color:#94a3b8; white-space:nowrap; font-size:12px; }
+  .compare-wrap { position:relative; width:100%; aspect-ratio:4/3; overflow:hidden; border-radius:8px; background:#020617; user-select:none; }
+  .compare-wrap img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; pointer-events:none; }
+  .img-before-wrap { position:absolute; inset:0; overflow:hidden; border-right:2px solid #38bdf8; }
+  .img-before-wrap img { width:100%; max-width:none; }
+  .slider { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; z-index:10; margin:0; }
+  .badge { position:absolute; top:10px; padding:3px 8px; border-radius:6px; font-size:11px; font-weight:600; background:rgba(15,23,42,.75); z-index:5; }
+  .badge-before { left:10px; }
+  .badge-after { right:10px; }
+  .side-by-side { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px; }
+  .side-by-side img { width:100%; height:150px; object-fit:cover; border-radius:6px; border:1px solid #334155; }
+  .grade-bar { display:flex; align-items:center; gap:8px; margin-top:10px; font-size:13px; flex-wrap:wrap; }
+  button { border:none; border-radius:6px; padding:6px 12px; cursor:pointer; font-weight:600; }
+  .btn-pass { background:#16a34a; color:#fff; }
+  .btn-fail { background:#dc2626; color:#fff; }
+  .btn-clear { background:#475569; color:#fff; }
+  .btn-export { background:#0284c7; color:#fff; }
+  .grade-label { margin-left:auto; font-weight:700; }
+  .error-box { background:#450a0a; color:#fecaca; padding:12px; border-radius:8px; font-size:13px; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div>
+    <h2 style="margin:0 0 4px 0;">TrueYard 真图保结构盲测（doubao-seedream-5-5-261028）</h2>
+    <div class="stat">成功生成 <strong>30/30</strong> 张 · 平均耗时 <strong>23.24s</strong> · 估算费用 <strong>≈ ¥3.9</strong>（约 $0.54）</div>
+  </div>
+  <div style="display:flex; gap:12px; align-items:center;">
+    <div class="pass-rate" id="summary">已评分 0 / 30 · 通过率 --%</div>
+    <button class="btn-export" onclick="exportGrades()">导出评分 JSON</button>
+  </div>
+</div>
+<div class="grid">
+  
+        <div class="card" id="card-1" data-idx="1">
+          <div class="card-head">
+            <div>
+              <strong>#01</strong> · <span class="tag">r/brick-house</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Clarence O. Howard House, Buffalo, New York - 20220421.jpg</div>
+            </div>
+            <div class="meta-right">25.93s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="1">
+              <img class="img-after" src="outputs/yard_01_after.jpg" alt="After 1" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_01.jpg" alt="Before 1" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_01.jpg" target="_blank"><img src="inputs/yard_01.jpg" loading="lazy"></a>
+              <a href="outputs/yard_01_after.jpg" target="_blank"><img src="outputs/yard_01_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(1, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(1, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(1, '')">重置</button>
+            <span class="grade-label" id="grade-label-1">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-2" data-idx="2">
+          <div class="card-head">
+            <div>
+              <strong>#02</strong> · <span class="tag">r/brick-house</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">Dowling House in Lawrenceburg.jpg</div>
+            </div>
+            <div class="meta-right">22.67s · 1600x1064 → 2624x1744</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="2">
+              <img class="img-after" src="outputs/yard_02_after.jpg" alt="After 2" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_02.jpg" alt="Before 2" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_02.jpg" target="_blank"><img src="inputs/yard_02.jpg" loading="lazy"></a>
+              <a href="outputs/yard_02_after.jpg" target="_blank"><img src="outputs/yard_02_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(2, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(2, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(2, '')">重置</button>
+            <span class="grade-label" id="grade-label-2">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-3" data-idx="3">
+          <div class="card-head">
+            <div>
+              <strong>#03</strong> · <span class="tag">r/brick-house</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Elbridge Farwell House, Cheektowaga, New York - 20211216.jpg</div>
+            </div>
+            <div class="meta-right">20.23s · 1600x960 → 2640x1584</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="3">
+              <img class="img-after" src="outputs/yard_03_after.jpg" alt="After 3" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_03.jpg" alt="Before 3" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_03.jpg" target="_blank"><img src="inputs/yard_03.jpg" loading="lazy"></a>
+              <a href="outputs/yard_03_after.jpg" target="_blank"><img src="outputs/yard_03_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(3, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(3, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(3, '')">重置</button>
+            <span class="grade-label" id="grade-label-3">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-4" data-idx="4">
+          <div class="card-head">
+            <div>
+              <strong>#04</strong> · <span class="tag">r/brick-house</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Grover-Chambers House -- Galveston.jpg</div>
+            </div>
+            <div class="meta-right">25.45s · 1600x1333 → 2208x1840</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="4">
+              <img class="img-after" src="outputs/yard_04_after.jpg" alt="After 4" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_04.jpg" alt="Before 4" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_04.jpg" target="_blank"><img src="inputs/yard_04.jpg" loading="lazy"></a>
+              <a href="outputs/yard_04_after.jpg" target="_blank"><img src="outputs/yard_04_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(4, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(4, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(4, '')">重置</button>
+            <span class="grade-label" id="grade-label-4">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-5" data-idx="5">
+          <div class="card-head">
+            <div>
+              <strong>#05</strong> · <span class="tag">r/backyard-patio</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">2023-09-17 Backyard of 35b Nino Ramishvili Street.jpg</div>
+            </div>
+            <div class="meta-right">23.09s · 1600x931 → 2640x1536</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="5">
+              <img class="img-after" src="outputs/yard_05_after.jpg" alt="After 5" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_05.jpg" alt="Before 5" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_05.jpg" target="_blank"><img src="inputs/yard_05.jpg" loading="lazy"></a>
+              <a href="outputs/yard_05_after.jpg" target="_blank"><img src="outputs/yard_05_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(5, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(5, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(5, '')">重置</button>
+            <span class="grade-label" id="grade-label-5">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-6" data-idx="6">
+          <div class="card-head">
+            <div>
+              <strong>#06</strong> · <span class="tag">r/backyard-patio</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Backyard Patio Brick Townhouse Hancock Village Brookline Town Massachusetts New England.jp</div>
+            </div>
+            <div class="meta-right">23.41s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="6">
+              <img class="img-after" src="outputs/yard_06_after.jpg" alt="After 6" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_06.jpg" alt="Before 6" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_06.jpg" target="_blank"><img src="inputs/yard_06.jpg" loading="lazy"></a>
+              <a href="outputs/yard_06_after.jpg" target="_blank"><img src="outputs/yard_06_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(6, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(6, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(6, '')">重置</button>
+            <span class="grade-label" id="grade-label-6">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-7" data-idx="7">
+          <div class="card-head">
+            <div>
+              <strong>#07</strong> · <span class="tag">r/backyard-patio</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Backyard Patio Brick Townhouse Hancock Village Chestnut Hill Brookline Town Massachusetts </div>
+            </div>
+            <div class="meta-right">26.3s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="7">
+              <img class="img-after" src="outputs/yard_07_after.jpg" alt="After 7" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_07.jpg" alt="Before 7" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_07.jpg" target="_blank"><img src="inputs/yard_07.jpg" loading="lazy"></a>
+              <a href="outputs/yard_07_after.jpg" target="_blank"><img src="outputs/yard_07_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(7, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(7, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(7, '')">重置</button>
+            <span class="grade-label" id="grade-label-7">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-8" data-idx="8">
+          <div class="card-head">
+            <div>
+              <strong>#08</strong> · <span class="tag">r/backyard-patio</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">Backyard Patio Hancock Village Brookline Town Massachusetts New England.jpg</div>
+            </div>
+            <div class="meta-right">22.86s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="8">
+              <img class="img-after" src="outputs/yard_08_after.jpg" alt="After 8" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_08.jpg" alt="Before 8" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_08.jpg" target="_blank"><img src="inputs/yard_08.jpg" loading="lazy"></a>
+              <a href="outputs/yard_08_after.jpg" target="_blank"><img src="outputs/yard_08_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(8, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(8, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(8, '')">重置</button>
+            <span class="grade-label" id="grade-label-8">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-9" data-idx="9">
+          <div class="card-head">
+            <div>
+              <strong>#09</strong> · <span class="tag">r/backyard-deck</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Backyard (364514284).jpg</div>
+            </div>
+            <div class="meta-right">20.08s · 1600x1066 → 2496x1664</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="9">
+              <img class="img-after" src="outputs/yard_09_after.jpg" alt="After 9" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_09.jpg" alt="Before 9" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_09.jpg" target="_blank"><img src="inputs/yard_09.jpg" loading="lazy"></a>
+              <a href="outputs/yard_09_after.jpg" target="_blank"><img src="outputs/yard_09_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(9, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(9, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(9, '')">重置</button>
+            <span class="grade-label" id="grade-label-9">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-10" data-idx="10">
+          <div class="card-head">
+            <div>
+              <strong>#10</strong> · <span class="tag">r/backyard-deck</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Backyard deck.JPG</div>
+            </div>
+            <div class="meta-right">19.35s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="10">
+              <img class="img-after" src="outputs/yard_10_after.jpg" alt="After 10" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_10.jpg" alt="Before 10" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_10.jpg" target="_blank"><img src="inputs/yard_10.jpg" loading="lazy"></a>
+              <a href="outputs/yard_10_after.jpg" target="_blank"><img src="outputs/yard_10_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(10, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(10, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(10, '')">重置</button>
+            <span class="grade-label" id="grade-label-10">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-11" data-idx="11">
+          <div class="card-head">
+            <div>
+              <strong>#11</strong> · <span class="tag">r/backyard-deck</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">Brick Wall With a Basketball Hoop and Backyard Deck in Prospect Heights, Brooklyn, New Yor</div>
+            </div>
+            <div class="meta-right">19.47s · 1600x1066 → 2496x1664</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="11">
+              <img class="img-after" src="outputs/yard_11_after.jpg" alt="After 11" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_11.jpg" alt="Before 11" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_11.jpg" target="_blank"><img src="inputs/yard_11.jpg" loading="lazy"></a>
+              <a href="outputs/yard_11_after.jpg" target="_blank"><img src="outputs/yard_11_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(11, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(11, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(11, '')">重置</button>
+            <span class="grade-label" id="grade-label-11">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-12" data-idx="12">
+          <div class="card-head">
+            <div>
+              <strong>#12</strong> · <span class="tag">r/front-yard</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">774 Redbud Lane Greenwood Indiana.jpg</div>
+            </div>
+            <div class="meta-right">23.5s · 1600x1082 → 2368x1600</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="12">
+              <img class="img-after" src="outputs/yard_12_after.jpg" alt="After 12" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_12.jpg" alt="Before 12" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_12.jpg" target="_blank"><img src="inputs/yard_12.jpg" loading="lazy"></a>
+              <a href="outputs/yard_12_after.jpg" target="_blank"><img src="outputs/yard_12_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(12, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(12, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(12, '')">重置</button>
+            <span class="grade-label" id="grade-label-12">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-13" data-idx="13">
+          <div class="card-head">
+            <div>
+              <strong>#13</strong> · <span class="tag">r/front-yard</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Front yard garden, Los Angeles.jpg</div>
+            </div>
+            <div class="meta-right">28.49s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="13">
+              <img class="img-after" src="outputs/yard_13_after.jpg" alt="After 13" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_13.jpg" alt="Before 13" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_13.jpg" target="_blank"><img src="inputs/yard_13.jpg" loading="lazy"></a>
+              <a href="outputs/yard_13_after.jpg" target="_blank"><img src="outputs/yard_13_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(13, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(13, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(13, '')">重置</button>
+            <span class="grade-label" id="grade-label-13">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-14" data-idx="14">
+          <div class="card-head">
+            <div>
+              <strong>#14</strong> · <span class="tag">r/front-yard</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">House and the front yard in Blairgowrie, Victoria 03.jpg</div>
+            </div>
+            <div class="meta-right">25.59s · 1200x1600 → 1776x2368</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="14">
+              <img class="img-after" src="outputs/yard_14_after.jpg" alt="After 14" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_14.jpg" alt="Before 14" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_14.jpg" target="_blank"><img src="inputs/yard_14.jpg" loading="lazy"></a>
+              <a href="outputs/yard_14_after.jpg" target="_blank"><img src="outputs/yard_14_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(14, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(14, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(14, '')">重置</button>
+            <span class="grade-label" id="grade-label-14">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-15" data-idx="15">
+          <div class="card-head">
+            <div>
+              <strong>#15</strong> · <span class="tag">r/front-yard</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">House and the front yard in Blairgowrie, Victoria 04.jpg</div>
+            </div>
+            <div class="meta-right">18.8s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="15">
+              <img class="img-after" src="outputs/yard_15_after.jpg" alt="After 15" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_15.jpg" alt="Before 15" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_15.jpg" target="_blank"><img src="inputs/yard_15.jpg" loading="lazy"></a>
+              <a href="outputs/yard_15_after.jpg" target="_blank"><img src="outputs/yard_15_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(15, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(15, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(15, '')">重置</button>
+            <span class="grade-label" id="grade-label-15">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-16" data-idx="16">
+          <div class="card-head">
+            <div>
+              <strong>#16</strong> · <span class="tag">r/front-yard</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">House and the front yard in Blairgowrie, Victoria 09.jpg</div>
+            </div>
+            <div class="meta-right">23.74s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="16">
+              <img class="img-after" src="outputs/yard_16_after.jpg" alt="After 16" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_16.jpg" alt="Before 16" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_16.jpg" target="_blank"><img src="inputs/yard_16.jpg" loading="lazy"></a>
+              <a href="outputs/yard_16_after.jpg" target="_blank"><img src="outputs/yard_16_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(16, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(16, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(16, '')">重置</button>
+            <span class="grade-label" id="grade-label-16">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-17" data-idx="17">
+          <div class="card-head">
+            <div>
+              <strong>#17</strong> · <span class="tag">r/backyard-lawn</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">Autumn backyard in Kleinburg (15807322738).jpg</div>
+            </div>
+            <div class="meta-right">29.63s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="17">
+              <img class="img-after" src="outputs/yard_17_after.jpg" alt="After 17" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_17.jpg" alt="Before 17" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_17.jpg" target="_blank"><img src="inputs/yard_17.jpg" loading="lazy"></a>
+              <a href="outputs/yard_17_after.jpg" target="_blank"><img src="outputs/yard_17_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(17, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(17, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(17, '')">重置</button>
+            <span class="grade-label" id="grade-label-17">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-18" data-idx="18">
+          <div class="card-head">
+            <div>
+              <strong>#18</strong> · <span class="tag">r/backyard-lawn</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Backyard Lawn Trees Hancock Village Brookline Town Massachusetts New England.jpg</div>
+            </div>
+            <div class="meta-right">24.77s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="18">
+              <img class="img-after" src="outputs/yard_18_after.jpg" alt="After 18" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_18.jpg" alt="Before 18" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_18.jpg" target="_blank"><img src="inputs/yard_18.jpg" loading="lazy"></a>
+              <a href="outputs/yard_18_after.jpg" target="_blank"><img src="outputs/yard_18_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(18, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(18, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(18, '')">重置</button>
+            <span class="grade-label" id="grade-label-18">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-19" data-idx="19">
+          <div class="card-head">
+            <div>
+              <strong>#19</strong> · <span class="tag">r/backyard-lawn</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Backyard Lawn Trees Hancock Village Brookline town Massachusetts New England.jpg</div>
+            </div>
+            <div class="meta-right">22.48s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="19">
+              <img class="img-after" src="outputs/yard_19_after.jpg" alt="After 19" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_19.jpg" alt="Before 19" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_19.jpg" target="_blank"><img src="inputs/yard_19.jpg" loading="lazy"></a>
+              <a href="outputs/yard_19_after.jpg" target="_blank"><img src="outputs/yard_19_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(19, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(19, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(19, '')">重置</button>
+            <span class="grade-label" id="grade-label-19">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-20" data-idx="20">
+          <div class="card-head">
+            <div>
+              <strong>#20</strong> · <span class="tag">r/backyard-fence</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">Backyard (565991863).jpg</div>
+            </div>
+            <div class="meta-right">23.09s · 1600x1066 → 2496x1664</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="20">
+              <img class="img-after" src="outputs/yard_20_after.jpg" alt="After 20" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_20.jpg" alt="Before 20" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_20.jpg" target="_blank"><img src="inputs/yard_20.jpg" loading="lazy"></a>
+              <a href="outputs/yard_20_after.jpg" target="_blank"><img src="outputs/yard_20_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(20, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(20, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(20, '')">重置</button>
+            <span class="grade-label" id="grade-label-20">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-21" data-idx="21">
+          <div class="card-head">
+            <div>
+              <strong>#21</strong> · <span class="tag">r/backyard-fence</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Backyard Jam-N-Soak NOLA.jpg</div>
+            </div>
+            <div class="meta-right">19.56s · 1600x1044 → 2624x1712</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="21">
+              <img class="img-after" src="outputs/yard_21_after.jpg" alt="After 21" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_21.jpg" alt="Before 21" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_21.jpg" target="_blank"><img src="inputs/yard_21.jpg" loading="lazy"></a>
+              <a href="outputs/yard_21_after.jpg" target="_blank"><img src="outputs/yard_21_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(21, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(21, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(21, '')">重置</button>
+            <span class="grade-label" id="grade-label-21">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-22" data-idx="22">
+          <div class="card-head">
+            <div>
+              <strong>#22</strong> · <span class="tag">r/backyard-fence</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Backyard Nature Jackrabbits (13974803400).jpg</div>
+            </div>
+            <div class="meta-right">25.8s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="22">
+              <img class="img-after" src="outputs/yard_22_after.jpg" alt="After 22" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_22.jpg" alt="Before 22" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_22.jpg" target="_blank"><img src="inputs/yard_22.jpg" loading="lazy"></a>
+              <a href="outputs/yard_22_after.jpg" target="_blank"><img src="outputs/yard_22_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(22, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(22, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(22, '')">重置</button>
+            <span class="grade-label" id="grade-label-22">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-23" data-idx="23">
+          <div class="card-head">
+            <div>
+              <strong>#23</strong> · <span class="tag">r/house-lawn</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">11 &amp; 12 Beach Lawn, Waterloo (Hapwood House).jpg</div>
+            </div>
+            <div class="meta-right">26.81s · 1600x1017 → 2592x1648</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="23">
+              <img class="img-after" src="outputs/yard_23_after.jpg" alt="After 23" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_23.jpg" alt="Before 23" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_23.jpg" target="_blank"><img src="inputs/yard_23.jpg" loading="lazy"></a>
+              <a href="outputs/yard_23_after.jpg" target="_blank"><img src="outputs/yard_23_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(23, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(23, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(23, '')">重置</button>
+            <span class="grade-label" id="grade-label-23">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-24" data-idx="24">
+          <div class="card-head">
+            <div>
+              <strong>#24</strong> · <span class="tag">r/house-lawn</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">2026-10-12 White House South Lawn from the Washington Monument.jpg</div>
+            </div>
+            <div class="meta-right">25.45s · 1600x1566 → 2160x2112</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="24">
+              <img class="img-after" src="outputs/yard_24_after.jpg" alt="After 24" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_24.jpg" alt="Before 24" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_24.jpg" target="_blank"><img src="inputs/yard_24.jpg" loading="lazy"></a>
+              <a href="outputs/yard_24_after.jpg" target="_blank"><img src="outputs/yard_24_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(24, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(24, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(24, '')">重置</button>
+            <span class="grade-label" id="grade-label-24">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-25" data-idx="25">
+          <div class="card-head">
+            <div>
+              <strong>#25</strong> · <span class="tag">r/house-lawn</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Lawn, House at 6 Glade Place.jpg</div>
+            </div>
+            <div class="meta-right">20.09s · 1600x1066 → 2496x1664</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="25">
+              <img class="img-after" src="outputs/yard_25_after.jpg" alt="After 25" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_25.jpg" alt="Before 25" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_25.jpg" target="_blank"><img src="inputs/yard_25.jpg" loading="lazy"></a>
+              <a href="outputs/yard_25_after.jpg" target="_blank"><img src="outputs/yard_25_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(25, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(25, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(25, '')">重置</button>
+            <span class="grade-label" id="grade-label-25">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-26" data-idx="26">
+          <div class="card-head">
+            <div>
+              <strong>#26</strong> · <span class="tag">r/bungalow-house</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">1960s Bungalow House in Calgary community of Bonavista Downs.jpg</div>
+            </div>
+            <div class="meta-right">19.58s · 1200x1600 → 1776x2368</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="26">
+              <img class="img-after" src="outputs/yard_26_after.jpg" alt="After 26" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_26.jpg" alt="Before 26" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_26.jpg" target="_blank"><img src="inputs/yard_26.jpg" loading="lazy"></a>
+              <a href="outputs/yard_26_after.jpg" target="_blank"><img src="outputs/yard_26_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(26, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(26, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(26, '')">重置</button>
+            <span class="grade-label" id="grade-label-26">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-27" data-idx="27">
+          <div class="card-head">
+            <div>
+              <strong>#27</strong> · <span class="tag">r/bungalow-house</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Bungalow.jpg</div>
+            </div>
+            <div class="meta-right">24.02s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="27">
+              <img class="img-after" src="outputs/yard_27_after.jpg" alt="After 27" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_27.jpg" alt="Before 27" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_27.jpg" target="_blank"><img src="inputs/yard_27.jpg" loading="lazy"></a>
+              <a href="outputs/yard_27_after.jpg" target="_blank"><img src="outputs/yard_27_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(27, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(27, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(27, '')">重置</button>
+            <span class="grade-label" id="grade-label-27">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-28" data-idx="28">
+          <div class="card-head">
+            <div>
+              <strong>#28</strong> · <span class="tag">r/bungalow-house</span> · <span class="tag">Modern Low-Maintenance American Backyard</span>
+              <div class="post-title">Row of five red wooden bungalows on stilts with terraces and steep roofs Otherside guestho</div>
+            </div>
+            <div class="meta-right">22.79s · 1600x1000 → 2560x1600</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="28">
+              <img class="img-after" src="outputs/yard_28_after.jpg" alt="After 28" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_28.jpg" alt="Before 28" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_28.jpg" target="_blank"><img src="inputs/yard_28.jpg" loading="lazy"></a>
+              <a href="outputs/yard_28_after.jpg" target="_blank"><img src="outputs/yard_28_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(28, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(28, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(28, '')">重置</button>
+            <span class="grade-label" id="grade-label-28">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-29" data-idx="29">
+          <div class="card-head">
+            <div>
+              <strong>#29</strong> · <span class="tag">r/porch-lawn</span> · <span class="tag">Cottage Garden &amp; Native Perennials</span>
+              <div class="post-title">Andrew Eshelman House aka Birch Lawn, Clarence, New York - 20201005.jpg</div>
+            </div>
+            <div class="meta-right">19.32s · 1600x1600 → 2048x2048</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="29">
+              <img class="img-after" src="outputs/yard_29_after.jpg" alt="After 29" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_29.jpg" alt="Before 29" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_29.jpg" target="_blank"><img src="inputs/yard_29.jpg" loading="lazy"></a>
+              <a href="outputs/yard_29_after.jpg" target="_blank"><img src="outputs/yard_29_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(29, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(29, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(29, '')">重置</button>
+            <span class="grade-label" id="grade-label-29">未评分</span>
+          </div>
+        </div>
+        
+        <div class="card" id="card-30" data-idx="30">
+          <div class="card-head">
+            <div>
+              <strong>#30</strong> · <span class="tag">r/porch-lawn</span> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span>
+              <div class="post-title">Attractive Residences, Stratford, Ontario (21651427068).jpg</div>
+            </div>
+            <div class="meta-right">24.83s · 1600x1200 → 2368x1776</div>
+          </div>
+          
+            <div class="compare-wrap" data-idx="30">
+              <img class="img-after" src="outputs/yard_30_after.jpg" alt="After 30" loading="lazy">
+              <div class="img-before-wrap" style="width:50%">
+                <img class="img-before" src="inputs/yard_30.jpg" alt="Before 30" loading="lazy">
+              </div>
+              <input class="slider" type="range" min="0" max="100" value="50" oninput="updateSlider(this)">
+              <span class="badge badge-before">原图 Before</span>
+              <span class="badge badge-after">改造 After</span>
+            </div>
+            <div class="side-by-side">
+              <a href="inputs/yard_30.jpg" target="_blank"><img src="inputs/yard_30.jpg" loading="lazy"></a>
+              <a href="outputs/yard_30_after.jpg" target="_blank"><img src="outputs/yard_30_after.jpg" loading="lazy"></a>
+            </div>
+            
+          <div class="grade-bar">
+            <span>结构保持打分（房子/门窗/围栏未变形）：</span>
+            <button class="btn-pass" onclick="setGrade(30, 'pass')">✅ 通过</button>
+            <button class="btn-fail" onclick="setGrade(30, 'fail')">❌ 变形/失败</button>
+            <button class="btn-clear" onclick="setGrade(30, '')">重置</button>
+            <span class="grade-label" id="grade-label-30">未评分</span>
+          </div>
+        </div>
+        
+</div>
+<script>
+const STORAGE_KEY = "trueyard_eval_grades_v1";
+let grades = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+function updateSlider(input) {
+  const wrap = input.closest('.compare-wrap');
+  const beforeWrap = wrap.querySelector('.img-before-wrap');
+  const beforeImg = beforeWrap.querySelector('img');
+  const pct = input.value;
+  beforeWrap.style.width = pct + '%';
+  beforeImg.style.width = (10000 / Math.max(pct, 0.1)) + '%';
+}
+
+function syncAllSliders() {
+  document.querySelectorAll('.compare-wrap .slider').forEach(s => updateSlider(s));
+}
+
+function setGrade(idx, val) {
+  if (!val) delete grades[idx]; else grades[idx] = val;
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(grades));
+  renderGrades();
+}
+
+function renderGrades() {
+  let pass = 0, fail = 0;
+  document.querySelectorAll('.card').forEach(card => {
+    const idx = card.dataset.idx;
+    const g = grades[idx];
+    const lbl = document.getElementById('grade-label-' + idx);
+    card.classList.remove('graded-pass', 'graded-fail');
+    if (g === 'pass') {
+      pass++; card.classList.add('graded-pass'); lbl.textContent = '✅ 通过'; lbl.style.color = '#4ade80';
+    } else if (g === 'fail') {
+      fail++; card.classList.add('graded-fail'); lbl.textContent = '❌ 未通过'; lbl.style.color = '#f87171';
+    } else {
+      lbl.textContent = '未评分'; lbl.style.color = '#94a3b8';
+    }
+  });
+  const graded = pass + fail;
+  const pct = graded ? ((pass / graded) * 100).toFixed(1) : '--';
+  const sum = document.getElementById('summary');
+  sum.textContent = `已评分 ${graded} / 30 · 通过 ${pass} · 失败 ${fail} · 通过率 ${pct}%（生死线 ≥60%）`;
+  sum.style.color = graded && (pass / graded) >= 0.6 ? '#4ade80' : '#fbbf24';
+}
+
+function exportGrades() {
+  const blob = new Blob([JSON.stringify(grades, null, 2)], {type: 'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'trueyard_eval_grades.json';
+  a.click();
+}
+
+window.addEventListener('load', () => { syncAllSliders(); renderGrades(); });
+</script>
+</body>
+</html>

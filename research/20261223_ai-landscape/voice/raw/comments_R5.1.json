@@ -1,0 +1,555 @@
+{
+ "code": 200,
+ "request_id": "0704d827-94f0-493f-bfdc-7c1363778bc4",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:43",
+ "time_stamp": 1798000003,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/0704d827-94f0-493f-bfdc-7c1363778bc4?sign=adb9da976318ef5d86a2801b37409da4c78c4e2dffe5316be51d6be15237100a",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1uxq688",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 25,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 24,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorFlair": {
+        "text": "PRO (IL, USA)",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_47skn",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "scdayo",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "https://ideaspectrum.com/free-landscape-design-software-trial/\n\ntotally free, unlimited time trial. It's full featured, just more limited in what models are in app\n\ni believe you can still import models from places like 3dwarehouse",
+        "preview": "https://ideaspectrum.com/free-landscape-design-software-trial/ totally free, unlimited time trial. It's full featured, just more limited in what models are in app i believe you can still import models from places like 3dwarehouse",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"https://ideaspectrum.com/free-landscape-design-software-trial/\",\"u\":\"https://ideaspectrum.com/free-landscape-design-software-trial/\",\"e\":\"link\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"totally free, unlimited time trial. It's full featured, just more limited in what models are in app\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"i believe you can still import models from places like 3dwarehouse\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-07-16T05:15:06.340000+0000",
+       "editedAt": "2026-07-17T23:32:11.533000+0000",
+       "id": "t1_oxtwqq2",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxtwqq2/",
+       "score": 26,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_epvrzwei",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Cookiebunny3",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Thanks for the info! I’ll check it out. ",
+        "preview": "Thanks for the info! I’ll check it out.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Thanks for the info! I\\u2019ll check it out.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-16T22:35:43.263000+0000",
+       "id": "t1_oxze864",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxze864/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oxtwqq2"
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_bt2ad/styles/profileIcon_snooca96eecd-4652-4430-8d1a-5ba48c02eddb-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=5c302f2099cfd86150bcf16b21dc9f737f9ad960"
+        },
+        "id": "t2_93dpb",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "soundisloud",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_bt2ad/styles/profileIcon_snooca96eecd-4652-4430-8d1a-5ba48c02eddb-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=56699dfb6e77ae693cb3149e7e900468abbbee6b"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/ca96eecd-4652-4430-8d1a-5ba48c02eddb.png"
+        }
+       },
+       "content": {
+        "markdown": "[nativegardenplanner.com](http://nativegardenplanner.com) is a decent one that focuses on native plants",
+        "preview": "nativegardenplanner.com is a decent one that focuses on native plants",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"nativegardenplanner.com\",\"u\":\"http://nativegardenplanner.com\",\"e\":\"link\"},{\"t\":\" is a decent one that focuses on native plants\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-16T12:31:41.797000+0000",
+       "id": "t1_oxvjsl1",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxvjsl1/",
+       "score": 13,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_31z2wa/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN180MDYxNjE_rare_6251fc01-1114-4150-9601-be34c3dee07f-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b3ce7e772e6d2cdee3c8de25eda5e363bb354a21"
+        },
+        "id": "t2_7wn1timk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ventevar",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_31z2wa/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN180MDYxNjE_rare_6251fc01-1114-4150-9601-be34c3dee07f-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=6f5b1a0f54396e6ea886dc5054323552312a6798"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN180MDYxNjE_rare_6251fc01-1114-4150-9601-be34c3dee07f.png"
+        }
+       },
+       "content": {
+        "markdown": "So sad it isn’t working worldwide. America, Canada, Mexico and just a few European countries",
+        "preview": "So sad it isn’t working worldwide. America, Canada, Mexico and just a few European countries",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"So sad it isn\\u2019t working worldwide. America, Canada, Mexico and just a few European countries\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-16T19:54:06.909000+0000",
+       "id": "t1_oxyeo61",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxyeo61/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oxvjsl1"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_epvrzwei",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Cookiebunny3",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Thanks for the info! We are hoping to stick to mostly native plants, so this is a good one to start out with.",
+        "preview": "Thanks for the info! We are hoping to stick to mostly native plants, so this is a good one to start out with.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Thanks for the info! We are hoping to stick to mostly native plants, so this is a good one to start out with.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-16T22:36:31.452000+0000",
+       "id": "t1_oxzedwm",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxzedwm/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oxvjsl1"
+     },
+     {
+      "childCount": 4,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_blwba",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ferion",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I’m currently building one! Completely free 😊 drawmygarden.com  \n\n\n![img](5ADEFEDC-8819-4E2B-AC31-83D0015066CA)",
+        "preview": "I’m currently building one! Completely free 😊 drawmygarden.com",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I\\u2019m currently building one! Completely free \\ud83d\\ude0a drawmygarden.com\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"img\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-16T07:28:30.095000+0000",
+       "id": "t1_oxudpvf",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxudpvf/",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_31z2wa/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN180MDYxNjE_rare_6251fc01-1114-4150-9601-be34c3dee07f-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b3ce7e772e6d2cdee3c8de25eda5e363bb354a21"
+        },
+        "id": "t2_7wn1timk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ventevar",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_31z2wa/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN180MDYxNjE_rare_6251fc01-1114-4150-9601-be34c3dee07f-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=6f5b1a0f54396e6ea886dc5054323552312a6798"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN180MDYxNjE_rare_6251fc01-1114-4150-9601-be34c3dee07f.png"
+        }
+       },
+       "content": {
+        "markdown": "Nice work! However, I’m really missing some options to add a lounge set or swing",
+        "preview": "Nice work! However, I’m really missing some options to add a lounge set or swing",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Nice work! However, I\\u2019m really missing some options to add a lounge set or swing\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-16T19:54:47.495000+0000",
+       "id": "t1_oxyetwd",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oxyetwd/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oxudpvf"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_blwba",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ferion",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I’ll add those for sure! Thanks 🙏 ",
+        "preview": "I’ll add those for sure! Thanks 🙏",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I\\u2019ll add those for sure! Thanks \\ud83d\\ude4f\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-18T15:08:47.740000+0000",
+       "id": "t1_oyavaal",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/oyavaal/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oxyetwd"
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "more": {
+       "count": 2,
+       "cursor": "commenttree:d3cb161a,::1:ex:(lo?3J",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_oxudpvf"
+     },
+     {
+      "childCount": 14,
+      "depth": 0,
+      "more": {
+       "count": 14,
+       "cursor": "commenttree:d7ef87d2,::0:ex:(levoK:D:}W_#J|7",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1uxq688",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Landscape design website or program?"
+  }
+ }
+}

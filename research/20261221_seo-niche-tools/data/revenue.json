@@ -1,0 +1,50 @@
+{
+ "genroom.io": {
+  "grade": "D",
+  "method": "出站流量法",
+  "low": 1368,
+  "high": 1916,
+  "conservative": 274,
+  "jumps_total": 822,
+  "jumps_per_month": 137,
+  "months": 6,
+  "pay_share": 0.8215,
+  "outbound_total": 1000.0,
+  "price": 19.99,
+  "price_url": "https://genroom.io/pricing",
+  "price_date": "2026-12-23",
+  "model": "once",
+  "destinations": [
+   "checkout.stripe.com"
+  ],
+  "notes": [
+   "结账完成率 50% 到 70% 是经验值，各站差别很大；按 10% 保守算约 $274",
+   "它 2026-07 才起量，6 个月平均会低估还在涨的站，最近一个月的跳转大概率更高",
+   "一次性买断没有续费，这个数不用往上加"
+  ],
+  "source": "Similarweb 外链页 > 出站流量（中转）"
+ },
+ "home-design.ai": {
+  "grade": "D",
+  "method": "出站流量法",
+  "low": 4798,
+  "high": 6718,
+  "conservative": 960,
+  "jumps_total": 1920,
+  "jumps_per_month": 320,
+  "months": 6,
+  "pay_share": 0.128,
+  "outbound_total": 15000.0,
+  "price": 29.99,
+  "price_url": "https://home-design.ai/pricing",
+  "price_date": "2026-12-23",
+  "model": "sub",
+  "destinations": [],
+  "notes": [
+   "结账完成率 50% 到 70% 是经验值，各站差别很大；按 10% 保守算约 $960",
+   "6 个月平均会低估还在涨的站",
+   "有订阅：续费不经过结账页，实际收入会比算出来的高"
+  ],
+  "source": "Similarweb 外链页 > 出站流量（中转）"
+ }
+}

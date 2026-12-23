@@ -1,0 +1,272 @@
+{
+ "code": 200,
+ "request_id": "78083193-aa23-4da1-8f9e-2ae61fb27e81",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:32",
+ "time_stamp": 1797999992,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/78083193-aa23-4da1-8f9e-2ae61fb27e81?sign=f2be061767f515e424971a67dc586b30852e677edc26f78dd2b793db6750bef3",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1n1cdga",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:ecf09e5e,::0:ex:(=31R#:%a:%DI\\XYFATJ1D"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 17,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 4,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_1s6kyj66sq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Glad_Ad_9607",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I found the one on [https://expectgreen.com/yard-design-visualizer](https://expectgreen.com/yard-design-visualizer) to be helpful. It gives a good general idea till its time to start the actual project with a real landscaping engineer.  Otherwise he'd have to listen to me ramble about plants I know nothing about haha!",
+        "preview": "I found the one on https://expectgreen.com/yard-design-visualizer to be helpful. It gives a good general idea till its time to start the actual project with a real landscaping engineer. Otherwise he'd have to listen to me ramble about plants I know nothing about haha!",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I found the one on \",\"e\":\"text\"},{\"t\":\"https://expectgreen.com/yard-design-visualizer\",\"u\":\"https://expectgreen.com/yard-design-visualizer\",\"e\":\"link\"},{\"t\":\" to be helpful. It gives a good general idea till its time to start the actual project with a real landscaping engineer.  Otherwise he'd have to listen to me ramble about plants I know nothing about haha!\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-08T03:30:02.910000+0000",
+       "id": "t1_19tslteix18ht",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/19tslteix18ht/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/c4457e77-f0f2-40d5-ae9f-b4c65d0f23b1-headshot.png?width=50&height=50&auto=webp&s=b900e4410dc058108bb6881670f2376fa08cfd4a"
+        },
+        "id": "t2_271gmpiotv",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "DismalFinance3615",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/c4457e77-f0f2-40d5-ae9f-b4c65d0f23b1-headshot.png?auto=webp&s=3366a3bd611d13be6fdd84fa5adf7ce93b1d89b2"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/c4457e77-f0f2-40d5-ae9f-b4c65d0f23b1.png"
+        }
+       },
+       "content": {
+        "markdown": "Definitely Ogrovision",
+        "preview": "Definitely Ogrovision",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Definitely Ogrovision\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-03-18T18:46:14.482000+0000",
+       "id": "t1_ob605is",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/ob605is/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_5nojm1/styles/profileIcon_snoo2c637b9a-b65c-4859-a31e-c40ce0a12888-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=75d652b22a53c675f11c83fb62f54ede7c2156d2"
+        },
+        "id": "t2_ihbgwd2f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Few_Abbreviations163",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_5nojm1/styles/profileIcon_snoo2c637b9a-b65c-4859-a31e-c40ce0a12888-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=ff2483388798b7e0ff7eff7aaa274c37212450ca"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/2c637b9a-b65c-4859-a31e-c40ce0a12888.png"
+        }
+       },
+       "content": {
+        "markdown": "^Bot",
+        "preview": "Bot",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Bot\",\"f\":[[32,0,3]],\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-04-12T22:17:06.261000+0000",
+       "id": "t1_ofu0qet",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/ofu0qet/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_ob605is"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Ive played around with a couple, Your Yard AI was the best ive come across because the other ones are pretty much just chat gpt, this one gives plant recommendations with AI and then you make the design with them in the app and it was only 5$ a month the others are like 8$ for a week \n\n",
+        "preview": "Ive played around with a couple, Your Yard AI was the best ive come across because the other ones are pretty much just chat gpt, this one gives plant recommendations with AI and then you make the design with them in the app and it was only 5$ a month the others are like 8$ for a week",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Ive played around with a couple, Your Yard AI was the best ive come across because the other ones are pretty much just chat gpt, this one gives plant recommendations with AI and then you make the design with them in the app and it was only 5$ a month the others are like 8$ for a week\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-04-08T05:54:30.594000+0000",
+       "id": "t1_oey2k90",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/oey2k90/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1n1cdga",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Best ai app for landscape design from a photo"
+  }
+ }
+}

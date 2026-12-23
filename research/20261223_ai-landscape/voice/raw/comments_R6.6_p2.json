@@ -1,0 +1,422 @@
+{
+ "code": 200,
+ "request_id": "664863b5-5bd0-4a8d-bf04-db8c92158d0a",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:27:01",
+ "time_stamp": 1798000021,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/664863b5-5bd0-4a8d-bf04-db8c92158d0a?sign=993dfd291329828eebacb0b35f5ad1ba020bedd3e98abe9db3472ef95863cc08",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1tzjqw4",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:aed079d0,::0:ex:(f^r\",:$X:-,YZpkU]d"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 14,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 6,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_8p76oc/styles/profileIcon_snoo8c092259-d2a6-4fd3-806e-4ec7c86fb564-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=47521e84932ede15fcfd0b858fd5bdc324d3e108"
+        },
+        "id": "t2_dqt1zrtbf",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nicolelovesgardening",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_8p76oc/styles/profileIcon_snoo8c092259-d2a6-4fd3-806e-4ec7c86fb564-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=b8b19e3654bbca7e66ca3a81e1ef93f9127bc680"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/8c092259-d2a6-4fd3-806e-4ec7c86fb564.png"
+        }
+       },
+       "content": {
+        "markdown": "Im a designer looking for some new portfolio work, id be happy to recommend you a good selection of plants for free.",
+        "preview": "Im a designer looking for some new portfolio work, id be happy to recommend you a good selection of plants for free.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Im a designer looking for some new portfolio work, id be happy to recommend you a good selection of plants for free.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-09-22T14:03:24.882000+0000",
+       "id": "t1_pbd9769",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/pbd9769/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1bf40c02-b20b-4fba-bd3a-fe35cffbee62-headshot.png?width=50&height=50&auto=webp&s=4fff831ad5fb47960d2c2ffcf9a494bbc47e5cb5"
+        },
+        "id": "t2_qxqn8xsu8",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SadPiglet2907",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1bf40c02-b20b-4fba-bd3a-fe35cffbee62-headshot.png?auto=webp&s=3ef889a14385c44c24b212a7b708203f9b5d1763"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/1bf40c02-b20b-4fba-bd3a-fe35cffbee62.png"
+        }
+       },
+       "content": {
+        "markdown": "I don’t see the use of AI being an issue when giving a concept photo, mostly because you’re not paying for it & it’s a concept. I’d take this over some of the older concept photos landscapers would use that look like booty lol. ",
+        "preview": "I don’t see the use of AI being an issue when giving a concept photo, mostly because you’re not paying for it & it’s a concept. I’d take this over some of the older concept photos landscapers would use that look like booty lol.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I don\\u2019t see the use of AI being an issue when giving a concept photo, mostly because you\\u2019re not paying for it \\u0026 it\\u2019s a concept. I\\u2019d take this over some of the older concept photos landscapers would use that look like booty lol.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T19:13:11.621000+0000",
+       "id": "t1_oqbi04w",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbi04w/",
+       "score": 0,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_bllcg/styles/profileIcon_snoo27f70eeb-1a3c-49fb-8616-75c6d9732144-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=fa3121afca1e9bb8176a7a602d0477b8af129576"
+        },
+        "id": "t2_njn3e",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Haleighghielah",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_bllcg/styles/profileIcon_snoo27f70eeb-1a3c-49fb-8616-75c6d9732144-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=50a29d4c3ab441df4d4bfe472726fc17ed3bf35f"
+        },
+        "profile": {
+         "isNsfw": true
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/27f70eeb-1a3c-49fb-8616-75c6d9732144.png"
+        }
+       },
+       "content": {
+        "markdown": "It was supposed to be landscape design and they charged a $75 fee. I expected more of an overhead view than this tbh. ",
+        "preview": "It was supposed to be landscape design and they charged a $75 fee. I expected more of an overhead view than this tbh.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"It was supposed to be landscape design and they charged a $75 fee. I expected more of an overhead view than this tbh.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T20:20:05.375000+0000",
+       "id": "t1_oqbvixb",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbvixb/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oqbi04w"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1bf40c02-b20b-4fba-bd3a-fe35cffbee62-headshot.png?width=50&height=50&auto=webp&s=4fff831ad5fb47960d2c2ffcf9a494bbc47e5cb5"
+        },
+        "id": "t2_qxqn8xsu8",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SadPiglet2907",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1bf40c02-b20b-4fba-bd3a-fe35cffbee62-headshot.png?auto=webp&s=3ef889a14385c44c24b212a7b708203f9b5d1763"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/1bf40c02-b20b-4fba-bd3a-fe35cffbee62.png"
+        }
+       },
+       "content": {
+        "markdown": "I guess it’s different in my area. I got a couple quotes & nobody ever charged a fee for a concept photo. They were mostly pretty rushed drawings, which was fine considering it was free. But the use of ai to render those would have been so much more efficient & looked better. ",
+        "preview": "I guess it’s different in my area. I got a couple quotes & nobody ever charged a fee for a concept photo. They were mostly pretty rushed drawings, which was fine considering it was free. But the use of ai to render those would have been so much more efficient & looked better.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I guess it\\u2019s different in my area. I got a couple quotes \\u0026 nobody ever charged a fee for a concept photo. They were mostly pretty rushed drawings, which was fine considering it was free. But the use of ai to render those would have been so much more efficient \\u0026 looked better.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T21:24:40.432000+0000",
+       "id": "t1_oqc8bzp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqc8bzp/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oqbvixb"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_b9pmdwp57",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "IDigHolesandCycle",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I think it looks nice. I wouldn’t be upset about them using AI. You could have also used AI. They probably put in a lot more prompt than “make nice landscaping”. My buddy is a horticulturist and would have probably put together something similar. ",
+        "preview": "I think it looks nice. I wouldn’t be upset about them using AI. You could have also used AI. They probably put in a lot more prompt than “make nice landscaping”. My buddy is a horticulturist and would have probably put together something similar.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I think it looks nice. I wouldn\\u2019t be upset about them using AI. You could have also used AI. They probably put in a lot more prompt than \\u201cmake nice landscaping\\u201d. My buddy is a horticulturist and would have probably put together something similar.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T18:34:00.279000+0000",
+       "id": "t1_oqb9u7w",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqb9u7w/",
+       "score": -2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_1m3hieefyz",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Question_man_jr",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I use AI to mock up many ideas i throw at people and then draw the final one or two. It honestly is very helpful and allows a volume of work to be completed that isn't really possible otherwise",
+        "preview": "I use AI to mock up many ideas i throw at people and then draw the final one or two. It honestly is very helpful and allows a volume of work to be completed that isn't really possible otherwise",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I use AI to mock up many ideas i throw at people and then draw the final one or two. It honestly is very helpful and allows a volume of work to be completed that isn't really possible otherwise\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T18:50:10.111000+0000",
+       "id": "t1_oqbd8oy",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbd8oy/",
+       "score": -3,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1tzjqw4",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Landscape Design company using AI to create designs"
+  }
+ }
+}

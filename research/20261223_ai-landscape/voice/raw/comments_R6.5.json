@@ -1,0 +1,492 @@
+{
+ "code": 200,
+ "request_id": "97103147-a1f9-4376-a41e-42172d5220c1",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:57",
+ "time_stamp": 1798000017,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/97103147-a1f9-4376-a41e-42172d5220c1?sign=a8af630246c926ef02cf03827c2b373d926979cb123e56b5438a5d9fbb715a30",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1lc82r4",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 19,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 19,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/ee0d0e34-9ed6-450c-902e-576c0af14d3b-headshot.png?width=50&height=50&auto=webp&s=4cf432d49373151a0fb0378d9d3a58d18d0a519f"
+        },
+        "id": "t2_4jklizvk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Beginning-Tell-1729",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/ee0d0e34-9ed6-450c-902e-576c0af14d3b-headshot.png?auto=webp&s=f15e4ab46aef8266b6e3d269ff7c1885daeff6f7"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/ee0d0e34-9ed6-450c-902e-576c0af14d3b.png"
+        }
+       },
+       "content": {
+        "markdown": "I’ve just started using it for some ideas around my house and yard and I have to say it’s helped come up with some great options. I am surprised",
+        "preview": "I’ve just started using it for some ideas around my house and yard and I have to say it’s helped come up with some great options. I am surprised",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I\\u2019ve just started using it for some ideas around my house and yard and I have to say it\\u2019s helped come up with some great options. I am surprised\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-07-07T04:52:09.418000+0000",
+       "id": "t1_n1r9pz5",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/n1r9pz5/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "createdAt": "2025-06-15T19:17:41.157000+0000",
+       "isInitiallyCollapsed": false,
+       "removedByCategory": "DELETED"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Not OP but I do this occasionally and it's not bad to help see what some ideas would look like. Here's an example of a prompt I used for redoing my garden at the front of my house: \n\n*I'm considering redoing the garden in front of my house. I'd like the garden wall to conist of rectangular landscaping stones and the wall should be 2 blocks high. After I send a picture of the garden, please use the image to ceate a visual mockup.*",
+        "preview": "Not OP but I do this occasionally and it's not bad to help see what some ideas would look like. Here's an example of a prompt I used for redoing my garden at the front of my house: I'm considering redoing the garden in front of my house. I'd like the garden wall to conist of rectangular landscaping ",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Not OP but I do this occasionally and it's not bad to help see what some ideas would look like. Here's an example of a prompt I used for redoing my garden at the front of my house:\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"I'm considering redoing the garden in front of my house. I'd like the garden wall to conist of rectangular landscaping stones and the wall should be 2 blocks high. After I send a picture of the garden, please use the image to ceate a visual mockup.\",\"f\":[[2,0,248]],\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:24:19.937000+0000",
+       "id": "t1_mxyhohk",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyhohk/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxygejs"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1-headshot.png?width=50&height=50&auto=webp&s=25c65421d04263f00c374683e36fc53b75b5a973"
+        },
+        "id": "t2_1hezkpc5qc",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ctrlaltdelete401",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1-headshot.png?auto=webp&s=9f2787e292c229944402fadae963e0efe86cb3a5"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1.png"
+        }
+       },
+       "content": {
+        "markdown": "My wife been using ChatGPT and I just started using it today and The prior conversation was talking to it about my retaining wall project some drainage ideas and uploaded some photos \n\nMe: “Can I vent about the raining weather we have been getting in city, Virginia and how I cannot work on my retaining wall project “\n\nChatGPT: “If you’re ever stuck inside during a rainy stretch, feel free to share updated pics or ask about drainage layouts, lighting ideas, or groundcover options — we can keep the project moving in ways that don’t require dry ground.\n\nMe: “What are some lighting ideas you have in mind”\n\nChatGPT: “Great question — lighting can take your retaining wall and outdoor space from functional to show-stopping, especially in a spot like yours with beautiful tree cover and natural elevation changes.”\n\nMe: “Can you show me a picture of what it would look like “\n\nAnd bam…. I was stunned",
+        "preview": "My wife been using ChatGPT and I just started using it today and The prior conversation was talking to it about my retaining wall project some drainage ideas and uploaded some photos Me: “Can I vent about the raining weather we have been getting in city, Virginia and how I cannot work on my retainin",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"My wife been using ChatGPT and I just started using it today and The prior conversation was talking to it about my retaining wall project some drainage ideas and uploaded some photos\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"Me: \\u201cCan I vent about the raining weather we have been getting in city, Virginia and how I cannot work on my retaining wall project \\u201c\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"ChatGPT: \\u201cIf you\\u2019re ever stuck inside during a rainy stretch, feel free to share updated pics or ask about drainage layouts, lighting ideas, or groundcover options \\u2014 we can keep the project moving in ways that don\\u2019t require dry ground.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"Me: \\u201cWhat are some lighting ideas you have in mind\\u201d\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"ChatGPT: \\u201cGreat question \\u2014 lighting can take your retaining wall and outdoor space from functional to show-stopping, especially in a spot like yours with beautiful tree cover and natural elevation changes.\\u201d\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"Me: \\u201cCan you show me a picture of what it would look like \\u201c\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"And bam\\u2026. I was stunned\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:27:55.827000+0000",
+       "id": "t1_mxyid38",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyid38/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxygejs"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/4a31e14a-81c1-454b-a2bb-b8144a40f889-headshot.png?width=50&height=50&auto=webp&s=a73b7c91ca6a40a6893fd8f995d822fc26fe0892"
+        },
+        "id": "t2_19f2k9xmbu",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "onlygaymodsbanme_",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/4a31e14a-81c1-454b-a2bb-b8144a40f889-headshot.png?auto=webp&s=34b6e5d70fb8b4e6a7674270984548874eced450"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/4a31e14a-81c1-454b-a2bb-b8144a40f889.png"
+        }
+       },
+       "content": {
+        "markdown": "Ideas are like rectal orafices, it’s never bad to have many to peruse and finally settle for the right one.   Thanks for bringing this to my attention",
+        "preview": "Ideas are like rectal orafices, it’s never bad to have many to peruse and finally settle for the right one. Thanks for bringing this to my attention",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Ideas are like rectal orafices, it\\u2019s never bad to have many to peruse and finally settle for the right one.   Thanks for bringing this to my attention\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:53:44.199000+0000",
+       "editedAt": "2025-06-15T20:19:57.981000+0000",
+       "id": "t1_mxynezx",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxynezx/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/cc49dea4-6664-431c-a4a2-06b99cba354a-headshot.png?width=50&height=50&auto=webp&s=438e25353fa789322d261c15bf5461d0048332df"
+        },
+        "id": "t2_8szbzp6j",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": true,
+        "name": "BravoFive141",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/cc49dea4-6664-431c-a4a2-06b99cba354a-headshot.png?auto=webp&s=a6e234bf9b47bb0f7041972be3024732fc899288"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/cc49dea4-6664-431c-a4a2-06b99cba354a.png"
+        }
+       },
+       "content": {
+        "markdown": "Not sure why you're getting downvoted for this. Seems like it did a pretty decent job of a basic mockup. Not a bad idea, might have to try that myself to experiment with some different ideas before I pull the trigger.",
+        "preview": "Not sure why you're getting downvoted for this. Seems like it did a pretty decent job of a basic mockup. Not a bad idea, might have to try that myself to experiment with some different ideas before I pull the trigger.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Not sure why you're getting downvoted for this. Seems like it did a pretty decent job of a basic mockup. Not a bad idea, might have to try that myself to experiment with some different ideas before I pull the trigger.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:20:10.030000+0000",
+       "id": "t1_mxygvsh",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxygvsh/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1-headshot.png?width=50&height=50&auto=webp&s=25c65421d04263f00c374683e36fc53b75b5a973"
+        },
+        "id": "t2_1hezkpc5qc",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ctrlaltdelete401",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1-headshot.png?auto=webp&s=9f2787e292c229944402fadae963e0efe86cb3a5"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1.png"
+        }
+       },
+       "content": {
+        "markdown": "I think we have some AI haters or people to scared to use it. Or people of a certain boomer demographic. Even I was like no I’m not going to use it for anything personal, I’m not promoting it, but I am a bit impressed with it that it took real images and created an idea “mockup” of what it could look like through a conversation. \n\nIt’s just a tool and that’s how I look at it.",
+        "preview": "I think we have some AI haters or people to scared to use it. Or people of a certain boomer demographic. Even I was like no I’m not going to use it for anything personal, I’m not promoting it, but I am a bit impressed with it that it took real images and created an idea “mockup” of what it could loo",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I think we have some AI haters or people to scared to use it. Or people of a certain boomer demographic. Even I was like no I\\u2019m not going to use it for anything personal, I\\u2019m not promoting it, but I am a bit impressed with it that it took real images and created an idea \\u201cmockup\\u201d of what it could look like through a conversation.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"It\\u2019s just a tool and that\\u2019s how I look at it.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T20:11:50.129000+0000",
+       "id": "t1_mxyqvze",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyqvze/",
+       "score": 0,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxygvsh"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/cc49dea4-6664-431c-a4a2-06b99cba354a-headshot.png?width=50&height=50&auto=webp&s=438e25353fa789322d261c15bf5461d0048332df"
+        },
+        "id": "t2_8szbzp6j",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": true,
+        "name": "BravoFive141",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/cc49dea4-6664-431c-a4a2-06b99cba354a-headshot.png?auto=webp&s=a6e234bf9b47bb0f7041972be3024732fc899288"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/cc49dea4-6664-431c-a4a2-06b99cba354a.png"
+        }
+       },
+       "content": {
+        "markdown": "Seriously. In the right circumstances for the right tasks, it can be a great tool. Is it perfect? Nope. Can it be used for bad? Yep. But that's like any tool. \n\nI just tried having it rework a garden I've been planing for a long time and it did great, really helped me figure it out. Then I had it visualize a project for my front door walkway, and it moved my front door from my house to my neighbor's house 😂",
+        "preview": "Seriously. In the right circumstances for the right tasks, it can be a great tool. Is it perfect? Nope. Can it be used for bad? Yep. But that's like any tool. I just tried having it rework a garden I've been planing for a long time and it did great, really helped me figure it out. Then I had it visu",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Seriously. In the right circumstances for the right tasks, it can be a great tool. Is it perfect? Nope. Can it be used for bad? Yep. But that's like any tool.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"I just tried having it rework a garden I've been planing for a long time and it did great, really helped me figure it out. Then I had it visualize a project for my front door walkway, and it moved my front door from my house to my neighbor's house \\ud83d\\ude02\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T20:31:43.180000+0000",
+       "id": "t1_mxyuq5k",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyuq5k/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxyqvze"
+     },
+     {
+      "childCount": 11,
+      "depth": 0,
+      "more": {
+       "count": 11,
+       "cursor": "commenttree:c6a45d02,::0:ex:(1\\x5S:$Z:#X;E7e$'<4T",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1lc82r4",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "ChatGPT is crazy at designing landscape ideas based off of real images"
+  }
+ }
+}

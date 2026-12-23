@@ -1,0 +1,567 @@
+{
+ "code": 200,
+ "request_id": "15d6839f-d8ff-4996-85b0-4535bfcb53e4",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:51",
+ "time_stamp": 1798000011,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/15d6839f-d8ff-4996-85b0-4535bfcb53e4?sign=1c9e98200758440f99cfb73b6b258f0f3c5007ea8d700c15d409e878a5b55564",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_152yjf1",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:111fec4a,::0:ex:'2tmd#"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 96,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 70,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 8,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "id": "t2_fuwotbs",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "OwsleyCat",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I literally use Google maps to get my house picture and then using MS PAINT (lmao) cut and paste flowers/bushes on top. Would not suggest.",
+        "preview": "I literally use Google maps to get my house picture and then using MS PAINT (lmao) cut and paste flowers/bushes on top. Would not suggest.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I literally use Google maps to get my house picture and then using MS PAINT (lmao) cut and paste flowers/bushes on top. Would not suggest.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T15:26:16.777000+0000",
+       "id": "t1_jsgprze",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsgprze/",
+       "score": 119,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 3,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18xOTk4MDA_rare_9ec685ea-68a9-4717-8d3f-fcb6f5d6c891-headshot.png?width=50&height=50&auto=webp&s=c03ff13018306afd09e73f4ff02586672fa59ba0"
+        },
+        "id": "t2_45wzfztg",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "_biggerthanthesound_",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18xOTk4MDA_rare_9ec685ea-68a9-4717-8d3f-fcb6f5d6c891-headshot.png?auto=webp&s=f9b67a55fc83af3eee97aa268f3166a77ef44b00"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18xOTk4MDA_rare_9ec685ea-68a9-4717-8d3f-fcb6f5d6c891.png"
+        }
+       },
+       "content": {
+        "markdown": "Actually amazing unless there’s trees in the way.",
+        "preview": "Actually amazing unless there’s trees in the way.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Actually amazing unless there\\u2019s trees in the way.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T18:25:19.790000+0000",
+       "id": "t1_jshhctk",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jshhctk/",
+       "score": 17,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgprze"
+     },
+     {
+      "childCount": 2,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_6lqfv4/styles/profileIcon_snoo71765055-ee64-40de-9877-70a310efcb31-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2f565786dd3b45a45e51f47f1632f877ca8c32fb"
+        },
+        "id": "t2_p7czonxs",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "NewbornXenomorphs",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_6lqfv4/styles/profileIcon_snoo71765055-ee64-40de-9877-70a310efcb31-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=a90d8eb8542decd442579d982e1a5c702b13f762"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/71765055-ee64-40de-9877-70a310efcb31.png"
+        }
+       },
+       "content": {
+        "markdown": "I can’t even see my house on satellite view because of all the trees. :(",
+        "preview": "I can’t even see my house on satellite view because of all the trees. :(",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I can\\u2019t even see my house on satellite view because of all the trees. :(\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T22:08:41.218000+0000",
+       "id": "t1_jsifwvd",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsifwvd/",
+       "score": 14,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jshhctk"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_7gyb77/styles/profileIcon_snooab1d9cfe-fd5d-443d-8503-3ca28d9dd23f-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=be6d61b7070429885071437286a46362edc41dc9"
+        },
+        "id": "t2_c19gjues",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "NotRightNotWrong15",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_7gyb77/styles/profileIcon_snooab1d9cfe-fd5d-443d-8503-3ca28d9dd23f-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=ea592418e90dad81b6a6523f70811940cd85cfba"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/ab1d9cfe-fd5d-443d-8503-3ca28d9dd23f.png"
+        }
+       },
+       "content": {
+        "markdown": "That sounds lovely.",
+        "preview": "That sounds lovely.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"That sounds lovely.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2024-05-11T23:25:08.837000+0000",
+       "id": "t1_l3n2shp",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/l3n2shp/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsifwvd"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_1uk492/styles/profileIcon_snoo0b5c6c6c-6757-4eb2-9173-224088ca2cee-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2f261ae4be5660fd910e7a9951e725708a596017"
+        },
+        "id": "t2_c0ns1",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MisterSherman",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_1uk492/styles/profileIcon_snoo0b5c6c6c-6757-4eb2-9173-224088ca2cee-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=8b9e05af2a1a4548699554d31c2d822eb9a90344"
+        },
+        "profile": {
+         "isNsfw": true
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/0b5c6c6c-6757-4eb2-9173-224088ca2cee.png"
+        }
+       },
+       "content": {
+        "markdown": "That’s the ideal house/tree ratio!",
+        "preview": "That’s the ideal house/tree ratio!",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"That\\u2019s the ideal house/tree ratio!\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2024-12-14T05:23:28.520000+0000",
+       "id": "t1_m1z6nnd",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/m1z6nnd/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsifwvd"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_4xj8ex/styles/profileIcon_snoo72df53cf-8c67-448f-ad5e-5618df9b6797-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ecb5f43b33a008da0eb80ad0a8e65b588f932d16"
+        },
+        "id": "t2_e1saimx3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "StormyRayn",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_4xj8ex/styles/profileIcon_snoo72df53cf-8c67-448f-ad5e-5618df9b6797-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=76c5fd013102c594a5b9fa5adecb65af2cb0238b"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/72df53cf-8c67-448f-ad5e-5618df9b6797.png"
+        }
+       },
+       "content": {
+        "markdown": "I used google maps to measure my front and backyard. Your idea is great !",
+        "preview": "I used google maps to measure my front and backyard. Your idea is great !",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I used google maps to measure my front and backyard. Your idea is great !\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2024-07-03T21:44:11.505000+0000",
+       "id": "t1_lbiair6",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/lbiair6/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgprze"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_72ogon/styles/profileIcon_snooe033731e-bbe5-46d5-b0a2-b6b249b12fec-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=87066bb59b35686dec05b9374f29705f0b56bfc9"
+        },
+        "id": "t2_soukadr0",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "sarahrva",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_72ogon/styles/profileIcon_snooe033731e-bbe5-46d5-b0a2-b6b249b12fec-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=bc253e13595633f52f7cef50c16a7053f5937033"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/e033731e-bbe5-46d5-b0a2-b6b249b12fec.png"
+        }
+       },
+       "content": {
+        "markdown": "Brill 😂",
+        "preview": "Brill 😂",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Brill \\ud83d\\ude02\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T16:08:15.245000+0000",
+       "id": "t1_jsgw2h7",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsgw2h7/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgprze"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_al0zj7/styles/profileIcon_v3sbs2hjeztg1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=d69ee4799148d920ef911122ce386290b01f542a"
+        },
+        "id": "t2_iui8fa66",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Efficient_Pie_9013",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_al0zj7/styles/profileIcon_v3sbs2hjeztg1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=0dde00eade26ebc19e81a1fe7d2c42a8ace76e87"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "How do you add plants and so forth?",
+        "preview": "How do you add plants and so forth?",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"How do you add plants and so forth?\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-06-05T11:20:22.273000+0000",
+       "id": "t1_mw46o9f",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/mw46o9f/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgprze"
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:f09aed00,::1:ex:'2u_sM:%u:\"6oDNN5kkOhI1y",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_jsgprze"
+     },
+     {
+      "childCount": 61,
+      "depth": 0,
+      "more": {
+       "count": 61,
+       "cursor": "commenttree:544828e6,::0:ex:'2tmd#:$:O6-",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_152yjf1",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Does anyone know of a good landscaping app that will allow me to design my backyard?"
+  }
+ }
+}

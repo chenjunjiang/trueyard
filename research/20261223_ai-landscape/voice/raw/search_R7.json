@@ -1,0 +1,1047 @@
+{
+ "code": 200,
+ "request_id": "69a9f010-dcdd-4b12-81c4-497b2e38ff8a",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:29",
+ "time_stamp": 1797999929,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/69a9f010-dcdd-4b12-81c4-497b2e38ff8a?sign=d132f495fc28be94654c83a202d35499d5b80994a91b9d143e5423d65c44830d",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "subreddit:SideProject ai landscape design",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?width=50&height=50&auto=webp&s=db7b0086476866716cd9ca2b26ee0474f5bb862d"
+      },
+      "id": "t2_102x7rjep9",
+      "name": "Active_Yesterday_763",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?auto=webp&s=042fe2c1732f6da9aa639bf6b01504a305a46271"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69.png"
+      }
+     },
+     "commentCount": 9,
+     "content": {
+      "markdown": "Some background: I came home after 11 years away to redo the backyard I grew up in, and I couldn’t picture what it should look like.\n\n**What I tried first:**\n\n* **ChatGPT and Gemini:** one image per prompt. To compare ten ideas I’d have to write ten prompts, and half of them moved my fence or changed the door. Going one image at a time was just hard.\n* **Design apps (Canva, Planner 5D, SmartDraw):** blank canvases. You draw the yard yourself, and most want a monthly subscription for something you do once.\n* **A landscape designer:** LawnStarter puts the average US design fee at about $4,200, before anything gets built.\n\n  \n**So I built YardPreview.** Upload a photo of your yard, pick a few styles, and about ten minutes later you get 15 to 50 designs of your own yard, plants matched to your climate zone, and a one-page plan a landscaper can quote from. It’s $29 to $69, paid once.\n\n**What was harder than I expected:**\n\n* Getting the AI to leave the house alone. Early versions kept moving windows and redrawing fences, so there are now checks and free redos.\n* Making every image look like the same yard: same camera, same light, a real walkway, no walls appearing out of nowhere. I review renders by eye.\n* Rate limits from the image model, which taught me to queue renders instead of firing them all at once.\n\n**What I’d love feedback on:**\n\n1. Does one-time pricing at $29–$69 feel right, or would you expect a free try/demo first?\n2. I know its a wrapper but with work to solve the problems. Is it even a problem? \n3. Is the landing page clear about what you get?\n4. Would you trust AI designs enough to show a landscaper?\n\n[yardpreviews.com](http://yardpreviews.com)"
+     },
+     "createdAt": "2026-11-04T19:13:35.966000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1xnx0pr",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 214,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?width=320&auto=webp&s=eae780a526c2a70a2a643dbe099256319b7e5811"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 144,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?width=216&auto=webp&s=3c5d35abd832f6bf99406990119f53b41d92498e"
+       },
+       "small": {
+        "dimensions": {
+         "height": 72,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?width=108&auto=webp&s=10a1160050d3edbe4304da85d149fdae38861407"
+       },
+       "source": {
+        "dimensions": {
+         "height": 805,
+         "width": 1200
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?auto=webp&s=623bd4d4bf0bfab31ce5c025b2e6b0dd6e3b7c90"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 429,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?width=640&auto=webp&s=5dbd56d497201f0f548b026b85cbb7da3657ac94"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 644,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?width=960&auto=webp&s=42b0fcb93e2815db39091ca13fbdf0a8e0d9a33c"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 724,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/CTsQh5HiawUovHtvfnLN9-PiPVDCYa6181L86tnBSL8.jpeg?width=1080&auto=webp&s=ac1c90d821711d75f9f3eda10ec1d6767fa6be4f"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113525+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/"
+     },
+     "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/",
+     "postHint": "SELF",
+     "postTitle": "I’m a marketer, not a developer. I built an AI backyard design tool because ChatGPT kept redrawing my house.",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 0.6,
+     "url": "https://www.reddit.com/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/a7de0d9e-6816-4535-8ce5-7ca47ff5a08d-headshot.png?width=50&height=50&auto=webp&s=3d7636d0f98343fcd3bba31d8cd020dae69666c5"
+      },
+      "id": "t2_9wdvg5ft",
+      "name": "Adept-Ad7031",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/a7de0d9e-6816-4535-8ce5-7ca47ff5a08d-headshot.png?auto=webp&s=d4ef30daeffb3dcd0653f96f763fba25d64fdb39"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/a7de0d9e-6816-4535-8ce5-7ca47ff5a08d.png"
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "Working on this as this is something I personally need for redoing my backyard and front yard. \n\nWanna post here to see if this is something anyone else would be interested in using. Looking for some early adopter honest feedback (and you will be my VIP client I guess :) )"
+     },
+     "createdAt": "2026-11-05T07:46:10.626000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1xocual",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/hkogbn8y0rzh1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1798016400&s=ef35bc880dcc41c5ee657bb7c337d970f7633597"
+      },
+      "previewMediaId": "a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 200,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=320&format=pjpg&auto=webp&s=b0f843398ebab049b0e77a77e65476c5f8450049"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 135,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=216&format=pjpg&auto=webp&s=ea184a301fcb1d9602d1d3ecd11752b482248a3b"
+       },
+       "small": {
+        "dimensions": {
+         "height": 67,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=108&format=pjpg&auto=webp&s=274ccb72a02f3d8f4458c40c0941afd289716134"
+       },
+       "source": {
+        "dimensions": {
+         "height": 900,
+         "width": 1440
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?format=pjpg&auto=webp&s=9b6fbd166a3f8771cd0be00c23ba6d4e5a60101e"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 400,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=640&format=pjpg&auto=webp&s=1f8eaec510f8ff3a91cf75e16ceacffd2c899c0f"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 600,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=960&format=pjpg&auto=webp&s=7efea77b17af1eaaa668a039e90c637d199f6dc7"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 675,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=1080&format=pjpg&auto=webp&s=71f19852456a49efe9b3c41269d622ba149bbf87"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/hkogbn8y0rzh1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CZjJjNDM5NTgzYTMxNWM3OWNjODQ5YzgzODExYjM4OTM0OGU3ODdmOTYyMTA2M2I5ZWEzMGY2NWFmZTRlNmQ5NQ%3D%3D",
+       "dimensions": {
+        "height": 720,
+        "width": 1152
+       },
+       "duration": 233,
+       "hlsUrl": "https://v.redd.it/hkogbn8y0rzh1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CYjA0ZjY3MGQ2ODg1ZWMzNTZhNjFlYmQ4OTA2NTUzMjA1Zjc5MWMwMTg0ZDBlOWNkOGMzMjE3NTRhNDNmYzk2NA%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/hkogbn8y0rzh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113508+0000",
+      "url": "https://v.redd.it/hkogbn8y0rzh1"
+     },
+     "permalink": "/r/SideProject/comments/1xocual/free_landscape_design_tool/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Free Landscape Design Tool",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 87,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/a3l2bmQzNnkwcnpoMRh8aQ-CD6gr-heXAsAcN4rN7qiuPXL6J0wmsYy2hWs2.jpeg?width=140&height=87&format=jpg&auto=webp&s=a2a73e5cbac6195a152a474f8f31eb4e5d5a9d1b"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/hkogbn8y0rzh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_2hsfokpt15",
+      "name": "n_sh_44",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "Hey everyone! We’re building a tool to help people go from an idea to a hardware design, with the goal of bringing CAD, circuit design, and embedded code into one workspace.\n\nWe’re still early, but wanted to share a demo of what we’ve been building and get feedback from people who work on hardware.\n\nWhat part of your workflow would you want something like this to help with? And what would you need to see before trusting it on a real project?\n\nWould love to hear your thoughts!\n\nYou can also join our waitlist here: \n\n[waitlist](https://www.lathelab.com/waitlist)"
+     },
+     "createdAt": "2026-11-03T02:47:59.451000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1xmhfn1",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/sarspa8x9bzh1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1798016400&s=42af52232374f2b6ea635d9dcb3020caaf388d43"
+      },
+      "previewMediaId": "cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 180,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?width=320&format=pjpg&auto=webp&s=7b402c9242b976acae34a35191370bedc660a7b6"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 121,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?width=216&format=pjpg&auto=webp&s=a9685a57b04425d9ecd81f403c7b449db3b3fc7a"
+       },
+       "small": {
+        "dimensions": {
+         "height": 60,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?width=108&format=pjpg&auto=webp&s=a1848b32ab65994ce7d4069e6a1db0af7dd42035"
+       },
+       "source": {
+        "dimensions": {
+         "height": 576,
+         "width": 1024
+        },
+        "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?format=pjpg&auto=webp&s=1f98e9f1c401e940206e9488956bab4bd9c4452b"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 360,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?width=640&format=pjpg&auto=webp&s=83ba07ef047bca864177544414e19201ed403b22"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 540,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?width=960&format=pjpg&auto=webp&s=edd6b772051324e70e87f50be42f38fee294478d"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/sarspa8x9bzh1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CNWM1M2M5NjQ1YWU2ZTIwMzM1ZmUwZjZkNGZhY2U4ZjYwYjY4YWMyNjljYTNlYTE3N2Y1YWU1ZDZjYWViZDJkNQ%3D%3D",
+       "dimensions": {
+        "height": 1080,
+        "width": 1920
+       },
+       "duration": 98,
+       "hlsUrl": "https://v.redd.it/sarspa8x9bzh1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CY2EwMjIyMWI1OTE1NWI4NGYzZTFiMDgyOWQ4ZGM2YWQwYzdiNjNmNDVmNGFmOTM3MjczYTNlYmMzOTdmNWRhNw%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/sarspa8x9bzh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113530+0000",
+      "url": "https://v.redd.it/sarspa8x9bzh1"
+     },
+     "permalink": "/r/SideProject/comments/1xmhfn1/ai_workspace_for_hardware_design/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "AI workspace for hardware design",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 78,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/cXd0OTM3Nng5YnpoMY3rc5HYLzB1de1amuqDMyfbJAAZR0ZqZ00NFdEzK_Si.jpeg?width=140&height=78&format=jpg&auto=webp&s=b3af37fd00b10e3bed306cf78475b518b2026eb8"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/sarspa8x9bzh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_60j3pf/styles/profileIcon_snoo1f98b143-be97-4ed6-bb1b-02b4bb753194-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=89e514f71c1462531cf5a3a3c9198054ef50655e"
+      },
+      "id": "t2_dw3g8nff",
+      "name": "amazingchadwick",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_60j3pf/styles/profileIcon_snoo1f98b143-be97-4ed6-bb1b-02b4bb753194-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=6b9697803098fdc76ce09417f4a93733994af73d"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/1f98b143-be97-4ed6-bb1b-02b4bb753194.png"
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "Played with the idea of building an AI interior designer a few months ago because I had a new rental I had to furnish. The original used a chat interface but honestly I didn't love it. Randomly had the idea for a more visual approach. I think it's sorta cool. It allows you to purchase the items from amazon once it generates and allows adding comments in real time on top. "
+     },
+     "createdAt": "2026-09-19T21:47:25.155000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1wkym0w",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/hp5o47uwrjqh1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1798016400&s=57941691c252e4725ff4b66b6f92e4879c4eb5e3"
+      },
+      "previewMediaId": "Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 206,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=320&format=pjpg&auto=webp&s=b023eee6003a8df9abd4894b5c6ea945dea0f68d"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 139,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=216&format=pjpg&auto=webp&s=3141cdcb0c084e354f4467b744a9231b4b4e4169"
+       },
+       "small": {
+        "dimensions": {
+         "height": 69,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=108&format=pjpg&auto=webp&s=3f2ad0a9b6691887526fa70404255f4e76a4cdab"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2234,
+         "width": 3456
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?format=pjpg&auto=webp&s=775dfdea0f88c664c3043231c9b804adbfacfdf7"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 413,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=640&format=pjpg&auto=webp&s=306945720315c6c6417b0b22546015216b3421e5"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 620,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=960&format=pjpg&auto=webp&s=e3dd603802e8c93b59a0f03095bd42a205254f62"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 698,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=1080&format=pjpg&auto=webp&s=8927c905f03114fbc3404378b3aebde3321d9257"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/hp5o47uwrjqh1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CMjFjODk2ZjJkMWVmYmQ5MTU5YzhhNGJkM2U2MWZhYjA4ZGE5ZTUzOWQyZjg4MjMzNGUxN2FlZGFkYjVlZTZiYg%3D%3D",
+       "dimensions": {
+        "height": 1080,
+        "width": 1670
+       },
+       "duration": 49,
+       "hlsUrl": "https://v.redd.it/hp5o47uwrjqh1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CMDljYzhkYjQ0NzhlMmY0ZWY5NDE3ZmZjNTVmMDEyMTU5OGNmOTUyZjJhNDI0MmUwMGNlNTViN2RiODYxNmZmMw%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/hp5o47uwrjqh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113516+0000",
+      "url": "https://v.redd.it/hp5o47uwrjqh1"
+     },
+     "permalink": "/r/SideProject/comments/1wkym0w/building_an_ai_interior_designer/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Building an AI Interior Designer",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 90,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/Y2t2ZWI0dndyanFoMQ7K4ADeznNmPtzogeDhAvo7SOBtx2q9bwMYUNk0snVG.png?width=140&height=90&format=jpg&auto=webp&s=8b5a23481f1a215c4e51fe62439992f0b25237e2"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/hp5o47uwrjqh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_2zci3o/styles/profileIcon_snoo210c56a6-e889-43e3-a786-ba39f02af9e7-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ef47f11889c67ec3c52d81462363f9bbc9208743"
+      },
+      "id": "t2_7678cpzz",
+      "name": "Ngineer1",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_2zci3o/styles/profileIcon_snoo210c56a6-e889-43e3-a786-ba39f02af9e7-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=120735fefee209fabc089f7d8a3613cb41416909"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/210c56a6-e889-43e3-a786-ba39f02af9e7.png"
+      }
+     },
+     "commentCount": 4,
+     "content": {
+      "markdown": "I’ve been building **nano**, a design canvas built for AI coding agents.\n\n**The problem:** agents like Claude Code, Cursor and Codex now write a lot of UI, but they go straight to code. There’s no real place to *design* with them first. Most design tools weren’t built for agents: the agent has to translate into a proprietary format, or the integration only works while a desktop app is running on your laptop.\n\n**What nano does:**\n\n* Designs are **real HTML and CSS**, so it's web friendly and fully customizable\n* Agents connect through a **hosted MCP server**: no desktop app, nothing to install. It works with Claude Code, Claude, Cursor, Codex, Windsurf, or anything that speaks MCP.\n* You and your agent can edit the same file\n* Every change the agent makes is highlighted, and version history lets you roll back.\n* The usual design-tool basics: components with variants, design tokens (with light/dark modes), comments, multiplayer, and exports to PNG, SVG and PDF.\n* Handoff is a link: copy a link to any frame, paste it into your coding agent, and it gets the code, tokens and notes it needs to build it.\n\n**Try it in about 2 minutes, no account needed:** go to [**nano.design**](http://nano.design), copy the prompt, and paste it into your agent. It creates its own guest workspace, designs something, and sends you a link to look at it and a link to keep it."
+     },
+     "createdAt": "2026-10-16T18:54:24.054000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1x7ooo0",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/kfwb2guukvvh1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1798016400&s=964dfa0cb48617769cd0f970446bed15601fdd87"
+      },
+      "previewMediaId": "bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 180,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=320&format=pjpg&auto=webp&s=9fee127e28e3c7526016ebadd2d82697802c887a"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 121,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=216&format=pjpg&auto=webp&s=8c3ca63faf1ceaad0ba35f172d2fd0635976d63b"
+       },
+       "small": {
+        "dimensions": {
+         "height": 60,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=108&format=pjpg&auto=webp&s=fa7c0efc7c8cb8551f6cf0ee4530de4fa236a302"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1080,
+         "width": 1920
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?format=pjpg&auto=webp&s=6b4221390e6fb931b3c08d624149dfbe5ae1a011"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 360,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=640&format=pjpg&auto=webp&s=663cdab688d07d2825c18dc1b1d1a1f5189996a9"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 540,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=960&format=pjpg&auto=webp&s=7fa2536cb4c544998e31cd42095ee7925f41ad63"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 607,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=1080&format=pjpg&auto=webp&s=69e5a2f7d9891d0cd475117ac9b7f26326278106"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/kfwb2guukvvh1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2COTZhNzJlZDhjMDhiYWE1ZDVlNTdhM2U5N2IxODE1ODBhZWM5YmVlZjM2YTA4M2IwMWFiOGNjNDg0YjM0ZGQ2Yg%3D%3D",
+       "dimensions": {
+        "height": 1080,
+        "width": 1920
+       },
+       "duration": 60,
+       "hlsUrl": "https://v.redd.it/kfwb2guukvvh1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CZGFiMzVjYTQxMzVkZDQ4YjU5YTYwZDBhMzlmN2EwYzAxMjYxZDQzZjBhMGFiYmMzOTVkYzMyNGMxYzY3Y2M4Nw%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/kfwb2guukvvh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113533+0000",
+      "url": "https://v.redd.it/kfwb2guukvvh1"
+     },
+     "permalink": "/r/SideProject/comments/1x7ooo0/im_building_nanodesign_a_remote_design_canvas/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "I'm building nano.design - a remote design canvas your AI agent can actually design on",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 78,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/bnVrcGtpdXVrdnZoMeYfigxoJBPnbz_CiDo2S_csoCCX-Vk4YkC9xK2W6e81.png?width=140&height=78&format=jpg&auto=webp&s=842d108bc129cee0b31d64961043969c31460b32"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/kfwb2guukvvh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_1380ow/styles/profileIcon_snoo50591704-0f30-4cab-8f79-10ff75f02a8b-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=9e794e80c5c3298058cd61a22b06742f8feb4805"
+      },
+      "id": "t2_3xq2oxoz",
+      "name": "resketch_artist",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_1380ow/styles/profileIcon_snoo50591704-0f30-4cab-8f79-10ff75f02a8b-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c51742137fdddac98c3cf96f1ef3de2c025173d4"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/50591704-0f30-4cab-8f79-10ff75f02a8b.png"
+      }
+     },
+     "commentCount": 4,
+     "content": {
+      "markdown": "Since July I've been running Designator, a side project that reads 78 design, UX and product sources twice a day and turns them into one short morning edition, on the site and by email.\n\nThe thing that surprised me: a plain \"newest and most popular\" ranking kept putting AI stories on top. Not because they were better. Almost every source now writes about AI, so AI wins any count.\n\nSo I stopped trusting the ranking alone and wrote rules a ranking can't work out: design leads every edition, AI gets a fixed number of slots, and the same story never appears twice.\n\nStack, if you're curious: Next.js on Vercel, Supabase, Resend for email, and a small LLM for the summaries. Built solo, nights and weekends.\n\nWhere I'm stuck: about 13 visitors a day, and most leave after one look. If you open it, I'd love one honest line on what made you stay or leave.\n\n[https://www.designatorapp.com/?utm\\_source=reddit&utm\\_campaign=reddit](https://www.designatorapp.com/?utm_source=reddit&utm_campaign=reddit)"
+     },
+     "createdAt": "2026-12-04T15:40:13.738000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1ycr9ws",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 168,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?width=320&auto=webp&s=0fb817ee6d94e33be74adaa215e602464631dcc9"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 113,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?width=216&auto=webp&s=2d2bd830f373c3a9a08a64f6378936cbec26de9d"
+       },
+       "small": {
+        "dimensions": {
+         "height": 56,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?width=108&auto=webp&s=40675c3b28d672c71560820d333e115e256b21af"
+       },
+       "source": {
+        "dimensions": {
+         "height": 630,
+         "width": 1200
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?auto=webp&s=b67a26b6c153bb45bdfcd3426b822d30e9237b60"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 336,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?width=640&auto=webp&s=36add2e41f5ad3cf53744aeea3c12dff8b776075"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 504,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?width=960&auto=webp&s=bbf9dd8be5a08491b6197cab0120bb01d00c1abc"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 567,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/TsoH3FHambt32C_7F7fNBGBy9WAMNvqOJnQ2ClUoZcE.png?width=1080&auto=webp&s=76d0bf69b1cf11ff56eee3256834d529f95f53a1"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113531+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1ycr9ws/i_built_a_daily_design_briefing_and_learned_that/"
+     },
+     "permalink": "/r/SideProject/comments/1ycr9ws/i_built_a_daily_design_briefing_and_learned_that/",
+     "postHint": "SELF",
+     "postTitle": "I built a daily design briefing and learned that ranking by popularity buries design under AI news",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SideProject/comments/1ycr9ws/i_built_a_daily_design_briefing_and_learned_that/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_11k1kw",
+      "name": "clokeio",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      }
+     },
+     "commentCount": 0,
+     "content": {
+      "markdown": "You upload a photo of your garden, add a few details like location, sunlight and soil, then choose a style.\n\nYard Studio redesigns the garden using real plants suited to those growing conditions.\n\nYou get the redesigned garden + a full plant list, with every plant identified.\n\nIf you don’t like something, you can replace individual plants, add new ones, change the landscaping, or just describe what you want changed without starting over.\n\nThe main thing I wanted to fix with existing AI garden tools is that they can make a nice image, but the planting often makes no sense — invented plants, wrong climate, unrealistic spacing, everything flowering at once etc.\n\nSo Yard Studio chooses the plants first and builds the design around them.\n\nStill early and I’m improving it constantly, so would genuinely love feedback.\n\nFree to try without an account:  \n[https://yardstudio.com](https://yardstudio.com)"
+     },
+     "createdAt": "2026-08-12T13:32:52.351000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1vmea6l",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/qsn31yla5yih1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1798016400&s=4a5ff78a62ab55e5cbd770332218df2f0c274737"
+      },
+      "previewMediaId": "NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 180,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=320&format=pjpg&auto=webp&s=5515c183d67de7c122b54a35628bd0e129cdc50b"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 121,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=216&format=pjpg&auto=webp&s=863ec4bd590aabc14ce39f3306aba12b38ac88e2"
+       },
+       "small": {
+        "dimensions": {
+         "height": 60,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=108&format=pjpg&auto=webp&s=5a01aa2ab4c9559e5f987536c914de061e034597"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2160,
+         "width": 3836
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?format=pjpg&auto=webp&s=0fbc0598d21e36c4691b464abd61a8c8555b6936"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 360,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=640&format=pjpg&auto=webp&s=621765e2a8fda38e99bc194a1b35c4f5c11d608d"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 540,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=960&format=pjpg&auto=webp&s=6199b3a265ed538afbbfaa82cf98ce665870f21f"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 608,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=1080&format=pjpg&auto=webp&s=0e55a7c679792cccb46bd3d9a5054bad19f01a89"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/qsn31yla5yih1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CODYzNjAxYjk5Mzg1YzYzMzVkYTk2ZWFjNjYyNDU3YTQ1YmRmZjRjMzU0NmY4MTU3YWVmZDJlZWNkZDZiOWVjNw%3D%3D",
+       "dimensions": {
+        "height": 1080,
+        "width": 1918
+       },
+       "duration": 66,
+       "hlsUrl": "https://v.redd.it/qsn31yla5yih1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591929%2CMjdjNjUwMzQ5YzIwYjhmZWViYThmYjU0NTFmYjJhNTNjYTc0ZTcxYjlmZWI5OTVjNzkxM2M1NTFhM2UwNmNhZg%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/qsn31yla5yih1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:29.113512+0000",
+      "url": "https://v.redd.it/qsn31yla5yih1"
+     },
+     "permalink": "/r/SideProject/comments/1vmea6l/i_built_an_ai_that_redesigns_your_garden_using/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "I built an AI that redesigns your garden using real plants",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 951500,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 78,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/NXY5anFxbWE1eWloMRagmJOVAj_ioEQ-iapjnOxGUTxVApxRPJROCEM7dAUx.png?width=140&height=78&format=jpg&auto=webp&s=c0d8419e31fceafabc10f200ff5713793faee7b3"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/qsn31yla5yih1"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

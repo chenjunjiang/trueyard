@@ -1,0 +1,161 @@
+{
+ "code": 200,
+ "request_id": "8441c7da-e9ce-4e2a-ac2c-b3c6cf56e720",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:53",
+ "time_stamp": 1797850253,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/8441c7da-e9ce-4e2a-ac2c-b3c6cf56e720?sign=e396e3bfcefa4ddb161283d137548a2f94cd051151727167e832e0aa334fded3",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_18vej1u",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 3,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 2,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=75d82dd0dc0f698f4c89f5b2b88dc2027d57c0fa"
+        },
+        "id": "t2_6l4z3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": true,
+        "name": "AutoModerator",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=2d8339b3c4c3cb974bc2ac8b46cd95db091a24d1"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Hi /u/JohnnyTriangles and thanks for posting on /r/ADHD!\n\nIn the spirit of the holidays, we're temporarily allowing content that would otherwise break rules 2, 5, 6, or 12. Please see [this post](https://reddit.com/r/ADHD/comments/18mbc32/radhd_is_taking_a_break_what_this_means_for_you/) for more info!\n\n^(*A moderator has not removed your submission; this is not a punitive action. We intend this comment solely to be informative.*)\n\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/ADHD) if you have any questions or concerns.*",
+        "preview": "Hi /u/JohnnyTriangles and thanks for posting on /r/ADHD! In the spirit of the holidays, we're temporarily allowing content that would otherwise break rules 2, 5, 6, or 12. Please see this post for more info! (A moderator has not removed your submission; this is not a punitive action. We intend this ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi \"},{\"e\":\"u/\",\"l\":true,\"t\":\"JohnnyTriangles\"},{\"e\":\"text\",\"t\":\" and thanks for posting on \"},{\"e\":\"r/\",\"l\":true,\"t\":\"ADHD\"},{\"e\":\"text\",\"t\":\"!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"In the spirit of the holidays, we're temporarily allowing content that would otherwise break rules 2, 5, 6, or 12. Please see \"},{\"e\":\"link\",\"t\":\"this post\",\"u\":\"https://reddit.com/r/ADHD/comments/18mbc32/radhd_is_taking_a_break_what_this_means_for_you/\"},{\"e\":\"text\",\"t\":\" for more info!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[34,0,124]],\"t\":\"A moderator has not removed your submission; this is not a punitive action. We intend this comment solely to be informative.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[2,0,64]],\"t\":\"I am a bot, and this action was performed automatically. Please \"},{\"e\":\"link\",\"f\":[[2,0,40]],\"t\":\"contact the moderators of this subreddit\",\"u\":\"/message/compose/?to=/r/ADHD\"},{\"e\":\"text\",\"f\":[[2,0,39]],\"t\":\" if you have any questions or concerns.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-12-31T19:01:46.535000+0000",
+       "distinguishedAs": "MODERATOR",
+       "id": "t1_kfqebkb",
+       "initiallyCollapsedReason": "STICKY_AUTOMOD",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": true,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": true,
+       "isStickied": true,
+       "isTranslatable": false,
+       "permalink": "/r/ADHD/comments/18vej1u/substitute_for_pokemon_sleep_without_the_extra/kfqebkb/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_3xk27z/styles/profileIcon_w6t4ezwak6dc1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3fbb3d19f3573b361ae11b68272049bfffd151c8"
+        },
+        "id": "t2_9tz1vz9l",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "AnxiousChupacabra",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_3xk27z/styles/profileIcon_w6t4ezwak6dc1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=eabec771d7f53cf2c37a01b6d57a593b2e496897"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "The digital tree app was going to be my recommendation. It ultimately didnt work for me because all the trees were too similar and I got bored of my forest. 😂",
+        "preview": "The digital tree app was going to be my recommendation. It ultimately didnt work for me because all the trees were too similar and I got bored of my forest. 😂",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The digital tree app was going to be my recommendation. It ultimately didnt work for me because all the trees were too similar and I got bored of my forest. \\ud83d\\ude02\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2024-01-01T03:21:11.300000+0000",
+       "id": "t1_kfsfmc7",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ADHD/comments/18vej1u/substitute_for_pokemon_sleep_without_the_extra/kfsfmc7/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_18vej1u",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "EXPRESSION"
+    ],
+    "id": "t5_2qnwb",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "ADHD",
+    "prefixedName": "r/ADHD"
+   },
+   "title": "Substitute for Pokemon Sleep, without the extra bullshit?"
+  }
+ }
+}

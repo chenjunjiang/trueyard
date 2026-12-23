@@ -1,0 +1,170 @@
+{
+ "code": 200,
+ "request_id": "46a6a794-2e03-44c2-b362-2a025db180b1",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:48",
+ "time_stamp": 1797850248,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/46a6a794-2e03-44c2-b362-2a025db180b1?sign=bc1b7a7575db183fb0c11f84be483f5b075fb02571c6fb4958db639351b7da83",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1tay1y9",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:6cabf0ed,::0:ex:(b]^A8:$c:0$o)VI@\"LJ*"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 11,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 2,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_28yv5sek2e",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Chemical_System_3855",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "it can be useful, but only if you treat it like a trend tool, not a grade. the fastest way it helped me was spotting patterns like alcohol or late meals tanking resting heart rate and increasing wakeups, even when i thought i slept fine. sleep stages i mostly ignore because they are noisy, but resting heart rate, hrv trends, and wake time consistency were more actionable.\n\nbig downside is it can create orthosomnia, you start chasing the score and sleep gets worse. i try to check it in the morning once, then move on.\n\nwhich device are you using, and are you optimizing for feeling rested, gym performance, or just stopping 3am wakeups?",
+        "preview": "it can be useful, but only if you treat it like a trend tool, not a grade. the fastest way it helped me was spotting patterns like alcohol or late meals tanking resting heart rate and increasing wakeups, even when i thought i slept fine. sleep stages i mostly ignore because they are noisy, but resti",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"it can be useful, but only if you treat it like a trend tool, not a grade. the fastest way it helped me was spotting patterns like alcohol or late meals tanking resting heart rate and increasing wakeups, even when i thought i slept fine. sleep stages i mostly ignore because they are noisy, but resting heart rate, hrv trends, and wake time consistency were more actionable.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"big downside is it can create orthosomnia, you start chasing the score and sleep gets worse. i try to check it in the morning once, then move on.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"which device are you using, and are you optimizing for feeling rested, gym performance, or just stopping 3am wakeups?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-13T12:34:47.079000+0000",
+       "id": "t1_olk16q8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olk16q8/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/83f2e234-507e-4940-9c61-5976fcf7b437-headshot.png?width=50&height=50&auto=webp&s=ef7d913b610fbeefd730287f844a7824b69cdfdf"
+        },
+        "id": "t2_2kyakoo2mr",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RelativeSalt07",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/83f2e234-507e-4940-9c61-5976fcf7b437-headshot.png?auto=webp&s=20bee14a8bb2776504b4a2bbd32ee2fbe9f64151"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/83f2e234-507e-4940-9c61-5976fcf7b437.png"
+        }
+       },
+       "content": {
+        "markdown": "I would say sleep tracking is useful when you treat it as a guide not a score to stress over.Looking at patterns over time can help you understand your sleep and recovery without obsessing over one bad night.",
+        "preview": "I would say sleep tracking is useful when you treat it as a guide not a score to stress over.Looking at patterns over time can help you understand your sleep and recovery without obsessing over one bad night.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I would say sleep tracking is useful when you treat it as a guide not a score to stress over.Looking at patterns over time can help you understand your sleep and recovery without obsessing over one bad night.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-09-09T23:04:50.086000+0000",
+       "id": "t1_p8udv3c",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/p8udv3c/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1tay1y9",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2qpyn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "sleep",
+    "prefixedName": "r/sleep"
+   },
+   "title": "Is sleep tracking actually useful, or just another source of anxiety?"
+  }
+ }
+}

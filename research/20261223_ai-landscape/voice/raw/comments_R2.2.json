@@ -1,0 +1,426 @@
+{
+ "code": 200,
+ "request_id": "d2ab2b90-f2be-4d31-9302-51a241161377",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:36",
+ "time_stamp": 1797999996,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/d2ab2b90-f2be-4d31-9302-51a241161377?sign=239a54f01a73f882558e4884b8d37f13637bebef69bdcfb2ba98bccbd335cdc3",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1kb4a8q",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 59,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 54,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "createdAt": "2025-04-30T01:11:20.555000+0000",
+       "isInitiallyCollapsed": false,
+       "removedByCategory": "DELETED"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "My hair is dope as fuck there is no need for AI",
+        "preview": "My hair is dope as fuck there is no need for AI",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"My hair is dope as fuck there is no need for AI\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:14:17.085000+0000",
+       "id": "t1_mprsxl7",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprsxl7/",
+       "score": 28,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprhxqw"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Claude has entered the chat",
+        "preview": "Claude has entered the chat",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Claude has entered the chat\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T15:15:46.040000+0000",
+       "id": "t1_mpuq19d",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpuq19d/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprsxl7"
+     },
+     {
+      "childCount": 8,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_ddi0t/styles/profileIcon_0ignaywqjw4b1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=80665d6d5a6621e854b70e5ba04772161d399ba8"
+        },
+        "id": "t2_4galt",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Cagnazzo82",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_ddi0t/styles/profileIcon_0ignaywqjw4b1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d7315037a4479c24a82c52ba60ca54d1f86bc91e"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Note to AI enthusiasts: There is no benchmark for this.",
+        "preview": "Note to AI enthusiasts: There is no benchmark for this.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Note to AI enthusiasts: There is no benchmark for this.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T01:49:42.052000+0000",
+       "id": "t1_mpronqs",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpronqs/",
+       "score": 16,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 5,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "I'm sorry what do you mean by that? No offense just asking",
+        "preview": "I'm sorry what do you mean by that? No offense just asking",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm sorry what do you mean by that? No offense just asking\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T01:58:07.761000+0000",
+       "id": "t1_mprq56d",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprq56d/",
+       "score": 8,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mpronqs"
+     },
+     {
+      "childCount": 4,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_8bvdw8/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfZWI5NTlhNzE1ZGZmZmU2ZjgyZjQ2MDU1MzM5ODJjNDg1OWNiMTRmZV84NDgzODI0_rare_b9664738-9ac9-4ec4-ae71-4414e07f8c42-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=f4be7763fe2cc989a8ca34aea0923bc3e086868b"
+        },
+        "id": "t2_9xe5k6cem",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "peace2uppl",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_8bvdw8/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfZWI5NTlhNzE1ZGZmZmU2ZjgyZjQ2MDU1MzM5ODJjNDg1OWNiMTRmZV84NDgzODI0_rare_b9664738-9ac9-4ec4-ae71-4414e07f8c42-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d6abbd89506ea27b5ab652284d3286944a2b2f94"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfZWI5NTlhNzE1ZGZmZmU2ZjgyZjQ2MDU1MzM5ODJjNDg1OWNiMTRmZV84NDgzODI0_rare_b9664738-9ac9-4ec4-ae71-4414e07f8c42.png"
+        }
+       },
+       "content": {
+        "markdown": "I think they’re pointing out that each new AI model is compared to others based on how well they perform on certain tests, but the example you’ve given here is a real world use-case that would never show up on one of those tests. It’s a comment directed at the people who are overly obsessed with benchmark results as the end-all-be-all measure of a model’s capabilities.",
+        "preview": "I think they’re pointing out that each new AI model is compared to others based on how well they perform on certain tests, but the example you’ve given here is a real world use-case that would never show up on one of those tests. It’s a comment directed at the people who are overly obsessed with ben",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I think they\\u2019re pointing out that each new AI model is compared to others based on how well they perform on certain tests, but the example you\\u2019ve given here is a real world use-case that would never show up on one of those tests.\\u00a0It\\u2019s a comment directed at the people who are overly obsessed with benchmark results as the end-all-be-all measure of a model\\u2019s capabilities.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:34:24.135000+0000",
+       "id": "t1_mprwc67",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprwc67/",
+       "score": 22,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprq56d"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_ddi0t/styles/profileIcon_0ignaywqjw4b1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=80665d6d5a6621e854b70e5ba04772161d399ba8"
+        },
+        "id": "t2_4galt",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Cagnazzo82",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_ddi0t/styles/profileIcon_0ignaywqjw4b1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d7315037a4479c24a82c52ba60ca54d1f86bc91e"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Exactly.",
+        "preview": "Exactly.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Exactly.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-04-30T02:40:22.889000+0000",
+       "id": "t1_mprxbg6",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "und",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprxbg6/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprwc67"
+     },
+     {
+      "childCount": 1,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Thank you for the explanation  🙂",
+        "preview": "Thank you for the explanation 🙂",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Thank you for the explanation  \\ud83d\\ude42\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T10:42:45.743000+0000",
+       "id": "t1_mptg5hi",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mptg5hi/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprwc67"
+     },
+     {
+      "childCount": 1,
+      "depth": 4,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:b289f5fa,::4:d1:t1_mptg5hi",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mptg5hi"
+     },
+     {
+      "childCount": 1,
+      "depth": 3,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:ea797ef9,::3:ex:(+\"v-^:%:$1l0",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mprwc67"
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "more": {
+       "count": 2,
+       "cursor": "commenttree:03287ae5,::1:ex:(+\"OJP",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mpronqs"
+     },
+     {
+      "childCount": 42,
+      "depth": 0,
+      "more": {
+       "count": 42,
+       "cursor": "commenttree:41a51fee,::0:ex:(+\"\"0T:$:F9B",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1kb4a8q",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "ANIMATED",
+     "STATIC",
+     "EXPRESSION",
+     "VIDEO"
+    ],
+    "id": "t5_3b9u5",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "OpenAI",
+    "prefixedName": "r/OpenAI"
+   },
+   "title": "ChatGPT Helped Me Landscape My Yard, and I’m Honestly Blown Away by the Results"
+  }
+ }
+}

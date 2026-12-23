@@ -1,0 +1,805 @@
+{
+ "code": 200,
+ "request_id": "5ffdc8df-da34-4b4e-98e0-ec0c33228d6d",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:06",
+ "time_stamp": 1797850086,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/5ffdc8df-da34-4b4e-98e0-ec0c33228d6d?sign=595d22e42fb7df3e33a7b72dc8208debeb2c7df310b5cea970cb76c8e48b3e43",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "sleep tracker app scam",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_1br9vnbj1s",
+      "name": "Krymsunality",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 50,
+     "content": {
+      "markdown": "I have been extremely overwhelmed trying to decide on sleep training methods in preparation of LO turning 6 months in two weeks. Tonight I did our nighttime routine and as usual, by the end of it she is screaming in my arms, as I try to sway her to sleep. I decided to just put her down in the crib because I figured, if she's going to cry in my arms all the time why can't I just deal with her crying in the crib instead? Well, she fell asleep in about a minute and 30 seconds!... I will say, I gave her a soother BUT STILL. Is this for real? Has holding her been the problem all along? Guess we will see tomorrow? PS. What do I do for night waking? \nEdit: To clarify, she was only crying in my arms for about 3 mins prior to this so it wasn't a situation of her being exhausted from crying. It was about three minutes in arms, then crying in crib until she took the soother and asleep within 1.5mins. We room share. \nEdit: she woke 40 mins later screaming, I waited two minutes then went in and gave her soother back. She cried for one minute and then fell asleep. Literally the first time that has ever happened. "
+     },
+     "createdAt": "2026-12-19T03:16:33.174000+0000",
+     "domain": "self.sleeptrain",
+     "editedAt": "2026-12-19T03:58:35.932000+0000",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"4 - 6 months\"}]",
+      "template": {
+       "backgroundColor": "#7193FF",
+       "id": "76fbc824-34c0-11e6-86f4-0e946d6c5ec3",
+       "isEditable": false
+      },
+      "text": "4 - 6 months",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1yodr97",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014201+0000",
+      "url": "https://www.reddit.com/r/sleeptrain/comments/1yodr97/is_this_for_real/"
+     },
+     "permalink": "/r/sleeptrain/comments/1yodr97/is_this_for_real/",
+     "postTitle": "IS THIS FOR REAL?",
+     "score": 36,
+     "subreddit": {
+      "id": "t5_3f3ch",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleeptrain",
+      "prefixedName": "r/sleeptrain",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3f3ch/styles/bannerBackgroundImage_hwcujid4oou41.png?frame=1&auto=webp&s=ff0eb64e06dae2a55a1d0072e712366ce2cc9523",
+       "icon": "https://styles.redditmedia.com/t5_3f3ch/styles/communityIcon_jdc9bqd7qbah1.png?width=64&frame=1&auto=webp&s=c54fa5131fd3b1d158b95e76dc489d0d4918903b",
+       "legacyPrimaryColor": "#94E044",
+       "primaryColor": "#E1DCF2"
+      },
+      "subscribersCount": 184236,
+      "title": "Sleep-Training: a safe place to talk about any kind of sleep-training for babies and toddlers",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "NEW",
+     "upvoteRatio": 0.9285714285714286,
+     "url": "https://www.reddit.com/r/sleeptrain/comments/1yodr97/is_this_for_real/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/ac326a26-788b-49f0-b8cb-64d118163221-headshot.png?width=50&height=50&auto=webp&s=a84036245dd6feaaf14e12e3d6aeba9f3a72f286"
+      },
+      "id": "t2_4zh58u85",
+      "name": "bean-jee",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/ac326a26-788b-49f0-b8cb-64d118163221-headshot.png?auto=webp&s=124b05d2f452d44eeff056988e27b2baea788e75"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/ac326a26-788b-49f0-b8cb-64d118163221.png"
+      }
+     },
+     "awardings": [
+      {
+       "award": {
+        "id": "award_free_mindblown",
+        "name": "Mindblown",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_64.png"
+        },
+        "tags": [
+         "award:sort:30",
+         "award:legacy",
+         "award:unlimited_free",
+         "award:quick_give"
+        ]
+       },
+       "total": 2
+      }
+     ],
+     "commentCount": 78,
+     "content": {
+      "markdown": "i hope mods allow this post - i know a lot of us have issues waking up and have used this app and i feel the need to warn everyone!!\n\n\n**TLDR: it is suspiciously running in the background when not in use, even if the app is closed, and it may be using your phone and accounts to data/view bot and may also be opening other apps without your knowledge or consent. it is malicious. uninstall it now!!**\n\n\ni've been using alarmy for years due to an issue I think a lot of us have - i perform basic actions and respond to stimulus while totally unconscious with no memory of doing so, including turning off my alarm. i needed the app and its challenges to force me to get out of bed in order to shut it off so i didn't turn the alarm off in my sleep and end up late for school/work. it had been a godsend in that way. over the years ive recommended it to sooo many family members and friends, even people on this sub.\n\n\nrecently, i noticed a marked increase in predatory pop up ads which would primarily occur when i was trying to turn off my alarm. it would take advantage of the fact that i was half asleep and would accidentally click them to open the pages and get ad revenue. this was quite annoying and bothered me - i felt taken advantage of - but I didn't think it was necessarily dangerous.\n\n\nthen two weeks ago, i woke up and shut off my alarm as usual and noticed that my phone was in the process of \"downloading\" something - an app. i unfortunately do not at all remember what app it was. it was not through google play or the app store, rather \\*through my browser.\\* it had already finished installing by the time i fully became conscious and got wise to it. i immediately uninstalled whatever it was and then had to forget about it because i was of course running late for work and had to get ready lol. but it was almost certainly something alarmy popped up that i accidentally clicked.\n\n\nthen today - i noticed that i had videos in my youtube history that i had absolutely never watched or clicked on, nor would they ever be in my suggested. videos by foreign creators with millions of views but no likes or comments with strange subject matter, ranging from 30 mins long to 12+ hrs. all of these views in my history occurred after i had closed the app and stopped using it for the day, likely while i was asleep. i realized my account was being used for viewbotting, all without me having gotten any notifs that someone else had logged in.\nto make a long story long, after spending the ENTIRE DAY today panicking, deleting caches and cookies, changing passwords, and digging through my phone's apps and downloads, i realized it has to be alarmy. idk if it was the app itself, the strange app i accidentally downloaded half asleep, or what, but this app is MALICIOUS now. i discovered that it's been running in the background of my phone for \\*14-16 hours\\* a day without ever being opened.\n\n\nit's not just me, either. i talked to a friend who also uses it and she discovered the same amount of egregious background usage, and shared that one of her trusted payment apps had been opening on its own and running in the background without her touching it for days at a time as well lately, the culprit probably also being alarmy. i scrounged reddit and the app's reviews in the app store and discovered SO many similar experiences. worse, even. app installs through browsers due to accidental clicks like what happened to me, but also users reporting having WITNESSED it toggle open apps when their phone was not in use right before their alarm went off, the app attempting to get them to say strange phrases and take pictures of strange things, using egregious amounts of data and attempting to connect to wifi while they're asleep, etc. it's so disturbing.\n\n\nsincerely, wtf."
+     },
+     "createdAt": "2026-12-21T01:15:08.600000+0000",
+     "domain": "self.adhdwomen",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"General Question/Discussion\"}]",
+      "template": {
+       "backgroundColor": "#AEE7F8",
+       "id": "edc9d5ee-4437-11ed-9dc0-3e4deb95846f",
+       "isEditable": false
+      },
+      "text": "General Question/Discussion",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1ypu8kf",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014210+0000",
+      "url": "https://www.reddit.com/r/adhdwomen/comments/1ypu8kf/warning_psa_about_alarmy/"
+     },
+     "permalink": "/r/adhdwomen/comments/1ypu8kf/warning_psa_about_alarmy/",
+     "postTitle": "WARNING: PSA ABOUT ALARMY",
+     "score": 619,
+     "subreddit": {
+      "id": "t5_31aao",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "adhdwomen",
+      "prefixedName": "r/adhdwomen",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_31aao/styles/communityIcon_tz9wvwyu1ru61.png?width=64&frame=1&auto=webp&s=03649dc8d89b1d0c44b5ae3e88dce19943760611",
+       "primaryColor": "#0DD3BB"
+      },
+      "subscribersCount": 646792,
+      "title": "ADHD Women",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.9798449612403101,
+     "url": "https://www.reddit.com/r/adhdwomen/comments/1ypu8kf/warning_psa_about_alarmy/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+      },
+      "id": "t2_2d9qa7i33f",
+      "name": "Kooky-Efficiency1869",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 15,
+     "content": {
+      "markdown": "I was using Venmo as everything, bank had my direct deposit on this all year then boom, snap of a finger a week before Christmas my account gets suspended for absolutely no reason they can provide the reason. I need my money, and they aren’t letting me transfer it out. "
+     },
+     "createdAt": "2026-12-18T15:44:56.176000+0000",
+     "domain": "i.redd.it",
+     "flair": {
+      "template": {
+       "backgroundColor": "#0DD3BB",
+       "id": "f25b22a8-ff56-11ee-903c-6a9d2a030dec",
+       "isEditable": false
+      },
+      "text": "Advice Needed",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1ynyltu",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "888hgujk9c8i1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 693,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/888hgujk9c8i1.png?width=320&auto=webp&s=bd162e112a3c2e80cbdccf843241646c496638fb"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 467,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/888hgujk9c8i1.png?width=216&auto=webp&s=20a133c48396737316e4112ed76a2810c8716eaa"
+       },
+       "small": {
+        "dimensions": {
+         "height": 233,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/888hgujk9c8i1.png?width=108&auto=webp&s=f0ac6d71c170289aa25b015f227b791aab7b94a4"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2079,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/888hgujk9c8i1.png?auto=webp&s=6eace3dd8cf3ac992ad42f0d77de74510124f263"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1386,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/888hgujk9c8i1.png?width=640&auto=webp&s=e0680f635b695d57970361e7db051a9c059dac2e"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 2079,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/888hgujk9c8i1.png?width=960&auto=webp&s=986cee162f02bfb409e2e54a4bd9d57081251f3d"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014194+0000",
+      "url": "https://i.redd.it/888hgujk9c8i1.png"
+     },
+     "permalink": "/r/ScamSupport/comments/1ynyltu/absolutely_done_with_this_app/",
+     "postHint": "IMAGE",
+     "postTitle": "Absolutely done with this app",
+     "score": 0,
+     "subreddit": {
+      "id": "t5_bcl9rh",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ScamSupport",
+      "prefixedName": "r/ScamSupport",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_bcl9rh/styles/communityIcon_59nvk9yionvc1.jpg?width=64&frame=1&auto=webp&s=901919e364d3c0d9136764c13815d91569e8bdcb"
+      },
+      "subscribersCount": 10000,
+      "title": "ScamSupport",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/888hgujk9c8i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=e356c8d727e4d12bbee9cddb50369b1dc1c7aba6"
+     },
+     "upvoteRatio": 0.2222222222222222,
+     "url": "https://i.redd.it/888hgujk9c8i1.png"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab-headshot.png?width=50&height=50&auto=webp&s=38695e67067d0f1d3175819ba3b4c35d279e9416"
+      },
+      "id": "t2_l41najwa6",
+      "name": "Silly-Good-2530",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab-headshot.png?auto=webp&s=e80efa5a77877314fd0563130d276207387cfc9b"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab.png"
+      }
+     },
+     "commentCount": 27,
+     "content": {
+      "markdown": "i was really interested in insight on my sleep because i don't think i sleep well but every morning my score is high or very high. I see that going to sleep at time you say you go to sleep factors in equally but why do i feel like i had a crappy night and then my score is 96?"
+     },
+     "createdAt": "2026-10-08T13:50:21.659000+0000",
+     "domain": "self.AppleWatch",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+      "template": {
+       "backgroundColor": "#E16941",
+       "id": "31504c5a-69d0-11e7-9a1c-0e6a69400c00",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_1x0rg7x",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014191+0000",
+      "url": "https://www.reddit.com/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/"
+     },
+     "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/",
+     "postTitle": "is sleep score a scam?",
+     "score": 0,
+     "subreddit": {
+      "id": "t5_2wav7",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "AppleWatch",
+      "prefixedName": "r/AppleWatch",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2wav7/styles/bannerBackgroundImage_jvvbgzogqwv11.png?frame=1&auto=webp&s=5bc9a281668d3e3e71757327075f52985f5f78eb",
+       "icon": "https://styles.redditmedia.com/t5_2wav7/styles/communityIcon_il4ptovfy4x31.png?width=64&frame=1&auto=webp&s=6f9d1ffe67be8fc2d2db7cf6ca2e57ad18e5697e",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/xA7hN9DLGRR_n2Vt7lzCSygDlLh5PPJr8tfpl_EPncM.png"
+       },
+       "legacyPrimaryColor": "#222222",
+       "primaryColor": "#000000"
+      },
+      "subscribersCount": 1088937.0,
+      "title": "Apple Watch - the ultimate device for a healthy life",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "upvoteRatio": 0.34782608695652173,
+     "url": "https://www.reddit.com/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN183OTczNDU_rare_e46505fe-9671-42a8-a9a4-a56e7d625ca5-headshot.png?width=50&height=50&auto=webp&s=4682699c2c8723256cefe4f8a13631de8b28e059"
+      },
+      "id": "t2_48jcp90w",
+      "name": "shrektube",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN183OTczNDU_rare_e46505fe-9671-42a8-a9a4-a56e7d625ca5-headshot.png?auto=webp&s=c211d4d06533cf545821c4d49a64c55f81813b34"
+      },
+      "profile": {
+       "isNsfw": true
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN183OTczNDU_rare_e46505fe-9671-42a8-a9a4-a56e7d625ca5.png"
+      }
+     },
+     "commentCount": 57,
+     "content": {
+      "markdown": "I think someone accessed my PC while I was asleep. I fell asleep to a YouTube video and when I woke up, the video was turned off and my discord account had messaged someone as me asking for crypto money! When I looked at my chrome history, it showed that someone was actively clicking through my discord chats while I was asleep.\n\nplease help 😭"
+     },
+     "createdAt": "2026-12-20T12:59:17.157000+0000",
+     "domain": "self.CyberAdvice",
+     "id": "t3_1ype8bb",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014326+0000",
+      "url": "https://www.reddit.com/r/CyberAdvice/comments/1ype8bb/someone_accessed_my_pc_while_i_was_asleep/"
+     },
+     "permalink": "/r/CyberAdvice/comments/1ype8bb/someone_accessed_my_pc_while_i_was_asleep/",
+     "postTitle": "Someone accessed my PC while I was asleep",
+     "score": 10,
+     "subreddit": {
+      "id": "t5_c6nq9d",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "CyberAdvice",
+      "prefixedName": "r/CyberAdvice",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_c6nq9d/styles/communityIcon_ml9y6zkk9rig1.jpeg?width=64&frame=1&auto=webp&s=0e4900fd379d78105337bf8598ddee789a1ff69a"
+      },
+      "subscribersCount": 25553,
+      "title": "CyberAdvice",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.7777777777777778,
+     "url": "https://www.reddit.com/r/CyberAdvice/comments/1ype8bb/someone_accessed_my_pc_while_i_was_asleep/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_oxapxgp3",
+      "name": "TouringTexan",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "awardings": [
+      {
+       "award": {
+        "id": "award_free_bravo",
+        "name": "Bravo",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_64.png"
+        },
+        "tags": [
+         "award:quick_give",
+         "award:unlimited_free",
+         "award:legacy",
+         "award:sort:10"
+        ]
+       },
+       "total": 1
+      }
+     ],
+     "commentCount": 62,
+     "content": {
+      "markdown": "Background: I’ve been an Oura user for a few years and am generally a promoter of the product. \n\nI bought a NEW Gen 5 on Black Friday to use my Amex Platinum credit. The ring arrived in a box that had large tape strips over the factory seals, and when I finally got it open the ring and charger were scratched… I received a used ring that was returned and sent me as a NEW item.\n\nI immediately went to the chat, escalated to human, and the “human” assured me they’d make it right and send me a new ring. I asked for it to be included via email so I had documentation, as the chat felt like offshore or AI. \n\nA few days later, they shipped me ANOTHER pre-owned ring. The issue is I’m now traveling for work and I got home for one night to open the box and confirm it was pre-owned. \n\nObviously I’m not happy and finally someone somewhat helpful says they’ll get me the new ring I just need to process an exchange for this “replacement”. They then tell me I have to fedex them the replacement that arrived. I don’t have time to do this because I left for an international trip the next morning. I’m now walking around Japan and I check my app to see my activity and I see my ring has been disabled. \n\nAt no point in the process was it ever communicated that this original used ring that I was using would be bricked. I never activated the other pre-owned ring that’s sitting on my counter at home. I won’t be back for 3 weeks, so I’m just supposed to carry this ornament around with me. \n\nI escalate to chat and they say there’s no way of turning on a ring that has been deactivated and they’ve escalated this to the same specialist team that “handled” my issue the first time. It took 2 days for me to get a response from that team originally when I asked to confirm that the ring I was getting was NEW. In that two days the second pre-owned ring shipped.\n\nYou can’t make this up, I don’t understand how you can send someone a used item to begin with. It’s shameful, and I’m seriously considering a chargeback with Amex, but I ultimately want to use my oura ring. For better or for worse, it’s a part of my routine, and I don’t really want to move on, even after this terrible experience. This has taken at least 5-7 hours of my time over the last few weeks to fix something that should NEVER happen, and it’s not fixed. I’ve effectively paid $400 for a used item that I’m now locked out of, and I have another used item at home waiting for me to ship back to them.\n\nThanks for reading my rant, not sure what I should or could do, but would love to know if anyone else has ever received a pre-owned ring as their NEW purchase? "
+     },
+     "createdAt": "2026-12-19T17:21:01.918000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1yosrmr",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "5j7183amvj8i1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 400,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=320&auto=webp&s=05738044fe654be58b77b7683a9d85e925377576"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 270,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=216&auto=webp&s=6c9a96ee5e6eca1ef809bf8451e2ef5d0f4426e1"
+       },
+       "small": {
+        "dimensions": {
+         "height": 135,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=108&auto=webp&s=a50fb0cf6f4d753f99bfe79377a61e72c5e35023"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1653,
+         "width": 1320
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?auto=webp&s=c3b107d6185c53d060b32df012e6ff3cb663ef8d"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 801,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=640&auto=webp&s=323d00173d38952551e7a76e8abb06feb61b2f55"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 1202,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=960&auto=webp&s=545a513a2345917bb3d653d33543e7ab6100fc7a"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 1352,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=1080&auto=webp&s=fc1c6d84a2df5b183774a3007cd7db447dc7d7e5"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014198+0000",
+      "url": "https://i.redd.it/5j7183amvj8i1.jpeg"
+     },
+     "permalink": "/r/ouraring/comments/1yosrmr/ive_been_scammed_by_oura/",
+     "postHint": "IMAGE",
+     "postTitle": "I’ve been scammed by Oura…",
+     "score": 185,
+     "subreddit": {
+      "id": "t5_mcb6w",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ouraring",
+      "prefixedName": "r/ouraring",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_mcb6w/styles/bannerBackgroundImage_3x82cxtsgnvf1.png?frame=1&auto=webp&s=284d5df25eda8c9bcd19ce45ed49443127f58d3a",
+       "icon": "https://styles.redditmedia.com/t5_mcb6w/styles/communityIcon_8cab5jk3rty31.png?width=64&frame=1&auto=webp&s=bcf79838367d75092820d0a817afcb786808b395"
+      },
+      "subscribersCount": 250212,
+      "title": "Oura Ring",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/5j7183amvj8i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=c45e0d2e57123f2c13915688dd73cde6ee65f66a"
+     },
+     "upvoteRatio": 0.8413284132841329,
+     "url": "https://i.redd.it/5j7183amvj8i1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_26u72mqkp9",
+      "name": "Competitive_Ice_3352",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 3,
+     "content": {
+      "markdown": "I used the Prime Sleep recorder app to record my sleep at night, and it costs $ 5 per month. It is really good as it organizes recordings into small snippets of important components.\n\nEven though the sleep recording functionality is good, how accurate is the analysis of my sleep quality and tracking of the time I am awake? I got a sleep quality score of only 40%. Was anyone able to improve their score on this?\n\nI attached a recording below, and my snoring seems bad at the early stages of my sleep and gets better later after midnight. I was wearing a backpack for side sleeping and using completely sealed medical tape to avoid mouth breathing. I had a nasal blockage due to the flu at this time; that might also be the reason behind my snoring. "
+     },
+     "createdAt": "2026-07-18T21:24:44.129000+0000",
+     "domain": "self.sleep",
+     "id": "t3_1v07tma",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:06.014413+0000",
+      "url": "https://www.reddit.com/r/sleep/comments/1v07tma/are_sleep_tracker_apps_legit/"
+     },
+     "permalink": "/r/sleep/comments/1v07tma/are_sleep_tracker_apps_legit/",
+     "postTitle": "Are sleep tracker apps legit ?",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2qpyn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleep",
+      "prefixedName": "r/sleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qpyn/styles/bannerBackgroundImage_i1k93vy1cmh81.jpg?frame=1&auto=webp&format=pjpg&s=03dbdfbb8f09da17b519ee819c893918fab92b79",
+       "icon": "https://styles.redditmedia.com/t5_2qpyn/styles/communityIcon_eswiyr1e72h81.jpg?width=64&frame=1&auto=webp&s=2b5d5a84f0204b48fa3fdaa97e7aaa853751fbbe",
+       "primaryColor": "#014980"
+      },
+      "subscribersCount": 716254,
+      "title": "Community for Better Sleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleep/comments/1v07tma/are_sleep_tracker_apps_legit/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wiLFwic2VjdGlvbl8yX3BpcGVsaW5lXzlfdXh0c191bml0XCI6XCIwXCJ9IiwiZXhwZXJpZW5jZV9zZWxlY3Rpb24iOiJwb3N0c192MiIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9keW5hbWljXzFfcG9zdF9zZWFyY2giOiI3In0=",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

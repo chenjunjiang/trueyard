@@ -1,0 +1,59 @@
+{
+ "ahaboard.ai": {
+  "grade": "D",
+  "method": "出站流量法",
+  "low": 57876,
+  "high": 81027,
+  "conservative": 11575,
+  "jumps_total": 15444,
+  "jumps_per_month": 7722,
+  "months": 2,
+  "pay_share": 0.3861,
+  "outbound_total": 40000.0,
+  "price": 14.99,
+  "price_url": "https://ahaboard.ai/pricing",
+  "price_date": "2026-12-21",
+  "model": "sub",
+  "destinations": [],
+  "notes": [
+   "结账完成率 50% 到 70% 是经验值，各站差别很大；按 10% 保守算约 $11,575",
+   "它 2026-11 才起量，2 个月平均会低估还在涨的站，最近一个月的跳转大概率更高",
+   "有订阅：续费不经过结账页，实际收入会比算出来的高"
+  ],
+  "source": "Similarweb 外链页 > 出站流量（中转）"
+ },
+ "vidogrid.ai": {
+  "grade": "D",
+  "method": "出站流量法",
+  "low": 32652,
+  "high": 45712,
+  "conservative": 6530,
+  "jumps_total": 6874,
+  "jumps_per_month": 3437,
+  "months": 2,
+  "pay_share": 0.09820000000000001,
+  "outbound_total": 70000.0,
+  "price": 19.0,
+  "price_url": "https://vidogrid.ai/pricing",
+  "price_date": "2026-12-21",
+  "model": "sub",
+  "destinations": [
+   "checkout.stripe.com"
+  ],
+  "notes": [
+   "结账完成率 50% 到 70% 是经验值，各站差别很大；按 10% 保守算约 $6,530",
+   "它 2026-11 才起量，2 个月平均会低估还在涨的站，最近一个月的跳转大概率更高",
+   "有订阅：续费不经过结账页，实际收入会比算出来的高"
+  ],
+  "source": "Similarweb 外链页 > 出站流量（中转）"
+ },
+ "cleverhumanizer.ai": {
+  "grade": "",
+  "method": "未观察",
+  "low": null,
+  "high": null,
+  "notes": [
+   "出站前 65 个域名中无支付网关，主要为免费工具导流 dataannotation.tech（29.25%）与广告变现，无法用出站流量法估收入"
+  ]
+ }
+}

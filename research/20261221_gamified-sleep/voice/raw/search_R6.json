@@ -1,0 +1,579 @@
+{
+ "code": 200,
+ "request_id": "f8996896-6fe3-4b9c-a546-90d2a3c186a3",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:12",
+ "time_stamp": 1797850092,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/f8996896-6fe3-4b9c-a546-90d2a3c186a3?sign=9cdae65a8b5fd0a1054738eec6281d6c1e9d36da1816ad83459959d33105ead4",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "gamified sleep app",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_2rekus4yg5",
+      "name": "ChobitsDrop",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/ac1a3f14-72f5-40ee-b7e9-4cb0524d8240.png"
+      }
+     },
+     "commentCount": 48,
+     "content": {
+      "markdown": "I already have:\n\n\\- Pokemon Go (exercise)\n\n\\- Pokemon Sleep (sleep)\n\n\\- Pokemon Smile (teeth brushing)\n\n\\- Pikmin Bloom (exercise)\n\n\\- Duolingo (learning languages)\n\n\\- Habitica (I just downloaded it and don't know what it's for yet)"
+     },
+     "createdAt": "2026-12-13T13:38:14.704000+0000",
+     "domain": "self.adhdwomen",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"General Question/Discussion\"}]",
+      "template": {
+       "backgroundColor": "#AEE7F8",
+       "id": "edc9d5ee-4437-11ed-9dc0-3e4deb95846f",
+       "isEditable": false
+      },
+      "text": "General Question/Discussion",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1yjv5j7",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692296+0000",
+      "url": "https://www.reddit.com/r/adhdwomen/comments/1yjv5j7/recommend_me_some_gamify_your_life_apps/"
+     },
+     "permalink": "/r/adhdwomen/comments/1yjv5j7/recommend_me_some_gamify_your_life_apps/",
+     "postTitle": "Recommend me some \"gamify your life\" apps",
+     "score": 65,
+     "subreddit": {
+      "id": "t5_31aao",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "adhdwomen",
+      "prefixedName": "r/adhdwomen",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_31aao/styles/communityIcon_tz9wvwyu1ru61.png?width=64&frame=1&auto=webp&s=03649dc8d89b1d0c44b5ae3e88dce19943760611",
+       "primaryColor": "#0DD3BB"
+      },
+      "subscribersCount": 646792,
+      "title": "ADHD Women",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.9452054794520548,
+     "url": "https://www.reddit.com/r/adhdwomen/comments/1yjv5j7/recommend_me_some_gamify_your_life_apps/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+      },
+      "id": "t2_2axvcjl5qb",
+      "name": "Friendly_Bedroom1153",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 16,
+     "content": {
+      "markdown": "Really trying to take control of my sleep has anyone found a good app or practice that helps rest a racing mind before falling asleep?"
+     },
+     "createdAt": "2026-06-17T20:51:26.291000+0000",
+     "domain": "self.sleephackers",
+     "id": "t3_1u8m8qn",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692388+0000",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/"
+     },
+     "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/",
+     "postTitle": "Sleep App recommendations?",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_25z7g2",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleephackers",
+      "prefixedName": "r/sleephackers",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_25z7g2/styles/bannerBackgroundImage_6y6wh56n00vh1.png?frame=1&auto=webp&s=94f066a0d9b0712638184adf7663aa1fe3df825a",
+       "icon": "https://styles.redditmedia.com/t5_25z7g2/styles/communityIcon_hrai0f7n00vh1.png?width=64&frame=1&auto=webp&s=4e95fba2286c2f01027294fe7d0b094733b99ffc",
+       "legacyPrimaryColor": "#0079D3",
+       "primaryColor": "#A85F08"
+      },
+      "subscribersCount": 63500,
+      "title": "Sleep Hackers",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_h6idfd/styles/profileIcon_80bw2t3uv20h1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=9c7f0b3078a47b504278e3246d7a88cdce55f221"
+      },
+      "id": "t2_2b6l4rlnhc",
+      "name": "SnooNews4Sleep",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_h6idfd/styles/profileIcon_80bw2t3uv20h1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d9ec9d7ec955d810053f4d104e97af9c3c8684fd"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 7,
+     "content": {
+      "markdown": "I built an app that reads you the day's news at bedtime\n\nSnooNews is for people who end the day scrolling headlines in bed. It reads today's headlines aloud in a calm voice, with optional rain or other background sounds, and a sleep timer stops it. You pick your topics and press play.\n\nIt's free on iPhone and Android, and Pro has a free trial for new subscribers. I'd love honest feedback on what would make you use it every night: snoonews.com"
+     },
+     "createdAt": "2026-12-16T14:31:50.567000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1ymazvq",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692319+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1ymazvq/news_sleep_app/"
+     },
+     "permalink": "/r/SideProject/comments/1ymazvq/news_sleep_app/",
+     "postTitle": "News Sleep App",
+     "score": 5,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SideProject/comments/1ymazvq/news_sleep_app/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_1br9vnbj1s",
+      "name": "Krymsunality",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 50,
+     "content": {
+      "markdown": "I have been extremely overwhelmed trying to decide on sleep training methods in preparation of LO turning 6 months in two weeks. Tonight I did our nighttime routine and as usual, by the end of it she is screaming in my arms, as I try to sway her to sleep. I decided to just put her down in the crib because I figured, if she's going to cry in my arms all the time why can't I just deal with her crying in the crib instead? Well, she fell asleep in about a minute and 30 seconds!... I will say, I gave her a soother BUT STILL. Is this for real? Has holding her been the problem all along? Guess we will see tomorrow? PS. What do I do for night waking? \nEdit: To clarify, she was only crying in my arms for about 3 mins prior to this so it wasn't a situation of her being exhausted from crying. It was about three minutes in arms, then crying in crib until she took the soother and asleep within 1.5mins. We room share. \nEdit: she woke 40 mins later screaming, I waited two minutes then went in and gave her soother back. She cried for one minute and then fell asleep. Literally the first time that has ever happened. "
+     },
+     "createdAt": "2026-12-19T03:16:33.174000+0000",
+     "domain": "self.sleeptrain",
+     "editedAt": "2026-12-19T03:58:35.932000+0000",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"4 - 6 months\"}]",
+      "template": {
+       "backgroundColor": "#7193FF",
+       "id": "76fbc824-34c0-11e6-86f4-0e946d6c5ec3",
+       "isEditable": false
+      },
+      "text": "4 - 6 months",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1yodr97",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692372+0000",
+      "url": "https://www.reddit.com/r/sleeptrain/comments/1yodr97/is_this_for_real/"
+     },
+     "permalink": "/r/sleeptrain/comments/1yodr97/is_this_for_real/",
+     "postTitle": "IS THIS FOR REAL?",
+     "score": 36,
+     "subreddit": {
+      "id": "t5_3f3ch",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleeptrain",
+      "prefixedName": "r/sleeptrain",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3f3ch/styles/bannerBackgroundImage_hwcujid4oou41.png?frame=1&auto=webp&s=ff0eb64e06dae2a55a1d0072e712366ce2cc9523",
+       "icon": "https://styles.redditmedia.com/t5_3f3ch/styles/communityIcon_jdc9bqd7qbah1.png?width=64&frame=1&auto=webp&s=c54fa5131fd3b1d158b95e76dc489d0d4918903b",
+       "legacyPrimaryColor": "#94E044",
+       "primaryColor": "#E1DCF2"
+      },
+      "subscribersCount": 184236,
+      "title": "Sleep-Training: a safe place to talk about any kind of sleep-training for babies and toddlers",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "NEW",
+     "upvoteRatio": 0.9285714285714286,
+     "url": "https://www.reddit.com/r/sleeptrain/comments/1yodr97/is_this_for_real/"
+    }
+   },
+   {
+    "post": {
+     "authorFlair": {
+      "template": {
+       "id": "6f9fd716-dc61-11e6-9ac6-0e5ef97d90c4"
+      },
+      "text": "medical laboratory scientist",
+      "textColor": "DARK"
+     },
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/d1059a5f-2585-4199-b1f3-c79c15c82261-headshot.png?width=50&height=50&auto=webp&s=2e28dbe0ef68d4cc8dd7b5d8cb14b0103c13c500"
+      },
+      "id": "t2_2dsj1ppgzf",
+      "name": "bloodbanknosferatu",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/d1059a5f-2585-4199-b1f3-c79c15c82261-headshot.png?auto=webp&s=b0e4f3b907dd3c4efe41c359de876ce8aea3ab5e"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/d1059a5f-2585-4199-b1f3-c79c15c82261.png"
+      }
+     },
+     "commentCount": 10,
+     "content": {
+      "markdown": "Something that has helped me be more consistent with sleep, and has helped me track my progress with sleep, has been Pokémon Sleep. \n\n  \n\n  \n\nYes, it's dorky. I'm a dork, so it's to be expected. \n\n  \n\n  \n\nIt's playable without spending any money, and gets regular updates. I've been playing it for a couple of years now and I find it really incentivizes getting to bed on time. Highly reccomend!"
+     },
+     "createdAt": "2026-05-17T08:13:42.520000+0000",
+     "domain": "self.Nightshift",
+     "id": "t3_1tfjcm3",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692610+0000",
+      "url": "https://www.reddit.com/r/Nightshift/comments/1tfjcm3/reccomendation_gamifying_sleep/"
+     },
+     "permalink": "/r/Nightshift/comments/1tfjcm3/reccomendation_gamifying_sleep/",
+     "postTitle": "Reccomendation; gamifying sleep",
+     "score": 14,
+     "subreddit": {
+      "id": "t5_2ryf0",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "Nightshift",
+      "prefixedName": "r/Nightshift",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_2ryf0/styles/communityIcon_mchexq1muhy01.jpg?width=64&frame=1&auto=webp&s=137bcaf1c6a1cf690fcbea17cf4a1d8549dd6dc0",
+       "legacyPrimaryColor": "#545452"
+      },
+      "subscribersCount": 101587,
+      "title": "For the people who work during the night",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8888888888888888,
+     "url": "https://www.reddit.com/r/Nightshift/comments/1tfjcm3/reccomendation_gamifying_sleep/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?width=50&height=50&auto=webp&s=0f716c73a5441817789ae3c2537d03907f1c1a45"
+      },
+      "id": "t2_hcq4r8f",
+      "name": "dylan3867",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?auto=webp&s=ace05eb17d3a2c1652afa62ca06e817887381150"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408.png"
+      }
+     },
+     "commentCount": 31,
+     "content": {
+      "markdown": "I love the fact that you can see your sleep laid out as like a score or grade you can work to improve and seeing what you do before bed does to it. \n\nWondering if anyone has a success story with having terrible sleep and this ring helping them break out of that cycle?"
+     },
+     "createdAt": "2022-01-25T23:16:03.086000+0000",
+     "domain": "self.ouraring",
+     "id": "t3_scqs6p",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692484+0000",
+      "url": "https://www.reddit.com/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/"
+     },
+     "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/",
+     "postTitle": "Anyone have success stories with this sleep \"gamification?\"",
+     "score": 8,
+     "subreddit": {
+      "id": "t5_mcb6w",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ouraring",
+      "prefixedName": "r/ouraring",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_mcb6w/styles/bannerBackgroundImage_3x82cxtsgnvf1.png?frame=1&auto=webp&s=284d5df25eda8c9bcd19ce45ed49443127f58d3a",
+       "icon": "https://styles.redditmedia.com/t5_mcb6w/styles/communityIcon_8cab5jk3rty31.png?width=64&frame=1&auto=webp&s=bcf79838367d75092820d0a817afcb786808b395"
+      },
+      "subscribersCount": 250212,
+      "title": "Oura Ring",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.9,
+     "url": "https://www.reddit.com/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_2s365q28il",
+      "name": "BedtimeKittyApp",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 5,
+     "content": {
+      "markdown": "I'm curious if people use apps to help with sleep and sleep habits: bedtime reminders, sleep trackers, white noise, alarms, anything.\n\n* Which ones do you use, and have they actually changed your habits?\n* What made you stop using one?\n* Is there anything you wish a sleep app did differently?\n\nFull disclosure: I'm working on a small bedtime app myself, so I'm trying to learn what actually helps. I'm not linking anything here; I just want honest opinions."
+     },
+     "createdAt": "2026-12-20T02:22:01.559000+0000",
+     "domain": "self.sleep",
+     "flair": {
+      "template": {
+       "backgroundColor": "#DADADA",
+       "id": "ec686b98-89e3-11ec-aa8e-260983c9276d",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1yp3y8g",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:12.692382+0000",
+      "url": "https://www.reddit.com/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/"
+     },
+     "permalink": "/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/",
+     "postTitle": "Do you use an app to help with your sleep habits? What do you like or dislike about it?",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_2qpyn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleep",
+      "prefixedName": "r/sleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qpyn/styles/bannerBackgroundImage_i1k93vy1cmh81.jpg?frame=1&auto=webp&format=pjpg&s=03dbdfbb8f09da17b519ee819c893918fab92b79",
+       "icon": "https://styles.redditmedia.com/t5_2qpyn/styles/communityIcon_eswiyr1e72h81.jpg?width=64&frame=1&auto=webp&s=2b5d5a84f0204b48fa3fdaa97e7aaa853751fbbe",
+       "primaryColor": "#014980"
+      },
+      "subscribersCount": 716254,
+      "title": "Community for Better Sleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleep/comments/1yp3y8g/do_you_use_an_app_to_help_with_your_sleep_habits/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9keW5hbWljXzFfcG9zdF9zZWFyY2hcIjpcIjdcIn0iLCJleHBlcmllbmNlX3NlbGVjdGlvbiI6InBvc3RzX3YyIiwiZXhwZXJpZW5jZV92ZXJzaW9uIjoiZGVmYXVsdCIsInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaCI6IjcifQ==",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

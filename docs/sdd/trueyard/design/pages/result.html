@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Backyard Ideas · Zone 8b (78704) — TrueYard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); line-height: 1.5;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-5); }
+  .site-header { padding: var(--space-4) 0; border-bottom: 1px solid var(--border-default); background: var(--bg-canvas); }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
+  .brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .brand-mark { width: 9px; height: 9px; border-radius: var(--radius-pill); background: var(--accent-primary); }
+  .quota-pill {
+    background: var(--sage-soft); color: var(--sage-primary);
+    padding: 6px 12px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 700;
+  }
+
+  .notice-bar {
+    background: var(--bg-subtle); border-bottom: 1px solid var(--border-default);
+    padding: 8px 0; font-size: var(--text-xs); color: var(--ink-secondary);
+  }
+
+  .page-head {
+    padding: var(--space-6) 0 var(--space-4);
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--space-4);
+  }
+  .page-head h1 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 500; margin: 0 0 4px; }
+  .page-sub { font-size: var(--text-sm); color: var(--ink-secondary); }
+  .head-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+  .primary-btn {
+    min-height: 46px; padding: 0 18px; border: none; border-radius: var(--radius-md);
+    background: var(--accent-primary); color: var(--ink-inverse);
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px; cursor: pointer;
+  }
+  .primary-btn:hover { background: var(--accent-hover); }
+  .secondary-btn {
+    min-height: 46px; padding: 0 16px; border: 1px solid var(--border-strong); border-radius: var(--radius-md);
+    background: var(--bg-surface); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px; cursor: pointer;
+  }
+
+  /* Main Slider Stage */
+  .main-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: var(--space-6); padding-bottom: var(--space-12); align-items: start; }
+  .stage-card {
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-4);
+  }
+  .compare-box {
+    position: relative; width: 100%; aspect-ratio: 4/3; border-radius: var(--radius-md);
+    overflow: hidden; background: var(--bg-subtle); user-select: none;
+  }
+  .compare-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+  .before-layer { position: absolute; inset: 0; width: 48%; overflow: hidden; border-right: 2px solid var(--bg-surface); }
+  .before-layer img { width: 208.3%; max-width: none; }
+  .slider-knob {
+    position: absolute; top: 50%; left: 48%; transform: translate(-50%,-50%);
+    width: 44px; height: 44px; border-radius: var(--radius-pill);
+    background: var(--bg-surface); color: var(--ink-primary); box-shadow: var(--shadow-handle);
+    display: grid; place-items: center; pointer-events: none; z-index: 4;
+  }
+  .compare-box input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; margin: 0; }
+  .pill {
+    position: absolute; top: 12px; padding: 5px 10px; border-radius: var(--radius-pill);
+    font-size: var(--text-xs); font-weight: 600; background: var(--badge-dark); color: var(--ink-inverse); z-index: 5;
+  }
+  .pill-l { left: 12px; }
+  .pill-r { right: 12px; background: var(--badge-accent); }
+
+  .stage-foot {
+    margin-top: var(--space-3); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-2);
+    font-size: var(--text-xs); color: var(--ink-secondary);
+  }
+  .drift-link { color: var(--accent-primary); font-weight: 600; text-decoration: underline; cursor: pointer; background: none; border: none; padding: 0; font-size: var(--text-xs); }
+
+  /* Plant Guide Card */
+  .plant-card {
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-5);
+  }
+  .plant-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); margin-bottom: var(--space-3); }
+  .plant-head h2 { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 500; margin: 0; }
+  .zone-chip { background: var(--sage-soft); color: var(--sage-primary); padding: 4px 10px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 700; }
+  .plant-row { display: flex; justify-content: space-between; gap: var(--space-3); padding: 11px 0; border-bottom: 1px solid var(--bg-subtle); }
+  .plant-row:last-of-type { border-bottom: none; }
+  .plant-name { font-size: var(--text-sm); font-weight: 600; }
+  .plant-latin { font-size: var(--text-xs); font-style: italic; color: var(--ink-secondary); }
+  .plant-meta { font-size: var(--text-xs); color: var(--ink-secondary); text-align: right; white-space: nowrap; }
+  .pdf-btn { width: 100%; margin-top: var(--space-4); }
+
+  /* 4-Style Comparison Board */
+  .board-sec { padding: var(--space-8) 0 var(--space-16); border-top: 1px solid var(--border-default); }
+  .board-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3); margin-bottom: var(--space-5); }
+  .board-head h2 { font-family: var(--font-display); font-size: var(--text-xl); margin: 0; }
+  .board-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
+  .board-item {
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-md); overflow: hidden;
+  }
+  .board-item img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+  .board-cap { padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; font-size: var(--text-xs); font-weight: 600; }
+
+  @media (max-width: 900px) {
+    .container { padding: 0 var(--space-4); }
+    .main-grid { grid-template-columns: 1fr; }
+    .board-grid { grid-template-columns: repeat(2, 1fr); }
+    .head-actions { width: 100%; }
+    .head-actions .primary-btn, .head-actions .secondary-btn { flex: 1; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span>TrueYard</a>
+      <span class="quota-pill">Complete Plan · 39 HD designs left</span>
+    </div>
+  </header>
+
+  <div class="notice-bar">
+    <div class="container">
+      <strong>Visual inspiration &amp; USDA Zone 8b plant reference only</strong> — not a construction blueprint or contractor quote.
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h1>Your Backyard Ideas · Zone 8b (78704)</h1>
+        <div class="page-sub">Cottage Garden &amp; Native Perennials · Low-Maintenance Hardscape · HD Watermark-Free</div>
+      </div>
+      <div class="head-actions">
+        <button class="secondary-btn" type="button"><i class="ph ph-arrows-clockwise"></i> Try Another Style (uses 1 · 39 left)</button>
+        <button class="primary-btn" type="button"><i class="ph ph-download-simple"></i> Download 2K HD Image</button>
+      </div>
+    </div>
+
+    <div class="main-grid">
+      <div class="stage-card">
+        <div class="compare-box" id="res-cmp">
+          <img src="../assets/sample-fence-after.jpg" alt="HD redesigned backyard keeping wooden fence intact">
+          <div class="before-layer" id="res-before">
+            <img src="../assets/sample-fence-before.jpg" alt="Original backyard photo">
+          </div>
+          <div class="slider-knob" id="res-knob"><i class="ph ph-arrows-left-right"></i></div>
+          <input type="range" id="res-range" min="4" max="96" value="48" aria-label="Compare before and after">
+          <span class="pill pill-l">Before</span>
+          <span class="pill pill-r">HD · Unlocked</span>
+        </div>
+        <div class="stage-foot">
+          <span>Saved for 180 days (download anytime before privacy auto-cleanup)</span>
+          <button class="drift-link" type="button">House or fence shifted? Re-render free (1/photo)</button>
+        </div>
+      </div>
+
+      <aside class="plant-card">
+        <div class="plant-head">
+          <h2>USDA Plant Guide</h2>
+          <span class="zone-chip">Zone 8b · 78704</span>
+        </div>
+        <div class="plant-row">
+          <div><div class="plant-name">1. Texas Sage</div><div class="plant-latin">Leucophyllum frutescens</div></div>
+          <div class="plant-meta">Full Sun · 4–5 ft<br>Low Water</div>
+        </div>
+        <div class="plant-row">
+          <div><div class="plant-name">2. Gulf Muhly Grass</div><div class="plant-latin">Muhlenbergia capillaris</div></div>
+          <div class="plant-meta">Full Sun · 3 ft<br>Drought Tolerant</div>
+        </div>
+        <div class="plant-row">
+          <div><div class="plant-name">3. Red Yucca</div><div class="plant-latin">Hesperaloe parviflora</div></div>
+          <div class="plant-meta">Full Sun · 3–4 ft<br>Low Maintenance</div>
+        </div>
+        <div class="plant-row">
+          <div><div class="plant-name">4. Autumn Sage</div><div class="plant-latin">Salvia greggii</div></div>
+          <div class="plant-meta">Full Sun · 2–3 ft<br>Pollinator Friendly</div>
+        </div>
+        <button class="primary-btn pdf-btn" type="button"><i class="ph ph-file-pdf"></i> Download USDA Plant Guide PDF</button>
+      </aside>
+    </div>
+
+    <section class="board-sec">
+      <div class="board-head">
+        <h2>4-Style Side-by-Side Comparison Board</h2>
+        <button class="secondary-btn" type="button"><i class="ph ph-squares-four"></i> Generate 4 Styles (uses 4 designs)</button>
+      </div>
+      <div class="board-grid">
+        <div class="board-item">
+          <img src="../assets/sample-fence-after.jpg" alt="Native Cottage style">
+          <div class="board-cap"><span>Native Cottage</span><i class="ph ph-download-simple"></i></div>
+        </div>
+        <div class="board-item">
+          <img src="../assets/sample-garden-after.jpg" alt="Modern Low-Maintenance style">
+          <div class="board-cap"><span>Modern Gravel</span><i class="ph ph-download-simple"></i></div>
+        </div>
+        <div class="board-item">
+          <img src="../assets/sample-brick-after.jpg" alt="Classic Curb Appeal style">
+          <div class="board-cap"><span>Classic Border</span><i class="ph ph-download-simple"></i></div>
+        </div>
+        <div class="board-item">
+          <img src="../assets/sample-fence-after.jpg" alt="Drought-Tolerant style">
+          <div class="board-cap"><span>Drought-Tolerant</span><i class="ph ph-download-simple"></i></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<script>
+const r = document.getElementById('res-range');
+const bl = document.getElementById('res-before');
+const bi = bl.querySelector('img');
+const kn = document.getElementById('res-knob');
+function upd(v) {
+  bl.style.width = v + '%';
+  bi.style.width = (10000 / Math.max(v, 1)) + '%';
+  kn.style.left = v + '%';
+}
+r.addEventListener('input', e => upd(Number(e.target.value)));
+upd(48);
+</script>
+</body>
+</html>

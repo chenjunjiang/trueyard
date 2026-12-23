@@ -1,0 +1,1395 @@
+{
+ "topic": "ai consumer tools",
+ "market": "us",
+ "seeds": [
+  "ai face rating",
+  "ai color analysis",
+  "ai headshot generator",
+  "ai photo editor",
+  "ai video generator",
+  "ai image to video",
+  "ai tattoo generator",
+  "ai interior design",
+  "ai hairstyle",
+  "ai baby generator",
+  "ai palm reading",
+  "ai humanizer",
+  "ai detector",
+  "ai homework helper",
+  "ai resume builder"
+ ],
+ "created": "2026-12-18",
+ "rows": [
+  {
+   "domain": "cleverhumanizer.ai",
+   "sources": [
+    "DataForSEO 前十竞品",
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 Clever AI Detector / humanizer"
+   ],
+   "serp": {
+    "etv": 505893.16002239933,
+    "keywords": 2,
+    "avg_position": 5,
+    "visibility": 1.2,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2025-11-21",
+   "first_archive": "2025-12-03",
+   "age_months": 13,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "toolify_visits": "11.9M",
+   "toolify_growth": "+38.45%",
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     698850.0,
+     1374000.0,
+     2902000.0,
+     5927000.0,
+     8565000.0,
+     11850000.0
+    ],
+    "start_month": "2026-07",
+    "last3": 8780667,
+    "prev3": 1658283,
+    "change": 4.295,
+    "label": "在涨",
+    "peak": 11850000.0,
+    "total": 31316850.0,
+    "window": 3,
+    "last_mom": 0.384,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "raphael.app",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 1039.747059577911,
+    "keywords": 3,
+    "avg_position": 22.666666666666668,
+    "visibility": 0.5,
+    "top_keywords": [
+     "ai image to video",
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2025-01-10",
+   "first_archive": "2025-01-14",
+   "age_months": 23,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     1239000.0,
+     1139000.0,
+     1187000.0,
+     1152000.0,
+     1788000.0,
+     2334000.0
+    ],
+    "start_month": "早于2026-06",
+    "last3": 1758000,
+    "prev3": 1188333,
+    "change": 0.479,
+    "label": "在涨",
+    "peak": 2334000.0,
+    "total": 8839000.0,
+    "window": 3,
+    "last_mom": 0.305,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "vidogrid.ai",
+   "sources": [
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 视频/图片"
+   ],
+   "toolify_visits": "1.5M",
+   "toolify_growth": "+5827.43%",
+   "registered": "2026-10-02",
+   "first_archive": "2026-10-02",
+   "age_months": 2,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     24464.0,
+     1450000.0
+    ],
+    "start_month": "2026-11",
+    "last3": 491488,
+    "prev3": 0,
+    "change": null,
+    "label": "刚起量",
+    "peak": 1450000.0,
+    "total": 1474464.0,
+    "window": 3,
+    "last_mom": 58.271,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "ahaboard.ai",
+   "sources": [
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 白板/效率"
+   ],
+   "toolify_visits": "853.6K",
+   "toolify_growth": "+20592%",
+   "registered": "2026-10-20",
+   "first_archive": "2026-10-20",
+   "age_months": 2,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     4125.0,
+     853561.0
+    ],
+    "start_month": "2026-11",
+    "last3": 285895,
+    "prev3": 0,
+    "change": null,
+    "label": "刚起量",
+    "peak": 853561.0,
+    "total": 857686.0,
+    "window": 3,
+    "last_mom": 205.924,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "deevid.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 2714.488239560363,
+    "keywords": 2,
+    "avg_position": 13,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2024-12-26",
+   "first_archive": "2024-12-26",
+   "age_months": 24,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     3572000.0,
+     3772000.0,
+     3557000.0,
+     3425000.0,
+     3441000.0,
+     2799000.0
+    ],
+    "start_month": "早于2026-06",
+    "last3": 3221667,
+    "prev3": 3633667,
+    "change": -0.113,
+    "label": "持平",
+    "peak": 3772000.0,
+    "total": 20566000.0,
+    "window": 3,
+    "last_mom": -0.187,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "zerogpt.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 2498329.8443051027,
+    "keywords": 2,
+    "avg_position": 4.5,
+    "visibility": 1.3,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2023-01-05",
+   "first_archive": "2023-01-18",
+   "age_months": 47,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "quillbot.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 950305.1222739102,
+    "keywords": 3,
+    "avg_position": 4.666666666666667,
+    "visibility": 1.9,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer",
+     "ai photo editor"
+    ]
+   },
+   "registered": "2017-12-21",
+   "first_archive": "2017-12-28",
+   "age_months": 108,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "grammarly.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 272873.608311283,
+    "keywords": 3,
+    "avg_position": 15,
+    "visibility": 1.1,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer",
+     "ai resume builder"
+    ]
+   },
+   "registered": "2009-07-01",
+   "first_archive": "2009-12-07",
+   "age_months": 209,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "solvely.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 115080.82721301769,
+    "keywords": 2,
+    "avg_position": 9,
+    "visibility": 0.45,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2023-09-21",
+   "first_archive": "2024-04-14",
+   "age_months": 39,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "phrasly.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 81130.67204399766,
+    "keywords": 2,
+    "avg_position": 8,
+    "visibility": 0.6,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2023-06-16",
+   "first_archive": "2023-07-17",
+   "age_months": 42,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "adobe.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 54707.23768227655,
+    "keywords": 8,
+    "avg_position": 7.375,
+    "visibility": 5.800000000000001,
+    "top_keywords": [
+     "ai hairstyle",
+     "ai headshot generator",
+     "ai image to video",
+     "ai interior design",
+     "ai photo editor",
+     "ai resume builder",
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "1986-11-17",
+   "first_archive": "1996-10-22",
+   "age_months": 481,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "scribbr.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 48333.82358098771,
+    "keywords": 2,
+    "avg_position": 12,
+    "visibility": 0.25,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2008-05-22",
+   "first_archive": "2008-09-21",
+   "age_months": 223,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "higgsfield.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 47598.076994931194,
+    "keywords": 2,
+    "avg_position": 5.5,
+    "visibility": 1.1,
+    "top_keywords": [
+     "ai headshot generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2023-06-07",
+   "first_archive": "2023-11-13",
+   "age_months": 42,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "canva.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 45224.99773435023,
+    "keywords": 8,
+    "avg_position": 3.625,
+    "visibility": 5.8999999999999995,
+    "top_keywords": [
+     "ai hairstyle",
+     "ai headshot generator",
+     "ai image to video",
+     "ai interior design",
+     "ai photo editor",
+     "ai resume builder",
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2001-05-05",
+   "first_archive": "2004-02-15",
+   "age_months": 307,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "humanizeai.pro",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 42021.47965584223,
+    "keywords": 2,
+    "avg_position": 15,
+    "visibility": 0.6,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2024-01-21",
+   "first_archive": "2024-01-21",
+   "age_months": 35,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "notegpt.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 40096.29510636254,
+    "keywords": 7,
+    "avg_position": 26.285714285714285,
+    "visibility": 1.9,
+    "top_keywords": [
+     "ai detector",
+     "ai face rating",
+     "ai headshot generator",
+     "ai homework helper",
+     "ai humanizer",
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2023-04-06",
+   "first_archive": "2023-04-06",
+   "age_months": 44,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "surfer.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 19812.469851629066,
+    "keywords": 2,
+    "avg_position": 23.5,
+    "visibility": 0,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2017-12-16",
+   "first_archive": "2019-12-08",
+   "age_months": 108,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "picsart.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 18934.46155926066,
+    "keywords": 3,
+    "avg_position": 13,
+    "visibility": 1.3,
+    "top_keywords": [
+     "ai photo editor",
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2007-03-17",
+   "first_archive": "2008-03-21",
+   "age_months": 237,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "deepai.org",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 16901.39117123074,
+    "keywords": 4,
+    "avg_position": 26,
+    "visibility": 0.75,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer",
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2016-11-30",
+   "first_archive": "2018-01-18",
+   "age_months": 121,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "monica.im",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 14317.312504717316,
+    "keywords": 3,
+    "avg_position": 22.666666666666668,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai detector",
+     "ai headshot generator",
+     "ai humanizer"
+    ]
+   },
+   "registered": "",
+   "first_archive": "2023-02-25",
+   "age_months": "",
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "注册日期未观察；网页存档 2023 年就有，按老站算",
+   "age_checked": true
+  },
+  {
+   "domain": "decopy.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 12177.869042901062,
+    "keywords": 3,
+    "avg_position": 24.666666666666668,
+    "visibility": 0.6,
+    "top_keywords": [
+     "ai detector",
+     "ai homework helper",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2024-05-15",
+   "first_archive": "2024-05-15",
+   "age_months": 31,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "chatgpt.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 11889.990676463345,
+    "keywords": 3,
+    "avg_position": 34.333333333333336,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai detector",
+     "ai humanizer",
+     "ai resume builder"
+    ]
+   },
+   "registered": "2022-11-30",
+   "first_archive": "2022-12-03",
+   "age_months": 49,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "zapier.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 8907.861045028407,
+    "keywords": 4,
+    "avg_position": 33,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai detector",
+     "ai photo editor",
+     "ai resume builder",
+     "ai video generator"
+    ]
+   },
+   "registered": "2011-10-30",
+   "first_archive": "2011-11-17",
+   "age_months": 182,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "humbot.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 8026.216212549953,
+    "keywords": 3,
+    "avg_position": 40.666666666666664,
+    "visibility": 0,
+    "top_keywords": [
+     "ai detector",
+     "ai homework helper",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2023-12-11",
+   "first_archive": "2023-12-21",
+   "age_months": 36,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "openart.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 7100.855073172687,
+    "keywords": 2,
+    "avg_position": 9.5,
+    "visibility": 0.65,
+    "top_keywords": [
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2022-08-13",
+   "first_archive": "2022-08-19",
+   "age_months": 52,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "edubrain.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 4267.651748392782,
+    "keywords": 2,
+    "avg_position": 17.5,
+    "visibility": 0.4,
+    "top_keywords": [
+     "ai homework helper",
+     "ai humanizer"
+    ]
+   },
+   "registered": "2024-02-16",
+   "first_archive": "2018-07-01",
+   "age_months": 34,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "kling.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 4008.414764142747,
+    "keywords": 2,
+    "avg_position": 21,
+    "visibility": 0.3,
+    "top_keywords": [
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2022-06-05",
+   "first_archive": "2023-10-23",
+   "age_months": 54,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "imagine.art",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 3242.2936188733865,
+    "keywords": 4,
+    "avg_position": 21,
+    "visibility": 0.5,
+    "top_keywords": [
+     "ai hairstyle",
+     "ai interior design",
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2023-04-24",
+   "first_archive": "2023-05-01",
+   "age_months": 44,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "felo.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 3076.462406511903,
+    "keywords": 2,
+    "avg_position": 9.5,
+    "visibility": 0.45,
+    "top_keywords": [
+     "ai image to video",
+     "ai video generator"
+    ]
+   },
+   "registered": "2023-07-15",
+   "first_archive": "2024-03-02",
+   "age_months": 41,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "heygen.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 2735.9295213105042,
+    "keywords": 2,
+    "avg_position": 12,
+    "visibility": 0.75,
+    "top_keywords": [
+     "ai image to video",
+     "ai video generator"
+    ]
+   },
+   "registered": "2015-10-19",
+   "first_archive": "2013-06-06",
+   "age_months": 134,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "pixlr.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 2496.326106930604,
+    "keywords": 3,
+    "avg_position": 13.666666666666666,
+    "visibility": 0.30000000000000004,
+    "top_keywords": [
+     "ai image to video",
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2007-07-19",
+   "first_archive": "2006-02-02",
+   "age_months": 233,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "leonardo.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 1910.398552274457,
+    "keywords": 3,
+    "avg_position": 16,
+    "visibility": 0.35,
+    "top_keywords": [
+     "ai image to video",
+     "ai photo editor",
+     "ai video generator"
+    ]
+   },
+   "registered": "2019-01-08",
+   "first_archive": "2016-09-06",
+   "age_months": 95,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "artlist.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 935.2221628734478,
+    "keywords": 2,
+    "avg_position": 19,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai image to video",
+     "ai video generator"
+    ]
+   },
+   "registered": "2017-02-07",
+   "first_archive": "2016-01-09",
+   "age_months": 118,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "magichour.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 924.6368779644328,
+    "keywords": 3,
+    "avg_position": 17,
+    "visibility": 0.6,
+    "top_keywords": [
+     "ai headshot generator",
+     "ai image to video",
+     "ai photo editor"
+    ]
+   },
+   "registered": "2023-01-22",
+   "first_archive": "2023-03-30",
+   "age_months": 47,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "perfectcorp.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 699.4582356062785,
+    "keywords": 2,
+    "avg_position": 22,
+    "visibility": 0.8,
+    "top_keywords": [
+     "ai hairstyle",
+     "ai photo editor"
+    ]
+   },
+   "registered": "2009-06-09",
+   "first_archive": "2001-05-01",
+   "age_months": 210,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "aragon.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 597.5116167455478,
+    "keywords": 2,
+    "avg_position": 6,
+    "visibility": 1,
+    "top_keywords": [
+     "ai hairstyle",
+     "ai headshot generator"
+    ]
+   },
+   "registered": "2022-10-09",
+   "first_archive": "2022-10-18",
+   "age_months": 50,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "cutout.pro",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 587.712365840578,
+    "keywords": 5,
+    "avg_position": 27.4,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai color analysis",
+     "ai face rating",
+     "ai headshot generator",
+     "ai photo editor",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2020-08-24",
+   "first_archive": "2020-12-15",
+   "age_months": 76,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "visualgpt.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 513.3986128058716,
+    "keywords": 5,
+    "avg_position": 18.8,
+    "visibility": 0.7,
+    "top_keywords": [
+     "ai hairstyle",
+     "ai headshot generator",
+     "ai interior design",
+     "ai photo editor",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2024-11-18",
+   "first_archive": "2023-03-12",
+   "age_months": 25,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "fotor.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 484.8193798544314,
+    "keywords": 5,
+    "avg_position": 13.8,
+    "visibility": 0.9,
+    "top_keywords": [
+     "ai face rating",
+     "ai hairstyle",
+     "ai headshot generator",
+     "ai photo editor",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2004-03-29",
+   "first_archive": "2003-03-27",
+   "age_months": 273,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "remaker.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 352.5422038085874,
+    "keywords": 2,
+    "avg_position": 20.5,
+    "visibility": 0.3,
+    "top_keywords": [
+     "ai photo editor",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2023-05-10",
+   "first_archive": "2023-07-20",
+   "age_months": 43,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "pixelbin.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 329.3035749653722,
+    "keywords": 3,
+    "avg_position": 24.666666666666668,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai headshot generator",
+     "ai photo editor",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2021-09-16",
+   "first_archive": "2021-12-21",
+   "age_months": 63,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "magicshot.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 179.19093708753246,
+    "keywords": 3,
+    "avg_position": 49.333333333333336,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai headshot generator",
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2023-08-21",
+   "first_archive": "2024-04-16",
+   "age_months": 40,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "media.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 159.1275054958048,
+    "keywords": 5,
+    "avg_position": 42,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai color analysis",
+     "ai face rating",
+     "ai palm reading",
+     "ai tattoo generator",
+     "ai video generator"
+    ]
+   },
+   "registered": "2008-08-25",
+   "first_archive": "2010-11-24",
+   "age_months": 220,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "iweaver.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 116.97553880395188,
+    "keywords": 2,
+    "avg_position": 22,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai homework helper",
+     "ai palm reading"
+    ]
+   },
+   "registered": "2024-03-08",
+   "first_archive": "2024-05-22",
+   "age_months": 33,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "poe.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 91.73454331728959,
+    "keywords": 3,
+    "avg_position": 33,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai color analysis",
+     "ai interior design",
+     "ai photo editor"
+    ]
+   },
+   "registered": "2002-04-25",
+   "first_archive": "1996-12-18",
+   "age_months": 296,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "overchat.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 25.219671158737263,
+    "keywords": 4,
+    "avg_position": 37.5,
+    "visibility": 0,
+    "top_keywords": [
+     "ai color analysis",
+     "ai face rating",
+     "ai palm reading",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2024-11-11",
+   "first_archive": "2024-11-22",
+   "age_months": 25,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "wizgenerator.com",
+   "sources": [
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 AI writing"
+   ],
+   "toolify_visits": "3.4M",
+   "toolify_growth": "+89.66%",
+   "registered": "2024-06-27",
+   "first_archive": "2024-07-18",
+   "age_months": 30,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "lovescape.com",
+   "sources": [
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 AI companion"
+   ],
+   "toolify_visits": "44.6M",
+   "toolify_growth": "+46.80%",
+   "registered": "2001-07-18",
+   "first_archive": "1996-12-22",
+   "age_months": 305,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "emochi.com",
+   "sources": [
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 AI roleplay"
+   ],
+   "toolify_visits": "46.0M",
+   "toolify_growth": "+29.63%",
+   "registered": "2014-04-27",
+   "first_archive": "2004-03-25",
+   "age_months": 152,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "dictanote.co",
+   "sources": [
+    "Toolify"
+   ],
+   "notes": [
+    "Toolify榜单 语音转文字/笔记"
+   ],
+   "toolify_visits": "1.1M",
+   "toolify_growth": "+602.93%",
+   "registered": "2013-05-30",
+   "first_archive": "2013-08-20",
+   "age_months": 163,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  }
+ ],
+ "metas": [
+  {
+   "step": "competitors",
+   "provider": "aisa",
+   "transport": "AIsa（HTTP 直连）",
+   "date": "2026-12-18",
+   "requests": 1,
+   "failed": 0,
+   "cost_usd": 0.018
+  }
+ ]
+}

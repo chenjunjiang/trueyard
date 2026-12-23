@@ -1,0 +1,1989 @@
+{
+ "code": 200,
+ "request_id": "95b9f2fc-3149-4962-b730-2ea092f597bf",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:21",
+ "time_stamp": 1797999921,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/95b9f2fc-3149-4962-b730-2ea092f597bf?sign=79a939b1b91bc43ba40219912cdda344a2745d839332db30001b281d64a797ee",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "ai yard design scam",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_59o8jaqp",
+      "name": "0x582",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      }
+     },
+     "awardings": [
+      {
+       "award": {
+        "id": "award_free_popcorn_2",
+        "name": "Popcorn",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_64.png"
+        },
+        "tags": [
+         "award:legacy",
+         "award:unlimited_free",
+         "award:sort:50",
+         "award:quick_give"
+        ]
+       },
+       "total": 2
+      },
+      {
+       "award": {
+        "id": "award_free_bravo",
+        "name": "Bravo",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_64.png"
+        },
+        "tags": [
+         "award:quick_give",
+         "award:unlimited_free",
+         "award:legacy",
+         "award:sort:10"
+        ]
+       },
+       "total": 2
+      },
+      {
+       "award": {
+        "id": "award_free_mindblown",
+        "name": "Mindblown",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_64.png"
+        },
+        "tags": [
+         "award:sort:30",
+         "award:legacy",
+         "award:unlimited_free",
+         "award:quick_give"
+        ]
+       },
+       "total": 1
+      }
+     ],
+     "commentCount": 3493,
+     "content": {
+      "markdown": "They say they have human designers and I will feel terrible if I’m wrong. But everything they have sent me so far looks to me like it’s done with AI. This is just one example. What do you think?"
+     },
+     "createdAt": "2026-12-21T21:53:07.114000+0000",
+     "domain": "reddit.com",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"90% Sure AI\"}]",
+      "template": {
+       "backgroundColor": "#FC5A03",
+       "id": "14948c38-b5a9-11f0-8297-da097bdc8fb7",
+       "isEditable": false
+      },
+      "text": "90% Sure AI",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "gallery": {
+      "items": [
+       {
+        "id": "1125577767",
+        "media": {
+         "height": 2871,
+         "id": "v1ogtzmzhz8i1",
+         "large": {
+          "dimensions": {
+           "height": 386,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=320&auto=webp&s=7b9134268a2e621a9b220e6cac523066041ae72d"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 260,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=216&auto=webp&s=46d518c9f0dad647fcb4283b4fdb0c003154eb93"
+         },
+         "mimetype": "image/jpeg",
+         "small": {
+          "dimensions": {
+           "height": 130,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=108&auto=webp&s=6d45775c50a2d382881efbc9840558409292a1b8"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/v1ogtzmzhz8i1.jpeg",
+         "userId": "t2_59o8jaqp",
+         "width": 2377,
+         "xlarge": {
+          "dimensions": {
+           "height": 773,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=640&auto=webp&s=e537fa86a076b97b8160533814c13517628d7fa2"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1159,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=960&auto=webp&s=aa54788174925e51480f8d68f0890a1e9f0b824b"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1304,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=1080&auto=webp&s=d56cc6b28fddebf87d3f61a8d70461d081e2b8b7"
+         }
+        }
+       },
+       {
+        "id": "1125577768",
+        "media": {
+         "height": 2556,
+         "id": "0okle5nzhz8i1",
+         "large": {
+          "dimensions": {
+           "height": 693,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/0okle5nzhz8i1.png?width=320&auto=webp&s=67c5171886311021371f1b01a2febb9be9284871"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 468,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/0okle5nzhz8i1.png?width=216&auto=webp&s=ac019385d3f812fc8a822c113db7e6953fe74b5c"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/0okle5nzhz8i1.png?width=108&auto=webp&s=d9cc2bc66593aad655459201d373d80090264635"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/0okle5nzhz8i1.png",
+         "userId": "t2_59o8jaqp",
+         "width": 1179,
+         "xlarge": {
+          "dimensions": {
+           "height": 1387,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/0okle5nzhz8i1.png?width=640&auto=webp&s=7a159539eb71323d3e645f81bb6f39c70709a53c"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2081,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/0okle5nzhz8i1.png?width=960&auto=webp&s=5ec9c5db9d214f13c5ee842b0832d7f91ffd7d3f"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2341,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/0okle5nzhz8i1.png?width=1080&auto=webp&s=5a67e70ac3c9518a78660d434655e0a87d47a199"
+         }
+        }
+       },
+       {
+        "id": "1125577769",
+        "media": {
+         "height": 2037,
+         "id": "5u0wt1nzhz8i1",
+         "large": {
+          "dimensions": {
+           "height": 552,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/5u0wt1nzhz8i1.jpeg?width=320&auto=webp&s=541cf2028de5d0a107e6c201eccec1a128ad2972"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 373,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/5u0wt1nzhz8i1.jpeg?width=216&auto=webp&s=dee678b49c6fa5f115e2977412147296653af863"
+         },
+         "mimetype": "image/jpeg",
+         "small": {
+          "dimensions": {
+           "height": 186,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/5u0wt1nzhz8i1.jpeg?width=108&auto=webp&s=af4a44df3f60f87a46e519a32c07f41a0f6d6f84"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/5u0wt1nzhz8i1.jpeg",
+         "userId": "t2_59o8jaqp",
+         "width": 1179,
+         "xlarge": {
+          "dimensions": {
+           "height": 1105,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/5u0wt1nzhz8i1.jpeg?width=640&auto=webp&s=ace8584adc28abf8236c161eed1978737721aba3"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1658,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/5u0wt1nzhz8i1.jpeg?width=960&auto=webp&s=1117533d39020aff5b504d329122f08249b3d9c8"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1865,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/5u0wt1nzhz8i1.jpeg?width=1080&auto=webp&s=6164f710afdabb82a423def4700f5d6b12fa16cd"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1yqj16x",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": true,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.476230+0000",
+      "url": "https://www.reddit.com/gallery/1yqj16x"
+     },
+     "permalink": "/r/isitAI/comments/1yqj16x/paying_7000_to_a_design_agency_i_suspect/",
+     "postTitle": "Paying $7,000 to a design agency, I suspect everything they have sent me so far is AI",
+     "score": 11672,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "r/isthisAIcirclejerk is that way"
+       },
+       "emoji": {
+        "name": "snoo_hug",
+        "url": "https://emoji.redditmedia.com/wqivmcpjaezz_t5_3nqvj/snoo_hug"
+       }
+      },
+      "id": "t5_7lwd8h",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "isitAI",
+      "prefixedName": "r/isitAI",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_7lwd8h/styles/bannerBackgroundImage_e5xvigdyoz7g1.png?frame=1&auto=webp&s=6cf9168bd6eacc770b03e5b0251f240e680e2bff",
+       "icon": "https://styles.redditmedia.com/t5_7lwd8h/styles/communityIcon_v9vs6hdyoz7g1.png?width=64&frame=1&auto=webp&s=9023fb01a0ca92976afddf7cdd3ee763f86ec0d6"
+      },
+      "subscribersCount": 99998,
+      "title": "isitAI",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/v1ogtzmzhz8i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=36b77f508c5a853fcdba0b86ebde6abcf5be1c1f"
+     },
+     "upvoteRatio": 0.8723516949152542,
+     "url": "https://www.reddit.com/gallery/1yqj16x"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_chhnawu7",
+      "name": "Lonely_Ad2906",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/19333366-e82c-4391-8d4d-7f64e7e46554.png"
+      }
+     },
+     "commentCount": 324,
+     "content": {
+      "markdown": "The drawing looks amazing and the logo also looks pretty nice but they seem almost too \"perfect\", my husband said i should post these on reddit and see what people think. Am i getting scammed here?"
+     },
+     "createdAt": "2026-12-22T06:31:43.851000+0000",
+     "domain": "reddit.com",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Solved\"}]",
+      "template": {
+       "backgroundColor": "#FF0000",
+       "id": "46979a36-fda6-11f1-b727-82b5c29b3491",
+       "isEditable": false
+      },
+      "text": "Solved",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "gallery": {
+      "items": [
+       {
+        "id": "1125863206",
+        "media": {
+         "height": 1024,
+         "id": "42i1pimi229i1",
+         "large": {
+          "dimensions": {
+           "height": 213,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/42i1pimi229i1.png?width=320&auto=webp&s=966b0bd6cd0bf028e0351b541387d314c83092e8"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 144,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/42i1pimi229i1.png?width=216&auto=webp&s=619cbda19f17fb8a4bdd84afd40bc544401711b9"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 72,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/42i1pimi229i1.png?width=108&auto=webp&s=a22a152852426ea9ddf503822f01bed08b95eea9"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/42i1pimi229i1.png",
+         "userId": "t2_chhnawu7",
+         "width": 1536,
+         "xlarge": {
+          "dimensions": {
+           "height": 426,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/42i1pimi229i1.png?width=640&auto=webp&s=a7f41f22bfd852ab5cdaa42ba13f787e1e20de28"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/42i1pimi229i1.png?width=960&auto=webp&s=bc13256673af49b817c3a7e180f0960793b76805"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/42i1pimi229i1.png?width=1080&auto=webp&s=254f71ca510961efac65e846eaaadfa1f4499288"
+         }
+        }
+       },
+       {
+        "id": "1125863207",
+        "media": {
+         "height": 1024,
+         "id": "4h39mimi229i1",
+         "large": {
+          "dimensions": {
+           "height": 213,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/4h39mimi229i1.png?width=320&auto=webp&s=1f114202fedf1cf6669acb1e0e9992aa7287265e"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 144,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/4h39mimi229i1.png?width=216&auto=webp&s=4d534d5ddb58b681d479ba0128a320e4dedf9d7d"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 72,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/4h39mimi229i1.png?width=108&auto=webp&s=8552049a854cec8b53d51edeb15fc7ff4b610a6b"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/4h39mimi229i1.png",
+         "userId": "t2_chhnawu7",
+         "width": 1536,
+         "xlarge": {
+          "dimensions": {
+           "height": 426,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/4h39mimi229i1.png?width=640&auto=webp&s=cdd504e0ac98737f44585e61118f9fe00a3edf7b"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/4h39mimi229i1.png?width=960&auto=webp&s=8fb8734351df7423f4c1d50049ff6cf8ce9a32d2"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/4h39mimi229i1.png?width=1080&auto=webp&s=a9fc880efcb10e2b3a047a5f4da8c549493e60a0"
+         }
+        }
+       },
+       {
+        "id": "1125863208",
+        "media": {
+         "height": 1198,
+         "id": "epy58imi229i1",
+         "large": {
+          "dimensions": {
+           "height": 378,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/epy58imi229i1.jpeg?width=320&auto=webp&s=2f9e7dc226b4153ff1323090c3e9e5ebd472775d"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 255,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/epy58imi229i1.jpeg?width=216&auto=webp&s=aaf712cd5ba6c21a0e814b778890b6324fb47370"
+         },
+         "mimetype": "image/jpeg",
+         "small": {
+          "dimensions": {
+           "height": 127,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/epy58imi229i1.jpeg?width=108&auto=webp&s=1309aa46243c2ccdbdaeabb05ca7c5e895d5f245"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/epy58imi229i1.jpeg",
+         "userId": "t2_chhnawu7",
+         "width": 1013,
+         "xlarge": {
+          "dimensions": {
+           "height": 756,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/epy58imi229i1.jpeg?width=640&auto=webp&s=3277d3c42eaac3b6057086c6f949e35fe5c2d460"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1135,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/epy58imi229i1.jpeg?width=960&auto=webp&s=d2181e8f45cde78f7dcb7be7aff14b82edc7af26"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1yqtdeo",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": true,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.476263+0000",
+      "url": "https://www.reddit.com/gallery/1yqtdeo"
+     },
+     "permalink": "/r/isitAI/comments/1yqtdeo/i_spent_900_for_a_logo_and_a_drawing_but_it_looks/",
+     "postTitle": "I spent $900 for a logo and a drawing but it looks \"too good\"",
+     "score": 126,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "r/isthisAIcirclejerk is that way"
+       },
+       "emoji": {
+        "name": "snoo_hug",
+        "url": "https://emoji.redditmedia.com/wqivmcpjaezz_t5_3nqvj/snoo_hug"
+       }
+      },
+      "id": "t5_7lwd8h",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "isitAI",
+      "prefixedName": "r/isitAI",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_7lwd8h/styles/bannerBackgroundImage_e5xvigdyoz7g1.png?frame=1&auto=webp&s=6cf9168bd6eacc770b03e5b0251f240e680e2bff",
+       "icon": "https://styles.redditmedia.com/t5_7lwd8h/styles/communityIcon_v9vs6hdyoz7g1.png?width=64&frame=1&auto=webp&s=9023fb01a0ca92976afddf7cdd3ee763f86ec0d6"
+      },
+      "subscribersCount": 99998,
+      "title": "isitAI",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "thumbnail": {
+      "dimensions": {
+       "height": 93,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/42i1pimi229i1.png?width=140&height=93&auto=webp&s=f2aecdede011f1f46cc8a5b6939a12abe837020a"
+     },
+     "upvoteRatio": 0.58311345646438,
+     "url": "https://www.reddit.com/gallery/1yqtdeo"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/52d9d3a2-c90e-4340-9436-22d9619b213f-headshot.png?width=50&height=50&auto=webp&s=6569a7835fd43f132cdd9c6bc3015029caa3e4a7"
+      },
+      "id": "t2_gha8vu96",
+      "name": "burnedout42069",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/52d9d3a2-c90e-4340-9436-22d9619b213f-headshot.png?auto=webp&s=bf3c587d447410c3cbc8bda2e804e8929ba1f495"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/52d9d3a2-c90e-4340-9436-22d9619b213f.png"
+      }
+     },
+     "commentCount": 700,
+     "content": {
+      "markdown": "The amount of ai generated shirt designs and now this is really mildly infuriating. I know it's not my money but she has no idea what's she's buying "
+     },
+     "createdAt": "2026-11-25T00:48:12.207000+0000",
+     "domain": "i.redd.it",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Context Provided - Spotlight\"}]",
+      "template": {
+       "backgroundColor": "transparent",
+       "id": "20ac254e-3920-11f1-b9cc-2eb4659f7216",
+       "isEditable": false
+      },
+      "text": "Context Provided - Spotlight",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1y4twa2",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "1hgcfx9mon3i1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 310,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=320&auto=webp&s=8cb241aa1a642d0a27f517cd42c3af23ade88df4"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 209,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=216&auto=webp&s=3c8eb2823dfd8f60831ddf6a6d05376a29b4eae5"
+       },
+       "small": {
+        "dimensions": {
+         "height": 104,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=108&auto=webp&s=c4359d9f3f5bb36239dcf9aab9019340a04bd3e9"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1047,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?auto=webp&s=887673b5098ccd469f9c4cb1315eb54e1f2b74fe"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 620,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=640&auto=webp&s=95b73d6b49a50cfce23be8b3ca23b4375e37f423"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 930,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=960&auto=webp&s=860d79617593ad307eee8fcaed1ade2c4cef3c48"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 1047,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=1080&auto=webp&s=f849d5c32d89a0307b7480ba9d6104916d0c747b"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.476139+0000",
+      "url": "https://i.redd.it/1hgcfx9mon3i1.jpeg"
+     },
+     "permalink": "/r/mildlyinfuriating/comments/1y4twa2/how_do_i_explain_to_my_mom_shes_buying_ai_slop/",
+     "postHint": "IMAGE",
+     "postTitle": "How do I explain to my mom she's buying ai slop/ been scammed?",
+     "score": 6908,
+     "subreddit": {
+      "id": "t5_2ubgg",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "mildlyinfuriating",
+      "prefixedName": "r/mildlyinfuriating",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ubgg/styles/bannerBackgroundImage_qhj1ts036d811.jpg?frame=1&auto=webp&format=pjpg&s=31363e2d75e0b81fbb67509be5f50f0b95fab763",
+       "icon": "https://styles.redditmedia.com/t5_2ubgg/styles/communityIcon_lkxajjefezh51.png?width=64&frame=1&auto=webp&s=bdfd65b2f59f7142ece138c6aeb5dd04be4ef92d",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/6EKfzU5PYmvE4USNgMZaBR6iCS5NnJ3YFTkZyPbXnZM.png"
+       },
+       "legacyPrimaryColor": "#FF8717"
+      },
+      "subscribersCount": 12868034.0,
+      "title": "jukmifgguggh",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "thumbnail": {
+      "dimensions": {
+       "height": 135,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/1hgcfx9mon3i1.jpeg?width=140&height=135&auto=webp&s=916d686c5bfed2a15c176bb44a6426c72fcb6a36"
+     },
+     "upvoteRatio": 0.9831192112339409,
+     "url": "https://i.redd.it/1hgcfx9mon3i1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_cbkjud/styles/profileIcon_ic3z96v96kth1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=1ff62f5660c642defdb8dace4e91939c4b14d57e"
+      },
+      "id": "t2_17m71x0e2o",
+      "name": "PizzaTheFox20",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_cbkjud/styles/profileIcon_ic3z96v96kth1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=7954c28e3a189551036b3556cf2480c533c09bd2"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 26,
+     "content": {
+      "markdown": "I don't usually give places like Temu or anything ai time of day, but a family member came across these yard flags and we were on the floor laughing about these for about 20 minutes. (They're from the same seller.) I screenshotted and edited a collage of some of the ones that absolutely killed me! I know Temu is ai capital of the internet, but come on...the person that is trying to sell these HAD to have noticed the flaws! "
+     },
+     "createdAt": "2026-01-03T21:28:35.675000+0000",
+     "domain": "reddit.com",
+     "flair": {
+      "template": {
+       "backgroundColor": "#E74C3C",
+       "id": "b5a2e694-783f-11f0-8ff3-8acfd9ade1ad",
+       "isEditable": false
+      },
+      "text": "Image Fail",
+      "textColor": "LIGHT",
+      "type": "text"
+     },
+     "gallery": {
+      "items": [
+       {
+        "id": "831186493",
+        "media": {
+         "height": 3464,
+         "id": "pindoxgqc7bg1",
+         "large": {
+          "dimensions": {
+           "height": 366,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/pindoxgqc7bg1.png?width=320&auto=webp&s=12bbb935068cbf919dfff5f897440728704550fe"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 247,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/pindoxgqc7bg1.png?width=216&auto=webp&s=f174587dfb5a050d87fa31f1f6450f9269ad695a"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 123,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/pindoxgqc7bg1.png?width=108&auto=webp&s=2406485a2bd2b4a4f5f5a2b818c1fa3e50d72fb4"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/pindoxgqc7bg1.png",
+         "userId": "t2_17m71x0e2o",
+         "width": 3026,
+         "xlarge": {
+          "dimensions": {
+           "height": 732,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/pindoxgqc7bg1.png?width=640&auto=webp&s=e9ad7393b0d4529fddd6e08d8ee7238aa94b20bb"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1098,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/pindoxgqc7bg1.png?width=960&auto=webp&s=4fe27bcb0aff11b953390e1694a5298b8968f99e"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1236,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/pindoxgqc7bg1.png?width=1080&auto=webp&s=e9ebe32c643268d0ab1179ddaeb1f93359f611d4"
+         }
+        }
+       },
+       {
+        "id": "831186494",
+        "media": {
+         "height": 2751,
+         "id": "2tq0kbuqc7bg1",
+         "large": {
+          "dimensions": {
+           "height": 254,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/2tq0kbuqc7bg1.png?width=320&auto=webp&s=7095941b499d01224cd5f71dcbde6a4a70596a1b"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 171,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/2tq0kbuqc7bg1.png?width=216&auto=webp&s=52aeea8760f6f91936e93dcd3f14f45d925c48df"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 85,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/2tq0kbuqc7bg1.png?width=108&auto=webp&s=e86e0d6a3e43f0f25723574a394aa4fcefa01bf1"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/2tq0kbuqc7bg1.png",
+         "userId": "t2_17m71x0e2o",
+         "width": 3464,
+         "xlarge": {
+          "dimensions": {
+           "height": 508,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/2tq0kbuqc7bg1.png?width=640&auto=webp&s=a89a904c71731240c5ae9d90ba7cbe975cc2b2ab"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 762,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/2tq0kbuqc7bg1.png?width=960&auto=webp&s=a794cda3d1de278efe08c36138e9a90219d51549"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 857,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/2tq0kbuqc7bg1.png?width=1080&auto=webp&s=07c85d1e905f12195c696737c9b574c116e87e53"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1q36pg1",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.476332+0000",
+      "url": "https://www.reddit.com/gallery/1q36pg1"
+     },
+     "permalink": "/r/aifails/comments/1q36pg1/surprisingly_bad_temu_yard_flag_designs/",
+     "postTitle": "Surprisingly bad Temu yard flag designs",
+     "score": 110,
+     "subreddit": {
+      "id": "t5_23r5rt",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "aifails",
+      "prefixedName": "r/aifails",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_23r5rt/styles/bannerBackgroundImage_n94507e1fyfc1.jpg?frame=1&auto=webp&format=pjpg&s=86a1cbd41e977dc20cd2ddc3f8e3f82f402f5d85",
+       "icon": "https://styles.redditmedia.com/t5_23r5rt/styles/communityIcon_uyvbwbnidyfc1.jpg?width=64&frame=1&auto=webp&s=b5452a3652dbd2a06b2c682ae05631444a6b4598"
+      },
+      "subscribersCount": 41505,
+      "title": "AI Fails ",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://b.thumbs.redditmedia.com/Sxyx-8Yg7UD61TaaxIFMgU2_2Up-h6PFIRXPsJtXeOM.jpg"
+     },
+     "upvoteRatio": 0.9910714285714286,
+     "url": "https://www.reddit.com/gallery/1q36pg1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_hdqmep3je",
+      "name": "winking_cow",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/8f1c96da-3f6e-4eea-bc3b-01c83de8ff5d.png"
+      }
+     },
+     "commentCount": 60,
+     "content": {
+      "markdown": "he used video in unboxing also from AI. I said iphone 16 but video is iphone 16 box but iphone 13 inside(throughout the video) \nI USED AI TO FOOL HIM ALSO HAHAHA. KARMA IS ON YOU FARINAS GADGET PH.\n\np.s. I used name, address, phone number fake\n\ncontext: https://www.reddit.com/r/ScammersPH/s/bhanUfoDMT"
+     },
+     "createdAt": "2026-06-30T10:53:47.681000+0000",
+     "domain": "reddit.com",
+     "flair": {
+      "template": {
+       "backgroundColor": "#EA0027",
+       "id": "fc74c612-fa17-11ed-a08a-4a4d6a7c535a",
+       "isEditable": false
+      },
+      "text": "Scammer Alert",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "gallery": {
+      "items": [
+       {
+        "id": "978596675",
+        "media": {
+         "height": 1792,
+         "id": "0p7z7arqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/0p7z7arqheah1.jpg?width=320&auto=webp&s=346e6ea4446cd6e88f67d69851495f82fc99ff97"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/0p7z7arqheah1.jpg?width=216&auto=webp&s=955103cf366a84a996075e655279a4c27d434787"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/0p7z7arqheah1.jpg?width=108&auto=webp&s=5c7853abb5cbc837966186c821607839b8acfa12"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/0p7z7arqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/0p7z7arqheah1.jpg?width=640&auto=webp&s=8ff90a0abc0ebc957a905784276d0b6badc3892d"
+         }
+        }
+       },
+       {
+        "id": "978596676",
+        "media": {
+         "height": 1792,
+         "id": "6ti30pqqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/6ti30pqqheah1.jpg?width=320&auto=webp&s=2fd693a0771188fe70eb8211e3a5063964f08ccb"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/6ti30pqqheah1.jpg?width=216&auto=webp&s=f9720dffe824b7ba574fdf97b0c9a8625f9ca5e3"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/6ti30pqqheah1.jpg?width=108&auto=webp&s=11eae55e04132355ee643682347e4afd216a415e"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/6ti30pqqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/6ti30pqqheah1.jpg?width=640&auto=webp&s=6c634640893648ddc0c797e134bdc68b582e8177"
+         }
+        }
+       },
+       {
+        "id": "978596677",
+        "media": {
+         "height": 1792,
+         "id": "oa9qaurqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/oa9qaurqheah1.jpg?width=320&auto=webp&s=5eee7cf835e2dfc5d0e3e7d1a72cef0b22043340"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/oa9qaurqheah1.jpg?width=216&auto=webp&s=b7aa676e54b1bfb2f44ea9c656b8045c87823d4d"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/oa9qaurqheah1.jpg?width=108&auto=webp&s=f4a7eccd0ca1bac2e75287c87d06ff7480c137d7"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/oa9qaurqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/oa9qaurqheah1.jpg?width=640&auto=webp&s=0d028e5a158faca7d2a094437cba074fce93b5fd"
+         }
+        }
+       },
+       {
+        "id": "978596678",
+        "media": {
+         "height": 1792,
+         "id": "8krggfoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/8krggfoqheah1.jpg?width=320&auto=webp&s=7b84c89eee69bd39e9f51ad70eba86becad65fa5"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/8krggfoqheah1.jpg?width=216&auto=webp&s=6b20e56f11b62f9040f48dab24d5c840516bd26b"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/8krggfoqheah1.jpg?width=108&auto=webp&s=231daa5868165b3c10e22fb5fb653f691fc398e4"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/8krggfoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/8krggfoqheah1.jpg?width=640&auto=webp&s=6817c961faf247a43415ecb13d9d805597a04d63"
+         }
+        }
+       },
+       {
+        "id": "978596679",
+        "media": {
+         "height": 1792,
+         "id": "yyyrixqqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/yyyrixqqheah1.jpg?width=320&auto=webp&s=29d6a14f94dea37de34fb7b83c28d0411924658e"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/yyyrixqqheah1.jpg?width=216&auto=webp&s=9ac184acdfd6251b8153e8a5a0fe705fad408627"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/yyyrixqqheah1.jpg?width=108&auto=webp&s=0a69f646bd51831b46feb91fc0974b062704c809"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/yyyrixqqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/yyyrixqqheah1.jpg?width=640&auto=webp&s=ab636aa335067fbde11157322a13172230a24f64"
+         }
+        }
+       },
+       {
+        "id": "978596680",
+        "media": {
+         "height": 1792,
+         "id": "vnkx2boqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/vnkx2boqheah1.jpg?width=320&auto=webp&s=4485414c404ee0954c6423c78210263c970d455e"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/vnkx2boqheah1.jpg?width=216&auto=webp&s=11a22139eb25ff4a6d11f8b70c8cf44135ded25a"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/vnkx2boqheah1.jpg?width=108&auto=webp&s=5e76b81e259494446c18a15ff8104a638abfb1a4"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/vnkx2boqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/vnkx2boqheah1.jpg?width=640&auto=webp&s=33a86aac03d8c9a7d1b6a32cad4c255e8fb75946"
+         }
+        }
+       },
+       {
+        "id": "978596681",
+        "media": {
+         "height": 1792,
+         "id": "6nxtztrqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/6nxtztrqheah1.jpg?width=320&auto=webp&s=0840c4feda46952f79548ab29798834fa8fa7ca8"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/6nxtztrqheah1.jpg?width=216&auto=webp&s=c3a5a3d3d8c0bac1cd7833eb6e6e82b3b888ecfa"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/6nxtztrqheah1.jpg?width=108&auto=webp&s=aafff939b366587f9a3c34be4c3e37fe06b2d5fe"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/6nxtztrqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/6nxtztrqheah1.jpg?width=640&auto=webp&s=c73d8b2e25e4cd109a7dd12338aee2dc21fad846"
+         }
+        }
+       },
+       {
+        "id": "978596682",
+        "media": {
+         "height": 1792,
+         "id": "yhcg9coqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/yhcg9coqheah1.jpg?width=320&auto=webp&s=cb029658804b4274c62634aa668d917d9b067ed3"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/yhcg9coqheah1.jpg?width=216&auto=webp&s=ec9d260b97f1d943289e1c05a0e608a0fee18fd3"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/yhcg9coqheah1.jpg?width=108&auto=webp&s=0dd123aac7fe64dd0476af40f8750634e0378028"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/yhcg9coqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/yhcg9coqheah1.jpg?width=640&auto=webp&s=3b3de81fb0f60ab6bf197f5fcce15674a6817464"
+         }
+        }
+       },
+       {
+        "id": "978596683",
+        "media": {
+         "height": 1792,
+         "id": "imjobboqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/imjobboqheah1.jpg?width=320&auto=webp&s=a225253441da6655fe4959f77694168e38d0fe71"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/imjobboqheah1.jpg?width=216&auto=webp&s=98a9e3c9b3263c81771d738a9cef5d2d6b534bf3"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/imjobboqheah1.jpg?width=108&auto=webp&s=53a2b311134bd9dc737217972e41862fdfe05459"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/imjobboqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/imjobboqheah1.jpg?width=640&auto=webp&s=78982a33c8d087e902449f4a67c29484adb6ffde"
+         }
+        }
+       },
+       {
+        "id": "978596684",
+        "media": {
+         "height": 1792,
+         "id": "a7gcjfoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/a7gcjfoqheah1.jpg?width=320&auto=webp&s=63aec10b66ee26bac0c0644d39de59b21b587bb8"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/a7gcjfoqheah1.jpg?width=216&auto=webp&s=a86953de6bd713fcecdc94373841c212599581c1"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/a7gcjfoqheah1.jpg?width=108&auto=webp&s=bfb02752d10a4c15eb2bbc9193d1d60579ee691f"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/a7gcjfoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/a7gcjfoqheah1.jpg?width=640&auto=webp&s=eeaafbfbacb0ee05b1c2b03da0dd7acdbebe1eb9"
+         }
+        }
+       },
+       {
+        "id": "978596685",
+        "media": {
+         "height": 1792,
+         "id": "9wa2tdoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/9wa2tdoqheah1.jpg?width=320&auto=webp&s=5e30fb84a19774d2661740dedac7684cf61e0fca"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/9wa2tdoqheah1.jpg?width=216&auto=webp&s=c7e60a2e08279b62fe33f6af2d064f851ef5ee2d"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/9wa2tdoqheah1.jpg?width=108&auto=webp&s=2b8fc131365fcc0e3ef5be784124226181728a96"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/9wa2tdoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/9wa2tdoqheah1.jpg?width=640&auto=webp&s=b00a62568fd023603deffe7856f3367e8571bd4f"
+         }
+        }
+       },
+       {
+        "id": "978596686",
+        "media": {
+         "height": 1792,
+         "id": "nz195doqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/nz195doqheah1.jpg?width=320&auto=webp&s=764ecabc85620d69dcb093a0b5cab3aa99c75953"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/nz195doqheah1.jpg?width=216&auto=webp&s=4c4f6f3411f2f396ffc2139e1ec30d8f8fd448fe"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/nz195doqheah1.jpg?width=108&auto=webp&s=866fba6f1259c0e2855e72f73fe9ab5e8dcf3af0"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/nz195doqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/nz195doqheah1.jpg?width=640&auto=webp&s=d095d2fa0309b6e8400f0e1dc7ea878b62c73e76"
+         }
+        }
+       },
+       {
+        "id": "978596687",
+        "media": {
+         "height": 1792,
+         "id": "am24tprqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/am24tprqheah1.jpg?width=320&auto=webp&s=dd1681deed564cd6b875afaa09da499b34338875"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/am24tprqheah1.jpg?width=216&auto=webp&s=35905b5a876ec6f184705bdf5d6562cf13411e86"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/am24tprqheah1.jpg?width=108&auto=webp&s=ab408b7f28b43bc45a4449f0fba0c59a2ea59afc"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/am24tprqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/am24tprqheah1.jpg?width=640&auto=webp&s=d75d0edc1eb02bba5fe66bda9bece4728673558c"
+         }
+        }
+       },
+       {
+        "id": "978596688",
+        "media": {
+         "height": 1792,
+         "id": "oi32cgoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/oi32cgoqheah1.jpg?width=320&auto=webp&s=25a156c3a01bb1d623d1978c648d76a6f1cc37c0"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/oi32cgoqheah1.jpg?width=216&auto=webp&s=62cf57fa3b028136336a635793fad6d0482e3c59"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/oi32cgoqheah1.jpg?width=108&auto=webp&s=a3a99f33e0700cea10dfbfcaebf8fe55b48287ef"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/oi32cgoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/oi32cgoqheah1.jpg?width=640&auto=webp&s=3cd11c15084fed45de70de69f956a2d3323edb20"
+         }
+        }
+       },
+       {
+        "id": "978596689",
+        "media": {
+         "height": 1792,
+         "id": "fk6yqgoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/fk6yqgoqheah1.jpg?width=320&auto=webp&s=074572bd2c068491728a737dd8268d1406055dd7"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/fk6yqgoqheah1.jpg?width=216&auto=webp&s=add7fe9764190ba070100af0cb394bf6752857a9"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/fk6yqgoqheah1.jpg?width=108&auto=webp&s=3923ef4392d1ea12d05cf6e23c54f89e1383b7be"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/fk6yqgoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/fk6yqgoqheah1.jpg?width=640&auto=webp&s=9e7c826bf0a8dca84cbd8fd9cc07d871977afa48"
+         }
+        }
+       },
+       {
+        "id": "978596690",
+        "media": {
+         "height": 1792,
+         "id": "qpyvmeoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/qpyvmeoqheah1.jpg?width=320&auto=webp&s=f6c6953fb823c4bf829bd63f7211158a9d60ec4c"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/qpyvmeoqheah1.jpg?width=216&auto=webp&s=c173ec433aefcc7ba6891761777605620c5863c7"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/qpyvmeoqheah1.jpg?width=108&auto=webp&s=da86de00cdd2cf5077e1418d3a92afbe7171d484"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/qpyvmeoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/qpyvmeoqheah1.jpg?width=640&auto=webp&s=dc2029a95246cac252477e9459470f9159121e4c"
+         }
+        }
+       },
+       {
+        "id": "978596691",
+        "media": {
+         "height": 1792,
+         "id": "t5zqahoqheah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/t5zqahoqheah1.jpg?width=320&auto=webp&s=178eeaa42765dd4ee5c355266c574c9d6411cf5d"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/t5zqahoqheah1.jpg?width=216&auto=webp&s=26330e730864795aa38541f0a4238dca372e9128"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/t5zqahoqheah1.jpg?width=108&auto=webp&s=714c7117538985fdc116adf850031e5cbb50bf57"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/t5zqahoqheah1.jpg",
+         "userId": "t2_hdqmep3je",
+         "width": 828,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/t5zqahoqheah1.jpg?width=640&auto=webp&s=f663d333edc063604ab61a85a97ffdc231612892"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1ujlveh",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": true,
+     "isTranslated": true,
+     "languageCode": "fil",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.475989+0000",
+      "url": "https://www.reddit.com/gallery/1ujlveh"
+     },
+     "permalink": "/r/ScammersPH/comments/1ujlveh/scamming_the_scammer_using_ai/",
+     "postTitle": "SCAMMING THE SCAMMER USING AI",
+     "score": 645,
+     "subreddit": {
+      "id": "t5_8glkmi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ScammersPH",
+      "prefixedName": "r/ScammersPH",
+      "subscribersCount": 101947,
+      "title": "ScammersPH",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/0p7z7arqheah1.jpg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=209fe71291b946b05baddfef1aa6a2fce29ca00d"
+     },
+     "translatedLanguage": "en-US",
+     "upvoteRatio": 0.9908675799086758,
+     "url": "https://www.reddit.com/gallery/1ujlveh"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_0",
+      "name": "[deleted]"
+     },
+     "commentCount": 59,
+     "content": {
+      "markdown": "\n\nSo I just gotta say… I never thought an AI would be the reason my yard looks like it belongs in a damn home magazine.\n\nI’ve spent the past few days working nonstop on my yard, and every single step of the way, ChatGPT was right there guiding me. I uploaded pics, described my vision (which was all over the place at first), and this thing gave me ideas on flower bed layouts, what plants stay green year-round, what flowers bloom in the summer, even how wide to make the beds so it looks balanced.\n\nI asked about which bushes to pair together, whether certain bricks would look tacky or classic, and if I should reuse some of my existing plants—and it gave me REAL advice, not just generic “do what makes you happy” nonsense. I'm talking about recommendations backed by climate zones, plant size expectations, color contrasts, seasonal changes, like, it knew its shit.\n\nThe before and after is actually wild. My yard used to look like a random patch of grass with some half-dead bushes. Now? Full beds, clean edging, bold azaleas and camellias, proper symmetry, and a front yard that makes people slow down when they pass by. And I enjoyed the process for once.\n\nBottom line: if you’re stuck on how to upgrade your yard and you don’t want to drop hundreds on a landscaping consult, ChatGPT is that secret weapon. I'm honestly still staring at my yard in disbelief like, “Damn… I did that? \n\nAnyone else use AI for stuff like this yet?\n\n"
+     },
+     "createdAt": "2025-04-30T01:10:20.637000+0000",
+     "domain": "self.OpenAI",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Question\"}]",
+      "template": {
+       "backgroundColor": "#EDEFF1",
+       "id": "cf21cb9e-2710-11ee-96be-3a516f63c833",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1kb4a8q",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.475965+0000",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/"
+     },
+     "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/",
+     "postTitle": "ChatGPT Helped Me Landscape My Yard, and I’m Honestly Blown Away by the Results",
+     "score": 71,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "[https://www.openai.com/](https://openai.com/) \\- [https://help.openai.com/](https://help.openai.com/en)"
+       },
+       "emoji": {
+        "name": "OpenAIWhite",
+        "url": "https://emoji.redditmedia.com/jifa286wo3db1_t5_3b9u5/OpenAIWhite"
+       }
+      },
+      "id": "t5_3b9u5",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "OpenAI",
+      "prefixedName": "r/OpenAI",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3b9u5/styles/mobileBannerImage_pdc36s5k2xhe1.png?frame=1&auto=webp&s=e8702e128de7d61c93aa96be8002370dad238c20",
+       "icon": "https://styles.redditmedia.com/t5_3b9u5/styles/communityIcon_sls3rtre3qxg1.png?width=64&frame=1&auto=webp&s=dbe06e723355824aed8a1e0170f0f6f21689d6d5",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/F8gBTHiacymSSUpFks8fsisubZAPLsPrR5vxAwdjLoU.png"
+       },
+       "legacyPrimaryColor": "#A5A4A4",
+       "primaryColor": "#A0A0A0"
+      },
+      "subscribersCount": 2937185.0,
+      "title": "OpenAI",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "upvoteRatio": 0.9176470588235294,
+     "url": "https://www.reddit.com/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_3l77fw/styles/profileIcon_snooaef9bfa4-484f-4ab9-bb87-c56d3cb5f7dd-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ffd6132329eb2680d01cca299dc5c960b27e7c09"
+      },
+      "id": "t2_9eswi90p",
+      "name": "WomanMythLegend",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_3l77fw/styles/profileIcon_snooaef9bfa4-484f-4ab9-bb87-c56d3cb5f7dd-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=8c952fdf1a444b9f664c367dc27ebe0933b3d529"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/aef9bfa4-484f-4ab9-bb87-c56d3cb5f7dd.png"
+      }
+     },
+     "commentCount": 15,
+     "content": {
+      "markdown": "Hi all! I’m having issues with our landscaping company and hoping someone has helpful input. This is long so I appreciate any amazing souls who read it all.\n\nWe decided to have some landscaping done now that we’ve lived in our house over a year. I met with three companies and picked the one who I thought seemed the most knowledgeable even though he seemed young. He had great reviews online. He said if we paid upfront we got a 10% discount and was agreeable to let me make payments over a few weeks.\n\nWe were told that they book jobs in the order they’re paid so even though we initially paid in March, we then added a second portion to the job near the end of March and paid it through mid-April and were told we would be booked in late May. They scheduled us for May 30-31 starting at 8 am, then a few days prior they said they were running behind due to a lot of local rain (which did happen) and moved it to June 2-3. I asked if they could possibly start June 1 when I’m not working so I could be home but they said it wasn’t doable and they would call to determine final details about plants to buy. They ended up texting instead because they “had bad service” and it was a pain to do over text but we got it done.\n\nThen on June 1 they said they were running behind on the job they were finishing due to requiring lawn repairs from wet ground, so they would start ours June 3 instead of the 2. I asked that they keep all their stuff on one side of the driveway so my wife could get in and out, which he said they could definitely do.\n\nThen on June 2 in the evening they said they were wrapping up another project which would be around 2 hours and they’d come to ours next.\n\nOn June 3 nobody had showed up by 1145 am so I texted to ask for updates since nobody was there. They apologized and said the team just finished the other project and were getting a quick lunch then coming over to our place. At 1245 they texted that their team arrived and had some issues with the neighbors and the property line so they would clear the other areas to prepare and explained everything to my father in law who lives with us and he’d show me what happened and what was planned for the next day when I got home from work “because it’s too complicated to do over the phone.” I spent the next 2 hours at work trying to find land maps and figure out the property lines even though I thought landscape companies do this stuff before they start work. I sent him the maps I got from the county GIS which he seemed to not be aware of as a free tool to use. When I got home my father in law said they were here for less than an hour, removed some landscape bricks, cut 3 bushes/trees down, then left. My wife told me they blocked the entire driveway so she couldn’t get in or out. I texted in the evening to confirm an arrival time and they never answered.\n\nToday (June 4) I went to check what they did so far and they only removed landscape bricks from 3 of 5 beds, cut down 2 of the 7 trees planned for removal, and removed a bush we had clearly discussed and agreed to keep because it as a thorny plant and hard to remove but very pretty. All the stumps are still there. They also didn’t remove any of the old mulch or weeds like they were supposed to. I contacted the company just before 8 am (I’ve personally only ever spoken to the guy who did the quote, who I believe is the owner) to discuss all this and he said they were still working on our project so things will get done in time, then said he was very sick and the team leader is diabetic and having sugar issues and would be a little late. He said hopefully they would come soon. At 10 am they still weren’t here so I sent a picture of the bush they weren’t supposed to cut down and ask when they were coming. I got no response so a little after 11 am I asked if they were coming at all today because I was going to be gone 12-4 and wanted to speak with someone in person at my home before they did anything else since they removed something they shouldn’t have. The owner called me shortly after and tried to argue about the plant and claim we planned to take it out but I reminded him that he said he hates removing those plants because their thorns are huge and dangerous and he was glad it wasn’t in the way of the project and then he said “it’s not a problem because we’ll replace it.” He also said he’d check in with the team leader about why it was removed. He claimed they got confused when the neighbor came out and so they stopped after removed the bush and left. I said they could’ve spent the rest of the afternoon doing stuff in the middle of the property since that’s clearly not over the line and he said it made more sense to leave and come back and then suggested they come a day when I’m home, so we agreed to Saturday June 6 even though I’ll be away for an hour in the morning. Later today I texted to ask when they’d be here and how many people because if it’s only 2 people it seems unrealistic to do it all in 2 days. He didn’t answer so several hours later I followed up with another text and no response still.\n\nSo here we are. $9000 and all they’ve done is drag us along and remove a few bricks, two small trees, and a bush that should’ve stayed. Are we being scammed? It feels like we are. If so, what can we do about it? I paid over Zelle so I feel like I’m out of luck.\n\nAny thoughts would be greatly appreciated on this ridiculous situation. Thanks if you made it to the end, I know this is insane.\n\nTLDR: landscapers got us to pay $9000 upfront and are now dragging their feet and doing nothing really, are we screwed?"
+     },
+     "createdAt": "2026-06-05T01:10:24.140000+0000",
+     "domain": "self.landscaping",
+     "flair": {
+      "template": {
+       "backgroundColor": "#B42BCC",
+       "id": "55d6721a-3fc4-11f1-a318-b6b29b2ef3b7",
+       "isEditable": false
+      },
+      "text": "Help!!",
+      "textColor": "LIGHT",
+      "type": "text"
+     },
+     "id": "t3_1tx6fby",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:21.476135+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/1tx6fby/i_think_im_getting_scammed_and_also_our_neighbors/"
+     },
+     "permalink": "/r/landscaping/comments/1tx6fby/i_think_im_getting_scammed_and_also_our_neighbors/",
+     "postTitle": "I think I’m getting scammed, and also our neighbors suck.",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.6666666666666666,
+     "url": "https://www.reddit.com/r/landscaping/comments/1tx6fby/i_think_im_getting_scammed_and_also_our_neighbors/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

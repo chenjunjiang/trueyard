@@ -1,0 +1,13 @@
+{
+ "error": {
+  "code": "invalid_arguments",
+  "details": {
+   "session_guidance": "Reuse the session_id returned by Search in all subsequent tool calls for this task. If omitted, a new session is created.",
+   "tool": "get_similarweb_traffic_engagement"
+  },
+  "message": "calls[0].tool is not published",
+  "retryable": false
+ },
+ "request_id": "req_c52a51b0c30d94854383ca17",
+ "session_id": "ses_f73f1bfd-f089-4c12-b477-c942f377339b"
+}

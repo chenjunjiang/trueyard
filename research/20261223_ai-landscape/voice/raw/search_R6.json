@@ -1,0 +1,1274 @@
+{
+ "code": 200,
+ "request_id": "aecfaec0-8759-48fc-a650-b75944a6c93b",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:27",
+ "time_stamp": 1797999927,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/aecfaec0-8759-48fc-a650-b75944a6c93b?sign=60244be139de69c5fb5041cd3c657d910ead44dbb45f3c5fd6f3b04b3f8ed97d",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "ai landscape design",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_87giy",
+      "name": "there-will-be-bears",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/1ff52387-8201-415c-b3eb-7bb8f71eec28.png"
+      }
+     },
+     "commentCount": 43,
+     "content": {
+      "markdown": "Just like the title says.\n\nWill landscape architecture still exist as a career in ten, or even five years? What makes it AI-proof, especially when AI is being incorporated more into design-related careers?"
+     },
+     "createdAt": "2026-10-07T01:38:32.823000+0000",
+     "domain": "self.LandscapeArchitecture",
+     "id": "t3_1wzk7n9",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316616+0000",
+      "url": "https://www.reddit.com/r/LandscapeArchitecture/comments/1wzk7n9/how_aiproof_is_landscape_architecture/"
+     },
+     "permalink": "/r/LandscapeArchitecture/comments/1wzk7n9/how_aiproof_is_landscape_architecture/",
+     "postTitle": "How AI-proof is landscape architecture?",
+     "score": 7,
+     "subreddit": {
+      "id": "t5_2s566",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "LandscapeArchitecture",
+      "prefixedName": "r/LandscapeArchitecture",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2s566/styles/bannerBackgroundImage_8nrkjldkf6051.jpg?frame=1&auto=webp&format=pjpg&s=a018cacae8313b9ca4f1a51ecaf415ad8727e5e8",
+       "icon": "https://styles.redditmedia.com/t5_2s566/styles/communityIcon_ybjo5yapf6051.jpg?width=64&frame=1&auto=webp&s=92b1cf1259b88f2f24ca1c61179ba0b4f804c1f9",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/GMkac3W6VUMZ_-PQb7cFB_qSe8tTCywSMLPuJRXgTiI.png"
+       },
+       "legacyPrimaryColor": "#46D160",
+       "primaryColor": "#D2EAAE"
+      },
+      "subscribersCount": 72054,
+      "title": "Discussions on the Professional Practice of Landscape Architecture",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.7692307692307693,
+     "url": "https://www.reddit.com/r/LandscapeArchitecture/comments/1wzk7n9/how_aiproof_is_landscape_architecture/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_1xx3s1r502",
+      "name": "GreenGardenGremlin"
+     },
+     "commentCount": 101,
+     "content": {
+      "markdown": "I run a real-life landscape design company, and noticed over the past 3 years that most consumers could no longer afford our services. Between material and insurance inflation, most homeowners were being priced out of professional landscape design. \n\n\n\nAs AI started improving I figured there would be a ton of AI landscape design tools that would fill this need. But most AI tools did not account for a users hardiness zone, sunlight conditions, or recommend local native plants. \n\n\n\nAbout a year ago I began working on [this app](https://www.easylandscapedesign.com/), and it is now finally ready to be shared with the world. As more users subscribe I aim to increase the number of generations in the free tier, but there is still lots a free user can do with the add plants and magic erase tools.\n\n\n\nWould appreciate feedback, especially negative feedback, to keep improving [this tool](https://www.easylandscapedesign.com/) and make landscape design more accessible to everyone."
+     },
+     "createdAt": "2025-10-31T19:59:40.028000+0000",
+     "domain": "reddit.com",
+     "gallery": {
+      "items": [
+       {
+        "caption": "Native Garden Zone 6b",
+        "displayAddress": "https://www.easylandscapedesign.com/",
+        "id": "784088977",
+        "media": {
+         "height": 1024,
+         "id": "qdelqikv5iyf1",
+         "large": {
+          "dimensions": {
+           "height": 213,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/qdelqikv5iyf1.png?width=320&auto=webp&s=3a2df065b2de629f290004614968a41c3669804b"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 144,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/qdelqikv5iyf1.png?width=216&auto=webp&s=3904b909d0cef9435d4f8b80c5afe52229dcb5f2"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 72,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/qdelqikv5iyf1.png?width=108&auto=webp&s=61f4c3b964339410d051d3d890c31707f77f117e"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/qdelqikv5iyf1.png",
+         "userId": "t2_1xx3s1r502",
+         "width": 1536,
+         "xlarge": {
+          "dimensions": {
+           "height": 426,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/qdelqikv5iyf1.png?width=640&auto=webp&s=8d6c89c4a5f57cc28144ec03eb4f39a79ec4a6ba"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/qdelqikv5iyf1.png?width=960&auto=webp&s=ed4c7e462c5fa02dfa2c980538e28840a1bb3c9d"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/qdelqikv5iyf1.png?width=1080&auto=webp&s=cc7f7e965917f7149a6dcd3acb4af6c0773357ae"
+         }
+        },
+        "outboundUrl": "https://www.easylandscapedesign.com/"
+       },
+       {
+        "caption": "Mediterranean Zone 8a",
+        "displayAddress": "https://www.easylandscapedesign.com/",
+        "id": "784088978",
+        "media": {
+         "height": 1024,
+         "id": "qk3je28w5iyf1",
+         "large": {
+          "dimensions": {
+           "height": 213,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/qk3je28w5iyf1.png?width=320&auto=webp&s=0f977c102789f9c168bd14a8c82dc481a4c3bdf0"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 144,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/qk3je28w5iyf1.png?width=216&auto=webp&s=b3bfed975841aeaa5d383c03f971f59d7f558a1b"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 72,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/qk3je28w5iyf1.png?width=108&auto=webp&s=083aab5e5e7de0625d4d9d2dc953b09589a7c55e"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/qk3je28w5iyf1.png",
+         "userId": "t2_1xx3s1r502",
+         "width": 1536,
+         "xlarge": {
+          "dimensions": {
+           "height": 426,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/qk3je28w5iyf1.png?width=640&auto=webp&s=6ce11e00814bfee3d0877ca777d39f8e608135b3"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/qk3je28w5iyf1.png?width=960&auto=webp&s=61363d302220c9946ca39aa8fed038698b1d803f"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/qk3je28w5iyf1.png?width=1080&auto=webp&s=981d910f97cbc8bf973097d276101fee35253c95"
+         }
+        },
+        "outboundUrl": "https://www.easylandscapedesign.com/"
+       },
+       {
+        "caption": "Tropical Zone 10b",
+        "displayAddress": "https://www.easylandscapedesign.com/",
+        "id": "784088979",
+        "media": {
+         "height": 1024,
+         "id": "036lsvfy5iyf1",
+         "large": {
+          "dimensions": {
+           "height": 213,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/036lsvfy5iyf1.png?width=320&auto=webp&s=520847476126ea909f5f9b9294688f63e891d449"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 144,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/036lsvfy5iyf1.png?width=216&auto=webp&s=238b55898c71bc4f10494a1afe05bbcadd6615d4"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 72,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/036lsvfy5iyf1.png?width=108&auto=webp&s=596f47b24451ea8ef255da30861ff03e58afb7d3"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/036lsvfy5iyf1.png",
+         "userId": "t2_1xx3s1r502",
+         "width": 1536,
+         "xlarge": {
+          "dimensions": {
+           "height": 426,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/036lsvfy5iyf1.png?width=640&auto=webp&s=0f488a88718002c9bc3fbb0881fdff45333a1a70"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/036lsvfy5iyf1.png?width=960&auto=webp&s=7bdbd11c5ef2b8a40cf8eceab628c1e6b7fb1195"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/036lsvfy5iyf1.png?width=1080&auto=webp&s=b5015ba476573198807e48db340727b6d456fb37"
+         }
+        },
+        "outboundUrl": "https://www.easylandscapedesign.com/"
+       }
+      ]
+     },
+     "id": "t3_1ol4o11",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316534+0000",
+      "url": "https://www.reddit.com/gallery/1ol4o11"
+     },
+     "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/",
+     "postTitle": "New AI Landscape Design tool. Would love your honest feedback.",
+     "score": 407,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 93,
+       "width": 140
+      },
+      "url": "https://a.thumbs.redditmedia.com/uIi6iSd8bifP0Okx0AX8gyPQBr9gB6jpD7uAFBBBbp0.jpg"
+     },
+     "upvoteRatio": 0.6351606805293005,
+     "url": "https://www.reddit.com/gallery/1ol4o11"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_txori0bhn",
+      "name": "Dapper-Web-1262"
+     },
+     "commentCount": 17,
+     "content": {
+      "markdown": "I’m after some advice please on the best ai app for landscape design from a photo."
+     },
+     "createdAt": "2025-08-27T09:31:11.276000+0000",
+     "domain": "self.landscaping",
+     "id": "t3_1n1cdga",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316405+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/"
+     },
+     "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/",
+     "postTitle": "Best ai app for landscape design from a photo",
+     "score": 5,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8571428571428571,
+     "url": "https://www.reddit.com/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/c62e0cb6-91c5-453c-ac0b-6579583431b4-headshot.png?width=50&height=50&auto=webp&s=2bf2c7cc89c1463c670a9e741e7b57aeb8fab798"
+      },
+      "id": "t2_1z9q4yvsbp",
+      "name": "Prestigious-Fun-6763",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/c62e0cb6-91c5-453c-ac0b-6579583431b4-headshot.png?auto=webp&s=64209bc0f385f3699885ea26d1e7331d8ad8d4e9"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/c62e0cb6-91c5-453c-ac0b-6579583431b4.png"
+      }
+     },
+     "commentCount": 10,
+     "content": {
+      "markdown": "Hi everyone, I’m looking for the best AI tools for landscape/garden design renderings. I’m especially interested in tools that can turn sketches or simple plans into realistic visualizations for client presentations. What are you actually using, and what works best in practice? No hype, just real experience please."
+     },
+     "createdAt": "2026-05-26T15:31:14.509000+0000",
+     "domain": "self.landscapedesign",
+     "id": "t3_1toafj1",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316328+0000",
+      "url": "https://www.reddit.com/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/"
+     },
+     "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/",
+     "postTitle": "Best AI tools for realistic garden renderings?",
+     "score": 0,
+     "subreddit": {
+      "id": "t5_523cqk",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscapedesign",
+      "prefixedName": "r/landscapedesign",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_523cqk/styles/bannerBackgroundImage_3a5xkcmug8ob1.png?frame=1&auto=webp&s=255ff726d025092fdd9fa58e73cbf1e5c3e3b3c8",
+       "icon": "https://styles.redditmedia.com/t5_523cqk/styles/communityIcon_26pgq14pg8ob1.png?width=64&frame=1&auto=webp&s=b6e4a199ba02c0b7d2f61b9b9725abc37b754b82",
+       "primaryColor": "#46D160"
+      },
+      "subscribersCount": 9172,
+      "title": "Landscape Design",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.25,
+     "url": "https://www.reddit.com/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1-headshot.png?width=50&height=50&auto=webp&s=25c65421d04263f00c374683e36fc53b75b5a973"
+      },
+      "id": "t2_1hezkpc5qc",
+      "name": "ctrlaltdelete401",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1-headshot.png?auto=webp&s=9f2787e292c229944402fadae963e0efe86cb3a5"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/88c0df5d-555c-4445-8948-5c7de7b687e1.png"
+      }
+     },
+     "commentCount": 19,
+     "content": {
+      "markdown": "I’m stuck inside because it’s to wet to play in the dirt and shovel and work on my project and I’m just thinking of ideas with ChatGPt. Now my wife wants to make this a reality… $$$$"
+     },
+     "createdAt": "2025-06-15T18:59:40.000000+0000",
+     "domain": "reddit.com",
+     "gallery": {
+      "items": [
+       {
+        "id": "685415943",
+        "media": {
+         "height": 1024,
+         "id": "in90qw61257f1",
+         "large": {
+          "dimensions": {
+           "height": 320,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/in90qw61257f1.jpg?width=320&auto=webp&s=28fe00bf5c1d5b13d69e9c21a39db73faa2d987a"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 216,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/in90qw61257f1.jpg?width=216&auto=webp&s=f00c57550a25f1b7642c023c5dcd77366833f36d"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 108,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/in90qw61257f1.jpg?width=108&auto=webp&s=899b343e9e43a401e801f395d230a9c4c9128801"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/in90qw61257f1.jpg",
+         "userId": "t2_1hezkpc5qc",
+         "width": 1024,
+         "xlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/in90qw61257f1.jpg?width=640&auto=webp&s=f2ef63c0ee0b4cc9b7bdf1a3129eaa0e1ee09eb3"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 960,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/in90qw61257f1.jpg?width=960&auto=webp&s=2b3b55eec33a6d1e7869da9e7ed6b7088cfb5221"
+         }
+        }
+       },
+       {
+        "id": "685415944",
+        "media": {
+         "height": 1024,
+         "id": "9gd5wt61257f1",
+         "large": {
+          "dimensions": {
+           "height": 320,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/9gd5wt61257f1.jpg?width=320&auto=webp&s=a84b4d761ee5e88fab572503b467167291c0e711"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 216,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/9gd5wt61257f1.jpg?width=216&auto=webp&s=ae9b773d1e5139efd2977f1153f052737e69a883"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 108,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/9gd5wt61257f1.jpg?width=108&auto=webp&s=45bee5534104fc2df330558929ebf22d9c9eb5c6"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/9gd5wt61257f1.jpg",
+         "userId": "t2_1hezkpc5qc",
+         "width": 1024,
+         "xlarge": {
+          "dimensions": {
+           "height": 640,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/9gd5wt61257f1.jpg?width=640&auto=webp&s=b6368f0acee29a39470de4e09439ded7c47d2bf5"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 960,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/9gd5wt61257f1.jpg?width=960&auto=webp&s=d00c6ca930bb52a577eb879f66f87287360af150"
+         }
+        }
+       },
+       {
+        "id": "685415945",
+        "media": {
+         "height": 5712,
+         "id": "hshdut61257f1",
+         "large": {
+          "dimensions": {
+           "height": 426,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/hshdut61257f1.jpg?width=320&auto=webp&s=9da10f8e2e6c3203493b010b14a139b56bff4297"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 288,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/hshdut61257f1.jpg?width=216&auto=webp&s=df0eb2524ca85cac52cd761003a5e493792c7b58"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 144,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/hshdut61257f1.jpg?width=108&auto=webp&s=c522419f3eb1460f4a438a41a5709cbf77b4a624"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/hshdut61257f1.jpg",
+         "userId": "t2_1hezkpc5qc",
+         "width": 4284,
+         "xlarge": {
+          "dimensions": {
+           "height": 853,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/hshdut61257f1.jpg?width=640&auto=webp&s=5292a06bf36ec52b284f7c084b85d814efb97a2a"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1280,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/hshdut61257f1.jpg?width=960&auto=webp&s=43359ececb950abdb9eff3c29258a11764a25f0d"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1440,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/hshdut61257f1.jpg?width=1080&auto=webp&s=fbeb661e0ce65a883651fb16ffefbf07beac7934"
+         }
+        }
+       },
+       {
+        "id": "685415946",
+        "media": {
+         "height": 4284,
+         "id": "4fvlat61257f1",
+         "large": {
+          "dimensions": {
+           "height": 240,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/4fvlat61257f1.jpg?width=320&auto=webp&s=4203457cfaa9ded2921a13cf599af6d904d9f79c"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 162,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/4fvlat61257f1.jpg?width=216&auto=webp&s=9910b667ab64124acc79b0462f3dd26c48c61454"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 81,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/4fvlat61257f1.jpg?width=108&auto=webp&s=9fe70f1eb89e26c269b6842770c273d411a83bb5"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/4fvlat61257f1.jpg",
+         "userId": "t2_1hezkpc5qc",
+         "width": 5712,
+         "xlarge": {
+          "dimensions": {
+           "height": 480,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/4fvlat61257f1.jpg?width=640&auto=webp&s=19faa32fce38029c326812f71d3a338403fdff68"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/4fvlat61257f1.jpg?width=960&auto=webp&s=fb43e8bd4042c75a7a5c67e38cf1a33e179c14ec"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 810,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/4fvlat61257f1.jpg?width=1080&auto=webp&s=664b5cf137e47a866bf627917a5418f520999d49"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1lc82r4",
+     "isArchived": true,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316436+0000",
+      "url": "https://www.reddit.com/gallery/1lc82r4"
+     },
+     "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/",
+     "postTitle": "ChatGPT is crazy at designing landscape ideas based off of real images",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/3qh0aGGBe66jXtAT7yWzXaBnC6i4TFsQQBFV8sccxCs.jpeg?width=140&height=140&crop=140%3A140%2Csmart&auto=webp&s=45d3d0c281a9d78e00903992cbdf626f19ea2e25"
+     },
+     "upvoteRatio": 0.23529411764705882,
+     "url": "https://www.reddit.com/gallery/1lc82r4"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_njn3e",
+      "name": "Haleighghielah",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/27f70eeb-1a3c-49fb-8616-75c6d9732144.png"
+      }
+     },
+     "commentCount": 14,
+     "content": {
+      "markdown": "A few weeks ago I posted a picture where I asked chat to create a landscaping idea for my hard and it put in 56 cypress trees. A few comments fairly called out using AI and said I should hire a landscape designer. Well, I had a company come out that says they specialize in landscape design. They listened to what I was looking for, talked through some thoughts, and said they’d have their designer draw something up and send it over and the turn around is usually about a week. 3 days later they sent the design and it’s very clearly AI. You can especially tell when looking at my shed. Even the before picture they put in is AI for some reason. \n\nNot sure how to feel about a company charging a design fee and then having AI do the work? Would you go with a company using AI to create their designs? Is this even a quality design? "
+     },
+     "createdAt": "2026-06-07T18:22:00.496000+0000",
+     "domain": "reddit.com",
+     "gallery": {
+      "items": [
+       {
+        "id": "959309359",
+        "media": {
+         "height": 1086,
+         "id": "hikwt94rkw5h1",
+         "large": {
+          "dimensions": {
+           "height": 240,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=320&auto=webp&s=fc17c56e5fbb5b33aaae026d92f62e05e65e67e5"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 162,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=216&auto=webp&s=829a38559942884266f2f268c2b572e2fa808e92"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 81,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=108&auto=webp&s=1c77bb2f990815c4cb5d78b69cf52ef0dfbb73e8"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/hikwt94rkw5h1.jpg",
+         "userId": "t2_njn3e",
+         "width": 1448,
+         "xlarge": {
+          "dimensions": {
+           "height": 480,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=640&auto=webp&s=bb27968c5ce148e9fcdfbcb7a2acb52ed7592198"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 720,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=960&auto=webp&s=f21d36079adb1f9e92503653a4a3246661c59bb7"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 810,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=1080&auto=webp&s=8e48a2a321f39612fe33b70ea9b0b04472ae208c"
+         }
+        }
+       },
+       {
+        "id": "959309360",
+        "media": {
+         "height": 2556,
+         "id": "mqhl4a4rkw5h1",
+         "large": {
+          "dimensions": {
+           "height": 693,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/mqhl4a4rkw5h1.jpg?width=320&auto=webp&s=4020d58ba4640bcf488ceebc4d93f6422d8fe2da"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 468,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/mqhl4a4rkw5h1.jpg?width=216&auto=webp&s=ea2c87cbf8f56ecc82b914596505c9d64b99393b"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/mqhl4a4rkw5h1.jpg?width=108&auto=webp&s=fceadf642e02e9ce5f086bb22f08f2bcc7f56766"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/mqhl4a4rkw5h1.jpg",
+         "userId": "t2_njn3e",
+         "width": 1179,
+         "xlarge": {
+          "dimensions": {
+           "height": 1387,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/mqhl4a4rkw5h1.jpg?width=640&auto=webp&s=3ed3da95ab6527a048013965bf3d209a7d05f125"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2081,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/mqhl4a4rkw5h1.jpg?width=960&auto=webp&s=44a324ab395b44ec380b1817576b8bf0e61438a4"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2341,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/mqhl4a4rkw5h1.jpg?width=1080&auto=webp&s=d2126f240a21d783d247f18006c6ec22e49e40f3"
+         }
+        }
+       },
+       {
+        "id": "959309361",
+        "media": {
+         "height": 2556,
+         "id": "hp72rc4rkw5h1",
+         "large": {
+          "dimensions": {
+           "height": 693,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/hp72rc4rkw5h1.jpg?width=320&auto=webp&s=8bbc1c096d01f2b8943b48ca2f6da4d0ff145922"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 468,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/hp72rc4rkw5h1.jpg?width=216&auto=webp&s=e0982f2190d930c39cc711b83f7ff4fbf20fe126"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/hp72rc4rkw5h1.jpg?width=108&auto=webp&s=d24dbc2e93a8c48b1cca7a40f16b33a628463c9f"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/hp72rc4rkw5h1.jpg",
+         "userId": "t2_njn3e",
+         "width": 1179,
+         "xlarge": {
+          "dimensions": {
+           "height": 1387,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/hp72rc4rkw5h1.jpg?width=640&auto=webp&s=59980edea7b267af76a465b9f12ca69de9204345"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2081,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/hp72rc4rkw5h1.jpg?width=960&auto=webp&s=fc4f6e682bcb06db46a2f1cf0326762ed971e998"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2341,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/hp72rc4rkw5h1.jpg?width=1080&auto=webp&s=864cc7b28d1c6d93de7cd54e83d2223fdc86fbe0"
+         }
+        }
+       },
+       {
+        "id": "959309362",
+        "media": {
+         "height": 4032,
+         "id": "zizymi4rkw5h1",
+         "large": {
+          "dimensions": {
+           "height": 426,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/zizymi4rkw5h1.jpg?width=320&auto=webp&s=bc83ca0507e29540786c8dd1a13beec2b3596899"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 288,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/zizymi4rkw5h1.jpg?width=216&auto=webp&s=f21516a8b4c2b68b588a85b7db3a356224ff35fc"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 144,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/zizymi4rkw5h1.jpg?width=108&auto=webp&s=02e7e621ee8e12a84f47e6c4ec3749ddbf5f31d0"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/zizymi4rkw5h1.jpg",
+         "userId": "t2_njn3e",
+         "width": 3024,
+         "xlarge": {
+          "dimensions": {
+           "height": 853,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/zizymi4rkw5h1.jpg?width=640&auto=webp&s=514585c6baaf4da3aa57fdeeb0ef370517b59c01"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1280,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/zizymi4rkw5h1.jpg?width=960&auto=webp&s=f04ed71d68dfcbe5d8289e0c2fb0caaaba1c715f"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1440,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/zizymi4rkw5h1.jpg?width=1080&auto=webp&s=42d99774d1776e01b2f9832abe5f47705496a7e7"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1tzjqw4",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316439+0000",
+      "url": "https://www.reddit.com/gallery/1tzjqw4"
+     },
+     "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/",
+     "postTitle": "Landscape Design company using AI to create designs",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 105,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/hikwt94rkw5h1.jpg?width=140&height=105&auto=webp&s=bc212b031fcdd3eb1192eaa5bce6e7f15dfba049"
+     },
+     "upvoteRatio": 0.3333333333333333,
+     "url": "https://www.reddit.com/gallery/1tzjqw4"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/13d1a2a4-3beb-452b-a7d4-8d7b493493cf-headshot.png?width=50&height=50&auto=webp&s=354c57ce08bb56880a0c58151d60538ab89e079d"
+      },
+      "id": "t2_1pswji3g76",
+      "name": "plant_lady_wannabe",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/13d1a2a4-3beb-452b-a7d4-8d7b493493cf-headshot.png?auto=webp&s=ce824d3370e6d5da9a116e33ade77523bc148871"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/13d1a2a4-3beb-452b-a7d4-8d7b493493cf.png"
+      }
+     },
+     "commentCount": 23,
+     "content": {
+      "markdown": "Doing some DIY landscaping and need to fill the flower bed along our driveway. I’m tired of replanting every year and looking for easy to maintain perennials (I want pollinators!) that are low maintenance. Catch is this spot gets murdered with sun all day long in the hot summer.   \nZone 6B.   \nDo these look like good options for me?"
+     },
+     "createdAt": "2026-05-30T01:26:40.436000+0000",
+     "domain": "reddit.com",
+     "gallery": {
+      "items": [
+       {
+        "id": "951682959",
+        "media": {
+         "height": 5712,
+         "id": "ov7v8rabg64h1",
+         "large": {
+          "dimensions": {
+           "height": 426,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=320&auto=webp&s=ccbcae59447c2290bb21939f32b9ad9677f317bf"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 288,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=216&auto=webp&s=c89d460fc0b7866cd96e1c6211154ef36ea805e7"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 144,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=108&auto=webp&s=4b851f915dcedc0770cf6eb24ad015f0197df927"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/ov7v8rabg64h1.jpg",
+         "userId": "t2_1pswji3g76",
+         "width": 4284,
+         "xlarge": {
+          "dimensions": {
+           "height": 853,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=640&auto=webp&s=403f1d341f707a6a53b49cf7e61c6d28f517b44c"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1280,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=960&auto=webp&s=54b4a554056abf46a8e00877f79f0edb3f4dd141"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1440,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=1080&auto=webp&s=48eb0b7e8934a4e35b7c4ecf0ede3671a62ad3c9"
+         }
+        }
+       },
+       {
+        "id": "951682960",
+        "media": {
+         "height": 1448,
+         "id": "sjc8pw9bg64h1",
+         "large": {
+          "dimensions": {
+           "height": 426,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/sjc8pw9bg64h1.jpg?width=320&auto=webp&s=41c910ea53f7ea3a2ab0a1449de87a6c5cca4443"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 288,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/sjc8pw9bg64h1.jpg?width=216&auto=webp&s=301ec837448814a197420a30875d0f1e92c29cd3"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 144,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/sjc8pw9bg64h1.jpg?width=108&auto=webp&s=f024d91c76546e176719ed5abb3b73fa03157165"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/sjc8pw9bg64h1.jpg",
+         "userId": "t2_1pswji3g76",
+         "width": 1086,
+         "xlarge": {
+          "dimensions": {
+           "height": 853,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/sjc8pw9bg64h1.jpg?width=640&auto=webp&s=5492ebc0ee081fb68a61af84ce7fe13ddaa4e9c4"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1280,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/sjc8pw9bg64h1.jpg?width=960&auto=webp&s=b1e5ee440ef711f94b764c9d67d3f056cb71356d"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1440,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/sjc8pw9bg64h1.jpg?width=1080&auto=webp&s=5f34cb1062cbf3ca7880e0495d2889d40c0d2adc"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1trlwck",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:27.316372+0000",
+      "url": "https://www.reddit.com/gallery/1trlwck"
+     },
+     "permalink": "/r/landscapedesign/comments/1trlwck/is_ai_right/",
+     "postTitle": "Is AI right?",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_523cqk",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscapedesign",
+      "prefixedName": "r/landscapedesign",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_523cqk/styles/bannerBackgroundImage_3a5xkcmug8ob1.png?frame=1&auto=webp&s=255ff726d025092fdd9fa58e73cbf1e5c3e3b3c8",
+       "icon": "https://styles.redditmedia.com/t5_523cqk/styles/communityIcon_26pgq14pg8ob1.png?width=64&frame=1&auto=webp&s=b6e4a199ba02c0b7d2f61b9b9725abc37b754b82",
+       "primaryColor": "#46D160"
+      },
+      "subscribersCount": 9172,
+      "title": "Landscape Design",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/ov7v8rabg64h1.jpg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=295b1caaed387330731835d271909c8e4b4b06cf"
+     },
+     "upvoteRatio": 0.5833333333333334,
+     "url": "https://www.reddit.com/gallery/1trlwck"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

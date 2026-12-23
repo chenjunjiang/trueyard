@@ -1,0 +1,522 @@
+{
+ "code": 200,
+ "request_id": "d756853f-c40f-4919-83ec-d6509bfd5b75",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:51:07",
+ "time_stamp": 1797850267,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/d756853f-c40f-4919-83ec-d6509bfd5b75?sign=6edb1812edb64a3adc1deb0b0fcf02d6d08a792ddc8da24429578c550d41e255",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1x9feso",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 11,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 9,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_37dtlu78",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "nunzio993",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "you can try to use [https://play.google.com/store/apps/details?id=com.dopahop.android](https://play.google.com/store/apps/details?id=com.dopahop.android)",
+        "preview": "you can try to use https://play.google.com/store/apps/details?id=com.dopahop.android",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"you can try to use \"},{\"e\":\"link\",\"t\":\"https://play.google.com/store/apps/details?id=com.dopahop.android\",\"u\":\"https://play.google.com/store/apps/details?id=com.dopahop.android\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-04T18:22:05.524000+0000",
+       "id": "t1_19s51utig6cu8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/19s51utig6cu8/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "createdAt": "2026-10-18T21:58:28.937000+0000",
+       "id": "t1_phkxvlc",
+       "initiallyCollapsedReason": "MOD_REMOVED",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": true,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phkxvlc/",
+       "removedByCategory": "MODERATOR",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?width=50&height=50&auto=webp&s=c296fcb876e175ad48c8d55be8bbf5a23690e57c"
+        },
+        "id": "t2_sxmgnionh",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Alien_girl2026",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?auto=webp&s=e04fa08dce924a65312cc9e8f5e50b21ef046e52"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4.png"
+        }
+       },
+       "content": {
+        "markdown": "Spot on—that exact 'streak fatigue' is why I completely feel your pain - and I'm building this differently! As someone with ADHD who has tried literally every app out there (including ADHD ones), I hit that exact same wall. Traditional gamified apps rely on brutal streaks that punish you the second you miss a day, which turns right back into a boring chore.\nHonorDaily is built around action over perfection and momentum instead of rigid box-checking so it doesn't get old after a week. \n\nAppreciate you sharing this—it's a massive design feature we're actively engineering around! ✈️\n\nSince you've likely dug through a ton of tools looking for something that actually works, what other features or design traps do you usually run into? What's on your \"wishlist\"? ",
+        "preview": "Spot on—that exact 'streak fatigue' is why I completely feel your pain - and I'm building this differently! As someone with ADHD who has tried literally every app out there (including ADHD ones), I hit that exact same wall. Traditional gamified apps rely on brutal streaks that punish you the second ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Spot on\\u2014that exact 'streak fatigue' is why I completely feel your pain - and I'm building this differently! As someone with ADHD who has tried literally every app out there (including ADHD ones), I hit that exact same wall. Traditional gamified apps rely on brutal streaks that punish you the second you miss a day, which turns right back into a boring chore. HonorDaily is built around action over perfection and momentum instead of rigid box-checking so it doesn't get old after a week.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Appreciate you sharing this\\u2014it's a massive design feature we're actively engineering around! \\u2708\\ufe0f\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Since you've likely dug through a ton of tools looking for something that actually works, what other features or design traps do you usually run into? What's on your \\\"wishlist\\\"?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-18T22:24:37.005000+0000",
+       "id": "t1_phl312w",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phl312w/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_phkxvlc"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_42xyom/styles/profileIcon_snoo21036963-75e4-4aa1-b783-252d60a939fc-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=8ed76ba7a660ffa76750c580d7b0255b3e69798d"
+        },
+        "id": "t2_al95376p",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "mrgr4vity",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_42xyom/styles/profileIcon_snoo21036963-75e4-4aa1-b783-252d60a939fc-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=da6475e1d92cd8feb5f6030e3d44dadeeb971444"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/21036963-75e4-4aa1-b783-252d60a939fc.png"
+        }
+       },
+       "content": {
+        "markdown": "My advice for you. Stop using AI to write everything for you in reddit, specially certain subreddit like here where people recognize Ai text from a mile and do not engage with your post. Good luck.",
+        "preview": "My advice for you. Stop using AI to write everything for you in reddit, specially certain subreddit like here where people recognize Ai text from a mile and do not engage with your post. Good luck.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"My advice for you. Stop using AI to write everything for you in reddit, specially certain subreddit like here where people recognize Ai text from a mile and do not engage with your post. Good luck.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-18T23:34:35.518000+0000",
+       "id": "t1_phlgdv9",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phlgdv9/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_2ikffmqo8i",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "xiaoxuanchuang",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "building for yourself is such an underrated move. i did the same with a pet vet-records app and being my own pickiest user caught stuff no dashboard ever would. how are you dogfooding it day to day?",
+        "preview": "building for yourself is such an underrated move. i did the same with a pet vet-records app and being my own pickiest user caught stuff no dashboard ever would. how are you dogfooding it day to day?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"building for yourself is such an underrated move. i did the same with a pet vet-records app and being my own pickiest user caught stuff no dashboard ever would. how are you dogfooding it day to day?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-19T01:11:15.291000+0000",
+       "id": "t1_phlxuo8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phlxuo8/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?width=50&height=50&auto=webp&s=c296fcb876e175ad48c8d55be8bbf5a23690e57c"
+        },
+        "id": "t2_sxmgnionh",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Alien_girl2026",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?auto=webp&s=e04fa08dce924a65312cc9e8f5e50b21ef046e52"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4.png"
+        }
+       },
+       "content": {
+        "markdown": "Building for your own pain points is honestly the only way to stay sane through it! For dogfooding, I literally live out of it for my own day-to-day —using my own suite of tools, that I have painstakingly designed and experimented with over 7+ years, and  documented in my book (coming soon on Amazon). \nIt’s a whole ecosystem born from my personal ADHD journey rather than just a standard tasking tool that you've seen before. \n\nHow did you handle dogfooding your pet records app when your pets obviously couldn't give you direct feedback?",
+        "preview": "Building for your own pain points is honestly the only way to stay sane through it! For dogfooding, I literally live out of it for my own day-to-day —using my own suite of tools, that I have painstakingly designed and experimented with over 7+ years, and documented in my book (coming soon on Amazon)",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Building for your own pain points is honestly the only way to stay sane through it! For dogfooding, I literally live out of it for my own day-to-day \\u2014using my own suite of tools, that I have painstakingly designed and experimented with over 7+ years, and  documented in my book (coming soon on Amazon). It\\u2019s a whole ecosystem born from my personal ADHD journey rather than just a standard tasking tool that you've seen before.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How did you handle dogfooding your pet records app when your pets obviously couldn't give you direct feedback?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-19T03:02:06.457000+0000",
+       "id": "t1_phmhaju",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phmhaju/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_phlxuo8"
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorCommunityBadge": {
+        "accessibilityLabel": "Profile Badge for the Achievement Top 1% Commenter",
+        "image": {
+         "url": "https://i.redd.it/qwkcwa2zi3yd1.png"
+        },
+        "label": "Top 1% Commenter"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_jkin4d/styles/profileIcon_1d3igs59clkh1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=aee29ea316698056bc9fa99fb581a16405848750"
+        },
+        "id": "t2_2l3vp8v3hk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "QuanTradin",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_jkin4d/styles/profileIcon_1d3igs59clkh1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c14177070f71825a374acbd8ea01318ac3f4b80f"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "\"if you have to explain it, it isn't simple enough\" is a good rule, but ADHD planners mostly die when the novelty wears off around week two, not from being complicated. what keeps someone opening it on day 10?",
+        "preview": "\"if you have to explain it, it isn't simple enough\" is a good rule, but ADHD planners mostly die when the novelty wears off around week two, not from being complicated. what keeps someone opening it on day 10?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\\"if you have to explain it, it isn't simple enough\\\" is a good rule, but ADHD planners mostly die when the novelty wears off around week two, not from being complicated. what keeps someone opening it on day 10?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-19T01:36:03.423000+0000",
+       "id": "t1_phm29dl",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phm29dl/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?width=50&height=50&auto=webp&s=c296fcb876e175ad48c8d55be8bbf5a23690e57c"
+        },
+        "id": "t2_sxmgnionh",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Alien_girl2026",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?auto=webp&s=e04fa08dce924a65312cc9e8f5e50b21ef046e52"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4.png"
+        }
+       },
+       "content": {
+        "markdown": "I appreciate your comment. I honestly can't guarantee that someone doesn't leave after 10,or 30 or 100 days - or if millions of users join in the fun. I'm still building the app and actively shaping it. That said, why do we get bored of productivity apps while we can get lost in strategy games for hours? That's the real question. It's about being captivating, not just functional. I’m basically my own guinea pig because of my severe ADHD. If it can survive my brain’s desire to abandon ship on Day 3, then we’re getting somewhere. 😂\n\nAnd yes, we absolutely love our users. They’re going to be a huge part of deciding what HonorDaily becomes and what actually makes it worth coming back to. ❤️",
+        "preview": "I appreciate your comment. I honestly can't guarantee that someone doesn't leave after 10,or 30 or 100 days - or if millions of users join in the fun. I'm still building the app and actively shaping it. That said, why do we get bored of productivity apps while we can get lost in strategy games for h",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I appreciate your comment. I honestly can't guarantee that someone doesn't leave after 10,or 30 or 100 days - or if millions of users join in the fun. I'm still building the app and actively shaping it. That said, why do we get bored of productivity apps while we can get lost in strategy games for hours? That's the real question. It's about being captivating, not just functional. I\\u2019m basically my own guinea pig because of my severe ADHD. If it can survive my brain\\u2019s desire to abandon ship on Day 3, then we\\u2019re getting somewhere. \\ud83d\\ude02\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"And yes, we absolutely love our users. They\\u2019re going to be a huge part of deciding what HonorDaily becomes and what actually makes it worth coming back to. \\u2764\\ufe0f\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-19T03:27:26.867000+0000",
+       "id": "t1_phmlj8e",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/phmlj8e/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_phm29dl"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:de48b4e4,::2:d1:t1_phmlj8e",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_phmlj8e"
+     }
+    ]
+   },
+   "id": "t3_1x9feso",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "ANIMATED",
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2w2vn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "SideProject",
+    "prefixedName": "r/SideProject"
+   },
+   "title": "I got tired of productivity apps acting like disappointed parents, so I built a gamified planner for ADHD brains that prioritizes action over perfection"
+  }
+ }
+}

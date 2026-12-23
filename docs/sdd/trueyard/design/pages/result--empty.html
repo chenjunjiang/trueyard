@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Not Found or Expired — TrueYard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); line-height: 1.5;
+    min-height: 100vh; display: flex; flex-direction: column;
+  }
+  a { color: inherit; text-decoration: none; }
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-5); width: 100%; }
+  .site-header { padding: var(--space-4) 0; border-bottom: 1px solid var(--border-default); }
+  .brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .brand-mark { width: 9px; height: 9px; border-radius: var(--radius-pill); background: var(--accent-primary); }
+
+  .center-wrap { flex: 1; display: grid; place-items: center; padding: var(--space-8) var(--space-4); }
+  .empty-card {
+    width: 100%; max-width: 480px; background: var(--bg-surface);
+    border: 1px solid var(--border-default); border-radius: var(--radius-lg);
+    padding: var(--space-8); box-shadow: var(--shadow-card); text-align: center;
+  }
+  .icon-box {
+    width: 52px; height: 52px; border-radius: var(--radius-pill);
+    background: var(--bg-subtle); color: var(--ink-secondary);
+    display: grid; place-items: center; font-size: 26px; margin: 0 auto var(--space-4);
+  }
+  h1 { font-family: var(--font-display); font-size: 26px; font-weight: 500; margin: 0 0 var(--space-2); }
+  p { margin: 0 0 var(--space-6); font-size: var(--text-sm); color: var(--ink-secondary); }
+  .actions { display: grid; gap: var(--space-3); }
+  .primary-btn {
+    min-height: 48px; border: none; border-radius: var(--radius-md);
+    background: var(--accent-primary); color: var(--ink-inverse);
+    font-family: var(--font-body); font-size: var(--text-base); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .secondary-btn {
+    min-height: 46px; border: 1px solid var(--border-strong); border-radius: var(--radius-md);
+    background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"></span>TrueYard</a>
+    </div>
+  </header>
+
+  <main class="center-wrap">
+    <div class="empty-card">
+      <div class="icon-box"><i class="ph ph-clock-counter-clockwise"></i></div>
+      <h1>This yard preview has expired or was deleted</h1>
+      <p>To protect homeowner privacy, free previews auto-delete after 7 days and paid projects after 180 days (or immediately when deleted).</p>
+      <div class="actions">
+        <a class="primary-btn" href="index.html">Upload a New Yard Photo <i class="ph ph-arrow-right"></i></a>
+        <a class="secondary-btn" href="projects.html">Find My Paid Orders</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

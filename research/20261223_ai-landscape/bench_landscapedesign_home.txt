@@ -1,0 +1,11 @@
+Title: Landscape Design AI
+URL: https://landscape-design.ai/
+
+AI Landscape Design - Free Yard Generator from Photo.
+Upload a photo of your yard, garden, or patio and get a photorealistic design in seconds from our free yard generator. 30+ styles, no login required.
+Modes: Template, Custom, Inpaint.
+Space types: Backyard, Front Yard, Garden, Patio, Deck, Pool, Kitchen, Exterior.
+Styles: Modern, Contemporary, Minimalist, Tropical, Mediterranean, Japanese, Rustic, Cottage (30+ styles).
+Controls: Weather (Clear), Time of day (Auto), Add your own details (Optional), AI Enhance, Fast vs Quality, Aspect ratio (Match source), Output resolution (1K, 2K).
+Claim: "Every detail you imagine — flower beds, a winding path, a seating nook — lands right where you want it, without altering walls, fences, or trees in your original image. No generic filters, no weird textures. Just a clean, true-to-life before-and-after that you can actually trust before you dig."
+Sub-tools: /ai-backyard-design/, /ai-front-yard-design/, /ai-exterior-design/, /ai-patio-design/, /ai-design-agent/.

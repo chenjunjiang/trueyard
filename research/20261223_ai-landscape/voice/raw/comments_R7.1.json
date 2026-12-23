@@ -1,0 +1,614 @@
+{
+ "code": 200,
+ "request_id": "fc7a628c-9153-4b07-a5ea-2c229efd13ce",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:27:03",
+ "time_stamp": 1798000023,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/fc7a628c-9153-4b07-a5ea-2c229efd13ce?sign=968d3654a4e2d32e0848d74f7ce1c893f347f21d864b8e6933403687bf2aebf6",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1xnx0pr",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 9,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 9,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorCommunityBadge": {
+        "accessibilityLabel": "Profile Badge for the Achievement Top 1% Commenter",
+        "image": {
+         "url": "https://i.redd.it/qwkcwa2zi3yd1.png"
+        },
+        "label": "Top 1% Commenter"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_j76fj6/styles/profileIcon_w7ub3sfdrxfh1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0c229a9124cfa237c51e7a26d9d12b6aab7d0779"
+        },
+        "id": "t2_2jhkys130x",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MobileXapps",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_j76fj6/styles/profileIcon_w7ub3sfdrxfh1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=55fea32b25a5e94c19b8223d96d6c99270ba0077"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "On keeping the house in place: if you're not doing it already, generate with a mask instead of the whole image. Segment the house, fence and doors once from the uploaded photo, then inpaint only the yard area. The model physically can't move a window it never gets to redraw, and you'll need fewer checks and redos.\n\nOn pricing, one-time makes sense for something people do once. I'd keep the $29 tier small and make the difference between tiers about the plan landscapers can quote from, not the number of images. That's the part with real value, 50 images is mostly just more to scroll.\n\nWorth reaching out to a few landscapers too, they could hand this to clients before a site visit.",
+        "preview": "On keeping the house in place: if you're not doing it already, generate with a mask instead of the whole image. Segment the house, fence and doors once from the uploaded photo, then inpaint only the yard area. The model physically can't move a window it never gets to redraw, and you'll need fewer ch",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"On keeping the house in place: if you're not doing it already, generate with a mask instead of the whole image. Segment the house, fence and doors once from the uploaded photo, then inpaint only the yard area. The model physically can't move a window it never gets to redraw, and you'll need fewer checks and redos.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"On pricing, one-time makes sense for something people do once. I'd keep the $29 tier small and make the difference between tiers about the plan landscapers can quote from, not the number of images. That's the part with real value, 50 images is mostly just more to scroll.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Worth reaching out to a few landscapers too, they could hand this to clients before a site visit.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-11-04T21:11:26.946000+0000",
+       "id": "t1_19s59er7jvsap",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19s59er7jvsap/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?width=50&height=50&auto=webp&s=db7b0086476866716cd9ca2b26ee0474f5bb862d"
+        },
+        "id": "t2_102x7rjep9",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Active_Yesterday_763",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?auto=webp&s=042fe2c1732f6da9aa639bf6b01504a305a46271"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69.png"
+        }
+       },
+       "content": {
+        "markdown": "Late reply, sorry, and thanks for this. It was the most useful comment on the thread.\n\nOn masking: I’m not doing it yet. Right now the house and fence are held by the prompt, plus a re-do button for when a render drifts. It works most of the time, but “most of the time” is exactly the problem you’re describing. Segmenting once and only repainting the yard is on my list now. Did you find any segmentation approach that handles fences and partial doors well, or is it mostly trial and error?\n\nOn pricing: you’re right, and it stung a bit to read. I’ve been selling the tiers on render count when the plan sheet is the part a landscaper can actually quote from. I’m going to rework the tiers around that.\n\nOn landscapers: that’s my next move. I’m going to offer a few local ones free packs to use on real quotes and see if it helps them close.\n\nOne thing I did ship since the post, because two other people here asked for it: you can now get one free render of your own yard before paying anything. [yardpreviews.com/free](http://yardpreviews.com/free) if you want to poke at it. I’d genuinely like to know if it moves your windows.",
+        "preview": "Late reply, sorry, and thanks for this. It was the most useful comment on the thread. On masking: I’m not doing it yet. Right now the house and fence are held by the prompt, plus a re-do button for when a render drifts. It works most of the time, but “most of the time” is exactly the problem you’re ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Late reply, sorry, and thanks for this. It was the most useful comment on the thread.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"On masking: I\\u2019m not doing it yet. Right now the house and fence are held by the prompt, plus a re-do button for when a render drifts. It works most of the time, but \\u201cmost of the time\\u201d is exactly the problem you\\u2019re describing. Segmenting once and only repainting the yard is on my list now. Did you find any segmentation approach that handles fences and partial doors well, or is it mostly trial and error?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"On pricing: you\\u2019re right, and it stung a bit to read. I\\u2019ve been selling the tiers on render count when the plan sheet is the part a landscaper can actually quote from. I\\u2019m going to rework the tiers around that.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"On landscapers: that\\u2019s my next move. I\\u2019m going to offer a few local ones free packs to use on real quotes and see if it helps them close.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"One thing I did ship since the post, because two other people here asked for it: you can now get one free render of your own yard before paying anything. \"},{\"e\":\"link\",\"t\":\"yardpreviews.com/free\",\"u\":\"http://yardpreviews.com/free\"},{\"e\":\"text\",\"t\":\" if you want to poke at it. I\\u2019d genuinely like to know if it moves your windows.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-19T19:28:52.550000+0000",
+       "id": "t1_19svw943udzpd",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19svw943udzpd/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19s59er7jvsap"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorCommunityBadge": {
+        "accessibilityLabel": "Profile Badge for the Achievement Top 1% Commenter",
+        "image": {
+         "url": "https://i.redd.it/qwkcwa2zi3yd1.png"
+        },
+        "label": "Top 1% Commenter"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_j76fj6/styles/profileIcon_w7ub3sfdrxfh1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0c229a9124cfa237c51e7a26d9d12b6aab7d0779"
+        },
+        "id": "t2_2jhkys130x",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MobileXapps",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_j76fj6/styles/profileIcon_w7ub3sfdrxfh1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=55fea32b25a5e94c19b8223d96d6c99270ba0077"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Mostly trial and error, honestly. What tends to work is letting the user do the hard part: they tap the house and the fence once, you run Segment Anything (SAM 2) on those taps and show the mask before you generate anything. Fences are the worst case for fully automatic segmentation because of all the gaps, so a quick \"is this right?\" step saves a lot of bad renders.\n\nThen grow the mask by a few pixels so the edge blends, and paste the original pixels back inside it after the render. Partial doors I'd just let people fix with a brush.",
+        "preview": "Mostly trial and error, honestly. What tends to work is letting the user do the hard part: they tap the house and the fence once, you run Segment Anything (SAM 2) on those taps and show the mask before you generate anything. Fences are the worst case for fully automatic segmentation because of all t",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Mostly trial and error, honestly. What tends to work is letting the user do the hard part: they tap the house and the fence once, you run Segment Anything (SAM 2) on those taps and show the mask before you generate anything. Fences are the worst case for fully automatic segmentation because of all the gaps, so a quick \\\"is this right?\\\" step saves a lot of bad renders.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Then grow the mask by a few pixels so the edge blends, and paste the original pixels back inside it after the render. Partial doors I'd just let people fix with a brush.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-11-19T22:47:12.894000+0000",
+       "id": "t1_19sw53l46qha9",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19sw53l46qha9/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19svw943udzpd"
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_8j8cihfe",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Humble-Dream1428",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I had this same problem when I was redesigning my landscaping. I would personally want to see a demo of what you can produce right away if I upload a photo of my home. Otherwise, why wouldn’t I just keep iterating the design with ChatGPT myself? \n\nThe website and landing page is very well done. Everything is clear and I really like your idea of “placing an order.” Feels old school but it’s refreshing to not see a subscription based service.",
+        "preview": "I had this same problem when I was redesigning my landscaping. I would personally want to see a demo of what you can produce right away if I upload a photo of my home. Otherwise, why wouldn’t I just keep iterating the design with ChatGPT myself? The website and landing page is very well done. Everyt",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I had this same problem when I was redesigning my landscaping. I would personally want to see a demo of what you can produce right away if I upload a photo of my home. Otherwise, why wouldn\\u2019t I just keep iterating the design with ChatGPT myself?\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The website and landing page is very well done. Everything is clear and I really like your idea of \\u201cplacing an order.\\u201d Feels old school but it\\u2019s refreshing to not see a subscription based service.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-11-07T15:26:39.803000+0000",
+       "id": "t1_19sa6pqv9yww2",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19sa6pqv9yww2/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_8j8cihfe",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Humble-Dream1428",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Also thinking it might be worth it if you build a reputation first maybe perhaps with your neighbors. Seeing proof of concepts to real life execution of the generated ideas would make me trust you. Just throwing this out - start a landscaping company using your own tool to help your local neighborhood homes renovate their landscapes. You build a reputation. You have your own landscaping company to fallback on. \nThen perhaps you can monetize your landscape rendering tool later on. I’m sure it will get much better and more refined as you’re using your own tool to help customers.",
+        "preview": "Also thinking it might be worth it if you build a reputation first maybe perhaps with your neighbors. Seeing proof of concepts to real life execution of the generated ideas would make me trust you. Just throwing this out - start a landscaping company using your own tool to help your local neighborho",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Also thinking it might be worth it if you build a reputation first maybe perhaps with your neighbors. Seeing proof of concepts to real life execution of the generated ideas would make me trust you. Just throwing this out - start a landscaping company using your own tool to help your local neighborhood homes renovate their landscapes. You build a reputation. You have your own landscaping company to fallback on.\\u00a0 Then perhaps you can monetize your landscape rendering tool later on. I\\u2019m sure it will get much better and more refined as you\\u2019re using your own tool to help customers.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-11-07T15:39:01.160000+0000",
+       "id": "t1_19sa79l3rrshu",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19sa79l3rrshu/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19sa6pqv9yww2"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?width=50&height=50&auto=webp&s=db7b0086476866716cd9ca2b26ee0474f5bb862d"
+        },
+        "id": "t2_102x7rjep9",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Active_Yesterday_763",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?auto=webp&s=042fe2c1732f6da9aa639bf6b01504a305a46271"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69.png"
+        }
+       },
+       "content": {
+        "markdown": "This was genuinely useful, thank you. You were right: if I can’t show someone their own home first, ChatGPT is the obvious default.\n\nSo I built it. There’s now a free preview: upload one photo of your yard, pick a style, confirm your email with a code, and you get one render of your own yard with a before/after slider. No card. It’s watermarked and skips the plant list and plan sheet, since every render costs real money, but it’s enough to see whether it keeps your house and fence where they are.\n\n[yardpreviews.com/free](http://yardpreviews.com/free)\n\nOn your second point about proving it on real yards: we’re doing that with my own backyard first. We’re building the design now and I’ll post the real after photo from the same spot as the before. Totally agree that real results will do more for trust than any rendering.\n\nI wrote up the whole change, crediting this thread (no usernames): [yardpreviews.com/blog/why-we-made-a-free-render/](http://yardpreviews.com/blog/why-we-made-a-free-render/)\n\nWould love to know what you think if you try it on your yard.",
+        "preview": "This was genuinely useful, thank you. You were right: if I can’t show someone their own home first, ChatGPT is the obvious default. So I built it. There’s now a free preview: upload one photo of your yard, pick a style, confirm your email with a code, and you get one render of your own yard with a b",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"This was genuinely useful, thank you. You were right: if I can\\u2019t show someone their own home first, ChatGPT is the obvious default.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So I built it. There\\u2019s now a free preview: upload one photo of your yard, pick a style, confirm your email with a code, and you get one render of your own yard with a before/after slider. No card. It\\u2019s watermarked and skips the plant list and plan sheet, since every render costs real money, but it\\u2019s enough to see whether it keeps your house and fence where they are.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"yardpreviews.com/free\",\"u\":\"http://yardpreviews.com/free\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"On your second point about proving it on real yards: we\\u2019re doing that with my own backyard first. We\\u2019re building the design now and I\\u2019ll post the real after photo from the same spot as the before. Totally agree that real results will do more for trust than any rendering.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I wrote up the whole change, crediting this thread (no usernames): \"},{\"e\":\"link\",\"t\":\"yardpreviews.com/blog/why-we-made-a-free-render/\",\"u\":\"http://yardpreviews.com/blog/why-we-made-a-free-render/\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Would love to know what you think if you try it on your yard.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-19T19:22:34.197000+0000",
+       "id": "t1_19svvyzlek3d0",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19svvyzlek3d0/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19sa79l3rrshu"
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/b3f45c14-1bb3-4a31-b453-b60448f8c592-headshot.png?width=50&height=50&auto=webp&s=f81d62c7fd2c6dc4cad121ed9c159313a4d24e01"
+        },
+        "id": "t2_a128cqmga",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "No-Run7928",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/b3f45c14-1bb3-4a31-b453-b60448f8c592-headshot.png?auto=webp&s=e7f43a8d02c7fe46f3fbe47d82806d2fa54853c7"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/b3f45c14-1bb3-4a31-b453-b60448f8c592.png"
+        }
+       },
+       "content": {
+        "markdown": "Cool project! I think adding a top-down garden layout along with a shopping list of plants and materials, dimensions, and maybe a rough cost estimate would make it much more useful. That way people could actually turn the design into reality.\n\nBtw, I’m building a small community for AI-assisted projects called Certified AI Slop 😄   \nWould love to see your project there!\n\nhttps://certifiedaislop.com/",
+        "preview": "Cool project! I think adding a top-down garden layout along with a shopping list of plants and materials, dimensions, and maybe a rough cost estimate would make it much more useful. That way people could actually turn the design into reality. Btw, I’m building a small community for AI-assisted proje",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Cool project! I think adding a top-down garden layout along with a shopping list of plants and materials, dimensions, and maybe a rough cost estimate would make it much more useful. That way people could actually turn the design into reality.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Btw, I\\u2019m building a small community for AI-assisted projects called Certified AI Slop \\ud83d\\ude04\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Would love to see your project there!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://certifiedaislop.com/\",\"u\":\"https://certifiedaislop.com/\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-04T19:37:04.046000+0000",
+       "id": "t1_19s5577gup7gj",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19s5577gup7gj/",
+       "score": 0,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?width=50&height=50&auto=webp&s=db7b0086476866716cd9ca2b26ee0474f5bb862d"
+        },
+        "id": "t2_102x7rjep9",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Active_Yesterday_763",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?auto=webp&s=042fe2c1732f6da9aa639bf6b01504a305a46271"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69.png"
+        }
+       },
+       "content": {
+        "markdown": "![img](xvpdusk8fnzh1)",
+        "richtext": "{\"document\":[{\"e\":\"img\",\"id\":\"xvpdusk8fnzh1\"}]}",
+        "richtextMedia": [
+         {
+          "height": 1208,
+          "id": "xvpdusk8fnzh1",
+          "large": {
+           "dimensions": {
+            "height": 194,
+            "width": 320
+           },
+           "url": "https://preview.redd.it/xvpdusk8fnzh1.png?width=320&auto=webp&s=0e97edd3e66926d52b4992edb95052bdd92b17b3"
+          },
+          "medium": {
+           "dimensions": {
+            "height": 131,
+            "width": 216
+           },
+           "url": "https://preview.redd.it/xvpdusk8fnzh1.png?width=216&auto=webp&s=c90543e3fdfb1ac78a5296f2069f40afa5edbee2"
+          },
+          "mimetype": "image/png",
+          "small": {
+           "dimensions": {
+            "height": 65,
+            "width": 108
+           },
+           "url": "https://preview.redd.it/xvpdusk8fnzh1.png?width=108&auto=webp&s=ff9ab889f6c7656e1a94828ec57c044969f28703"
+          },
+          "status": "VALID",
+          "url": "https://i.redd.it/xvpdusk8fnzh1.png",
+          "width": 1984,
+          "xlarge": {
+           "dimensions": {
+            "height": 389,
+            "width": 640
+           },
+           "url": "https://preview.redd.it/xvpdusk8fnzh1.png?width=640&auto=webp&s=24aaa5b716a443984ffb4821da932e8b272fb454"
+          },
+          "xxlarge": {
+           "dimensions": {
+            "height": 584,
+            "width": 960
+           },
+           "url": "https://preview.redd.it/xvpdusk8fnzh1.png?width=960&auto=webp&s=600cc8fff398373e6c34572038d478e254061325"
+          },
+          "xxxlarge": {
+           "dimensions": {
+            "height": 657,
+            "width": 1080
+           },
+           "url": "https://preview.redd.it/xvpdusk8fnzh1.png?width=1080&auto=webp&s=9b3a73c67a8b424293bb42f6a45721d777555913"
+          }
+         }
+        ],
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-04T19:39:51.116000+0000",
+       "id": "t1_19s55bofdwlxc",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "und",
+       "permalink": "/r/SideProject/comments/1xnx0pr/im_a_marketer_not_a_developer_i_built_an_ai/19s55bofdwlxc/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19s5577gup7gj"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:170ce04c,::2:d1:t1_19s55bofdwlxc",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_19s55bofdwlxc"
+     }
+    ]
+   },
+   "id": "t3_1xnx0pr",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "ANIMATED",
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2w2vn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "SideProject",
+    "prefixedName": "r/SideProject"
+   },
+   "title": "I’m a marketer, not a developer. I built an AI backyard design tool because ChatGPT kept redrawing my house."
+  }
+ }
+}

@@ -1,0 +1,885 @@
+{
+ "code": 200,
+ "request_id": "bb328de8-7df0-44c8-9ba9-b91ba3d7fa49",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:15",
+ "time_stamp": 1797850095,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/bb328de8-7df0-44c8-9ba9-b91ba3d7fa49?sign=de9ea1d81977a348e904f9b84845dcc450f42b10d34e224878828da1faab7820",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "subreddit:SideProject gamified sleep app",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_h5dyi5kv",
+      "name": "Dangerous_Lemon5168",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 2,
+     "content": {
+      "markdown": "I used to have scattered notes full of random stuff i've done (countries, football stadiums, capitals, concerts, skyscrapers, sports, seas I've swum in...)\n\nI built **Earthpedia** to give those lists a proper, clean home where you collect things you experience or visit.  \nI find having a visual collection makes me want to get out and check more things off.  \nIt's available for iOS and Android on the stores (free with no ads) for anybody who wants to check it out.\n\nI'll gladly take any feedback or wishes what lists I could add to it (I was thinking maybe foods from around the world maybe).\n\nAndroid: [https://play.google.com/store/apps/details?id=com.earthpedia.earthpedia](https://play.google.com/store/apps/details?id=com.earthpedia.earthpedia)  \niOS: [https://apps.apple.com/pl/app/earthpedia-collect-anything/id6826402989](https://apps.apple.com/pl/app/earthpedia-collect-anything/id6826402989)"
+     },
+     "createdAt": "2026-11-21T17:46:30.048000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1y22vlr",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/7vxhf989603i1/dl/m2-res_640p.mp4?m=DASHPlaylist.mpd&v=1&e=1797865200&s=e9c18ef2a1689f5fbcee6d2b125bb402ef71a399"
+      },
+      "previewMediaId": "ZXphOThmODk2MDNpMULdthAqc0maHcivWivtaM6euHNELA4J1lMIZeAdlE0A",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 693,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/ZXphOThmODk2MDNpMULdthAqc0maHcivWivtaM6euHNELA4J1lMIZeAdlE0A.png?width=320&format=pjpg&auto=webp&s=610414f645afd3a4b20193071b53bb4f9b08deda"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 468,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/ZXphOThmODk2MDNpMULdthAqc0maHcivWivtaM6euHNELA4J1lMIZeAdlE0A.png?width=216&format=pjpg&auto=webp&s=c3b85f63b52027e3d5be93d357fd3e20f6d91c8d"
+       },
+       "small": {
+        "dimensions": {
+         "height": 234,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/ZXphOThmODk2MDNpMULdthAqc0maHcivWivtaM6euHNELA4J1lMIZeAdlE0A.png?width=108&format=pjpg&auto=webp&s=a162db7f40ccc4534abf126112bf38ff3b132dbb"
+       },
+       "source": {
+        "dimensions": {
+         "height": 850,
+         "width": 392
+        },
+        "url": "https://external-preview.redd.it/ZXphOThmODk2MDNpMULdthAqc0maHcivWivtaM6euHNELA4J1lMIZeAdlE0A.png?format=pjpg&auto=webp&s=62c2cd0519fe44d2ceda14d5ae77155f81bb7de3"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://cf.v.redd.it/7vxhf989603i1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CYzc3NGU0ODU3ZTkzZWNhMWIwODM1OTFlYmQ1NjBmMmI5NmRjOTQ4ZjIyNWI3NDQyNmFkZWY0MWUyYTAxMDBhOQ%3D%3D",
+       "dimensions": {
+        "height": 640,
+        "width": 296
+       },
+       "duration": 47,
+       "hlsUrl": "https://cf.v.redd.it/7vxhf989603i1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CNGQ1MzM5N2M5MThlYzVlZmE4NDY2OGIwOWU4M2I4NzNlNjgyYjVkYmMwZmVhZjg0NjI2ZjgzMmFjMzI0YWVhMw%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/7vxhf989603i1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641236+0000",
+      "url": "https://v.redd.it/7vxhf989603i1"
+     },
+     "permalink": "/r/SideProject/comments/1y22vlr/i_made_an_app_to_gamify_what_you_do_irl/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "I made an app to gamify what you do IRL",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/ZXphOThmODk2MDNpMULdthAqc0maHcivWivtaM6euHNELA4J1lMIZeAdlE0A.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=23e7a48272168cdd6a3f9528ca87549e51d66d53"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/7vxhf989603i1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?width=50&height=50&auto=webp&s=c296fcb876e175ad48c8d55be8bbf5a23690e57c"
+      },
+      "id": "t2_sxmgnionh",
+      "name": "Alien_girl2026",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4-headshot.png?auto=webp&s=e04fa08dce924a65312cc9e8f5e50b21ef046e52"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/7b820b6e-a5cd-48c0-818e-378a4681edc4.png"
+      }
+     },
+     "commentCount": 11,
+     "content": {
+      "markdown": "Hi all, solo developer here! I'm building HonorDaily, a daily planner designed specifically for ADHD and high-energy brains who are juggling multiple projects and life on 1% sleep and coffee as their only weapon!\nWith other \"serious productivity apps,\" you often have to watch tutorials just to figure out how to use them. Our rule is simple: if you have to explain how to use it, I haven’t made it simple enough. HonorDaily is designed to be learned on the go, turning what could feel like boring project management into an epic adventure.\nHow it works:\n• Action over perfection: It’s built to empower you with ease, control, and a daily dose of dopamine.\n• Addictive game mechanics: Engaging progression and momentum rewards so every bit of effort counts.\n• Built for real life: Missing a task or a day doesn't break anything. You can actually feel accomplished instead of minimizing your own wins.\nIt’s mission control for your day—designed for ADHD folks, but also amazing for founders and creators who juggle multiple projects at once and need to ride right over the overwhelm turbulence.\n\nBe honest: what's your current system? Physical planner, digital, or are you supplementing with sticky notes and other apps?\nAnd more important:\n• What is your absolute favorite feature?\n• What is the one thing that desperately needs improvement?\n--------\n(It's not released yet, but if you too are feeling overwhelmed by the piling mountain of never-ending projects and tools, feel free to join the waitlist here https://honordaily.com or fill out the tester form. Adventure awaits! :D"
+     },
+     "createdAt": "2026-10-18T21:48:57.641000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1x9feso",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641211+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/"
+     },
+     "permalink": "/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/",
+     "postTitle": "I got tired of productivity apps acting like disappointed parents, so I built a gamified planner for ADHD brains that prioritizes action over perfection",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 0.625,
+     "url": "https://www.reddit.com/r/SideProject/comments/1x9feso/i_got_tired_of_productivity_apps_acting_like/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_qdozl/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl80Mzg2NDk_rare_ebc75ef6-5e9e-4bf9-97f4-351458e7b262-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0202351c7cfc395cd2a97f65e657e2fc3b540197"
+      },
+      "id": "t2_2halrltk",
+      "name": "Jesse_khach",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_qdozl/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl80Mzg2NDk_rare_ebc75ef6-5e9e-4bf9-97f4-351458e7b262-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f36b25d87f18d657c85639f356190e5911be06b3"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl80Mzg2NDk_rare_ebc75ef6-5e9e-4bf9-97f4-351458e7b262.png"
+      }
+     },
+     "commentCount": 5,
+     "content": {
+      "markdown": "I had an idea driving home one day that life is a simulation. I then was like we are just Sims trying to do things to make us happy.\n\nHence I spawned LifeXP, also now on Android! It's completely free to use for the core app (has an optional pro), no database, no server, completely private, it's literally just a passion project I've had over the last couple of months.\n\nHeres how it works:\n\n* Download the app, allow access to your devices data (location, health, movement)\n* Answer some questions to set your therapeutic baseline to grow (or not grow) from.\n* ... thats it.\n\nThe app will automatically detect where you've been, put it on a timeline for you, and you gain XP for things like sleep, exercise, time in daylight, social hours, etc. The algorithm has gotten really good at detecting things accurately, but it's still always evolving, and you can modify or change anything that doesnt look right.\n\nAny new location you visit will show as Unknown, just tap it, pick the location from the map pins nearby, or label it, and you never have to do it again.\n\nI have been really liking it and have built months of history and it's really cool to go back in time and see where I've been, and how it's affecting my personal growth as well. If you give it a try let me know!\n\nAlso if you do try it please let me know any feedback you have! I'd love to make it better.\n\niOS: [https://apps.apple.com/us/app/lifexp-habit-life-tracker/id6771204439](https://apps.apple.com/us/app/lifexp-habit-life-tracker/id6771204439)\n\nAndroid: [https://play.google.com/store/apps/details?id=com.jessekhach.lifexp](https://play.google.com/store/apps/details?id=com.jessekhach.lifexp)"
+     },
+     "createdAt": "2026-07-24T16:35:21.595000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1v5ghmt",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/6rwuw8dig7fh1/dl/m2-res_1280p.mp4?m=DASHPlaylist.mpd&v=1&e=1797865200&s=d392003ce8247be7176044d27dad7872ff765fb3"
+      },
+      "packagedMedia": {
+       "muxedMp4s": {
+        "high": {
+         "url": "https://packaged-media.redd.it/6rwuw8dig7fh1/muxed-high.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=0e876cd8fc06dfbf9756b291acb0adc977e92f05"
+        },
+        "highest": {
+         "url": "https://packaged-media.redd.it/6rwuw8dig7fh1/muxed.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=df443abe46b1ac1c77e0ba0038d0c4d7056bcfcf"
+        },
+        "low": {
+         "url": "https://packaged-media.redd.it/6rwuw8dig7fh1/muxed-low.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=bc14af661e4e27e9af9b16b16a11c8a721a82472"
+        },
+        "medium": {
+         "url": "https://packaged-media.redd.it/6rwuw8dig7fh1/muxed-medium.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=09db40cf5b3c5a6efdd9e74276939fde06799e5e"
+        },
+        "recommended": {
+         "url": "https://packaged-media.redd.it/6rwuw8dig7fh1/muxed-medium.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=09db40cf5b3c5a6efdd9e74276939fde06799e5e"
+        }
+       }
+      },
+      "previewMediaId": "bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 695,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=320&format=pjpg&auto=webp&s=4b62ce844b51f076faee9476b4545fe5c26be6a6"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 469,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=216&format=pjpg&auto=webp&s=9c2ff2b5671e7b5313c91a029374e2427e525bd1"
+       },
+       "small": {
+        "dimensions": {
+         "height": 234,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=108&format=pjpg&auto=webp&s=ebd60baa4fd8f6ab186e67c4f5034de916cff49c"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2346,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?format=pjpg&auto=webp&s=5be08390d0f01f928fea69b6f39862f96119e86d"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1390,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=640&format=pjpg&auto=webp&s=516ffec67857fbf92d3ac7417ae43c9cb0b909b3"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 2085,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=960&format=pjpg&auto=webp&s=86739f4d3ee1d5cb16c1736372a19269965e494a"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 2346,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=1080&format=pjpg&auto=webp&s=5086c21911d0ada2b9698d0ef0b4a313e4ae4013"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://cf.v.redd.it/6rwuw8dig7fh1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CZmFjYTc3YTU4OTYyN2M0OGEzYThhZWJiNmRiYTYzOTA2NjdhOGM1MTg3MDRlZWFhOWVjYmI4Y2UwOTZmMWRmNg%3D%3D",
+       "dimensions": {
+        "height": 1920,
+        "width": 884
+       },
+       "duration": 30,
+       "hlsUrl": "https://cf.v.redd.it/6rwuw8dig7fh1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CYzBkMDRlYjkxZTAyNDVkNjI3NTY5MjBjMTI0NWM0MTdkNjJhYjljNjdmMjYzYmYxYmNjNzEyZDc3MTljNjYyOQ%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/6rwuw8dig7fh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641227+0000",
+      "url": "https://v.redd.it/6rwuw8dig7fh1"
+     },
+     "permalink": "/r/SideProject/comments/1v5ghmt/track_map_and_gamify_your_entire_life_free_to_use/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Track, map, and gamify your entire life (free to use, optional pro)",
+     "score": 8,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/bzRnaHNsZGlnN2ZoMVKvXKhsL_NiWE0IMYSjVDbA45FRfMSnewgU3vzwCJmg.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=48f9632fd30efcb5ff20331e8011bfb6a2cddf15"
+     },
+     "upvoteRatio": 0.7857142857142857,
+     "url": "https://v.redd.it/6rwuw8dig7fh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_2vrd5p8a",
+      "name": "MrMandMs",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/ad830db3-3ddd-4b41-b3fa-9360c4a754d5.png"
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "i was finally able to pull this off, i would really apprciate if you guys can give me feedback on this product. Play around with it, you can duel against users on the quizzes. I added a leaderboard and some fancy badges to win. I am giving early users founder tags and golden frames\n\nYou dont have to create an account first levels are free, but for duels you need an account\n\n  \n[https://quizlevelup.com/](https://quizlevelup.com/)"
+     },
+     "createdAt": "2026-10-09T06:54:46.910000+0000",
+     "domain": "v.redd.it",
+     "editedAt": "2026-10-09T06:58:47.282000+0000",
+     "id": "t3_1x1eg6w",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/m8svl2c03euh1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1797865200&s=c9bfb3b00a73b107c29f007a3d08dc9330c7dcc8"
+      },
+      "previewMediaId": "MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 191,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=320&format=pjpg&auto=webp&s=2426db2da3fe2b096f622c9ca178d80c5cd639cf"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 129,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=216&format=pjpg&auto=webp&s=1593c78e7d0dd3a2600c409fbabf9924dc47c769"
+       },
+       "small": {
+        "dimensions": {
+         "height": 64,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=108&format=pjpg&auto=webp&s=f1e371e60c1dfcbe63b609e3ce62a8b481e54d47"
+       },
+       "source": {
+        "dimensions": {
+         "height": 814,
+         "width": 1362
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?format=pjpg&auto=webp&s=4e2648bf7cd1c8ecad4f998a42a2009c8f5e730c"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 382,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=640&format=pjpg&auto=webp&s=c41029b1ba5a3656072b277aeacd3986ad401ef0"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 573,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=960&format=pjpg&auto=webp&s=442c64221a4090f4c7127a93939ac2d6a4003f43"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 645,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=1080&format=pjpg&auto=webp&s=58b7451dd10c10907900067be936a49d8647600e"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://cf.v.redd.it/m8svl2c03euh1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CNzBmY2RkY2Y4ODU4OTcxNTA0NmIzN2I3OTFlNTRjMTI2ZDUzZmQ1NTcwMmRhYmIzMDAwNGE5MGQwYzdhZDM1OQ%3D%3D",
+       "dimensions": {
+        "height": 720,
+        "width": 1204
+       },
+       "duration": 75,
+       "hlsUrl": "https://cf.v.redd.it/m8svl2c03euh1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CYTIxMzM5M2Y0ZTRjODk2N2ZkMjA4YmY5MTE3MjY2MmUxNTljOTEwNWFjODlhYjYxYjU2ZDA2NzBjNzNmNzU2Yg%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/m8svl2c03euh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641361+0000",
+      "url": "https://v.redd.it/m8svl2c03euh1"
+     },
+     "permalink": "/r/SideProject/comments/1x1eg6w/created_a_gamified_educational_app_open_for/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Created a gamified educational app (open for feedback)",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 83,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/MjFvY2gyYzAzZXVoMbprvqsnqZwXKbMbLPqHIOZRds49-LXboXrArGC5i8E0.png?width=140&height=83&format=jpg&auto=webp&s=03b6bc2735a476d46db2fc6025927c1c21bdafe9"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/m8svl2c03euh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_qdozl/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl80Mzg2NDk_rare_ebc75ef6-5e9e-4bf9-97f4-351458e7b262-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0202351c7cfc395cd2a97f65e657e2fc3b540197"
+      },
+      "id": "t2_2halrltk",
+      "name": "Jesse_khach",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_qdozl/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl80Mzg2NDk_rare_ebc75ef6-5e9e-4bf9-97f4-351458e7b262-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f36b25d87f18d657c85639f356190e5911be06b3"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl80Mzg2NDk_rare_ebc75ef6-5e9e-4bf9-97f4-351458e7b262.png"
+      }
+     },
+     "commentCount": 3,
+     "content": {
+      "markdown": "I had an idea driving home one day that life is a simulation. I then was like we are just Sims trying to do things to make us happy.\n\nHence I spawned LifeXP. It's completely free, no database, no server, completely private, it's literally just a passion project I've had over the last couple of months.\n\nHeres how it works:\n\n* Download the app, allow access to your devices data (location, health, movement)\n* Answer some questions to set your therapeutic baseline to grow (or not grow) from.\n* ... thats it.\n\nThe app will automatically detect where you've been, put it on a timeline for you, and you gain XP for things like sleep, exercise, time in daylight, social hours, etc. The algorithm has gotten really good at detecting things accurately, but it's still always evolving, and you can modify or change anything that doesnt look right.\n\nAny new location you visit will show as Unknown, just tap it, pick the location from the map pins nearby, or label it, and you never have to do it again.\n\nI literally do not gain anything from this app, I just have been really liking it and have built weeks of history and it's really cool to go back in time and see where I've been. If you give it a try let me know!\n\nAlso if you do try it please let me know any feedback you have! I'd love to make it better.\n\n[https://apps.apple.com/us/app/lifexp-habit-life-tracker/id6771204439](https://apps.apple.com/us/app/lifexp-habit-life-tracker/id6771204439)"
+     },
+     "createdAt": "2026-06-20T13:53:07.553000+0000",
+     "domain": "v.redd.it",
+     "id": "t3_1uax75x",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/e1lo1t0k0g8h1/dl/m2-res_1280p.mp4?m=DASHPlaylist.mpd&v=1&e=1797865200&s=aa15a97a05d58aa419ef92652ba9618ae5de2ca6"
+      },
+      "packagedMedia": {
+       "muxedMp4s": {
+        "high": {
+         "url": "https://packaged-media.redd.it/e1lo1t0k0g8h1/muxed-high.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=aadd2c596fee31c8a39c3f792deab33b9ac0728d"
+        },
+        "highest": {
+         "url": "https://packaged-media.redd.it/e1lo1t0k0g8h1/muxed.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=c244b06325b8d2b1f287446b5d7d7402de644a03"
+        },
+        "low": {
+         "url": "https://packaged-media.redd.it/e1lo1t0k0g8h1/muxed-low.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=c2cc41fcf347b7b353806cf6704979cd48a244a7"
+        },
+        "medium": {
+         "url": "https://packaged-media.redd.it/e1lo1t0k0g8h1/muxed-medium.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=2df2c1b6c2f1a5b7ae49f805da0afb971e42eaaf"
+        },
+        "recommended": {
+         "url": "https://packaged-media.redd.it/e1lo1t0k0g8h1/muxed-medium.mp4?m=DASHPlaylist.mpd&v=1&e=1797854400&s=2df2c1b6c2f1a5b7ae49f805da0afb971e42eaaf"
+        }
+       }
+      },
+      "previewMediaId": "Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 568,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=320&format=pjpg&auto=webp&s=bc6cbbaf8f24c24cf67710d89d1227e97671c95c"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 384,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=216&format=pjpg&auto=webp&s=64d1c63adfe7c970cd9b96d64d5ba5c3222d6e41"
+       },
+       "small": {
+        "dimensions": {
+         "height": 192,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=108&format=pjpg&auto=webp&s=1e0989d9f43f655f70d133be0c6efc64ef37d802"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1920,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?format=pjpg&auto=webp&s=7315783a78ac49a55c1ba643b590fd1e9e96795d"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1137,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=640&format=pjpg&auto=webp&s=97f41fcab4df966df06f4ef4dc609d5beb1678d7"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 1706,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=960&format=pjpg&auto=webp&s=80cabbe03e6793baca2d0a42be2b93b5af15a836"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 1920,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=1080&format=pjpg&auto=webp&s=061de195a5243bcf362f523c1172e2d2b254714b"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://cf.v.redd.it/e1lo1t0k0g8h1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CZTA2YzBhOWEzNGZlOWExOTZjYTkwZjgzZWZkZDdmODExNmYxMDRmMDQyNDVmYThmZGZiOWRiNDQ0YTRmNWVjNg%3D%3D",
+       "dimensions": {
+        "height": 1920,
+        "width": 1080
+       },
+       "duration": 12,
+       "hlsUrl": "https://cf.v.redd.it/e1lo1t0k0g8h1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800442094%2CYmNjYTUwMTBmYmM1ZjdmMDFiOGQzZWVjNjJjZTJhN2Q1NzNkM2JkNTBiYzllOGUyMTBmY2IxMzg1MjdhNzZiMA%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/e1lo1t0k0g8h1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641294+0000",
+      "url": "https://v.redd.it/e1lo1t0k0g8h1"
+     },
+     "permalink": "/r/SideProject/comments/1uax75x/i_made_a_free_app_to_map_out_your_life_and_gamify/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "I made a free app to map out your life and gamify life",
+     "score": 4,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/Z2ttbmJ1NGswZzhoMR4XYgnkJELYGhB81QaTFfxVIQCLwcHjVfyAHqhM7W69.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=c4c3ea310578956c2a101c299ccf0d9f969693b9"
+     },
+     "upvoteRatio": 1,
+     "url": "https://v.redd.it/e1lo1t0k0g8h1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_ft4uws/styles/profileIcon_8lb628jwfpfg1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=9bfe2c9fabc6ca5d27410640972def34d879b45a"
+      },
+      "id": "t2_217mqnmh4j",
+      "name": "Used_Discussion6366",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_ft4uws/styles/profileIcon_8lb628jwfpfg1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d1be52fd925619aa86c1a858fe4824b884bc50a9"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 4,
+     "content": {
+      "markdown": "Hey everyone! 👋\n\nAbout a year ago, I built Hypermonkey, a productivity app for my friends who were struggling to stay productive due to ADHD. I gamified it so my ADHD friends would stick to using the app like Duolingo and start checking off tasks on their to-do lists. The trick is to earn a banana every day by interacting with the app.\n\nFast forward to a year later: **Hypermonkey** is a gamified productivity app designed specifically for ADHDers, combining evidence-based strategies to improve their executive function and help them focus, plan, and follow through in a way that actually feels doable and fun.\n\n# Key Features:\n\n* **🔒 Data Privacy:** No sign-ups or sign-ins needed. All your data belongs to you and stays on your phone.\n* **✨ Smart Task Assists + NLP:** Type what's on your mind, and we can break down the tasks into small, actionable subtasks, prioritize them, or give you task suggestions if you don't know where to start.\n* **🤖 Voice-to-Task:** Use your voice to add/edit/delete any tasks.\n* **🍎 Pomodoro:** Stay productive using the Pomodoro technique — work for focused 25-minute intervals followed by short and long breaks.\n* **🧘 Zen Mode:** Start a stopwatch and focus on your tasks. Don't worry about the time, just get into your flow state.\n* **💬 Yap Zone:** We know a lot is going on in your brain all the time, that's why we've created the \"yap zone\"! Brain dump all your thoughts and we'll help you organize them into tasks.\n* **🔥 Habits Tracker:** Build routines that actually stick. Small, steady wins — one habit at a time.\n* **🤓 Personalized Nudges:** Get gentle, personalized reminders to keep you on track.\n* **✅ Reminders Integration:** Import your existing reminders from your device seamlessly into Hypermonkey.\n* **📊 Dashboard:** Track your productivity patterns, task completion rate, etc. and see how much progress you’ve made over time. Understand more about your dominant ADHD productivity monkeys and how they affect you.\n* **🍌 Daily Banana:** Earn a daily banana by engaging with us and reward yourself with some stickers of our mascots with your hard-earned bananas!\n\nAlso, I personally believe that each ADHDer has 6 monkeys living inside their head all the time when they're trying to get things done! If you're interested in learning about your ADHD productivity monkey, check out this [fun little quiz](https://hrdzhy5q7gq.typeform.com/to/Ranq1V6n) I've put together and see how the app can help.\n\nWe're just starting and would love to hear your feedback. If this is something you're interested in trying, check it out on the [App Store](https://apps.apple.com/us/app/hypermonkey-adhd-productivity/id6736893516) and [Play Store](https://play.google.com/store/apps/details?id=com.tryhypermonkey.hypermonkey).\n\nCheers y'all!!\n\n**TLDR:** I built an ADHD productivity app for my ADHD friends and you can check it out in the [App Store](https://apps.apple.com/us/app/hypermonkey-adhd-productivity/id6736893516) and [Play Store](https://play.google.com/store/apps/details?id=com.tryhypermonkey.hypermonkey) if you're interested! 🤗"
+     },
+     "createdAt": "2026-01-28T18:38:50.361000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1qpjwfg",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641220+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1qpjwfg/i_gamified_a_productivity_app_to_help_my_adhd/"
+     },
+     "permalink": "/r/SideProject/comments/1qpjwfg/i_gamified_a_productivity_app_to_help_my_adhd/",
+     "postTitle": "I gamified a productivity app to help my ADHD friends get things done",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SideProject/comments/1qpjwfg/i_gamified_a_productivity_app_to_help_my_adhd/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/e66a7d26-c471-44d9-a492-7c241a7005b2-headshot.png?width=50&height=50&auto=webp&s=918743c0e3dbb878728f912ba293f70fcf26771f"
+      },
+      "id": "t2_2j9e67pbue",
+      "name": "EugeneUki2568",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/e66a7d26-c471-44d9-a492-7c241a7005b2-headshot.png?auto=webp&s=beb8f6d7c4653c4782f6910ab3469c023d726871"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/e66a7d26-c471-44d9-a492-7c241a7005b2.png"
+      }
+     },
+     "commentCount": 14,
+     "content": {
+      "markdown": "Hey everyone,\n\nLast year, I had an idea to build a habit tracker where you play as a superhero. The goal was simple: use gamified positive feedback to actually make building habits fun. But there's a more personal reason too—I'm a dad to a 9-month-old, and I'm just trying to earn a little extra \"milk money\" to support my family.\n\nI thought it would take a few months. But being a bit of a perfectionist (and juggling a full-time job and childcare), it took me an entire year. It’s been a brutal grind, but I'm finally launching it next Wednesday.\n\nOver the past year, I've constantly asked myself: Will anyone actually like this? What if I did all this work and no one uses it?\n\nNow that launch day is less than a week away, the anxiety is literally ruining my sleep. I just want to know: Does this concept sound appealing to you? Would you actually use something like this?\n\nA quick rundown of the app:\n\n\\-You check in and complete your habits to level up your hero's stats (HP, Attack, Defense, Magic).\n\n\\-As your hero gets stronger, you can fight crimes to prove your growth.\n\n\\-There are also loot drops and achievement badges to keep things fresh.\n\nI've attached some screenshots of the UI. I really want some brutally honest feedback here. Did I build something genuinely cool, or am I just fooling myself in my own little bubble?\n\n(I used ChatGPT to help me build a landing page. I'll drop the link in the first comment so I don't break any subreddit rules).\n\nThanks for reading, and thanks in advance for any feedback!"
+     },
+     "createdAt": "2026-10-28T14:41:51.439000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1xhpy53",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:14.641237+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1xhpy53/my_superherothemed_habit_tracker_is_launching/"
+     },
+     "permalink": "/r/SideProject/comments/1xhpy53/my_superherothemed_habit_tracker_is_launching/",
+     "postTitle": "My superhero-themed habit tracker is launching next week, and I'm absolutely terrified.",
+     "score": 4,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SideProject/comments/1xhpy53/my_superherothemed_habit_tracker_is_launching/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9keW5hbWljXzFfcG9zdF9zZWFyY2hcIjpcIjdcIn0iLCJleHBlcmllbmNlX3NlbGVjdGlvbiI6InBvc3RzX3YyIiwiZXhwZXJpZW5jZV92ZXJzaW9uIjoiZGVmYXVsdCIsInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaCI6IjcifQ==",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "code": 200,
+ "request_id": "10e94768-197c-4b0f-8459-ac6a4201bef6",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:48",
+ "time_stamp": 1798000008,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/10e94768-197c-4b0f-8459-ac6a4201bef6?sign=5b7161fcf6866329faf59fca2cfbc8d3472ee41fb8f3b763cb68f33de5debe5e",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1yjv507",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:fff3dda0,::0:ex:,Y*~Y.0WCj:u]:FFrKfRYZ;*H7lD;.19Gy{)JcuXD`X"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 10,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 1,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_ghycngwmk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "gbqhatever",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Take pics of the are and upload to chat got or other agent and ask for ideas",
+        "preview": "Take pics of the are and upload to chat got or other agent and ask for ideas",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Take pics of the are and upload to chat got or other agent and ask for ideas\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-18T12:27:37.195000+0000",
+       "id": "t1_19ub42mbvggv7",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19ub42mbvggv7/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1yjv507",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Do you have a recommendation for a good low-cost landscaping app?"
+  }
+ }
+}

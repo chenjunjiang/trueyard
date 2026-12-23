@@ -1,0 +1,543 @@
+{
+ "domain": "genroom.io",
+ "source": "Similarweb、Semrush（中转）",
+ "meta": {
+  "provider": "relay",
+  "files": [
+   "关键词.csv",
+   "出站.csv",
+   "品牌.csv",
+   "国家.csv",
+   "渠道.csv",
+   "着陆页.csv",
+   "走势.csv"
+  ],
+  "date": "2026-12-23",
+  "period": "2026-06 到 2026-11",
+  "change_basis": "对比上一期（中转导出里的“变动”列）"
+ },
+ "brand_tokens": [
+  "genroom",
+  "gen room"
+ ],
+ "fetched": "2026-12-23",
+ "traffic": {
+  "series": [
+   [
+    "2026-06",
+    9428.0
+   ],
+   [
+    "2026-07",
+    36470.0
+   ],
+   [
+    "2026-08",
+    70114.0
+   ],
+   [
+    "2026-09",
+    175518.0
+   ],
+   [
+    "2026-10",
+    172823.0
+   ],
+   [
+    "2026-11",
+    159166.0
+   ]
+  ],
+  "growth": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "visits": [
+    9428.0,
+    36470.0,
+    70114.0,
+    175518.0,
+    172823.0,
+    159166.0
+   ],
+   "start_month": "2026-07",
+   "last3": 169169,
+   "prev3": 38671,
+   "change": 3.375,
+   "label": "在涨",
+   "peak": 175518.0,
+   "total": 623519.0,
+   "window": 3,
+   "last_mom": -0.079
+  }
+ },
+ "geo": [
+  {
+   "country": "美国",
+   "share": 0.1119,
+   "change": -0.12029999999999999
+  },
+  {
+   "country": "新加坡",
+   "share": 0.08990000000000001,
+   "change": -0.9468000000000001
+  },
+  {
+   "country": "英国",
+   "share": 0.0661,
+   "change": -0.2459
+  },
+  {
+   "country": "印度",
+   "share": 0.0611,
+   "change": 0.5832999999999999
+  },
+  {
+   "country": "巴西",
+   "share": 0.0414,
+   "change": -0.3464
+  }
+ ],
+ "channels": [
+  {
+   "channel": "自然搜索",
+   "share": 0.5759000000000001,
+   "visits": null
+  },
+  {
+   "channel": "直接访问",
+   "share": 0.2994,
+   "visits": null
+  },
+  {
+   "channel": "外链",
+   "share": 0.0702,
+   "visits": null
+  },
+  {
+   "channel": "自然社媒",
+   "share": 0.0189,
+   "visits": null
+  },
+  {
+   "channel": "生成式 AI",
+   "share": 0.0108,
+   "visits": null
+  },
+  {
+   "channel": "邮件",
+   "share": 0.0101,
+   "visits": null
+  },
+  {
+   "channel": "付费搜索",
+   "share": 0.0076,
+   "visits": null
+  },
+  {
+   "channel": "展示广告",
+   "share": 0.004,
+   "visits": null
+  },
+  {
+   "channel": "联盟",
+   "share": 0.002,
+   "visits": null
+  },
+  {
+   "channel": "付费社交",
+   "share": 0.001,
+   "visits": null
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "ai interior design generator",
+   "share": 0.0366,
+   "clicks": 3200.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 53.0,
+   "cpc": 1.98,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "modern living advice",
+   "share": 0.0338,
+   "clicks": 3000.0,
+   "change": 0.97,
+   "new": false,
+   "gt": false,
+   "kd": 40.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai bedroom design generator",
+   "share": 0.0218,
+   "clicks": 1900.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 53.0,
+   "cpc": 1.04,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "kitchen interior design ai",
+   "share": 0.0181,
+   "clicks": 1600.0,
+   "change": 17.25,
+   "new": false,
+   "gt": false,
+   "kd": 12.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "bathroom redesign ai",
+   "share": 0.0128,
+   "clicks": 1100.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 56.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "free ai room design tool",
+   "share": 0.0108,
+   "clicks": 940.0,
+   "change": 1.06,
+   "new": false,
+   "gt": false,
+   "kd": 52.0,
+   "cpc": 1.13,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai room redesign",
+   "share": 0.0096,
+   "clicks": 840.0,
+   "change": 7.5,
+   "new": false,
+   "gt": false,
+   "kd": 53.0,
+   "cpc": 1.06,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "best ai interior design app",
+   "share": 0.0095,
+   "clicks": 830.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 51.0,
+   "cpc": 2.1,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "ai room makeover",
+   "share": 0.009300000000000001,
+   "clicks": 810.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 53.0,
+   "cpc": 1.07,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "ai decorator",
+   "share": 0.0063,
+   "clicks": 550.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 52.0,
+   "cpc": 3.85,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "logiciel plan credence",
+   "share": 0.0073,
+   "clicks": 640.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 2.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "decorado a partir da planta",
+   "share": 0.0058,
+   "clicks": 510.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 17.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  }
+ ],
+ "pages": [
+  {
+   "url": "genroom.io/blog/best-ai-interior-design-generators",
+   "share": 0.1081,
+   "change": 2.12,
+   "clicks": 4800.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/generate",
+   "share": 0.0998,
+   "change": 6.64,
+   "clicks": 4400.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "genroom.io",
+   "share": 0.0484,
+   "change": -0.09699999999999999,
+   "clicks": 2200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "genroom.io/ar",
+   "share": 0.0412,
+   "change": 2.21,
+   "clicks": 1800.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "genroom.io/tr",
+   "share": 0.028399999999999998,
+   "change": 50.0,
+   "clicks": 1300.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "genroom.io/th/blog/empty-lot-house-garden-layout-ai",
+   "share": 0.0275,
+   "change": null,
+   "clicks": 1200.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/blog/free-ai-room-design-tools",
+   "share": 0.0273,
+   "change": 0.32,
+   "clicks": 1200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/blog/best-ai-kitchen-design-tools",
+   "share": 0.0259,
+   "change": 1.4,
+   "clicks": 1200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/tr/mutfak-tasarimi",
+   "share": 0.0246,
+   "change": 4.19,
+   "clicks": 1100.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "genroom.io/id/blog/free-ai-room-design-tools",
+   "share": 0.0149,
+   "change": 32.0,
+   "clicks": 660.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/pl/blog/best-ai-kitchen-design-tools",
+   "share": 0.0146,
+   "change": null,
+   "clicks": 650.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/fr/blog/ai-kitchen-backsplash-tile-visualizer",
+   "share": 0.0144,
+   "change": null,
+   "clicks": 640.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/ar/landscape-design",
+   "share": 0.0113,
+   "change": null,
+   "clicks": 500.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "genroom.io/it/floor-plan-to-3d-ai",
+   "share": 0.011000000000000001,
+   "change": null,
+   "clicks": 490.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "文章"
+  },
+  {
+   "url": "genroom.io/pl/bathroom-design",
+   "share": 0.0106,
+   "change": null,
+   "clicks": 470.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "genroom.io/pl/room-design",
+   "share": 0.0104,
+   "change": 14.33,
+   "clicks": 460.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "genroom.io/id/facade-design",
+   "share": 0.0095,
+   "change": 3.67,
+   "clicks": 420.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  }
+ ],
+ "semrush": null,
+ "brand_share": {
+  "share": 0.09,
+  "basis": "Similarweb 品牌和非品牌（中转）"
+ },
+ "sitemap": null,
+ "outbound": [
+  {
+   "domain": "checkout.stripe.com",
+   "share": 0.8215,
+   "visits": null
+  },
+  {
+   "domain": "accounts.google.com",
+   "share": 0.17850000000000002,
+   "visits": null
+  }
+ ],
+ "missing": []
+}

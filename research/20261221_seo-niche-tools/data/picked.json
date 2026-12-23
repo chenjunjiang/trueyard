@@ -1,0 +1,1435 @@
+{
+ "rule": "量 ≥ 200，KD ≤ 40；正在冒头的优先，再按价值分",
+ "picked": [
+  {
+   "keyword": "best ai interior design app",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0095,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 880,
+   "kd": 20,
+   "cpc": 7.24,
+   "intent": "informational",
+   "trend": "冲高回落",
+   "yoy": -47,
+   "value_score": 318.6,
+   "passes": true
+  },
+  {
+   "keyword": "ai room makeover",
+   "from": [
+    "genroom.io",
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0496,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    },
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 320,
+   "kd": 38,
+   "cpc": 4.29,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": 8,
+   "value_score": 36.1,
+   "passes": true
+  },
+  {
+   "keyword": "ai landscape design",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 3600,
+   "kd": 16,
+   "cpc": 6.38,
+   "intent": "commercial",
+   "trend": "季节性",
+   "yoy": -18,
+   "value_score": 1435.5,
+   "passes": true
+  },
+  {
+   "keyword": "ai kitchen design",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 1600,
+   "kd": 3,
+   "cpc": 6.39,
+   "intent": "commercial",
+   "trend": "平稳",
+   "yoy": -18,
+   "value_score": 1022.4,
+   "passes": true
+  },
+  {
+   "keyword": "virtual staging ai",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 2400,
+   "kd": 40,
+   "cpc": 12.82,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -65,
+   "value_score": 769.2,
+   "passes": true
+  },
+  {
+   "keyword": "floor plan ai",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0407,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 1300,
+   "kd": 8,
+   "cpc": 4.85,
+   "intent": "navigational",
+   "trend": "上涨后走平",
+   "yoy": 56,
+   "value_score": 630.5,
+   "passes": true
+  },
+  {
+   "keyword": "ai floor plan generator",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.04769999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 1600,
+   "kd": 18,
+   "cpc": 5.36,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -31,
+   "value_score": 476.4,
+   "passes": true
+  },
+  {
+   "keyword": "ai bathroom design",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 590,
+   "kd": 0,
+   "cpc": 5.07,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -38,
+   "value_score": 299.1,
+   "passes": true
+  },
+  {
+   "keyword": "image to dwg",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 210,
+   "kd": 0,
+   "cpc": 9.24,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 24,
+   "value_score": 194.0,
+   "passes": true
+  },
+  {
+   "keyword": "ai floor plan generator free",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.009399999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 590,
+   "kd": 17,
+   "cpc": 3.49,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -51,
+   "value_score": 121.1,
+   "passes": true
+  }
+ ],
+ "all": [
+  {
+   "keyword": "best ai interior design app",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0095,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 880,
+   "kd": 20,
+   "cpc": 7.24,
+   "intent": "informational",
+   "trend": "冲高回落",
+   "yoy": -47,
+   "value_score": 318.6,
+   "passes": true
+  },
+  {
+   "keyword": "ai room makeover",
+   "from": [
+    "genroom.io",
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0496,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    },
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 320,
+   "kd": 38,
+   "cpc": 4.29,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": 8,
+   "value_score": 36.1,
+   "passes": true
+  },
+  {
+   "keyword": "ai landscape design",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 3600,
+   "kd": 16,
+   "cpc": 6.38,
+   "intent": "commercial",
+   "trend": "季节性",
+   "yoy": -18,
+   "value_score": 1435.5,
+   "passes": true
+  },
+  {
+   "keyword": "ai kitchen design",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 1600,
+   "kd": 3,
+   "cpc": 6.39,
+   "intent": "commercial",
+   "trend": "平稳",
+   "yoy": -18,
+   "value_score": 1022.4,
+   "passes": true
+  },
+  {
+   "keyword": "virtual staging ai",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 2400,
+   "kd": 40,
+   "cpc": 12.82,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -65,
+   "value_score": 769.2,
+   "passes": true
+  },
+  {
+   "keyword": "floor plan ai",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0407,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 1300,
+   "kd": 8,
+   "cpc": 4.85,
+   "intent": "navigational",
+   "trend": "上涨后走平",
+   "yoy": 56,
+   "value_score": 630.5,
+   "passes": true
+  },
+  {
+   "keyword": "ai floor plan generator",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.04769999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 1600,
+   "kd": 18,
+   "cpc": 5.36,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -31,
+   "value_score": 476.4,
+   "passes": true
+  },
+  {
+   "keyword": "ai bathroom design",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 590,
+   "kd": 0,
+   "cpc": 5.07,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -38,
+   "value_score": 299.1,
+   "passes": true
+  },
+  {
+   "keyword": "image to dwg",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 210,
+   "kd": 0,
+   "cpc": 9.24,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 24,
+   "value_score": 194.0,
+   "passes": true
+  },
+  {
+   "keyword": "ai floor plan generator free",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.009399999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 590,
+   "kd": 17,
+   "cpc": 3.49,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -51,
+   "value_score": 121.1,
+   "passes": true
+  },
+  {
+   "keyword": "jpg to dwg",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 320,
+   "kd": 0,
+   "cpc": 3.64,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -38,
+   "value_score": 116.5,
+   "passes": true
+  },
+  {
+   "keyword": "paint color visualizer",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 2400,
+   "kd": 33,
+   "cpc": 1.11,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -39,
+   "value_score": 80.7,
+   "passes": true
+  },
+  {
+   "keyword": "ai interior design generator",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0366,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 390,
+   "kd": 32,
+   "cpc": 5.19,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -46,
+   "value_score": 63.3,
+   "passes": true
+  },
+  {
+   "keyword": "free ai floor plan generator",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0074,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 320,
+   "kd": 22,
+   "cpc": 3.76,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 72,
+   "value_score": 54.7,
+   "passes": true
+  },
+  {
+   "keyword": "floor plan editor",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 210,
+   "kd": 37,
+   "cpc": 6.05,
+   "intent": "informational",
+   "trend": "上涨后走平",
+   "yoy": 42,
+   "value_score": 34.3,
+   "passes": true
+  },
+  {
+   "keyword": "floor plan creator",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.004,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 33100,
+   "kd": 47,
+   "cpc": 4.04,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -37,
+   "value_score": 2845.2,
+   "passes": false
+  },
+  {
+   "keyword": "ai bedroom design generator",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0218,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 40,
+   "kd": 0,
+   "cpc": 3.3,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": 0,
+   "value_score": 13.2,
+   "passes": false
+  },
+  {
+   "keyword": "bathroom redesign ai",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0128,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 40,
+   "kd": "",
+   "cpc": 4.7,
+   "intent": "navigational",
+   "trend": "上涨",
+   "yoy": 86,
+   "value_score": "",
+   "passes": false
+  },
+  {
+   "keyword": "imagen a dwg",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0058,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 10,
+   "kd": 0,
+   "cpc": "",
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": 0,
+   "value_score": "",
+   "passes": false
+  },
+  {
+   "keyword": "floor plan generator",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0066,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 33100,
+   "kd": 47,
+   "cpc": 4.04,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -37,
+   "value_score": 2845.2,
+   "passes": false
+  },
+  {
+   "keyword": "ai floor plan",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.013300000000000001,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 720,
+   "kd": 51,
+   "cpc": 4.83,
+   "intent": "commercial",
+   "trend": "冲高回落",
+   "yoy": -13,
+   "value_score": 68.2,
+   "passes": false
+  },
+  {
+   "keyword": "floor plan to 3d",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 90,
+   "kd": 13,
+   "cpc": 5.08,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -69,
+   "value_score": 35.2,
+   "passes": false
+  },
+  {
+   "keyword": "convert image to dwg",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 50,
+   "kd": 0,
+   "cpc": 6.71,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -29,
+   "value_score": 33.5,
+   "passes": false
+  },
+  {
+   "keyword": "ai house plan generator",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0043,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 210,
+   "kd": 51,
+   "cpc": 5.16,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 74,
+   "value_score": 21.2,
+   "passes": false
+  },
+  {
+   "keyword": "free ai room design tool",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0108,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 50,
+   "kd": 0,
+   "cpc": 3.28,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 57,
+   "value_score": 16.4,
+   "passes": false
+  },
+  {
+   "keyword": "ai room visualizer",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.008199999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 90,
+   "kd": 38,
+   "cpc": 5.14,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": 10,
+   "value_score": 12.2,
+   "passes": false
+  },
+  {
+   "keyword": "exterior house design ai",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 20,
+   "kd": 6,
+   "cpc": 4.95,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -64,
+   "value_score": 9.9,
+   "passes": false
+  },
+  {
+   "keyword": "kitchen backsplash visualizer",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 40,
+   "kd": 0,
+   "cpc": 2.07,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": 0,
+   "value_score": 8.3,
+   "passes": false
+  },
+  {
+   "keyword": "ai room redesign",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0096,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 40,
+   "kd": 29,
+   "cpc": 3.16,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": -98,
+   "value_score": 4.4,
+   "passes": false
+  },
+  {
+   "keyword": "redesign my room with ai",
+   "from": [
+    "home-design.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.036699999999999997,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "home-design.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "home-design.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 10,
+   "kd": "",
+   "cpc": 4.2,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 167,
+   "value_score": "",
+   "passes": false
+  },
+  {
+   "keyword": "kitchen interior design ai",
+   "from": [
+    "genroom.io"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0181,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "genroom.io",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "genroom.io",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 10,
+   "kd": "",
+   "cpc": 2.81,
+   "intent": "commercial",
+   "trend": "季节性",
+   "yoy": 0,
+   "value_score": "",
+   "passes": false
+  },
+  {
+   "keyword": "ai floor plan to 3d",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 10,
+   "kd": "",
+   "cpc": 25.92,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 50,
+   "value_score": "",
+   "passes": false
+  }
+ ]
+}

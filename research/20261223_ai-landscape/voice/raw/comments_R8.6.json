@@ -1,0 +1,171 @@
+{
+ "code": 200,
+ "request_id": "909016e0-a320-4644-9929-d68509419e17",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:27:04",
+ "time_stamp": 1798000024,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/909016e0-a320-4644-9929-d68509419e17?sign=1b6d212eb27582b32ca06aa734bdc914ec94e07a6a52fdc87e077d2478a4ca92",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1xnx4l4",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 2,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 2,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_1ifmzr/styles/profileIcon_hcsmq7be69uh1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ca844e0b43816ccbd5b319b9dcff91a71aef5618"
+        },
+        "id": "t2_qt12f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Ctbhatia",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_1ifmzr/styles/profileIcon_hcsmq7be69uh1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=1239654f33c50307a5ddcf3c099cf7dce91ba679"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "i'd want to see one render of my own uploaded yard before paying, a gallery of other yards doesn't prove it can leave my fence alone. the fence staying put is the thing that decides it",
+        "preview": "i'd want to see one render of my own uploaded yard before paying, a gallery of other yards doesn't prove it can leave my fence alone. the fence staying put is the thing that decides it",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"i'd want to see one render of my own uploaded yard before paying, a gallery of other yards doesn't prove it can leave my fence alone. the fence staying put is the thing that decides it\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-04T23:07:40.794000+0000",
+       "id": "t1_19s5eldxz2rlv",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/buildinpublic/comments/1xnx4l4/im_a_marketer_not_a_developer_i_built_an_ai/19s5eldxz2rlv/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?width=50&height=50&auto=webp&s=db7b0086476866716cd9ca2b26ee0474f5bb862d"
+        },
+        "id": "t2_102x7rjep9",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Active_Yesterday_763",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?auto=webp&s=042fe2c1732f6da9aa639bf6b01504a305a46271"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69.png"
+        }
+       },
+       "content": {
+        "markdown": "“The fence staying put is the thing that decides it.” That line stuck with me, so I built exactly that.\n\nYou can now get one free render of your own uploaded yard before paying: one photo, one style, an email code, no card. It comes with a before/after slider so you can check the fence yourself. Watermarked, and the plant list and plan sheet stay in the paid packs.\n\n[yardpreviews.com/free](http://yardpreviews.com/free)\n\nIf you give it a go and it moves your fence, please tell me. That’s the exact failure I’m trying to stamp out.",
+        "preview": "“The fence staying put is the thing that decides it.” That line stuck with me, so I built exactly that. You can now get one free render of your own uploaded yard before paying: one photo, one style, an email code, no card. It comes with a before/after slider so you can check the fence yourself. Wate",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\u201cThe fence staying put is the thing that decides it.\\u201d That line stuck with me, so I built exactly that.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"You can now get one free render of your own uploaded yard before paying: one photo, one style, an email code, no card. It comes with a before/after slider so you can check the fence yourself. Watermarked, and the plant list and plan sheet stay in the paid packs.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"yardpreviews.com/free\",\"u\":\"http://yardpreviews.com/free\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you give it a go and it moves your fence, please tell me. That\\u2019s the exact failure I\\u2019m trying to stamp out.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-19T19:21:48.234000+0000",
+       "id": "t1_19svvxrb9lttt",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/buildinpublic/comments/1xnx4l4/im_a_marketer_not_a_developer_i_built_an_ai/19svvxrb9lttt/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19s5eldxz2rlv"
+     }
+    ]
+   },
+   "id": "t3_1xnx4l4",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "ANIMATED",
+     "VIDEO"
+    ],
+    "id": "t5_34ital",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "buildinpublic",
+    "prefixedName": "r/buildinpublic"
+   },
+   "title": "I’m a marketer, not a developer. I built an AI backyard design tool because ChatGPT kept redrawing my house."
+  }
+ }
+}

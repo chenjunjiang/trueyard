@@ -1,0 +1,687 @@
+{
+ "code": 200,
+ "request_id": "60d1461f-87c5-49ad-b5c3-144f001e50ab",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:04",
+ "time_stamp": 1797850084,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/60d1461f-87c5-49ad-b5c3-144f001e50ab?sign=f3ae7566e397d785af8e189b94b9b6c9c63aeec9c4c91dad5deecf3f69096733",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "sleep tracker app accurate",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_5w19vsza",
+      "name": "nerdysciencegrl"
+     },
+     "commentCount": 11,
+     "content": {
+      "markdown": "Ive been waking up tired every single morning lately even when i sleep like 8 hours… so i decided i want to start tracking my rem and deep sleep cycles to see what is going on. last night i spent like 3 hours looking for the most accurate sleep tracker on the market right now  \n  \nIve seen a lot of people talking about the oura ring, apple watch, and whoop band even on this sub, but everyone says something different. and i really dont want to waste money on a watch or ring that just guesses your sleep stats based on basic movement. i really need to find the most accurate sleep tracker that tracks deep sleep stages properly without locking everything behind a monthly subscription (like oura does as i understand?)  \n  \nPeople that have tried a few different wearables, which one gave you the best data? if you know what the most accurate sleep tracker is please write here, it will be useful not just for me i guess"
+     },
+     "createdAt": "2026-10-22T09:55:36.145000+0000",
+     "domain": "self.HealthTech",
+     "flair": {
+      "template": {
+       "backgroundColor": "#F68F09",
+       "id": "d82c6a5a-38ce-11f1-8e34-ced8c168559d",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1xcebca",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201656+0000",
+      "url": "https://www.reddit.com/r/HealthTech/comments/1xcebca/most_accurate_sleep_tracker_in_your_opinion/"
+     },
+     "permalink": "/r/HealthTech/comments/1xcebca/most_accurate_sleep_tracker_in_your_opinion/",
+     "postTitle": "Most accurate sleep tracker in your opinion?",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2rmst",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "HealthTech",
+      "prefixedName": "r/HealthTech",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2rmst/styles/bannerBackgroundImage_m3bz9qeobeaf1.png?frame=1&auto=webp&s=232c403e9751e34bfcec01b8b48acb998024c0d8",
+       "icon": "https://styles.redditmedia.com/t5_2rmst/styles/communityIcon_wvb80eluk8vf1.png?width=64&frame=1&auto=webp&s=1a57b65dcf508266d28e23131537ddd6e5148f33"
+      },
+      "subscribersCount": 17972,
+      "title": "HealthTech",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/HealthTech/comments/1xcebca/most_accurate_sleep_tracker_in_your_opinion/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=75d82dd0dc0f698f4c89f5b2b88dc2027d57c0fa"
+      },
+      "id": "t2_6l4z3",
+      "name": "AutoModerator",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=2d8339b3c4c3cb974bc2ac8b46cd95db091a24d1"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 42,
+     "content": {
+      "markdown": "I have been looking for a sleep tracker starting November 2025 since I wanted to buy one as my birthday gift this year. Decided to test popular sleep trackers myself since I don’t trust online reviews that much. I tested 3 smart rings, 2 smart bands and 1 smart watch, wearing each one for about a month, so 6 months of testing overall\n\nThis is my list of best sleep trackers that I tried:\n\n1. [Oura](https://categorywinner.online/oura/) \\- best for sleep insights \n2. [Ringconn sleep](https://categorywinner.online/ringconn-sleep/) \\- best for people who hate subscriptions\n3. [Ringconn 2](https://categorywinner.online/ringconn2/) \\- best for battery life + sleep apnea detection\n4. [humeband](https://categorywinner.online/humeband/) \\- best for longevity-style health tracking\n5. [whoop](https://categorywinner.online/whoop/) \\- best for training and recovery insights\n6. [Withings scan watch 2](https://categorywinner.online/withingsscanwatch2/) \\- best hybrid smartwatch for health insights\n\n💍 **OURA RING**  \n✅ **What I liked:** \n\n\\-Deep sleep insights. you get REM, deep, light, sleep latency, HRV, resting heart rate and skin temperature trends\n\n\\-Readiness score that actually matches how you feel. the number lined up with how tired or fresh I felt most mornings, which very few trackers get right consistently\n\n\\-Battery life of roughly 5-8 days per charge. in about 20-80 minutes so you can charge it while you shower.\n\n\\-Comfortable and discreet. the titanium build is low profile and looks like a plain ring so nobody realizes it's a tracker\n\n\\-Polished app. clean layout, useful trend charts and coaching-style tips that don't overwhelm you in the morning\n\n❌**What I disliked:** \n\n\\-subscription. around $6/month or \\~$70/year on top of the ring, and if you cancel most of the good insights disappear, so you're basically renting your own data.\n\n\\-Scratches easily. mine picked up small scratches within a few weeks of normal daily wear at the gym and around the house.\n\n💍 **RINGCONN SLEEP (Gen 1)**  \n✅**What I liked:** \n\n\\-no subscription. you pay once and every feature the ring supports is unlocked forever with no paywalls.\n\n\\-Thin, light, and disappears on your finger. after 2nd night I stopped noticing it was on\n\n\\-Charging case. it holds multiple charges so you can top the ring up anywhere, and the case itself only needs to be plugged in every few weeks\n\n\\-sleep apnea detection. it flags patterns of possible apnea events overnight, which most rings in this price range don't include.\n\n\\-Battery life of about 6-7 days per charge. Oura says up to 8, but with how much I was checking the app I usually charged it every 5 to 7 days.\n\n❌ **what I disliked:** \n\n\\-app shows numbers, not advice. it gives you the data, but doesn't really tell you what it means or what to do about it, so beginners can feel a bit lost at first\n\n\\-Insights are pretty basic. you get sleep stages, HRV, SpO2 and temperature, but not long-term tracking or personal tips built on top of them\n\n\\-Not many sizes or colors to pick from. the options are limited and the sizing kit isn't super accurate, so measure carefully before you order.\n\n💍**RINGCONN 2**  \n✅  **what I liked:** \n\n\\-thinner than Gen 1. noticeably slimmer profile so it feels closer to a normal ring than a gadget\n\n\\-Battery lasts around 10-12 days. I was getting close to 12 days on a single charge, and with the little portable case I honestly stopped thinking about charging at all\n\n\\-no subscription. every health feature stays unlocked without any monthly fee.\n\n\\-sleep apnea monitoring. it runs automatically in the background and gives you a nightly risk indicator, which is rare at this price\n\n❌**What I disliked:** \n\n\\-app can feel overwhelming after a while. a lot of numbers and charts on screen at once, and not much guidance on which ones I should actually pay attention to.\n\n⌚ **HUMEBAND**   \n✅ **What I liked:** \n\n\\-focuses on long-term health. instead of pushing you to close daily rings, it looks at things like metabolic health, recovery and HRV over time, which is a nice change.\n\n\\-clean, easy-to-read app. the info is shown in a simple way you can actually understand at a glance in the morning.\n\n\\-a lot of sensors in one band. you get HRV, sleep stages, skin temperature, SpO2, stress and recovery all in one place instead of juggling different apps.\n\n\\-Battery lasts up to 7-10 days. I was getting around a week to 10 days between charges\n\n❌ **What I disliked:** \n\n\\-inconsistent data. the band sometimes lost connection with the app, and some nights the numbers just didn't match how I actually slept\n\n⌚**Whoop**   \n✅**What I liked:** \n\n\\-In-depth training data. strain, recovery, sleep debt, HRV, resting heart rate and ECG, which is everything you'd want if you actually train seriously.\n\n\\-battery life of up to \\~14 days per charge. I was easily getting close to 14 days between charges. \n\n\\-Comfortable enough to wear all day. the band is soft and low-profile so it doesn't dig in during sleep or workouts\n\n❌ **What I disliked:** \n\n\\-Subscription. the band is technically included, but you're paying a monthly (or yearly) fee to keep it working\n\n\\-band gets dirty if you sweat a lot. after tough workouts the strap needs regular cleaning, and lighter colors stain pretty easily\n\n\\-No display at all. everything lives in the app, so you can't glance at your wrist to check the time or your heart rate without pulling out your phone\n\n⌚ **Withings scan watch 2**   \n✅  **What I liked:** \n\n\\-looks like a regular watch. Nobody at work ever guessed it was a fitness tracker. \n\n\\-battery lasted almost a full month between charges. I used this watch for 25-30 days without charging. It was kind of amazing to jus not think about charging for weeks.\n\n\\-Serious health features packed into a regular looking watch. ECG, AFib alerts, SpO2 checks and body temperature. I wasn't expecting that from something so slim.\n\n❌**What I disliked:** \n\n\\-sleep tracking is where it let me down. some nights it told me I only slept 3 hours when I know I slept 7, and other nights it missed the moment I actually fell asleep. Not what I want from something I'm buying for sleep tracking.\n\n\\-app felt overwhelming. Health Mate has so much going on that the stuff I cared about often got buried in menus.\n\n\\-Workout tracking was hit or miss. it missed several of my sessions on its own, and the calorie and effort numbers didn't always match how hard I felt I'd worked.\n\nAfter trying all of these trackers for 1 month each (6 months overall), I decided to keep Rinconn sleep model mainly because you don’t need to pay for a subscription to use this smart ring. I liked that it was very comfortable to wear, fast charging, and how easy it was to use the app to see and analyze all the sleep insights\n\nIf i wouldn’t care about spending money, I would have picked oura because the sleep insights are deeper and the app is nicer. But paying a monthly fee just to see my own sleep data long-term wasn't it for me\n\nThe bands and the watch were a no for me. Sleeping with something on my wrist drove me crazy for the first few weeks and I kept ripping them off in the middle of the night. also I wear these things all day, and I really don't want a permanent tan line on my wrist\n\nI enjoyed trying all of these gadgets and I hope it will be helpful for someone who is looking for a sleep tracker right now. Let me know which gadget do you use for sleep tracking?"
+     },
+     "createdAt": "2026-07-08T09:02:06.949000+0000",
+     "domain": "self.WellnessCoaching",
+     "flair": {
+      "template": {
+       "backgroundColor": "#FEDC01",
+       "id": "bf87576e-505a-11f1-8434-ba83e9c42d0c",
+       "isEditable": false
+      },
+      "text": "Healthtech & Tools",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1uqn7fq",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "oo5wJNgUHC-2hXVKrG-Cswn9uQ_cuTA3IKYx1Fan2Y4",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 320,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/oo5wJNgUHC-2hXVKrG-Cswn9uQ_cuTA3IKYx1Fan2Y4.png?width=320&auto=webp&s=30071e3247b3b4c8d256ad6a2233e60afb4e71e8"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 216,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/oo5wJNgUHC-2hXVKrG-Cswn9uQ_cuTA3IKYx1Fan2Y4.png?width=216&auto=webp&s=7812e52d66c1a2fc0aa1ba66fb45dcfab2cef452"
+       },
+       "small": {
+        "dimensions": {
+         "height": 108,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/oo5wJNgUHC-2hXVKrG-Cswn9uQ_cuTA3IKYx1Fan2Y4.png?width=108&auto=webp&s=ba4f9450ba45c0cb798a591a0bd83af34039faa1"
+       },
+       "source": {
+        "dimensions": {
+         "height": 400,
+         "width": 400
+        },
+        "url": "https://external-preview.redd.it/oo5wJNgUHC-2hXVKrG-Cswn9uQ_cuTA3IKYx1Fan2Y4.png?auto=webp&s=1810bca9e135ae77dbb6ca21a6d81d4d4b4d7aa4"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201543+0000",
+      "url": "https://www.reddit.com/r/WellnessCoaching/comments/1uqn7fq/best_sleep_trackers_that_i_tried_for_6_months/"
+     },
+     "permalink": "/r/WellnessCoaching/comments/1uqn7fq/best_sleep_trackers_that_i_tried_for_6_months/",
+     "postHint": "SELF",
+     "postTitle": "best sleep trackers that I tried for 6 months",
+     "score": 18,
+     "subreddit": {
+      "id": "t5_31f7a",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "WellnessCoaching",
+      "prefixedName": "r/WellnessCoaching",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_31f7a/styles/bannerBackgroundImage_ees5uzkcjbgh1.png?frame=1&auto=webp&s=b3d6062af148e542ef7d81de21d98223bee2efe1",
+       "icon": "https://styles.redditmedia.com/t5_31f7a/styles/communityIcon_9qh42p6o5qfh1.png?width=64&frame=1&auto=webp&s=de9f082525c68f106f8029879db32241f1738686",
+       "primaryColor": "#4F7D5C"
+      },
+      "subscribersCount": 17616,
+      "title": "Wellness Coaching for Life",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/WellnessCoaching/comments/1uqn7fq/best_sleep_trackers_that_i_tried_for_6_months/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_1c1iz2yd",
+      "name": "wenhuizhao",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 8,
+     "content": {
+      "markdown": "I wore an Apple Watch for about a year, then switched to a smart ring. On multiple nights where I was pretty sure I barely slept — awake for hours, up multiple times — both devices still logged solid chunks of \"deep sleep.\"\n\nI also noticed checking the score every morning was making me more anxious about sleep in general. If the number was bad, I'd carry it into the day.\n\nEventually I stopped wearing both. But I'm curious how others read the data:\n\n\\* Has anyone compared their tracker output to a lab study or PSG?  \n\\* Are the newer devices actually meaningfully more accurate?"
+     },
+     "createdAt": "2026-07-11T15:00:12.414000+0000",
+     "domain": "self.QuantifiedSelf",
+     "id": "t3_1utmdei",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201490+0000",
+      "url": "https://www.reddit.com/r/QuantifiedSelf/comments/1utmdei/how_accurate_are_consumer_sleep_trackers_really/"
+     },
+     "permalink": "/r/QuantifiedSelf/comments/1utmdei/how_accurate_are_consumer_sleep_trackers_really/",
+     "postTitle": "How accurate are consumer sleep trackers, really?",
+     "score": 7,
+     "subreddit": {
+      "id": "t5_2sivw",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "QuantifiedSelf",
+      "prefixedName": "r/QuantifiedSelf",
+      "subscribersCount": 30534,
+      "title": "Quantified Self",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8181818181818182,
+     "url": "https://www.reddit.com/r/QuantifiedSelf/comments/1utmdei/how_accurate_are_consumer_sleep_trackers_really/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_ag6xpv3fx",
+      "name": "Alexanderr2042",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/7e914580-543b-4ef0-97be-abfbd1cf05b8.png"
+      }
+     },
+     "commentCount": 84,
+     "content": {
+      "markdown": "I know I wake up a lot in the night but omg "
+     },
+     "createdAt": "2026-07-14T12:15:47.197000+0000",
+     "domain": "i.redd.it",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+      "template": {
+       "backgroundColor": "#E16941",
+       "id": "31504c5a-69d0-11e7-9a1c-0e6a69400c00",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_1uw6zzt",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "zmv4uv45t6dh1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 693,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=320&auto=webp&s=c9efb622781a10abd737610b611b52fb85d160e7"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 468,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=216&auto=webp&s=f92451b0eb6c343418de1c9ea8e0842ef6fe8c0f"
+       },
+       "small": {
+        "dimensions": {
+         "height": 234,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=108&auto=webp&s=f6a605111e5404017bd2b775f7fe9ca94564ce46"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2556,
+         "width": 1179
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?auto=webp&s=daaa6ccd68e11891553776ce51803f283c959248"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1387,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=640&auto=webp&s=4c0ab4cf1d7053d5ee36c25d3bdc321ad3f18491"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 2081,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=960&auto=webp&s=9b4e67ffa47fe446f420bdd09714965ae79787ec"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 2341,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=1080&auto=webp&s=cd5123ae730842c693a3139c7b24c55948d2d8fe"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201778+0000",
+      "url": "https://i.redd.it/zmv4uv45t6dh1.jpeg"
+     },
+     "permalink": "/r/AppleWatch/comments/1uw6zzt/no_wonder_im_shattered_all_the_time_how_accurate/",
+     "postHint": "IMAGE",
+     "postTitle": "No wonder I’m shattered all the time 🙄 How accurate is the sleep tracking?",
+     "score": 184,
+     "subreddit": {
+      "id": "t5_2wav7",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "AppleWatch",
+      "prefixedName": "r/AppleWatch",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2wav7/styles/bannerBackgroundImage_jvvbgzogqwv11.png?frame=1&auto=webp&s=5bc9a281668d3e3e71757327075f52985f5f78eb",
+       "icon": "https://styles.redditmedia.com/t5_2wav7/styles/communityIcon_il4ptovfy4x31.png?width=64&frame=1&auto=webp&s=6f9d1ffe67be8fc2d2db7cf6ca2e57ad18e5697e",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/xA7hN9DLGRR_n2Vt7lzCSygDlLh5PPJr8tfpl_EPncM.png"
+       },
+       "legacyPrimaryColor": "#222222",
+       "primaryColor": "#000000"
+      },
+      "subscribersCount": 1088937.0,
+      "title": "Apple Watch - the ultimate device for a healthy life",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/zmv4uv45t6dh1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=18f9a17fa67760bfa1a32a90b69a0bf227ec9a01"
+     },
+     "upvoteRatio": 0.9423076923076923,
+     "url": "https://i.redd.it/zmv4uv45t6dh1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_5k0h9r/styles/profileIcon_gf5zfm2ughac1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=be29ea96e5e0571ff5715df796d9840bc5feb034"
+      },
+      "id": "t2_d65sdhxb",
+      "name": "Superb_Wait_7092",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_5k0h9r/styles/profileIcon_gf5zfm2ughac1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=9c07281ac3c5976636e5568ba77d37251d562014"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 9,
+     "content": {
+      "markdown": "Wondering how accurate you guys think your sleep tracker is? Mine always ends up like this, however I'm nearly sure I fell asleep around 3AM, but I was still and watching YouTube. Not sure if your guyses is as erratic as this??"
+     },
+     "createdAt": "2026-07-09T01:26:08.341000+0000",
+     "domain": "i.redd.it",
+     "editedAt": "2026-07-09T01:36:19.109000+0000",
+     "id": "t3_1urc08v",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "0x4q6hhow3ch1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 675,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=320&auto=webp&s=b008e92362940fdf3cca360f8be1e3f6321d4c59"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 456,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=216&auto=webp&s=3e184a31e6025d1ef9698e10bf518caf87001ac1"
+       },
+       "small": {
+        "dimensions": {
+         "height": 228,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=108&auto=webp&s=1d75c2955fb975377f75e2e78151273dd6cf9cb8"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2280,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?auto=webp&s=99646df97f6c9a00722b41b71fa12e46f8db73ee"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1351,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=640&auto=webp&s=be168df82950f0a0b4e078dc38fcc60edd9403b6"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 2026,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=960&auto=webp&s=7a0aaba2b9d92f6c3b22cb2f82720ad1c44f810d"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 2280,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=1080&auto=webp&s=0f59cb6fe3725e4496d4bfb30fc8e1444972a3b5"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201557+0000",
+      "url": "https://i.redd.it/0x4q6hhow3ch1.jpeg"
+     },
+     "permalink": "/r/shealth/comments/1urc08v/sleep_tracker_accuracy/",
+     "postHint": "IMAGE",
+     "postTitle": "Sleep Tracker Accuracy",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_37oya",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "shealth",
+      "prefixedName": "r/shealth",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_37oya/styles/communityIcon_fsrvv8gcbnwb1.png?width=64&frame=1&auto=webp&s=813cdeb8ab3ed5725a0339df62f1572da1779efb",
+       "primaryColor": "#94E044"
+      },
+      "subscribersCount": 7962,
+      "title": "S Health",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/0x4q6hhow3ch1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=cd9b05d1aae2b2f8452fdc527057f834abb9d679"
+     },
+     "upvoteRatio": 0.7142857142857143,
+     "url": "https://i.redd.it/0x4q6hhow3ch1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+      },
+      "id": "t2_hge8ynfik",
+      "name": "sleepapnea25",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 5,
+     "content": {
+      "markdown": "Hey everyone, which sleep trackers have you found to be the most accurate for tracking sleep stages (light/deep/REM)?\n\nThanks "
+     },
+     "createdAt": "2026-02-22T11:31:08.623000+0000",
+     "domain": "self.sleep",
+     "id": "t3_1rbjkiq",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201720+0000",
+      "url": "https://www.reddit.com/r/sleep/comments/1rbjkiq/which_sleep_trackers_are_actually_accurate_at/"
+     },
+     "permalink": "/r/sleep/comments/1rbjkiq/which_sleep_trackers_are_actually_accurate_at/",
+     "postTitle": "Which sleep trackers are actually accurate at tracking sleep stages (light, deep, REM)?",
+     "score": 2,
+     "subreddit": {
+      "id": "t5_2qpyn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleep",
+      "prefixedName": "r/sleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qpyn/styles/bannerBackgroundImage_i1k93vy1cmh81.jpg?frame=1&auto=webp&format=pjpg&s=03dbdfbb8f09da17b519ee819c893918fab92b79",
+       "icon": "https://styles.redditmedia.com/t5_2qpyn/styles/communityIcon_eswiyr1e72h81.jpg?width=64&frame=1&auto=webp&s=2b5d5a84f0204b48fa3fdaa97e7aaa853751fbbe",
+       "primaryColor": "#014980"
+      },
+      "subscribersCount": 716254,
+      "title": "Community for Better Sleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleep/comments/1rbjkiq/which_sleep_trackers_are_actually_accurate_at/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_idnwc",
+      "name": "Crookesy321"
+     },
+     "commentCount": 6,
+     "content": {
+      "markdown": "I've been trying to fix my sleep quality for the past year. Bought into the whole quantified self thing and now I have data from three different sleep monitoring device options and they all disagree with each other. I have Apple Watch, Oura Ring 4, and a Withings sleep mat under the mattress. Same night, same bed. Apple Watch says 6h 42m total sleep, 1h 12m deep. Oura says 7h 15m total, 48m deep. Withings says 7h 30m total, 1h 35m deep. Which one is right? I have no idea.  \nThe wearables seem to do okay at total sleep time but the sleep stages (REM, deep, light) are clearly inconsistent across devices. From what I've read, only a clinical sleep study with EEG actually measures stages reliably, and those devices are basically estimating from heart rate, motion, and temperature.  \nSo I'm wondering if any sleep monitoring device is actually giving me useful data, or if I should just pick one and trust the trends over time rather than the absolute numbers. The privacy side also bugs me, every one of these devices sends data to a cloud account and I don't love it but the offline options are pretty limited.  \nanyone tested multiple sleep trackers? and did the numbers ever line up, and did acting on the data actually improve your sleep, or was it just stress about scores?\n\n"
+     },
+     "createdAt": "2026-05-26T05:11:04.310000+0000",
+     "domain": "self.HealthTech",
+     "flair": {
+      "template": {
+       "backgroundColor": "#F68F09",
+       "id": "d82c6a5a-38ce-11f1-8e34-ced8c168559d",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1tnx1lk",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:04.201618+0000",
+      "url": "https://www.reddit.com/r/HealthTech/comments/1tnx1lk/is_any_sleep_monitoring_device_actually_accurate/"
+     },
+     "permalink": "/r/HealthTech/comments/1tnx1lk/is_any_sleep_monitoring_device_actually_accurate/",
+     "postTitle": "is any sleep monitoring device actually accurate or all guessing?",
+     "score": 4,
+     "subreddit": {
+      "id": "t5_2rmst",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "HealthTech",
+      "prefixedName": "r/HealthTech",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2rmst/styles/bannerBackgroundImage_m3bz9qeobeaf1.png?frame=1&auto=webp&s=232c403e9751e34bfcec01b8b48acb998024c0d8",
+       "icon": "https://styles.redditmedia.com/t5_2rmst/styles/communityIcon_wvb80eluk8vf1.png?width=64&frame=1&auto=webp&s=1a57b65dcf508266d28e23131537ddd6e5148f33"
+      },
+      "subscribersCount": 17972,
+      "title": "HealthTech",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/HealthTech/comments/1tnx1lk/is_any_sleep_monitoring_device_actually_accurate/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

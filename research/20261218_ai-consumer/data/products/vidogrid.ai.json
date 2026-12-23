@@ -1,0 +1,348 @@
+{
+ "domain": "vidogrid.ai",
+ "source": "Similarweb、Semrush（中转）",
+ "meta": {
+  "provider": "relay",
+  "files": [
+   "关键词.csv",
+   "出站.csv",
+   "品牌.csv",
+   "国家.csv",
+   "渠道.csv",
+   "着陆页.csv",
+   "走势.csv"
+  ],
+  "date": "2026-12-21",
+  "period": "2026-06 到 2026-11",
+  "change_basis": "对比上一期（中转导出里的“变动”列）"
+ },
+ "brand_tokens": [
+  "vidogrid",
+  "vido grid",
+  "video grid",
+  "videogrid"
+ ],
+ "fetched": "2026-12-21",
+ "traffic": {
+  "series": [
+   [
+    "2026-06",
+    0.0
+   ],
+   [
+    "2026-07",
+    0.0
+   ],
+   [
+    "2026-08",
+    0.0
+   ],
+   [
+    "2026-09",
+    0.0
+   ],
+   [
+    "2026-10",
+    24464.0
+   ],
+   [
+    "2026-11",
+    1450000.0
+   ]
+  ],
+  "growth": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "visits": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    24464.0,
+    1450000.0
+   ],
+   "start_month": "2026-11",
+   "last3": 491488,
+   "prev3": 0,
+   "change": null,
+   "label": "刚起量",
+   "peak": 1450000.0,
+   "total": 1474464.0,
+   "window": 3,
+   "last_mom": 58.271
+  }
+ },
+ "geo": [
+  {
+   "country": "巴西",
+   "share": 0.1679,
+   "change": 12.1948
+  },
+  {
+   "country": "印度",
+   "share": 0.1393,
+   "change": null
+  },
+  {
+   "country": "美国",
+   "share": 0.0992,
+   "change": 50.0
+  },
+  {
+   "country": "墨西哥",
+   "share": 0.0602,
+   "change": null
+  },
+  {
+   "country": "西班牙",
+   "share": 0.0576,
+   "change": 25.224800000000002
+  }
+ ],
+ "channels": [
+  {
+   "channel": "直接访问",
+   "share": 0.6001,
+   "visits": null
+  },
+  {
+   "channel": "自然搜索",
+   "share": 0.1426,
+   "visits": null
+  },
+  {
+   "channel": "付费搜索",
+   "share": 0.0,
+   "visits": null
+  },
+  {
+   "channel": "外链",
+   "share": 0.056299999999999996,
+   "visits": null
+  },
+  {
+   "channel": "展示广告",
+   "share": 0.0028000000000000004,
+   "visits": null
+  },
+  {
+   "channel": "自然社媒",
+   "share": 0.1702,
+   "visits": null
+  },
+  {
+   "channel": "付费社交",
+   "share": 0.0074,
+   "visits": null
+  },
+  {
+   "channel": "生成式 AI",
+   "share": 0.0152,
+   "visits": null
+  },
+  {
+   "channel": "邮件",
+   "share": 0.0048,
+   "visits": null
+  },
+  {
+   "channel": "联盟",
+   "share": 0.0005,
+   "visits": null
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "video grid ai",
+   "share": 0.5587,
+   "clicks": 27900.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 85.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": true,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "videogrid ai",
+   "share": 0.0983,
+   "clicks": 4900.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 82.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": true,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "video grid",
+   "share": 0.011200000000000002,
+   "clicks": 560.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 68.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": true,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "gta 6 blg",
+   "share": 0.008199999999999999,
+   "clicks": 410.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": null,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "vidogrid ai free",
+   "share": 0.0074,
+   "clicks": 370.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": null,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": true,
+   "page_type": "",
+   "rising": true
+  }
+ ],
+ "pages": [
+  {
+   "url": "vidogrid.ai",
+   "share": 0.9751000000000001,
+   "change": 26.2,
+   "clicks": 188200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "vidogrid.ai/auth/login",
+   "share": 0.0123,
+   "change": null,
+   "clicks": 2400.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "vidogrid.ai/app/video-gen/grok",
+   "share": 0.0053,
+   "change": null,
+   "clicks": 1000.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "vidogrid.ai/app/video-gen/muse",
+   "share": 0.0021,
+   "change": null,
+   "clicks": 410.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "vidogrid.ai/app/video-gen",
+   "share": 0.0015,
+   "change": null,
+   "clicks": 290.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "vidogrid.ai/app/video-gen/veo",
+   "share": 0.0012,
+   "change": null,
+   "clicks": 240.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "vidogrid.ai/pricing",
+   "share": 0.0008,
+   "change": null,
+   "clicks": 160.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "定价"
+  }
+ ],
+ "semrush": null,
+ "brand_share": {
+  "share": 0.75,
+  "basis": "Similarweb 品牌和非品牌（中转）"
+ },
+ "sitemap": null,
+ "outbound": [
+  {
+   "domain": "google.com",
+   "share": 0.7809999999999999,
+   "visits": null
+  },
+  {
+   "domain": "checkout.stripe.com",
+   "share": 0.09820000000000001,
+   "visits": null
+  },
+  {
+   "domain": "loremotion.com",
+   "share": 0.046,
+   "visits": null
+  },
+  {
+   "domain": "web.whatsapp.com",
+   "share": 0.0177,
+   "visits": null
+  },
+  {
+   "domain": "pay.cryptomus.com",
+   "share": 0.0064,
+   "visits": null
+  }
+ ],
+ "missing": []
+}

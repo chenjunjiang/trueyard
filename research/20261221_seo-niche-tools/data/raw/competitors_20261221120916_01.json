@@ -1,0 +1,1296 @@
+{
+ "batch_id": "batch_947425428f6c9bfb25c28d8f",
+ "error_count": 0,
+ "next_steps_guidance": [
+  "Report the returned business results and any known charges from customer_cost_micros_usd. Omitted charges are unknown, not zero.",
+  "Do not automatically retry or expand the call set. Further billable actions still need a matching quote and covering authorization."
+ ],
+ "results": [
+  {
+   "call_id": "comp",
+   "customer_cost_micros_usd": 18000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "0.0721 sec.",
+    "cost": 0.018,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210409-2439-0383-0000-3126c2139977",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "0.0599 sec.",
+      "cost": 0.018,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "dataforseo_labs",
+       "google",
+       "serp_competitors",
+       "live"
+      ],
+      "data": {
+       "api": "dataforseo_labs",
+       "function": "serp_competitors",
+       "se_type": "google",
+       "item_types": [
+        "organic"
+       ],
+       "keywords": [
+        "ai tattoo generator",
+        "ai room design",
+        "ai landscape design",
+        "ai hairstyle changer",
+        "ai photo restoration",
+        "ai product photography",
+        "ai headshot generator",
+        "ai logo generator",
+        "ai resume checker",
+        "ai cover letter generator",
+        "ai contract review",
+        "ai pdf summarizer",
+        "ai audio to text",
+        "ai recipe generator",
+        "ai coloring page generator"
+       ],
+       "language_code": "en",
+       "limit": 50,
+       "location_code": 2840
+      },
+      "result": [
+       {
+        "se_type": "google",
+        "seed_keywords": [
+         "ai tattoo generator",
+         "ai room design",
+         "ai landscape design",
+         "ai hairstyle changer",
+         "ai photo restoration",
+         "ai product photography",
+         "ai headshot generator",
+         "ai logo generator",
+         "ai resume checker",
+         "ai cover letter generator",
+         "ai contract review",
+         "ai pdf summarizer",
+         "ai audio to text",
+         "ai recipe generator",
+         "ai coloring page generator"
+        ],
+        "location_code": 2840,
+        "language_code": "en",
+        "total_count": 815,
+        "items_count": 50,
+        "items": [
+         {
+          "se_type": "google",
+          "domain": "www.youtube.com",
+          "avg_position": 12,
+          "median_position": 11,
+          "rating": 1320,
+          "etv": 813.8095796844873,
+          "keywords_count": 15,
+          "visibility": 3.0499999999999994,
+          "relevant_serp_items": 15,
+          "keywords_positions": {
+           "ai recipe generator": [
+            3
+           ],
+           "ai pdf summarizer": [
+            11
+           ],
+           "ai contract review": [
+            17
+           ],
+           "ai coloring page generator": [
+            5
+           ],
+           "ai audio to text": [
+            9
+           ],
+           "ai tattoo generator": [
+            16
+           ],
+           "ai room design": [
+            15
+           ],
+           "ai resume checker": [
+            25
+           ],
+           "ai product photography": [
+            12
+           ],
+           "ai photo restoration": [
+            7
+           ],
+           "ai logo generator": [
+            10
+           ],
+           "ai landscape design": [
+            8
+           ],
+           "ai headshot generator": [
+            15
+           ],
+           "ai hairstyle changer": [
+            19
+           ],
+           "ai cover letter generator": [
+            8
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.canva.com",
+          "avg_position": 8.272727272727273,
+          "median_position": 4,
+          "rating": 1009,
+          "etv": 17333.82822281305,
+          "keywords_count": 11,
+          "visibility": 6.750000000000001,
+          "relevant_serp_items": 11,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            1
+           ],
+           "ai audio to text": [
+            44
+           ],
+           "ai tattoo generator": [
+            3
+           ],
+           "ai room design": [
+            4
+           ],
+           "ai product photography": [
+            4
+           ],
+           "ai photo restoration": [
+            9
+           ],
+           "ai logo generator": [
+            2
+           ],
+           "ai landscape design": [
+            15
+           ],
+           "ai headshot generator": [
+            1
+           ],
+           "ai hairstyle changer": [
+            1
+           ],
+           "ai cover letter generator": [
+            7
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.reddit.com",
+          "avg_position": 10.636363636363637,
+          "median_position": 5,
+          "rating": 983,
+          "etv": 466.2869307382801,
+          "keywords_count": 11,
+          "visibility": 5,
+          "relevant_serp_items": 11,
+          "keywords_positions": {
+           "ai pdf summarizer": [
+            16
+           ],
+           "ai contract review": [
+            4
+           ],
+           "ai audio to text": [
+            4
+           ],
+           "ai tattoo generator": [
+            15
+           ],
+           "ai resume checker": [
+            4
+           ],
+           "ai product photography": [
+            3
+           ],
+           "ai photo restoration": [
+            5
+           ],
+           "ai logo generator": [
+            32
+           ],
+           "ai landscape design": [
+            5
+           ],
+           "ai hairstyle changer": [
+            26
+           ],
+           "ai cover letter generator": [
+            3
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.adobe.com",
+          "avg_position": 4.714285714285714,
+          "median_position": 3,
+          "rating": 667,
+          "etv": 7950.170831963192,
+          "keywords_count": 7,
+          "visibility": 4.95,
+          "relevant_serp_items": 7,
+          "keywords_positions": {
+           "ai pdf summarizer": [
+            5
+           ],
+           "ai coloring page generator": [
+            4
+           ],
+           "ai tattoo generator": [
+            2
+           ],
+           "ai room design": [
+            16
+           ],
+           "ai photo restoration": [
+            1
+           ],
+           "ai logo generator": [
+            3
+           ],
+           "ai headshot generator": [
+            2
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "play.google.com",
+          "avg_position": 27.555555555555557,
+          "median_position": 21,
+          "rating": 652,
+          "etv": 506.87143414320235,
+          "keywords_count": 9,
+          "visibility": 1.2000000000000002,
+          "relevant_serp_items": 9,
+          "keywords_positions": {
+           "ai recipe generator": [
+            2
+           ],
+           "ai pdf summarizer": [
+            19
+           ],
+           "ai coloring page generator": [
+            63
+           ],
+           "ai audio to text": [
+            21
+           ],
+           "ai tattoo generator": [
+            9
+           ],
+           "ai resume checker": [
+            20
+           ],
+           "ai logo generator": [
+            23
+           ],
+           "ai landscape design": [
+            25
+           ],
+           "ai hairstyle changer": [
+            66
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "visualgpt.io",
+          "avg_position": 14.571428571428571,
+          "median_position": 13,
+          "rating": 598,
+          "etv": 1466.2073618314782,
+          "keywords_count": 7,
+          "visibility": 1.85,
+          "relevant_serp_items": 7,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            16
+           ],
+           "ai tattoo generator": [
+            17
+           ],
+           "ai room design": [
+            7
+           ],
+           "ai logo generator": [
+            40
+           ],
+           "ai landscape design": [
+            6
+           ],
+           "ai headshot generator": [
+            13
+           ],
+           "ai hairstyle changer": [
+            3
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.pixelbin.io",
+          "avg_position": 24.142857142857142,
+          "median_position": 16,
+          "rating": 531,
+          "etv": 248.06026728761026,
+          "keywords_count": 7,
+          "visibility": 0.2,
+          "relevant_serp_items": 7,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            22
+           ],
+           "ai tattoo generator": [
+            39
+           ],
+           "ai product photography": [
+            16
+           ],
+           "ai photo restoration": [
+            15
+           ],
+           "ai logo generator": [
+            52
+           ],
+           "ai headshot generator": [
+            14
+           ],
+           "ai hairstyle changer": [
+            11
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "notegpt.io",
+          "avg_position": 11.4,
+          "median_position": 5,
+          "rating": 443,
+          "etv": 439.1006592261739,
+          "keywords_count": 5,
+          "visibility": 2.1,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai pdf summarizer": [
+            10
+           ],
+           "ai audio to text": [
+            5
+           ],
+           "ai photo restoration": [
+            3
+           ],
+           "ai logo generator": [
+            34
+           ],
+           "ai headshot generator": [
+            5
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.imagine.art",
+          "avg_position": 16,
+          "median_position": 18,
+          "rating": 336,
+          "etv": 673.5479650302036,
+          "keywords_count": 4,
+          "visibility": 0.75,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai room design": [
+            18
+           ],
+           "ai product photography": [
+            21
+           ],
+           "ai photo restoration": [
+            21
+           ],
+           "ai hairstyle changer": [
+            4
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "medium.com",
+          "avg_position": 34,
+          "median_position": 28,
+          "rating": 330,
+          "etv": 100.85576655897258,
+          "keywords_count": 5,
+          "visibility": 0.05,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai contract review": [
+            40
+           ],
+           "ai tattoo generator": [
+            28
+           ],
+           "ai product photography": [
+            27
+           ],
+           "ai logo generator": [
+            57
+           ],
+           "ai headshot generator": [
+            18
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.cutout.pro",
+          "avg_position": 25.5,
+          "median_position": 22,
+          "rating": 298,
+          "etv": 80.92038738825639,
+          "keywords_count": 4,
+          "visibility": 0.05,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            18
+           ],
+           "ai tattoo generator": [
+            32
+           ],
+           "ai headshot generator": [
+            30
+           ],
+           "ai hairstyle changer": [
+            22
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.fotor.com",
+          "avg_position": 25.5,
+          "median_position": 9,
+          "rating": 298,
+          "etv": 327.02994691841496,
+          "keywords_count": 4,
+          "visibility": 0.4,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            22
+           ],
+           "ai photo restoration": [
+            62
+           ],
+           "ai headshot generator": [
+            9
+           ],
+           "ai hairstyle changer": [
+            9
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.facebook.com",
+          "avg_position": 44.8,
+          "median_position": 17,
+          "rating": 276,
+          "etv": 73.70762768712048,
+          "keywords_count": 5,
+          "visibility": 0.15000000000000002,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            17
+           ],
+           "ai tattoo generator": [
+            86
+           ],
+           "ai landscape design": [
+            13
+           ],
+           "ai hairstyle changer": [
+            93
+           ],
+           "ai cover letter generator": [
+            15
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "apps.apple.com",
+          "avg_position": 9.333333333333334,
+          "median_position": 7,
+          "rating": 272,
+          "etv": 442.09934969218153,
+          "keywords_count": 3,
+          "visibility": 0.8500000000000001,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            7
+           ],
+           "ai landscape design": [
+            7
+           ],
+           "ai hairstyle changer": [
+            14
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.aragon.ai",
+          "avg_position": 12.333333333333334,
+          "median_position": 16,
+          "rating": 263,
+          "etv": 540.8605320037246,
+          "keywords_count": 3,
+          "visibility": 0.8,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo restoration": [
+            16
+           ],
+           "ai headshot generator": [
+            4
+           ],
+           "ai hairstyle changer": [
+            17
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "openart.ai",
+          "avg_position": 17.666666666666668,
+          "median_position": 15,
+          "rating": 247,
+          "etv": 162.03517539098976,
+          "keywords_count": 3,
+          "visibility": 0.1,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            24
+           ],
+           "ai tattoo generator": [
+            14
+           ],
+           "ai hairstyle changer": [
+            15
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "picsart.com",
+          "avg_position": 20.666666666666668,
+          "median_position": 30,
+          "rating": 238,
+          "etv": 107.92543349583872,
+          "keywords_count": 3,
+          "visibility": 0.9,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            30
+           ],
+           "ai photo restoration": [
+            2
+           ],
+           "ai logo generator": [
+            30
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "monica.im",
+          "avg_position": 28.333333333333332,
+          "median_position": 32,
+          "rating": 215,
+          "etv": 42.87950862018428,
+          "keywords_count": 3,
+          "visibility": 0.05,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai audio to text": [
+            32
+           ],
+           "ai resume checker": [
+            37
+           ],
+           "ai headshot generator": [
+            16
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "magicshot.ai",
+          "avg_position": 29.333333333333332,
+          "median_position": 19,
+          "rating": 212,
+          "etv": 119.28458023835016,
+          "keywords_count": 3,
+          "visibility": 0.1,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            56
+           ],
+           "ai headshot generator": [
+            19
+           ],
+           "ai hairstyle changer": [
+            13
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.recraft.ai",
+          "avg_position": 33,
+          "median_position": 27,
+          "rating": 201,
+          "etv": 176.35089849568573,
+          "keywords_count": 3,
+          "visibility": 0.05,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo restoration": [
+            56
+           ],
+           "ai logo generator": [
+            16
+           ],
+           "ai landscape design": [
+            27
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "enhancv.com",
+          "avg_position": 1.5,
+          "median_position": 1,
+          "rating": 197,
+          "etv": 1369.093371067893,
+          "keywords_count": 2,
+          "visibility": 1.9,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            1
+           ],
+           "ai cover letter generator": [
+            2
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.remodelai.io",
+          "avg_position": 6.5,
+          "median_position": 3,
+          "rating": 187,
+          "etv": 131.94468212572417,
+          "keywords_count": 2,
+          "visibility": 0.9,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai room design": [
+            10
+           ],
+           "ai landscape design": [
+            3
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.grammarly.com",
+          "avg_position": 38.333333333333336,
+          "median_position": 50,
+          "rating": 185,
+          "etv": 58.41042961091471,
+          "keywords_count": 3,
+          "visibility": 0.7,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai pdf summarizer": [
+            61
+           ],
+           "ai resume checker": [
+            50
+           ],
+           "ai cover letter generator": [
+            4
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.loopcv.pro",
+          "avg_position": 8.5,
+          "median_position": 5,
+          "rating": 183,
+          "etv": 56.908316361849884,
+          "keywords_count": 2,
+          "visibility": 0.65,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            12
+           ],
+           "ai cover letter generator": [
+            5
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "mnml.ai",
+          "avg_position": 10,
+          "median_position": 9,
+          "rating": 180,
+          "etv": 42.43415353507868,
+          "keywords_count": 2,
+          "visibility": 0.25,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai room design": [
+            11
+           ],
+           "ai landscape design": [
+            9
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.template.net",
+          "avg_position": 11,
+          "median_position": 5,
+          "rating": 178,
+          "etv": 708.6312761754901,
+          "keywords_count": 2,
+          "visibility": 0.65,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            5
+           ],
+           "ai logo generator": [
+            17
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.tealhq.com",
+          "avg_position": 12.5,
+          "median_position": 6,
+          "rating": 175,
+          "etv": 42.15132694733102,
+          "keywords_count": 2,
+          "visibility": 0.55,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            19
+           ],
+           "ai cover letter generator": [
+            6
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.media.io",
+          "avg_position": 42.333333333333336,
+          "median_position": 42,
+          "rating": 173,
+          "etv": 34.72757684911609,
+          "keywords_count": 3,
+          "visibility": 0,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            53
+           ],
+           "ai photo restoration": [
+            32
+           ],
+           "ai hairstyle changer": [
+            42
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.krea.ai",
+          "avg_position": 13.5,
+          "median_position": 5,
+          "rating": 173,
+          "etv": 450.3296096931841,
+          "keywords_count": 2,
+          "visibility": 0.6,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai product photography": [
+            22
+           ],
+           "ai hairstyle changer": [
+            5
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.lightxeditor.com",
+          "avg_position": 42.333333333333336,
+          "median_position": 50,
+          "rating": 173,
+          "etv": 50.92849207591836,
+          "keywords_count": 3,
+          "visibility": 0.05,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai product photography": [
+            60
+           ],
+           "ai headshot generator": [
+            17
+           ],
+           "ai hairstyle changer": [
+            50
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "planner5d.com",
+          "avg_position": 14,
+          "median_position": 6,
+          "rating": 172,
+          "etv": 57.2061540038365,
+          "keywords_count": 2,
+          "visibility": 0.5,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai room design": [
+            6
+           ],
+           "ai landscape design": [
+            22
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "genroom.io",
+          "avg_position": 14.5,
+          "median_position": 12,
+          "rating": 171,
+          "etv": 31.492357848464252,
+          "keywords_count": 2,
+          "visibility": 0.1,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai room design": [
+            12
+           ],
+           "ai landscape design": [
+            17
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "resume.io",
+          "avg_position": 14.5,
+          "median_position": 3,
+          "rating": 171,
+          "etv": 227.88733637303395,
+          "keywords_count": 2,
+          "visibility": 0.8,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            3
+           ],
+           "ai cover letter generator": [
+            26
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.lockedinai.com",
+          "avg_position": 16,
+          "median_position": 11,
+          "rating": 168,
+          "etv": 80.59357351956406,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            21
+           ],
+           "ai headshot generator": [
+            11
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.piclumen.com",
+          "avg_position": 18.5,
+          "median_position": 11,
+          "rating": 163,
+          "etv": 205.40538662932943,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            11
+           ],
+           "ai logo generator": [
+            26
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "home-design.ai",
+          "avg_position": 18.5,
+          "median_position": 3,
+          "rating": 163,
+          "etv": 128.8868687063676,
+          "keywords_count": 2,
+          "visibility": 0.8,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai room design": [
+            3
+           ],
+           "ai landscape design": [
+            34
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "headshotmaster.io",
+          "avg_position": 19.5,
+          "median_position": 6,
+          "rating": 161,
+          "etv": 308.89819569478743,
+          "keywords_count": 2,
+          "visibility": 0.5,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai headshot generator": [
+            6
+           ],
+           "ai hairstyle changer": [
+            33
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.jobscan.co",
+          "avg_position": 20,
+          "median_position": 2,
+          "rating": 160,
+          "etv": 387.4524679797059,
+          "keywords_count": 2,
+          "visibility": 0.9,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            2
+           ],
+           "ai cover letter generator": [
+            38
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "resumeworded.com",
+          "avg_position": 20,
+          "median_position": 9,
+          "rating": 160,
+          "etv": 28.366981463050244,
+          "keywords_count": 2,
+          "visibility": 0.2,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            9
+           ],
+           "ai cover letter generator": [
+            31
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "magichour.ai",
+          "avg_position": 47.333333333333336,
+          "median_position": 49,
+          "rating": 158,
+          "etv": 32.39682017009304,
+          "keywords_count": 3,
+          "visibility": 0,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo restoration": [
+            69
+           ],
+           "ai headshot generator": [
+            24
+           ],
+           "ai hairstyle changer": [
+            49
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.phot.ai",
+          "avg_position": 47.666666666666664,
+          "median_position": 50,
+          "rating": 157,
+          "etv": 20.585560533339326,
+          "keywords_count": 3,
+          "visibility": 0,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            50
+           ],
+           "ai product photography": [
+            34
+           ],
+           "ai photo restoration": [
+            59
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.gostudio.ai",
+          "avg_position": 21.5,
+          "median_position": 8,
+          "rating": 157,
+          "etv": 155.67685514584383,
+          "keywords_count": 2,
+          "visibility": 0.3,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai photo restoration": [
+            35
+           ],
+           "ai headshot generator": [
+            8
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.flexclip.com",
+          "avg_position": 47.666666666666664,
+          "median_position": 60,
+          "rating": 157,
+          "etv": 36.5639519499908,
+          "keywords_count": 3,
+          "visibility": 0,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo restoration": [
+            61
+           ],
+           "ai headshot generator": [
+            22
+           ],
+           "ai hairstyle changer": [
+            60
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.shopify.com",
+          "avg_position": 23.5,
+          "median_position": 11,
+          "rating": 153,
+          "etv": 54.89524909269846,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai product photography": [
+            11
+           ],
+           "ai logo generator": [
+            36
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.mockofun.com",
+          "avg_position": 24,
+          "median_position": 23,
+          "rating": 152,
+          "etv": 43.69663994886851,
+          "keywords_count": 2,
+          "visibility": 0,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai coloring page generator": [
+            23
+           ],
+           "ai tattoo generator": [
+            25
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "quillbot.com",
+          "avg_position": 25,
+          "median_position": 20,
+          "rating": 150,
+          "etv": 3.0182420534840158,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai pdf summarizer": [
+            20
+           ],
+           "ai audio to text": [
+            30
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.kickresume.com",
+          "avg_position": 25,
+          "median_position": 6,
+          "rating": 150,
+          "etv": 52.01973478700548,
+          "keywords_count": 2,
+          "visibility": 0.5,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            6
+           ],
+           "ai cover letter generator": [
+            44
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.roomsgpt.io",
+          "avg_position": 26,
+          "median_position": 2,
+          "rating": 148,
+          "etv": 230.82776438923287,
+          "keywords_count": 2,
+          "visibility": 0.9,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai room design": [
+            2
+           ],
+           "ai landscape design": [
+            50
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "airbrush.com",
+          "avg_position": 27,
+          "median_position": 20,
+          "rating": 146,
+          "etv": 18.236076688371462,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai photo restoration": [
+            20
+           ],
+           "ai hairstyle changer": [
+            34
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.myperfectresume.com",
+          "avg_position": 27.5,
+          "median_position": 25,
+          "rating": 145,
+          "etv": 13.50276090327546,
+          "keywords_count": 2,
+          "visibility": 0,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai resume checker": [
+            30
+           ],
+           "ai cover letter generator": [
+            25
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_6fa6372510d792e078ae90a6ed468053ad8b41dd98425e7edc8f4cc6e5e69185",
+   "successful": true,
+   "tool": "post_dataforseo_labs_google_serp_competitors_live",
+   "upstream_status": 200
+  }
+ ],
+ "session_id": "ses_cb805117-1e49-44bb-b86d-2ea031920bc6",
+ "success_count": 1,
+ "total_count": 1
+}

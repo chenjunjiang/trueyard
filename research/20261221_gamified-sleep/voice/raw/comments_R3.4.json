@@ -1,0 +1,555 @@
+{
+ "code": 200,
+ "request_id": "184bec18-96b9-426d-8b95-010196eae5db",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:41",
+ "time_stamp": 1797850241,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/184bec18-96b9-426d-8b95-010196eae5db?sign=65b9b2723016000f2b8ba59ebb67af8bc5fb1df96265d0c299bab8a276d80744",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1x0rg7x",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 27,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 27,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_h8ukt",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SuperBAMF007",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xNzUxMDY3_rare_995b90aa-1937-43dd-96dd-30850a7a8166.png"
+        }
+       },
+       "content": {
+        "markdown": "Score is only half the story. All it tracks is Duration, Bedtime, and Interruptions. Did you sleep at least X hours, did you go to bed by X time, and did you wake up overnight. \n\nThe other half is the actual sleep stage tracking itself. Time spent in each stage, how often you were in each stage, etc. ",
+        "preview": "Score is only half the story. All it tracks is Duration, Bedtime, and Interruptions. Did you sleep at least X hours, did you go to bed by X time, and did you wake up overnight. The other half is the actual sleep stage tracking itself. Time spent in each stage, how often you were in each stage, etc.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Score is only half the story. All it tracks is Duration, Bedtime, and Interruptions. Did you sleep at least X hours, did you go to bed by X time, and did you wake up overnight.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The other half is the actual sleep stage tracking itself. Time spent in each stage, how often you were in each stage, etc.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T13:57:39.532000+0000",
+       "id": "t1_pen1qpg",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen1qpg/",
+       "score": 12,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/874af153-ee79-43e2-8789-2bede691a35a-headshot.png?width=50&height=50&auto=webp&s=7a3f8dad21c6cfe7334dcee4ceca2f5b17eb7ebc"
+        },
+        "id": "t2_lupqb41y",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "TheShakyHandsMan",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/874af153-ee79-43e2-8789-2bede691a35a-headshot.png?auto=webp&s=69cc261b36b5f36b63d1b9ab737ce1059b113651"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/874af153-ee79-43e2-8789-2bede691a35a.png"
+        }
+       },
+       "content": {
+        "markdown": "I hate how you get punished for having an early night. It is encouraging me though to get an earlier night more often though as I rarely get the recommended duration in before I have to get up for work. ",
+        "preview": "I hate how you get punished for having an early night. It is encouraging me though to get an earlier night more often though as I rarely get the recommended duration in before I have to get up for work.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I hate how you get punished for having an early night. It is encouraging me though to get an earlier night more often though as I rarely get the recommended duration in before I have to get up for work.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:14:53.824000+0000",
+       "id": "t1_pen5nku",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen5nku/",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_1x05ik/styles/profileIcon_snoo6684b6c8-8dea-4f3b-833b-c8071a96382e-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=aa999a8c54c948708e013f6958f787731d0a9e10"
+        },
+        "id": "t2_908km",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Jeffde",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_1x05ik/styles/profileIcon_snoo6684b6c8-8dea-4f3b-833b-c8071a96382e-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f33855fc01588a2815a773e6874180e8c6f805db"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/6684b6c8-8dea-4f3b-833b-c8071a96382e.png"
+        }
+       },
+       "content": {
+        "markdown": "“You went to bed at 9:30 instead of midnight and you slept for 9 hours. As a result of your sins and transgressions, your sleep score is SIXTY FIVE.”",
+        "preview": "“You went to bed at 9:30 instead of midnight and you slept for 9 hours. As a result of your sins and transgressions, your sleep score is SIXTY FIVE.”",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\u201cYou went to bed at 9:30 instead of midnight and you slept for 9 hours. As a result of your sins and transgressions, your sleep score is SIXTY FIVE.\\u201d\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T15:21:51.170000+0000",
+       "id": "t1_penlgqn",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/penlgqn/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen5nku"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/874af153-ee79-43e2-8789-2bede691a35a-headshot.png?width=50&height=50&auto=webp&s=7a3f8dad21c6cfe7334dcee4ceca2f5b17eb7ebc"
+        },
+        "id": "t2_lupqb41y",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "TheShakyHandsMan",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/874af153-ee79-43e2-8789-2bede691a35a-headshot.png?auto=webp&s=69cc261b36b5f36b63d1b9ab737ce1059b113651"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/874af153-ee79-43e2-8789-2bede691a35a.png"
+        }
+       },
+       "content": {
+        "markdown": "I know. The idea is that we get a regular early night to compensate for early starts ",
+        "preview": "I know. The idea is that we get a regular early night to compensate for early starts",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I know. The idea is that we get a regular early night to compensate for early starts\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T15:29:35.306000+0000",
+       "id": "t1_pennby1",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pennby1/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_penlgqn"
+     },
+     {
+      "childCount": 5,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_2kp5dfe6vm",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Positive-Courage-758",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        }
+       },
+       "content": {
+        "markdown": "It’s a scam for those of us who work shift work 😂 how am I supposed to go to bed at the same time every night?  That’s not real life",
+        "preview": "It’s a scam for those of us who work shift work 😂 how am I supposed to go to bed at the same time every night? That’s not real life",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It\\u2019s a scam for those of us who work shift work \\ud83d\\ude02 how am I supposed to go to bed at the same time every night?  That\\u2019s not real life\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:09:17.053000+0000",
+       "id": "t1_pen4cx6",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen4cx6/",
+       "score": 4,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYmMzMTBjNDEyZGNkMjU3OTUzMDEyN2RiZTQ4YjQ3N2MzYzk2YmZjOV8yOQ_rare_aacd0331-ef74-4554-b44e-467675be5b09-headshot.png?width=50&height=50&auto=webp&s=d0dffa6de42ab684391a690e01464c8a4be4ad94"
+        },
+        "id": "t2_umvwt",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SuperWeeble",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYmMzMTBjNDEyZGNkMjU3OTUzMDEyN2RiZTQ4YjQ3N2MzYzk2YmZjOV8yOQ_rare_aacd0331-ef74-4554-b44e-467675be5b09-headshot.png?auto=webp&s=23ece4c8556a707f1ef52cec0a942b96f8e2d7ec"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYmMzMTBjNDEyZGNkMjU3OTUzMDEyN2RiZTQ4YjQ3N2MzYzk2YmZjOV8yOQ_rare_aacd0331-ef74-4554-b44e-467675be5b09.png"
+        }
+       },
+       "content": {
+        "markdown": "That’s the point as the science states shift workers are at greater risk from irregular sleep patterns, especially night shift workers, with poorer health outcomes. A low sleep score is evidence of that risk.",
+        "preview": "That’s the point as the science states shift workers are at greater risk from irregular sleep patterns, especially night shift workers, with poorer health outcomes. A low sleep score is evidence of that risk.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"That\\u2019s the point as the science states shift workers are at greater risk from irregular sleep patterns, especially night shift workers, with poorer health outcomes. A low sleep score is evidence of that risk.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:24:26.523000+0000",
+       "id": "t1_pen7vji",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen7vji/",
+       "score": 4,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen4cx6"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_2kp5dfe6vm",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Positive-Courage-758",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        }
+       },
+       "content": {
+        "markdown": "I prefer to call it a super power.  It’s great when I travel, jet lag basically doesn’t exist 😂",
+        "preview": "I prefer to call it a super power. It’s great when I travel, jet lag basically doesn’t exist 😂",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I prefer to call it a super power.  It\\u2019s great when I travel, jet lag basically doesn\\u2019t exist \\ud83d\\ude02\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:25:34.375000+0000",
+       "id": "t1_pen84xh",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen84xh/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen7vji"
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_e7iog/styles/profileIcon_4homkfs84aue1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=f8ca4b40ba0f5d9f81a27d4e92ac941c15bb1c87"
+        },
+        "id": "t2_6u2bb",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "kwajr",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_e7iog/styles/profileIcon_4homkfs84aue1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=13401653e0c3e9fd8f8b296ba56cdf61aab59ef7"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "You can set sleep schedules which I believe is what it is based on to need time of bed ",
+        "preview": "You can set sleep schedules which I believe is what it is based on to need time of bed",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You can set sleep schedules which I believe is what it is based on to need time of bed\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:17:04.273000+0000",
+       "id": "t1_pen65zp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen65zp/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen4cx6"
+     },
+     {
+      "childCount": 2,
+      "depth": 2,
+      "more": {
+       "count": 2,
+       "cursor": "commenttree:3cef596b,::2:d1:t1_pen65zp",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_pen65zp"
+     },
+     {
+      "childCount": 17,
+      "depth": 0,
+      "more": {
+       "count": 17,
+       "cursor": "commenttree:3d8ae208,::0:ex:(z?SHk:C:/+x'~3",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1x0rg7x",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "EXPRESSION",
+     "VIDEO"
+    ],
+    "id": "t5_2wav7",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "AppleWatch",
+    "prefixedName": "r/AppleWatch"
+   },
+   "title": "is sleep score a scam?"
+  }
+ }
+}

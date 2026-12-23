@@ -1,0 +1,698 @@
+{
+ "code": 200,
+ "request_id": "f88c25c7-843a-4563-94a1-58db1d83d3df",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:11",
+ "time_stamp": 1797850091,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/f88c25c7-843a-4563-94a1-58db1d83d3df?sign=9091961bcf10e90ad8eb5836386efaa31d1721470295441b38775f70b109de9f",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "pokemon sleep alternative",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_7lgf0u9e",
+      "name": "SnooWalruses4775",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 8,
+     "content": {
+      "markdown": "I laughed at first when I saw that, but then tried it. I’ve had the best sleep of my life since I started! Not to mention, I actually wake up early instead of procrastinating for hours on my phone. \n\nIs there something similar for productivity or time management or finances? I love the idea of gamification"
+     },
+     "createdAt": "2024-10-25T15:03:25.631000+0000",
+     "domain": "self.CalebHammer",
+     "flair": {
+      "template": {
+       "backgroundColor": "#00A6A5",
+       "id": "395bf49c-d019-11ee-803d-baeb8e6d1ac5",
+       "isEditable": false
+      },
+      "text": "Random",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1gbwdrj",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847337+0000",
+      "url": "https://www.reddit.com/r/CalebHammer/comments/1gbwdrj/is_there_something_similar_to_pok%C3%A9mon_sleep/"
+     },
+     "permalink": "/r/CalebHammer/comments/1gbwdrj/is_there_something_similar_to_pokémon_sleep/",
+     "postTitle": "Is there something similar to Pokémon Sleep? ",
+     "score": 23,
+     "subreddit": {
+      "id": "t5_7azym9",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "CalebHammer",
+      "prefixedName": "r/CalebHammer",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_7azym9/styles/bannerBackgroundImage_opf7cety9n4h1.png?frame=1&auto=webp&s=c2675ec1f8f792cac78e32632ea400a6fe016119",
+       "icon": "https://styles.redditmedia.com/t5_7azym9/styles/communityIcon_xf1xeyjlx51a1.png?width=64&frame=1&auto=webp&s=004280bb41b4bacaa9f18c1c322b61fee7d61225",
+       "legacyPrimaryColor": "#24A0ED",
+       "primaryColor": "#6A6B65"
+      },
+      "subscribersCount": 80001,
+      "title": "Caleb Hammer : Financial Audit / Personal Finance Discussion / Memes",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.96,
+     "url": "https://www.reddit.com/r/CalebHammer/comments/1gbwdrj/is_there_something_similar_to_pok%C3%A9mon_sleep/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+      },
+      "id": "t2_rejq6",
+      "name": "JohnnyTriangles",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 3,
+     "content": {
+      "markdown": "Half a year ago, Pokemon Sleep did wonders for my bedtime schedule, for one simple reason: it made me feel like I was doing something by putting my phone down, and gave me a little reward if I put my phone down at a certain time. That lasted for about a month, at which point all the non-sleep-related stuff got me to stop using it. Berries, meals, candies, research partners, long animations, long loading screens, in my opinion all of that stuff distracts from the main point of GOING TO BED. It demands too much of my time, too many times per day. \n\nWhat I'm looking for is an app that has these criteria:\n\n1. Makes me feel like I'm \"doing something\" by putting my phone down and not touching it.\n2. No extra bullshit, maybe 15 minutes or so of things to do in the morning and/or evening.\n3. (optional) An incentive to go to bed at a certain time.\n\nStandard idle/incremental games do not fit these criteria, since most of them incentivize tapping around purchasing upgrades every few minutes. I already play too many of them anyways.\n\nThere are a couple apps out there that are intended for work productivity that grow a digital tree while you don't touch your phone, and I was going to try one of those out. But I was curious if anyone knew of any other apps."
+     },
+     "createdAt": "2023-12-31T19:01:45.767000+0000",
+     "domain": "self.ADHD",
+     "flair": {
+      "template": {
+       "backgroundColor": "#7289DA",
+       "id": "7978c756-4768-11e9-b137-0e255cafe3f8",
+       "isEditable": false
+      },
+      "text": "Tips/Suggestions",
+      "textColor": "LIGHT",
+      "type": "text"
+     },
+     "id": "t3_18vej1u",
+     "isArchived": true,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847228+0000",
+      "url": "https://www.reddit.com/r/ADHD/comments/18vej1u/substitute_for_pokemon_sleep_without_the_extra/"
+     },
+     "permalink": "/r/ADHD/comments/18vej1u/substitute_for_pokemon_sleep_without_the_extra/",
+     "postTitle": "Substitute for Pokemon Sleep, without the extra bullshit?",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_2qnwb",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ADHD",
+      "prefixedName": "r/ADHD",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_2qnwb/styles/communityIcon_mfvn2ohr7mr61.png?width=64&frame=1&auto=webp&s=ee444e6b278acddd84758b09bf1b3a765080cf4d",
+       "legacyPrimaryColor": "#545452",
+       "primaryColor": "#0C89B6"
+      },
+      "subscribersCount": 2329053.0,
+      "title": "ADHD",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/ADHD/comments/18vej1u/substitute_for_pokemon_sleep_without_the_extra/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_peddk",
+      "name": "Yuri-Girl",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "profile": {
+       "isNsfw": true
+      }
+     },
+     "commentCount": 8,
+     "content": {
+      "markdown": "Pokemon Sleep was easily the single best thing for my sleep schedule that I'd ever used, primarily because I got to progress over time to hit higher and higher scores. Unfortunately, I had to stop using it for a few reasons. Between Snorlax having a lunch time and most Pokemon wanting you to open the app multiple times a day to collect skill procs and ingredients, I had to spend way too much time on the app during the day. Additionally, events would create FOMO, which resulted in distress whenever I couldn't hit my bedtime.\n\nAll of this resulted in a few things\n\n- Reduced focus during the day due to excessive attention toward the app\n- Increased stress and worsened mood during the day due to missing goals such as bed time or lunch time. Golduck proccing 200 times a day did not help this.\n- Faking sleep more often than not. Not faking sleep would result in lower power and fewer resources, so while I did have better sleep results with the app than without, not worrying about things like events would have improved this immensely\n- Trying to calculate which of my Pokemon were good and which ones were going to the great blender in the sky while I was still waking up kinda just made me feel awful.\n\nThat said, all the other aspects of the app were wonderful for me! Checking in with Snorlax in the mornings and evenings helped keep me on schedule, having a team of Pokemon grow as I sleep gave me a sense of progression, and having a set bed time kept me disciplined. Are there any other apps out there with similar features that might have fewer of the drawbacks that Pokemon Sleep had for me?"
+     },
+     "createdAt": "2026-04-05T20:25:28.279000+0000",
+     "domain": "self.PokemonSleep",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Question\"}]",
+      "template": {
+       "backgroundColor": "#24A0ED",
+       "id": "0db65df8-299f-11ee-89e6-826b585d1809",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1sde2q5",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847416+0000",
+      "url": "https://www.reddit.com/r/PokemonSleep/comments/1sde2q5/similar_apps/"
+     },
+     "permalink": "/r/PokemonSleep/comments/1sde2q5/similar_apps/",
+     "postTitle": "Similar apps?",
+     "score": 12,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "Sleepin'"
+       },
+       "emoji": {
+        "name": "Snorlax",
+        "url": "https://emoji.redditmedia.com/tc90vv0pew0c1_t5_12674i/Snorlax"
+       }
+      },
+      "id": "t5_12674i",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "PokemonSleep",
+      "prefixedName": "r/PokemonSleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_12674i/styles/bannerBackgroundImage_n339ywac9rbb1.jpeg?frame=1&auto=webp&format=pjpg&s=3498c672d73a0d65cc2ad0267bccc1632eedea2f",
+       "icon": "https://styles.redditmedia.com/t5_12674i/styles/communityIcon_s6b000s79rbb1.jpeg?width=64&frame=1&auto=webp&s=9c57e0d06af21a0e88a4077c2601c2d944bcb21a",
+       "legacyPrimaryColor": "#24A0ED"
+      },
+      "subscribersCount": 91451,
+      "title": "PokemonSleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/PokemonSleep/comments/1sde2q5/similar_apps/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_hgeua/styles/profileIcon_kw2g28sveyva1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=c63b44216015e6693e63e12053f1bca43d624393"
+      },
+      "id": "t2_q6y8p",
+      "name": "xiaohk",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_hgeua/styles/profileIcon_kw2g28sveyva1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c629670b25ba6107e504ed51494a7beb01bd0197"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 8,
+     "content": {
+      "markdown": "Is there any good iOS app that gamifies sleep? I like Pokemon Sleep, but I want to use the Apple Watch's sleep tracking instead of using my phone / third-party accessory."
+     },
+     "createdAt": "2023-11-01T19:08:23.662000+0000",
+     "domain": "self.ios",
+     "flair": {
+      "template": {
+       "backgroundColor": "#0079D3",
+       "id": "ce043e92-4327-11eb-87fa-0ea0a5e727d1",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "text"
+     },
+     "id": "t3_17ljnii",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847452+0000",
+      "url": "https://www.reddit.com/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/"
+     },
+     "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/",
+     "postTitle": "Any sleep gamification app recommendation? Similar to Pokemon Sleep",
+     "score": 13,
+     "subreddit": {
+      "id": "t5_2ru5b",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ios",
+      "prefixedName": "r/ios",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ru5b/styles/bannerBackgroundImage_2wtf9to6og6i1.jpg?frame=1&auto=webp&format=pjpg&s=07ddeed25541b756f4388e24e2bdad19bd3ee5ae",
+       "icon": "https://styles.redditmedia.com/t5_2ru5b/styles/communityIcon_v8xeyq3azunb1.jpg?width=64&frame=1&auto=webp&s=5f4150de106748a4305d1186bb3e32070989244c",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/mrGeF7pYqhUGJIOnzkekx8oRTe7qJ1VvC5kktaSZvbA.png"
+       },
+       "legacyPrimaryColor": "#545452"
+      },
+      "subscribersCount": 1032806.0,
+      "title": "Apple iOS",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.9333333333333333,
+     "url": "https://www.reddit.com/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/"
+    }
+   },
+   {
+    "post": {
+     "authorFlair": {
+      "richtext": "[{\"a\":\":psy-ay-ay:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/ng9m3k0edj0g1_t5_12674i/psy-ay-ay\"},{\"e\":\"text\",\"t\":\"Psy-ay-ay!\"}]",
+      "template": {
+       "backgroundColor": "#0FF0FE",
+       "id": "6a08b68a-becd-11f0-bce6-4eebcf76baca"
+      },
+      "text": ":psy-ay-ay:Psy-ay-ay!",
+      "textColor": "DARK"
+     },
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNDY2YTMzMDg4N2JkZjYyZDUzZjk2OGVhODI0NzkzMTUwZjA3NzYyZV83MjU4Mjc_rare_0b08c679-e124-49b0-bc00-0af2399a1406-headshot.png?width=50&height=50&auto=webp&s=58cde73bef981bfe3652f8b87351049eb6ba51cb"
+      },
+      "id": "t2_b4pq0",
+      "name": "ibenbrown",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNDY2YTMzMDg4N2JkZjYyZDUzZjk2OGVhODI0NzkzMTUwZjA3NzYyZV83MjU4Mjc_rare_0b08c679-e124-49b0-bc00-0af2399a1406-headshot.png?auto=webp&s=5dac2467363d4d0668c83bd342b238df03ce99fd"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNDY2YTMzMDg4N2JkZjYyZDUzZjk2OGVhODI0NzkzMTUwZjA3NzYyZV83MjU4Mjc_rare_0b08c679-e124-49b0-bc00-0af2399a1406.png"
+      }
+     },
+     "commentCount": 12,
+     "content": {
+      "markdown": "For anyone who's bored and missing Pokémon Sleep during the maintenance, here's something l've been building: NewRolly’s Study Hall. \n\nhttps://newrolly.com/\n\nIt's a free Pokémon Sleep companion site with tools, guides, and Pokémon info, plus a calendar of past and upcoming events.\n\n**Most of the site is still under heavy construction**. With the game down, though, I figured you might like a place to get your fix in the meantime.\n\nMy favorite part is Unlimited Biscuits. Pick a Pokémon and see how many rolls it takes to get the one you're after, with the subskills and nature you want. Rolls are unlimited for now, so go wild.\n\nhttps://newrolly.com/app\n\nDown the road I'd like to add ways to save your rolls, and maybe leaderboards and other stuff if people are interested enough.\n\nI've been experimenting with a bunch of other tools too, like a Hunt Planner for picking where to research. There are a lot of concepts here, but I was exploring and trying to rebuild tools that I had built myself in spreadsheets. Explore all you want but you might find unfinished or wrong things. Heads up that a lot of the site is built with Al, so there may be mistakes from that too. \n\nOne ask: please don't flood the sub with posts from the site. Instead, screenshot your best (or worst) rolls and drop them in the comments here so we can all enjoy them together.\n\n(And yes, this is one of the guys from “Pokemon Sleep YouTube.” Thank you to those of you who support me there too!)"
+     },
+     "createdAt": "2026-10-22T02:14:11.329000+0000",
+     "domain": "self.PokemonSleep",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion \"}]",
+      "template": {
+       "backgroundColor": "#00A6A5",
+       "id": "197c4300-299f-11ee-8119-0ec51c1ed0bb",
+       "isEditable": false
+      },
+      "text": "Discussion ",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1xc6bqd",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "ZT_9PcP9YUMOM9dCEhZFLy9O1gci7nHXcRTEir6FdoA",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 480,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/ZT_9PcP9YUMOM9dCEhZFLy9O1gci7nHXcRTEir6FdoA.png?width=320&auto=webp&s=44653fff651a4c538fccaf811458421e8c6ccfcb"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 324,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/ZT_9PcP9YUMOM9dCEhZFLy9O1gci7nHXcRTEir6FdoA.png?width=216&auto=webp&s=1a0cf36f27b30a498bce7b9f44a8304b9c2d1741"
+       },
+       "small": {
+        "dimensions": {
+         "height": 162,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/ZT_9PcP9YUMOM9dCEhZFLy9O1gci7nHXcRTEir6FdoA.png?width=108&auto=webp&s=070c4e55874780eaa5b6bbacbbdfbc1e05c70022"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1200,
+         "width": 800
+        },
+        "url": "https://external-preview.redd.it/ZT_9PcP9YUMOM9dCEhZFLy9O1gci7nHXcRTEir6FdoA.png?auto=webp&s=d4e54cb2df223294d6eae67847346f13c2f292ea"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 960,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/ZT_9PcP9YUMOM9dCEhZFLy9O1gci7nHXcRTEir6FdoA.png?width=640&auto=webp&s=ecad6347243cf66843cfe113ac0121042c5f536b"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847235+0000",
+      "url": "https://www.reddit.com/r/PokemonSleep/comments/1xc6bqd/bored_without_pok%C3%A9mon_sleep_today_heres_a_site_i/"
+     },
+     "permalink": "/r/PokemonSleep/comments/1xc6bqd/bored_without_pokémon_sleep_today_heres_a_site_i/",
+     "postHint": "SELF",
+     "postTitle": "Bored without Pokémon Sleep today? Here's a site I built to pass the time",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "Sleepin'"
+       },
+       "emoji": {
+        "name": "Snorlax",
+        "url": "https://emoji.redditmedia.com/tc90vv0pew0c1_t5_12674i/Snorlax"
+       }
+      },
+      "id": "t5_12674i",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "PokemonSleep",
+      "prefixedName": "r/PokemonSleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_12674i/styles/bannerBackgroundImage_n339ywac9rbb1.jpeg?frame=1&auto=webp&format=pjpg&s=3498c672d73a0d65cc2ad0267bccc1632eedea2f",
+       "icon": "https://styles.redditmedia.com/t5_12674i/styles/communityIcon_s6b000s79rbb1.jpeg?width=64&frame=1&auto=webp&s=9c57e0d06af21a0e88a4077c2601c2d944bcb21a",
+       "legacyPrimaryColor": "#24A0ED"
+      },
+      "subscribersCount": 91451,
+      "title": "PokemonSleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.34146341463414637,
+     "url": "https://www.reddit.com/r/PokemonSleep/comments/1xc6bqd/bored_without_pok%C3%A9mon_sleep_today_heres_a_site_i/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_21uppxs1ef",
+      "name": "jirosiete",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 18,
+     "content": {
+      "markdown": "Sleep-based decks (usually with the Igglybuff + Darkrai package) have become the main villain of the game. There's a lot of luck and coin flips involved, and you may never be able to play the game, which is definitely frustrating.\n\nHOWEVER. There's one mechanic in the game far worse than sleep scam. Something that MOST decks have, and funnily enough, the main sleep deck (altaria espeon) does NOT have it. Which makes the deck actually healthy in my eyes.\n\nThat mechanic is, of course, BENCH SNIPE.\n\n**Bench snipe is the most unfair and deck building restricting mechanic in this game**. And with the introduction of Field Blower, there's basically no reliable counter for it, unless you are willing to run 2x poncho + PCL and draw them in time. (force blower on first poncho, heal, then poncho again). And if the sniper is an ability (certain frog...) then there's 0 counterplay.\n\nWhy is this such an issue, you say?\n\nBecause it makes half of the cards/decks in this game unviable. A lot of decks have their game plan based on slowly building up something in the bench. Those decks simply can't thrive in this game because you WILL get bench sniped. \n\nSupport pokemon such as victini, celebi, etc... rarely end up being good because they are just so vulnerable to sniping, and suddenly your EX into EX line is messed up. It gets even worse if your support is an EX like indeedee or ogerpon.\n\nAnd maybe, in an alternative world, cards like Mega Metagross or Gigalith EX could have seen interesting use. Not in this world, though, because Hoopa will Field Blower Cyrus you out of your ramp every time.\n\nI'm sorry but complaining about Sleep Scam when it's one of the few honest decks that doesn't have built in Boss Orders from physical is crazy to me.\n\n\\#RemoveCyrus #A1MetaWasTheBest\n\n(I have never used sleep scam btw, boring deck, just posting this because I get HAPPY when I see psychic energy in my opponent's board)"
+     },
+     "createdAt": "2026-08-24T13:37:17.687000+0000",
+     "domain": "self.PTCGP",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+      "template": {
+       "backgroundColor": "#7F7E81",
+       "id": "a589b956-d6bd-11ee-aab1-5a847c898fef",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_1vx32mn",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847218+0000",
+      "url": "https://www.reddit.com/r/PTCGP/comments/1vx32mn/sleep_scam_is_actually_healthy_theres_something/"
+     },
+     "permalink": "/r/PTCGP/comments/1vx32mn/sleep_scam_is_actually_healthy_theres_something/",
+     "postTitle": "Sleep scam is actually healthy, there's something much worse",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "[Join The PTCGP Discord Server!](https://www.Discord.gg/PTCGP)"
+       },
+       "emoji": {
+        "name": "Discord",
+        "url": "https://emoji.redditmedia.com/eiulmwh1n7de1_t5_aw1ftr/Discord"
+       }
+      },
+      "id": "t5_aw1ftr",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "PTCGP",
+      "prefixedName": "r/PTCGP",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_aw1ftr/styles/bannerBackgroundImage_vxx03m8yq3yh1.png?frame=1&auto=webp&s=a0b560352b033f8485819c7fc7d1f6c2b25370e2",
+       "icon": "https://styles.redditmedia.com/t5_aw1ftr/styles/communityIcon_hlvk55nar3yh1.png?width=64&frame=1&auto=webp&s=bfecab9768f3a7e815a3b025bd045088d3bb0ff7"
+      },
+      "subscribersCount": 651520,
+      "title": "Pokémon TCG Pocket",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "TOP",
+     "upvoteRatio": 0.1686746987951807,
+     "url": "https://www.reddit.com/r/PTCGP/comments/1vx32mn/sleep_scam_is_actually_healthy_theres_something/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/4e8a8326-795d-4d83-9cb2-c0a167369adf-headshot.png?width=50&height=50&auto=webp&s=e9ff93bd8c5f5ad142073a8cd5ac005ef99318b7"
+      },
+      "id": "t2_hxj0sklv",
+      "name": "RHS-II3",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/4e8a8326-795d-4d83-9cb2-c0a167369adf-headshot.png?auto=webp&s=b604f4866589e108b8b436b157e9dba70f82a796"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/4e8a8326-795d-4d83-9cb2-c0a167369adf.png"
+      }
+     },
+     "commentCount": 13,
+     "content": {
+      "markdown": "hi! i've recently gotten back into pokemon sleep and i have a question i haven't been able to find quite the answer for 🥹 i've had my phone for a few years, and while the battery is reliable enough, i've had to get it replaced within the last year as apparently my phone model just... melts batteries i guess? common issue, it was free, worrying but nbd in the long run!\n\nhowever! i generally try to avoid leaving it on for any reason overnight because of this, and as such have considered an alternate form of sleep tracking. overall i feel getting a watch would be the best use of my money, but i don't really understand how it functions with the app based off of what i've read on here. i'm looking for something i can maybe still use my phone with (i like listening to youtube before i fall asleep, but this often interferes with my tracking), i've seen that the pokego+ allows for this but i haven't seen much about how the apple watch does in this capacity!\n\ni'd love to hear from anybody with one/both, it'd be cool to have another piece of rare pokemon tech (i still use my pokewalker 😎), the idea of fighting a scalper at 4am pisses me off but i will do it if it's the better option, so please be brutally honest with me if you have one and love it or vice versa. 🙏 thank you in advance!!"
+     },
+     "createdAt": "2026-10-20T09:55:02.725000+0000",
+     "domain": "self.PokemonSleep",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Question\"}]",
+      "template": {
+       "backgroundColor": "#24A0ED",
+       "id": "0db65df8-299f-11ee-89e6-826b585d1809",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1xanyix",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:10.847282+0000",
+      "url": "https://www.reddit.com/r/PokemonSleep/comments/1xanyix/apple_watch_vs_pokemon_go_plus_for_hands_off/"
+     },
+     "permalink": "/r/PokemonSleep/comments/1xanyix/apple_watch_vs_pokemon_go_plus_for_hands_off/",
+     "postTitle": "apple watch vs pokemon go plus for \"hands off\" sleep tracking?",
+     "score": 5,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "Sleepin'"
+       },
+       "emoji": {
+        "name": "Snorlax",
+        "url": "https://emoji.redditmedia.com/tc90vv0pew0c1_t5_12674i/Snorlax"
+       }
+      },
+      "id": "t5_12674i",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "PokemonSleep",
+      "prefixedName": "r/PokemonSleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_12674i/styles/bannerBackgroundImage_n339ywac9rbb1.jpeg?frame=1&auto=webp&format=pjpg&s=3498c672d73a0d65cc2ad0267bccc1632eedea2f",
+       "icon": "https://styles.redditmedia.com/t5_12674i/styles/communityIcon_s6b000s79rbb1.jpeg?width=64&frame=1&auto=webp&s=9c57e0d06af21a0e88a4077c2601c2d944bcb21a",
+       "legacyPrimaryColor": "#24A0ED"
+      },
+      "subscribersCount": 91451,
+      "title": "PokemonSleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/PokemonSleep/comments/1xanyix/apple_watch_vs_pokemon_go_plus_for_hands_off/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

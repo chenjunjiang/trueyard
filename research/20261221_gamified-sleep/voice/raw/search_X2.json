@@ -1,0 +1,19 @@
+{
+ "detail": {
+  "code": 429,
+  "request_id": "b75bc91b-ecb3-4b4e-b9f9-ad7891d1d1af",
+  "message": "Too many requests, the upstream service is busy. Please retry after 3600 seconds. You won't be charged for this request.",
+  "message_zh": "请求过多，上游服务繁忙，请在 3600 秒后重试。本次请求不会被扣费。",
+  "docs": "https://api.tikhub.io/#/Twitter-Web-V2-API/fetch_search_timeline_api_v1_twitter_web_v2_fetch_search_timeline_get",
+  "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+  "time": "2026-12-21 02:48:29",
+  "time_stamp": 1797850109,
+  "time_zone": "America/Los_Angeles",
+  "router": "/api/v1/twitter/web_v2/fetch_search_timeline",
+  "params": {
+   "keyword": "gamified sleep app",
+   "search_type": "Top"
+  },
+  "headers": {}
+ }
+}

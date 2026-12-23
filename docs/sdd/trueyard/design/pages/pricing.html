@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing — One-Time Yard Packs, Zero Subscriptions | TrueYard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); line-height: 1.55;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-5); }
+  .site-header { padding: var(--space-4) 0; border-bottom: 1px solid var(--border-default); }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; }
+  .brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .brand-mark { width: 9px; height: 9px; border-radius: var(--radius-pill); background: var(--accent-primary); }
+  .nav-links { display: flex; gap: var(--space-6); font-size: var(--text-sm); font-weight: 500; color: var(--ink-secondary); }
+
+  .hero { padding: var(--space-10) 0 var(--space-8); max-width: 720px; }
+  .eyebrow { font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-primary); margin-bottom: var(--space-2); }
+  h1 { font-family: var(--font-display); font-size: 44px; font-weight: 500; line-height: 1.08; margin: 0 0 var(--space-3); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--ink-secondary); font-size: var(--text-lg); }
+
+  .plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-6); max-width: 900px; margin-bottom: var(--space-8); }
+  .plan {
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-6); display: flex; flex-direction: column;
+  }
+  .plan.featured { border: 2px solid var(--accent-primary); box-shadow: var(--shadow-card); }
+  .plan-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-2); }
+  .plan-name { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; }
+  .pop { background: var(--accent-soft); color: var(--accent-primary); padding: 3px 10px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 700; }
+  .price-row { display: flex; align-items: baseline; gap: 8px; margin: var(--space-2) 0 var(--space-4); }
+  .price-num { font-family: var(--font-display); font-size: 42px; font-weight: 600; line-height: 1; }
+  .price-sub { font-size: var(--text-sm); color: var(--ink-secondary); }
+  .feats { list-style: none; padding: 0; margin: 0 0 var(--space-6); display: grid; gap: 10px; font-size: var(--text-sm); }
+  .feats li { display: flex; gap: 8px; align-items: flex-start; }
+  .feats i { color: var(--sage-primary); font-size: 17px; margin-top: 2px; flex-shrink: 0; }
+  .primary-btn {
+    margin-top: auto; width: 100%; min-height: 50px; border: none; border-radius: var(--radius-md);
+    background: var(--accent-primary); color: var(--ink-inverse);
+    font-family: var(--font-body); font-size: var(--text-base); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  }
+  .secondary-btn {
+    margin-top: auto; width: 100%; min-height: 50px; border: 1.5px solid var(--ink-primary);
+    border-radius: var(--radius-md); background: transparent; color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  }
+  .pay-note { margin-top: var(--space-2); text-align: center; font-size: var(--text-xs); color: var(--ink-secondary); }
+
+  .policy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); padding: var(--space-8) 0 var(--space-16); border-top: 1px solid var(--border-default); }
+  .policy-card { background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-md); padding: var(--space-5); }
+  .policy-card h3 { margin: 0 0 var(--space-2); font-size: 16px; display: flex; align-items: center; gap: 8px; }
+  .policy-card i { color: var(--sage-primary); font-size: 20px; }
+  .policy-card p { margin: 0; font-size: var(--text-sm); color: var(--ink-secondary); }
+
+  .site-footer { border-top: 1px solid var(--border-default); padding: var(--space-8) 0; font-size: var(--text-sm); color: var(--ink-secondary); }
+  .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); }
+  .footer-links { display: flex; flex-wrap: wrap; gap: var(--space-5); }
+
+  @media (max-width: 900px) {
+    .container { padding: 0 var(--space-4); }
+    .nav-links { display: none; }
+    h1 { font-size: 34px; }
+    .plans, .policy-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span>TrueYard</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="studio.html">Try Free Preview</a>
+        <a href="projects.html">Find My Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">One-time pricing</div>
+      <h1>Pay once for your yard project. Never a subscription.</h1>
+      <p class="lead">Every homeowner starts with 1 free watermarked preview on their own yard photo. Upgrade only if your house and fence stay intact and you love the direction.</p>
+    </section>
+
+    <section class="plans">
+      <div class="plan">
+        <div class="plan-top"><div class="plan-name">Start Pack</div></div>
+        <div class="price-row"><span class="price-num">$9.99</span><span class="price-sub">USD · one-time</span></div>
+        <ul class="feats">
+          <li><i class="ph ph-check"></i><span>15 HD watermark-free yard designs (2K resolution)</span></li>
+          <li><i class="ph ph-check"></i><span>House, windows &amp; fence kept intact automatically</span></li>
+          <li><i class="ph ph-check"></i><span>All 12 styles + Low-Maintenance Hardscape toggle</span></li>
+          <li><i class="ph ph-check"></i><span>180-day cloud download access · Never renews</span></li>
+        </ul>
+        <a class="secondary-btn" href="studio.html?plan=start">Start Free Preview · $9.99 Later</a>
+        <div class="pay-note">No charge today · Pay $9.99 one-time only if you like your preview · 14-day instant refund if unused</div>
+      </div>
+
+      <div class="plan featured">
+        <div class="plan-top"><div class="plan-name">Complete Yard Plan</div><span class="pop">Most Popular</span></div>
+        <div class="price-row"><span class="price-num">$19.99</span><span class="price-sub">USD · one-time</span></div>
+        <ul class="feats">
+          <li><i class="ph ph-check"></i><span>40 HD watermark-free yard designs (2K resolution)</span></li>
+          <li><i class="ph ph-check"></i><span>4-Style Side-by-Side Comparison Board</span></li>
+          <li><i class="ph ph-check"></i><span>Downloadable USDA Zone Plant Reference PDF (Latin names, sun &amp; mature size)</span></li>
+          <li><i class="ph ph-check"></i><span>Multi-angle yard support · 180-day download access · Never renews</span></li>
+        </ul>
+        <a class="primary-btn" href="studio.html?plan=complete">Start Free Preview · $19.99 Later <i class="ph ph-arrow-right"></i></a>
+        <div class="pay-note">No charge today · Pay $19.99 one-time only if you like your preview · 14-day instant refund if unused</div>
+      </div>
+    </section>
+
+    <section class="policy-grid">
+      <div class="policy-card">
+        <h3><i class="ph ph-prohibit"></i> Zero recurring bills</h3>
+        <p>Your card is charged once through our Merchant of Record. There is no subscription to remember to cancel next month.</p>
+      </div>
+      <div class="policy-card">
+        <h3><i class="ph ph-arrow-u-up-left"></i> 14-day instant refund</h3>
+        <p>Changed your mind before generating any HD designs? Request an automatic full refund in 1 click from Find My Order within 14 days.</p>
+      </div>
+      <div class="policy-card">
+        <h3><i class="ph ph-lock-simple"></i> Private &amp; auto-cleaned</h3>
+        <p>Uploaded house photos never train AI models. Paid files stay downloadable for 180 days, or delete permanently anytime with 1 click.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 TrueYard · <a href="mailto:support@trueyardai.com">support@trueyardai.com</a></div>
+      <div class="footer-links">
+        <a href="legal.html">Privacy, Terms &amp; Refund Policy</a>
+        <a href="projects.html">Find My Order</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

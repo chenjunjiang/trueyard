@@ -1,0 +1,463 @@
+{
+ "code": 200,
+ "request_id": "6ea8ffcf-5b2c-4076-a01a-1f95daccfe4d",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:39",
+ "time_stamp": 1797999999,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/6ea8ffcf-5b2c-4076-a01a-1f95daccfe4d?sign=b1ee0f4ce611016eb3dad9a22833462c4367bc752f19242b5f38cc36ffd1c798",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1kb4a8q",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:6ed806e6,::0:ex:(+\"\"0T:C:'Ec?s^"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 59,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 17,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_a26malr0",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "perceptusinfinitum",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "The anticipation of the after!",
+        "preview": "The anticipation of the after!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The anticipation of the after!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T01:43:56.614000+0000",
+       "id": "t1_mprnn3m",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprnn3m/",
+       "score": 5,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "I'm not very new to AI I've been messing with chat GPT for as long as it's been out but I'm not an expert",
+        "preview": "I'm not very new to AI I've been messing with chat GPT for as long as it's been out but I'm not an expert",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm not very new to AI I've been messing with chat GPT for as long as it's been out but I'm not an expert\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T01:59:10.420000+0000",
+       "id": "t1_mprqbrp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprqbrp/",
+       "score": 4,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_4vkwuiqs",
+        "name": "MookyBlaylock10"
+       },
+       "content": {
+        "markdown": "Doubt it",
+        "preview": "Doubt it",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Doubt it\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:18:00.939000+0000",
+       "id": "t1_mprtkse",
+       "initiallyCollapsedReason": "LOW_SCORE",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "und",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprtkse/",
+       "score": -5,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprqbrp"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Doubt what?",
+        "preview": "Doubt what?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Doubt what?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:26:16.116000+0000",
+       "id": "t1_mpruz7u",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpruz7u/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprtkse"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_bakdjb/styles/profileIcon_0igz06ovvkzc1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=86aacf96ed75a9af7dec64802cc610c46080a4f6"
+        },
+        "id": "t2_tt3b0xiu",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "printmeister_",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_bakdjb/styles/profileIcon_0igz06ovvkzc1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=9ff278b323185a7c7413106147de65ea53fa2aa2"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Yup! Feng shui’d my multipurpose dining room and living room with the help of ai!!",
+        "preview": "Yup! Feng shui’d my multipurpose dining room and living room with the help of ai!!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yup! Feng shui\\u2019d my multipurpose dining room and living room with the help of ai!!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:05:24.062000+0000",
+       "id": "t1_mprrejt",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprrejt/",
+       "score": 4,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_9ey0qlcn",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "InfiniteGrand6495",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I started using ChatGPT to take care of some mint plants I have after an aphid infestation and it gave me a surprisingly good natural pesticide lol.",
+        "preview": "I started using ChatGPT to take care of some mint plants I have after an aphid infestation and it gave me a surprisingly good natural pesticide lol.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I started using ChatGPT to take care of some mint plants I have after an aphid infestation and it gave me a surprisingly good natural pesticide lol.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:48:37.472000+0000",
+       "id": "t1_mpryobm",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpryobm/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_9mblciax",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Classic-Restaurant82",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I think your hard work looks terrific! I’m gonna try to pick chats brain:)",
+        "preview": "I think your hard work looks terrific! I’m gonna try to pick chats brain:)",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I think your hard work looks terrific! I\\u2019m gonna try to pick chats brain:)\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-05-02T22:28:12.570000+0000",
+       "id": "t1_mqa05g9",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mqa05g9/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_el23z",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MrSnowden",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        }
+       },
+       "content": {
+        "markdown": "I did this and found it especially useful for discussions with the wife on what we want and help us to an agreed consensus.  We could look at multiple versions and agree on what we liked in each and have it find common ground.",
+        "preview": "I did this and found it especially useful for discussions with the wife on what we want and help us to an agreed consensus. We could look at multiple versions and agree on what we liked in each and have it find common ground.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I did this and found it especially useful for discussions with the wife on what we want and help us to an agreed consensus.  We could look at multiple versions and agree on what we liked in each and have it find common ground.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T02:30:08.204000+0000",
+       "id": "t1_mprvms9",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprvms9/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:1acfb6b4,::1:d1:t1_mprvms9",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mprvms9"
+     },
+     {
+      "childCount": 8,
+      "depth": 0,
+      "more": {
+       "count": 8,
+       "cursor": "commenttree:0dc17b48,::0:ex:(+\"\"0T:KK!z:'Ec9F!&O^)~O&mJ7mM1HMG`RB",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1kb4a8q",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "ANIMATED",
+     "STATIC",
+     "EXPRESSION",
+     "VIDEO"
+    ],
+    "id": "t5_3b9u5",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "OpenAI",
+    "prefixedName": "r/OpenAI"
+   },
+   "title": "ChatGPT Helped Me Landscape My Yard, and I’m Honestly Blown Away by the Results"
+  }
+ }
+}

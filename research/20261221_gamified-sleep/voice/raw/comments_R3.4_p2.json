@@ -1,0 +1,547 @@
+{
+ "code": 200,
+ "request_id": "bc7e34be-b689-4046-bd10-c6b91c5649b4",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:43",
+ "time_stamp": 1797850243,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/bc7e34be-b689-4046-bd10-c6b91c5649b4?sign=092f67355afd1c186ff4dd746814e7bc756794a8a36f1a4b9ef0711e3f8bec6a",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1x0rg7x",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:3d8ae208,::0:ex:(z?SHk:C:/+x'~3"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 27,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 17,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_bt513/styles/profileIcon_snoo44aad182-5200-4219-aaf3-4ecd78c364f7-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=39401f590538499f8b0a8815dc453787ed56401c"
+        },
+        "id": "t2_mxjwq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "nedtit",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_bt513/styles/profileIcon_snoo44aad182-5200-4219-aaf3-4ecd78c364f7-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=5d4a621e86cd3ceafabb5260368fa3271ae89df3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/44aad182-5200-4219-aaf3-4ecd78c364f7.png"
+        }
+       },
+       "content": {
+        "markdown": "I sometimes get woken up too early. It then takes me some time to get tired again. In the meanwhile the watch detects that I’m awake and gives me a score. Often I still manage to fall asleep after a while and get an extra hour. But then after that the score drops. \n\nJust weird. It would prefer me rather not having enough sleep than needing some time to fall asleep again. ",
+        "preview": "I sometimes get woken up too early. It then takes me some time to get tired again. In the meanwhile the watch detects that I’m awake and gives me a score. Often I still manage to fall asleep after a while and get an extra hour. But then after that the score drops. Just weird. It would prefer me rath",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I sometimes get woken up too early. It then takes me some time to get tired again. In the meanwhile the watch detects that I\\u2019m awake and gives me a score. Often I still manage to fall asleep after a while and get an extra hour. But then after that the score drops.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Just weird. It would prefer me rather not having enough sleep than needing some time to fall asleep again.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:55:38.228000+0000",
+       "id": "t1_penf7ib",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/penf7ib/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 3,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_9bz3p",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "infobhan",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/68619d0a-1b3b-4570-8462-fab1dca168f8.png"
+        }
+       },
+       "content": {
+        "markdown": "I imagine its accuracy varies depending on the person. I've found it surprisingly accurate. How long have you been using it/your watch? ",
+        "preview": "I imagine its accuracy varies depending on the person. I've found it surprisingly accurate. How long have you been using it/your watch?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I imagine its accuracy varies depending on the person. I've found it surprisingly accurate. How long have you been using it/your watch?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:05:51.369000+0000",
+       "id": "t1_pen3l3n",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen3l3n/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab-headshot.png?width=50&height=50&auto=webp&s=38695e67067d0f1d3175819ba3b4c35d279e9416"
+        },
+        "id": "t2_l41najwa6",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Silly-Good-2530",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab-headshot.png?auto=webp&s=e80efa5a77877314fd0563130d276207387cfc9b"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab.png"
+        }
+       },
+       "content": {
+        "markdown": "i'm new to it .. 7 nights -- all but one was high or very high.",
+        "preview": "i'm new to it .. 7 nights -- all but one was high or very high.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"i'm new to it .. 7 nights -- all but one was high or very high.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:08:33.731000+0000",
+       "id": "t1_pen472e",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen472e/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen3l3n"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "id": "t2_15psg8",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "stillfeel",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        }
+       },
+       "content": {
+        "markdown": "i hear you… sometimes I have what feels like a good sleep but it tells me differently. The factors that matter include how you set your targets. On your Focus, what time have you set for going to bed? Of course you can change it by day of the week, but you get points for hitting that target or being close. With bedtime set, how long were you scheduled to sleep? If you have wake up 7 hours later, that is the target by which it judges your length of sleep. 7-9 hours is the sweet spot. It also looks for how many times you were awake and for how long, and then the stages of sleep including deep, core and REM. I don’t pay as much attention to the “Score” as I do my stages or awakenings. I want some Deep every night and look for brief awakenings evenly spaced. ",
+        "preview": "i hear you… sometimes I have what feels like a good sleep but it tells me differently. The factors that matter include how you set your targets. On your Focus, what time have you set for going to bed? Of course you can change it by day of the week, but you get points for hitting that target or being",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"i hear you\\u2026 sometimes I have what feels like a good sleep but it tells me differently. The factors that matter include how you set your targets. On your Focus, what time have you set for going to bed? Of course you can change it by day of the week, but you get points for hitting that target or being close. With bedtime set, how long were you scheduled to sleep? If you have wake up 7 hours later, that is the target by which it judges your length of sleep. 7-9 hours is the sweet spot. It also looks for how many times you were awake and for how long, and then the stages of sleep including deep, core and REM. I don\\u2019t pay as much attention to the \\u201cScore\\u201d as I do my stages or awakenings. I want some Deep every night and look for brief awakenings evenly spaced.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:16:50.190000+0000",
+       "id": "t1_pen63z0",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen63z0/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen472e"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/caec93fa-0ac7-4745-9197-74e172676f97-headshot.png?width=50&height=50&auto=webp&s=122cee2ed9670a079c82f573f16f7a13603f38d2"
+        },
+        "id": "t2_m3fzg1mg",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Kitchen-Ad6860",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/caec93fa-0ac7-4745-9197-74e172676f97-headshot.png?auto=webp&s=5c36927160a6f4534a0dda39dce667f52404610e"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/caec93fa-0ac7-4745-9197-74e172676f97.png"
+        }
+       },
+       "content": {
+        "markdown": "Sleep scores in general are just pseudoscience because no wearable can actually track your sleep stages accurately and any app or score that uses stage data is useless. Apple's score is meant to give you actionable data to improve your sleep hygiene, to improve your habits to get better sleep. Consistency and routine is the key to getting better sleep. Going to bed a roughly the same time, getting roughly the same number of hours a night and limiting interruptions is ideal. Apple's score is based on that.  You get docked if your consistency is off. The score is not meant to tell you that you slept well - you should be able to discern that for yourself when you wake up - it is a grade on how consistent you were and how you can do better to help improve your sleep. \n\nThere are numerous ways you can improve your sleep with little effort - stop eating/drinking around 2-3 hors before bed, dark room, cold room, stop scrolling or watching screen a hour before bed, hot shower before bed, you can google a good sleep hygiene routine. ",
+        "preview": "Sleep scores in general are just pseudoscience because no wearable can actually track your sleep stages accurately and any app or score that uses stage data is useless. Apple's score is meant to give you actionable data to improve your sleep hygiene, to improve your habits to get better sleep. Consi",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Sleep scores in general are just pseudoscience because no wearable can actually track your sleep stages accurately and any app or score that uses stage data is useless. Apple's score is meant to give you actionable data to improve your sleep hygiene, to improve your habits to get better sleep. Consistency and routine is the key to getting better sleep. Going to bed a roughly the same time, getting roughly the same number of hours a night and limiting interruptions is ideal. Apple's score is based on that.  You get docked if your consistency is off. The score is not meant to tell you that you slept well - you should be able to discern that for yourself when you wake up - it is a grade on how consistent you were and how you can do better to help improve your sleep.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"There are numerous ways you can improve your sleep with little effort - stop eating/drinking around 2-3 hors before bed, dark room, cold room, stop scrolling or watching screen a hour before bed, hot shower before bed, you can google a good sleep hygiene routine.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:22:22.544000+0000",
+       "id": "t1_pen7e8k",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen7e8k/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen472e"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_74brte/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfOGNkYWEwYmVlNGM1NzQyZWQ4MTk2YjNmYzFmMmUzZDkxZTZjZjg2OV8xNDcx_rare_1e3acd36-7747-4d85-a65d-27c414f23627-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=5270233d73457784f1e99f1a400648779e48785a"
+        },
+        "id": "t2_sxv5mh7r",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "CranberryBrief1587",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_74brte/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfOGNkYWEwYmVlNGM1NzQyZWQ4MTk2YjNmYzFmMmUzZDkxZTZjZjg2OV8xNDcx_rare_1e3acd36-7747-4d85-a65d-27c414f23627-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c5a5321cc404ce0c5fc9f7f427e3b8f96d9d2640"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfOGNkYWEwYmVlNGM1NzQyZWQ4MTk2YjNmYzFmMmUzZDkxZTZjZjg2OV8xNDcx_rare_1e3acd36-7747-4d85-a65d-27c414f23627.png"
+        }
+       },
+       "content": {
+        "markdown": "Last night I slept 8 1/2 hours of solid sleep without getting up once.. score OK! Wtf 😳 ",
+        "preview": "Last night I slept 8 1/2 hours of solid sleep without getting up once.. score OK! Wtf 😳",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Last night I slept 8 1/2 hours of solid sleep without getting up once.. score OK! Wtf \\ud83d\\ude33\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T15:07:05.346000+0000",
+       "id": "t1_penhxm1",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/penhxm1/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_3ts7c04x",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "gchance1",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "A scam would have an end that benefited Apple. It just doesn't use enough metrics for a proper score. Try another app like Bevel or SportVitals.",
+        "preview": "A scam would have an end that benefited Apple. It just doesn't use enough metrics for a proper score. Try another app like Bevel or SportVitals.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"A scam would have an end that benefited Apple. It just doesn't use enough metrics for a proper score. Try another app like Bevel or SportVitals.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:11:02.658000+0000",
+       "id": "t1_pen4rk8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen4rk8/",
+       "score": 0,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_15xujh",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Sti1g",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I guess people with Oura could chime in and show differences between the ”real thing” and AW? I had Oura in the past and it always scored me quite low, and I think it was right. I don’t have it anymore but AW is giving me quite high score every night.",
+        "preview": "I guess people with Oura could chime in and show differences between the ”real thing” and AW? I had Oura in the past and it always scored me quite low, and I think it was right. I don’t have it anymore but AW is giving me quite high score every night.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I guess people with Oura could chime in and show differences between the \\u201dreal thing\\u201d and AW? I had Oura in the past and it always scored me quite low, and I think it was right. I don\\u2019t have it anymore but AW is giving me quite high score every night.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:40:06.199000+0000",
+       "id": "t1_penbizp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/penbizp/",
+       "score": 0,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 9,
+      "depth": 0,
+      "more": {
+       "count": 9,
+       "cursor": "commenttree:45f368ae,::0:ex:(z?SHk:%.G=:*z7%0b#3#%l1Aa.4qb/c,",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1x0rg7x",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "EXPRESSION",
+     "VIDEO"
+    ],
+    "id": "t5_2wav7",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "AppleWatch",
+    "prefixedName": "r/AppleWatch"
+   },
+   "title": "is sleep score a scam?"
+  }
+ }
+}

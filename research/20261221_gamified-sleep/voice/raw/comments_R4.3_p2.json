@@ -1,0 +1,388 @@
+{
+ "code": 200,
+ "request_id": "b563f836-60c6-444e-8baf-67331fbc9042",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:51",
+ "time_stamp": 1797850251,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/b563f836-60c6-444e-8baf-67331fbc9042?sign=f5cc74b494b1938fd939a8e5dfb932c5748f824dd17b2d5abee687972a71f159",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1khnumf",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:2c50c64b,::0:exr:mr8e54h,mr8a0r0,mrbwrbt,mranups,19rh8c0zsegbp"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 18,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 6,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "id": "t2_5hsj94ao",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "BubaJuba13",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        }
+       },
+       "content": {
+        "markdown": "By themselves they won't make your sleep better, they will keep you informed about your sleep though. Wren I got my Huawei Band9, I was sleeping 5,5-6 hours. Three months later, 6,5-7,5h. I track time, stress levels and heartbeat. Stage tracking isn't really reflective, since the margin of error is pretty high in the budget segment.\n\nThe key is to use \"things\" and not get used by them. You can obsess about the data or just about the time you need to fall asleep, if you don't have the tracker. If the obsession messes with your sleep, it's counterproductive, so you need to trick your mind to be less obsessive, you will sleep better as consequently get better data.",
+        "preview": "By themselves they won't make your sleep better, they will keep you informed about your sleep though. Wren I got my Huawei Band9, I was sleeping 5,5-6 hours. Three months later, 6,5-7,5h. I track time, stress levels and heartbeat. Stage tracking isn't really reflective, since the margin of error is ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"By themselves they won't make your sleep better, they will keep you informed about your sleep though. Wren I got my Huawei Band9, I was sleeping 5,5-6 hours. Three months later, 6,5-7,5h. I track time, stress levels and heartbeat. Stage tracking isn't really reflective, since the margin of error is pretty high in the budget segment.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The key is to use \\\"things\\\" and not get used by them. You can obsess about the data or just about the time you need to fall asleep, if you don't have the tracker. If the obsession messes with your sleep, it's counterproductive, so you need to trick your mind to be less obsessive, you will sleep better as consequently get better data.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-05-08T11:59:09.428000+0000",
+       "editedAt": "2025-05-08T12:02:27.526000+0000",
+       "id": "t1_mr8b0hy",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mr8b0hy/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_hz6dlo0r",
+        "name": "unusualname3"
+       },
+       "content": {
+        "markdown": "I’m using the xiaomi. It doesn’t improve my sleep, it tells me how i sleep in more details. It doesn’t cause me stress because i like to know how i sleep. \n\nBut i find it not very accurate. When i wake up at night, it doesn’t track it. If it tracks, it invents me some rem and light sleep. So I’m not 100% confident with its data but when i sleep well, it is usually accurate.",
+        "preview": "I’m using the xiaomi. It doesn’t improve my sleep, it tells me how i sleep in more details. It doesn’t cause me stress because i like to know how i sleep. But i find it not very accurate. When i wake up at night, it doesn’t track it. If it tracks, it invents me some rem and light sleep. So I’m not 1",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m using the xiaomi. It doesn\\u2019t improve my sleep, it tells me how i sleep in more details. It doesn\\u2019t cause me stress because i like to know how i sleep.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"But i find it not very accurate. When i wake up at night, it doesn\\u2019t track it. If it tracks, it invents me some rem and light sleep. So I\\u2019m not 100% confident with its data but when i sleep well, it is usually accurate.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-05-08T12:23:08.676000+0000",
+       "id": "t1_mr8en3s",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mr8en3s/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_6m7ems/styles/profileIcon_snoo40e1c051-b731-4233-bdc5-9c4dfd00adf3-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=cb63bc65d45535ab59ff1ac92d53eca4d0b5cb41"
+        },
+        "id": "t2_o4ap0lrl",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Seriously_Fun_Guy",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_6m7ems/styles/profileIcon_snoo40e1c051-b731-4233-bdc5-9c4dfd00adf3-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=e8ac5283318b838b78e96270fd6edebe3c5fc55d"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/40e1c051-b731-4233-bdc5-9c4dfd00adf3.png"
+        }
+       },
+       "content": {
+        "markdown": "Check out quantified scientist on youtube, according to him, xiaomi's sleep stage tracking is useless because it's so inaccurate. I think it's better to just not look at it at all, as it may cause more bad than good.",
+        "preview": "Check out quantified scientist on youtube, according to him, xiaomi's sleep stage tracking is useless because it's so inaccurate. I think it's better to just not look at it at all, as it may cause more bad than good.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Check out quantified scientist on youtube, according to him, xiaomi's sleep stage tracking is useless because it's so inaccurate. I think it's better to just not look at it at all, as it may cause more bad than good.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-01-01T22:20:24.244000+0000",
+       "editedAt": "2026-01-02T06:35:38.357000+0000",
+       "id": "t1_nx5hika",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/nx5hika/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mr8en3s"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/6b779898-5de9-476b-b190-8c23ad0cb791-headshot.png?width=50&height=50&auto=webp&s=1861318e9c75bcbbb6910854415725502e1dda4f"
+        },
+        "id": "t2_7v15slr8",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MystiqueASAP",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/6b779898-5de9-476b-b190-8c23ad0cb791-headshot.png?auto=webp&s=35f85ac170d9666ea072b056e9b67167a333573f"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/6b779898-5de9-476b-b190-8c23ad0cb791.png"
+        }
+       },
+       "content": {
+        "markdown": "I started monitoring my sleep with sleep trackers a few months ago and it has caused me major anxiety and stressed me out.  It would say that I slept poorly which caused me to stress and sleep even more poorly.  I realized that I was trying to please a freaking app/device stressing day in and day out to figure out how to improve my sleep so that I could get a good score. Keep in mind that this is my experience, YMMV.",
+        "preview": "I started monitoring my sleep with sleep trackers a few months ago and it has caused me major anxiety and stressed me out. It would say that I slept poorly which caused me to stress and sleep even more poorly. I realized that I was trying to please a freaking app/device stressing day in and day out ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I started monitoring my sleep with sleep trackers a few months ago and it has caused me major anxiety and stressed me out.  It would say that I slept poorly which caused me to stress and sleep even more poorly.  I realized that I was trying to please a freaking app/device stressing day in and day out to figure out how to improve my sleep so that I could get a good score. Keep in mind that this is my experience, YMMV.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-11-01T00:59:12.643000+0000",
+       "id": "t1_nmgquuy",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/nmgquuy/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_hlnv3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Erageftw",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/33c29691-b2f8-4f54-a50e-5926ea6cbcdc.png"
+        }
+       },
+       "content": {
+        "markdown": "Just started using one a week a go. I have some bad sleep habits which im trying to fix. , I think it helps me atm getting to bed early so i can get a good score. Although based on 1 night on the couch, i do see why i feel so tired than (6,5h sleep). Restless and poor deep sleep",
+        "preview": "Just started using one a week a go. I have some bad sleep habits which im trying to fix. , I think it helps me atm getting to bed early so i can get a good score. Although based on 1 night on the couch, i do see why i feel so tired than (6,5h sleep). Restless and poor deep sleep",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Just started using one a week a go. I have some bad sleep habits which im trying to fix. , I think it helps me atm getting to bed early so i can get a good score. Although based on 1 night on the couch, i do see why i feel so tired than (6,5h sleep). Restless and poor deep sleep\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-05-13T07:33:22.564000+0000",
+       "id": "t1_oliwqge",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/oliwqge/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_1okfxna7t2",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Wide_Engineering_883",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Last night was the last night I tracked my sleep. Some nights are worse than others and when I see how few hours I slept it makes me anxious.  \nThe watch comes off tonight!",
+        "preview": "Last night was the last night I tracked my sleep. Some nights are worse than others and when I see how few hours I slept it makes me anxious. The watch comes off tonight!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Last night was the last night I tracked my sleep. Some nights are worse than others and when I see how few hours I slept it makes me anxious.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"The watch comes off tonight!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-23T19:44:04.233000+0000",
+       "id": "t1_otdzux8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/otdzux8/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1khnumf",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2qpyn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "sleep",
+    "prefixedName": "r/sleep"
+   },
+   "title": "Are sleep trackers actually helping your sleep — or making it worse?"
+  }
+ }
+}

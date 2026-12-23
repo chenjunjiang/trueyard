@@ -1,0 +1,519 @@
+{
+ "code": 200,
+ "request_id": "b5f63d4f-db49-4838-ae07-45387aabb005",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:56",
+ "time_stamp": 1798000016,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/b5f63d4f-db49-4838-ae07-45387aabb005?sign=cea69e0ee8d014540af5d209dde74657dbf0705bb079d5ed184a36138ef22fae",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1ol4o11",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:d85ceaee,::0:ex:(FHwmE:Ep:I4.(*C3M>?WB"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 101,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 72,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 8,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2d604cce64921dbf1592621e5aaf853fc14168df"
+        },
+        "id": "t2_1bpwi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RamonaLittle",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f1019430c6d55f6048cb605245d78c1952210e07"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6.png"
+        }
+       },
+       "content": {
+        "markdown": "As it's using AI, am I correct to assume that all the images of plants etc. are based on unlicensed photos? Because I try to avoid supporting companies whose business model relies on using other people's work without permission or compensation.",
+        "preview": "As it's using AI, am I correct to assume that all the images of plants etc. are based on unlicensed photos? Because I try to avoid supporting companies whose business model relies on using other people's work without permission or compensation.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"As it's using AI, am I correct to assume that all the images of plants etc. are based on unlicensed photos? Because I try to avoid supporting companies whose business model relies on using other people's work without permission or compensation.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:57:20.242000+0000",
+       "id": "t1_nmfz67x",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfz67x/",
+       "score": 25,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 5,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_8e67f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "macetheface",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        }
+       },
+       "content": {
+        "markdown": "He's probably utilizing some sort of GPT API which could be pulling from multiple sources - good or bad. No way of knowing its true source.",
+        "preview": "He's probably utilizing some sort of GPT API which could be pulling from multiple sources - good or bad. No way of knowing its true source.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"He's probably utilizing some sort of GPT API which could be pulling from multiple sources - good or bad. No way of knowing its true source.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-11-01T00:59:16.088000+0000",
+       "id": "t1_nmgqv5y",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmgqv5y/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfz67x"
+     },
+     {
+      "childCount": 4,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2d604cce64921dbf1592621e5aaf853fc14168df"
+        },
+        "id": "t2_1bpwi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RamonaLittle",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f1019430c6d55f6048cb605245d78c1952210e07"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6.png"
+        }
+       },
+       "content": {
+        "markdown": "Then OP shouldn't be using the images. A company acting legally and ethically would know exactly what they're using because they got permission first.",
+        "preview": "Then OP shouldn't be using the images. A company acting legally and ethically would know exactly what they're using because they got permission first.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Then OP shouldn't be using the images. A company acting legally and ethically would know exactly what they're using because they got permission first.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-11-01T02:23:55.925000+0000",
+       "id": "t1_nmh32uf",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmh32uf/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmgqv5y"
+     },
+     {
+      "childCount": 3,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_8e67f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "macetheface",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        }
+       },
+       "content": {
+        "markdown": "Maybe but every company is doing stuff like this nowadays. Not saying I agree or disagree but if you don't implement AI you'll be left in the dust - or small time/ more premium and charge much extra for the personal touch. If you use AI then you will get AI generated pictures trained from who knows what sources.",
+        "preview": "Maybe but every company is doing stuff like this nowadays. Not saying I agree or disagree but if you don't implement AI you'll be left in the dust - or small time/ more premium and charge much extra for the personal touch. If you use AI then you will get AI generated pictures trained from who knows ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Maybe but every company is doing stuff like this nowadays. Not saying I agree or disagree but if you don't implement AI you'll be left in the dust - or small time/ more premium and charge much extra for the personal touch. If you use AI then you will get AI generated pictures trained from who knows what sources.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-11-01T12:40:00.179000+0000",
+       "editedAt": "2025-11-01T12:45:07.856000+0000",
+       "id": "t1_nmiwcmo",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmiwcmo/",
+       "score": -3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmh32uf"
+     },
+     {
+      "childCount": 2,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2d604cce64921dbf1592621e5aaf853fc14168df"
+        },
+        "id": "t2_1bpwi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RamonaLittle",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f1019430c6d55f6048cb605245d78c1952210e07"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6.png"
+        }
+       },
+       "content": {
+        "markdown": ">if you don't implement AI you'll be left in the dust\n\nMeanwhile [Home Depot is banning random high-dollar-amount buyers because their AI incorrectly flagged them as resellers](https://old.reddit.com/r/Tools/comments/1ol43ri/update_to_the_home_depot_ban_debacle/). Companies are starting to realize that AI can do more harm than good.",
+        "preview": "if you don't implement AI you'll be left in the dust Meanwhile Home Depot is banning random high-dollar-amount buyers because their AI incorrectly flagged them as resellers. Companies are starting to realize that AI can do more harm than good.",
+        "richtext": "{\"document\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"if you don't implement AI you'll be left in the dust\"}],\"e\":\"par\"}],\"e\":\"blockquote\"},{\"c\":[{\"e\":\"text\",\"t\":\"Meanwhile \"},{\"e\":\"link\",\"t\":\"Home Depot is banning random high-dollar-amount buyers because their AI incorrectly flagged them as resellers\",\"u\":\"https://old.reddit.com/r/Tools/comments/1ol43ri/update_to_the_home_depot_ban_debacle/\"},{\"e\":\"text\",\"t\":\". Companies are starting to realize that AI can do more harm than good.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-11-01T17:35:06.245000+0000",
+       "id": "t1_nmkd86p",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmkd86p/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmiwcmo"
+     },
+     {
+      "childCount": 1,
+      "depth": 5,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_8e67f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "macetheface",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        }
+       },
+       "content": {
+        "markdown": "Yeah they're even using it with their Magic Apron. I don't like it but if they can cut costs anywhere and use it, they will.",
+        "preview": "Yeah they're even using it with their Magic Apron. I don't like it but if they can cut costs anywhere and use it, they will.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yeah they're even using it with their Magic Apron. I don't like it but if they can cut costs anywhere and use it, they will.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-11-01T19:25:19.774000+0000",
+       "id": "t1_nmkygqs",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmkygqs/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmkd86p"
+     },
+     {
+      "childCount": 0,
+      "depth": 6,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2d604cce64921dbf1592621e5aaf853fc14168df"
+        },
+        "id": "t2_1bpwi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RamonaLittle",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_21n094/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=f1019430c6d55f6048cb605245d78c1952210e07"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN182NTE2_rare_0c249a9d-9555-4f20-8fb9-8a5e0fc3bfe6.png"
+        }
+       },
+       "content": {
+        "markdown": "Elsewhere in the thread, someone posted a screencap of \"Magic Apron\" giving wrong information. Again, if it keeps doing that, it could wind up costing them more money than they saved.",
+        "preview": "Elsewhere in the thread, someone posted a screencap of \"Magic Apron\" giving wrong information. Again, if it keeps doing that, it could wind up costing them more money than they saved.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Elsewhere in the thread, someone posted a screencap of \\\"Magic Apron\\\" giving wrong information. Again, if it keeps doing that, it could wind up costing them more money than they saved.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-11-01T19:31:11.132000+0000",
+       "id": "t1_nmkzkfo",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmkzkfo/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmkygqs"
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "createdAt": "2025-11-01T02:28:50.199000+0000",
+       "id": "t1_nmh3rig",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": true,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmh3rig/",
+       "removedByCategory": "MODERATOR",
+       "score": -1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfz67x"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:8935e59e,::2:d1:t1_nmh3rig",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_nmh3rig"
+     },
+     {
+      "childCount": 63,
+      "depth": 0,
+      "more": {
+       "count": 63,
+       "cursor": "commenttree:d6dd0ff4,::0:ex:(FHwmE:$qI:I4.(*C3M>&'29Q0",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1ol4o11",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "New AI Landscape Design tool. Would love your honest feedback."
+  }
+ }
+}

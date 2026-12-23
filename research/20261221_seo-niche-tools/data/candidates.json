@@ -1,0 +1,1247 @@
+{
+ "topic": "seo niche ai tools",
+ "market": "us",
+ "seeds": [
+  "ai tattoo generator",
+  "ai room design",
+  "ai landscape design",
+  "ai hairstyle changer",
+  "ai photo restoration",
+  "ai product photography",
+  "ai headshot generator",
+  "ai logo generator",
+  "ai resume checker",
+  "ai cover letter generator",
+  "ai contract review",
+  "ai pdf summarizer",
+  "ai audio to text",
+  "ai recipe generator",
+  "ai coloring page generator"
+ ],
+ "created": "2026-12-21",
+ "rows": [
+  {
+   "domain": "genroom.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 31.492357848464252,
+    "keywords": 2,
+    "avg_position": 14.5,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai landscape design",
+     "ai room design"
+    ]
+   },
+   "registered": "2026-02-24",
+   "first_archive": "2026-10-11",
+   "age_months": 10,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     9428.0,
+     36470.0,
+     70114.0,
+     175518.0,
+     172823.0,
+     159166.0
+    ],
+    "start_month": "2026-07",
+    "last3": 169169,
+    "prev3": 38671,
+    "change": 3.375,
+    "label": "在涨",
+    "peak": 175518.0,
+    "total": 623519.0,
+    "window": 3,
+    "last_mom": -0.079,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "visualgpt.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 1466.2073618314782,
+    "keywords": 7,
+    "avg_position": 14.571428571428571,
+    "visibility": 1.85,
+    "top_keywords": [
+     "ai coloring page generator",
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai landscape design",
+     "ai logo generator",
+     "ai room design",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2024-11-18",
+   "first_archive": "2023-03-12",
+   "age_months": 25,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     1306000.0,
+     1000000.0,
+     803245.0,
+     851177.0,
+     691196.0,
+     795056.0
+    ],
+    "start_month": "早于2026-06",
+    "last3": 779143,
+    "prev3": 1036415,
+    "change": -0.248,
+    "label": "在跌",
+    "peak": 1306000.0,
+    "total": 5446674.0,
+    "window": 3,
+    "last_mom": 0.15,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "home-design.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 128.8868687063676,
+    "keywords": 2,
+    "avg_position": 18.5,
+    "visibility": 0.8,
+    "top_keywords": [
+     "ai landscape design",
+     "ai room design"
+    ]
+   },
+   "registered": "2025-09-10",
+   "first_archive": "2025-11-14",
+   "age_months": 15,
+   "new_site": "是",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     353850.0,
+     285395.0,
+     240070.0,
+     296208.0,
+     289062.0,
+     257890.0
+    ],
+    "start_month": "早于2026-06",
+    "last3": 281053,
+    "prev3": 293105,
+    "change": -0.041,
+    "label": "持平",
+    "peak": 353850.0,
+    "total": 1722475.0,
+    "window": 3,
+    "last_mom": -0.108,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "headshotmaster.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 308.89819569478743,
+    "keywords": 2,
+    "avg_position": 19.5,
+    "visibility": 0.5,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator"
+    ]
+   },
+   "registered": "2024-09-13",
+   "first_archive": "2024-09-17",
+   "age_months": 27,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true,
+   "growth": {
+    "months": [
+     "2026-06",
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ],
+    "visits": [
+     510570.0,
+     412324.0,
+     372024.0,
+     303587.0,
+     287499.0,
+     223642.0
+    ],
+    "start_month": "早于2026-06",
+    "last3": 271576,
+    "prev3": 431639,
+    "change": null,
+    "label": "冲高回落",
+    "peak": 510570.0,
+    "total": 2109646.0,
+    "window": 3,
+    "last_mom": -0.222,
+    "peak_month": "2026-06",
+    "from_peak": -0.562,
+    "source": "Similarweb（中转）· 走势对比.csv"
+   }
+  },
+  {
+   "domain": "canva.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 17333.82822281305,
+    "keywords": 11,
+    "avg_position": 8.272727272727273,
+    "visibility": 6.750000000000001,
+    "top_keywords": [
+     "ai audio to text",
+     "ai coloring page generator",
+     "ai cover letter generator",
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai landscape design",
+     "ai logo generator",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2001-05-05",
+   "first_archive": "2004-02-15",
+   "age_months": 307,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "adobe.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 7950.170831963192,
+    "keywords": 7,
+    "avg_position": 4.714285714285714,
+    "visibility": 4.95,
+    "top_keywords": [
+     "ai coloring page generator",
+     "ai headshot generator",
+     "ai logo generator",
+     "ai pdf summarizer",
+     "ai photo restoration",
+     "ai room design",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "1986-11-17",
+   "first_archive": "1996-10-22",
+   "age_months": 481,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "enhancv.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 1369.093371067893,
+    "keywords": 2,
+    "avg_position": 1.5,
+    "visibility": 1.9,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2014-02-07",
+   "first_archive": "2015-03-12",
+   "age_months": 154,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "template.net",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 708.6312761754901,
+    "keywords": 2,
+    "avg_position": 11,
+    "visibility": 0.65,
+    "top_keywords": [
+     "ai logo generator",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2001-02-14",
+   "first_archive": "2001-04-04",
+   "age_months": 310,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "imagine.art",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 673.5479650302036,
+    "keywords": 4,
+    "avg_position": 16,
+    "visibility": 0.75,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai photo restoration",
+     "ai product photography",
+     "ai room design"
+    ]
+   },
+   "registered": "2023-04-24",
+   "first_archive": "2023-05-01",
+   "age_months": 44,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "aragon.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 540.8605320037246,
+    "keywords": 3,
+    "avg_position": 12.333333333333334,
+    "visibility": 0.8,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2022-10-09",
+   "first_archive": "2022-10-18",
+   "age_months": 50,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "krea.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 450.3296096931841,
+    "keywords": 2,
+    "avg_position": 13.5,
+    "visibility": 0.6,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai product photography"
+    ]
+   },
+   "registered": "2022-06-10",
+   "first_archive": "2022-07-11",
+   "age_months": 54,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "notegpt.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 439.1006592261739,
+    "keywords": 5,
+    "avg_position": 11.4,
+    "visibility": 2.1,
+    "top_keywords": [
+     "ai audio to text",
+     "ai headshot generator",
+     "ai logo generator",
+     "ai pdf summarizer",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2023-04-06",
+   "first_archive": "2023-04-06",
+   "age_months": 44,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "jobscan.co",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 387.4524679797059,
+    "keywords": 2,
+    "avg_position": 20,
+    "visibility": 0.9,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2013-12-16",
+   "first_archive": "2014-01-17",
+   "age_months": 156,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "fotor.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 327.02994691841496,
+    "keywords": 4,
+    "avg_position": 25.5,
+    "visibility": 0.4,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai photo restoration",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2004-03-29",
+   "first_archive": "2003-03-27",
+   "age_months": 273,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "pixelbin.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 248.06026728761026,
+    "keywords": 7,
+    "avg_position": 24.142857142857142,
+    "visibility": 0.2,
+    "top_keywords": [
+     "ai coloring page generator",
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai logo generator",
+     "ai photo restoration",
+     "ai product photography",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2021-09-16",
+   "first_archive": "2021-12-21",
+   "age_months": 63,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "roomsgpt.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 230.82776438923287,
+    "keywords": 2,
+    "avg_position": 26,
+    "visibility": 0.9,
+    "top_keywords": [
+     "ai landscape design",
+     "ai room design"
+    ]
+   },
+   "registered": "2023-03-09",
+   "first_archive": "2023-03-11",
+   "age_months": 45,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "resume.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 227.88733637303395,
+    "keywords": 2,
+    "avg_position": 14.5,
+    "visibility": 0.8,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2010-01-28",
+   "first_archive": "2011-01-17",
+   "age_months": 203,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "piclumen.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 205.40538662932943,
+    "keywords": 2,
+    "avg_position": 18.5,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai logo generator",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2024-03-19",
+   "first_archive": "2024-08-06",
+   "age_months": 33,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "recraft.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 176.35089849568573,
+    "keywords": 3,
+    "avg_position": 33,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai landscape design",
+     "ai logo generator",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2022-06-27",
+   "first_archive": "2022-12-14",
+   "age_months": 54,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "openart.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 162.03517539098976,
+    "keywords": 3,
+    "avg_position": 17.666666666666668,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai coloring page generator",
+     "ai hairstyle changer",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2022-08-13",
+   "first_archive": "2022-08-19",
+   "age_months": 52,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "gostudio.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 155.67685514584383,
+    "keywords": 2,
+    "avg_position": 21.5,
+    "visibility": 0.3,
+    "top_keywords": [
+     "ai headshot generator",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2024-08-10",
+   "first_archive": "2024-11-12",
+   "age_months": 28,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "remodelai.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 131.94468212572417,
+    "keywords": 2,
+    "avg_position": 6.5,
+    "visibility": 0.9,
+    "top_keywords": [
+     "ai landscape design",
+     "ai room design"
+    ]
+   },
+   "registered": "2023-03-01",
+   "first_archive": "2023-05-26",
+   "age_months": 45,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "magicshot.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 119.28458023835016,
+    "keywords": 3,
+    "avg_position": 29.333333333333332,
+    "visibility": 0.1,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2023-08-21",
+   "first_archive": "2024-04-16",
+   "age_months": 40,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "picsart.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 107.92543349583872,
+    "keywords": 3,
+    "avg_position": 20.666666666666668,
+    "visibility": 0.9,
+    "top_keywords": [
+     "ai logo generator",
+     "ai photo restoration",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2007-03-17",
+   "first_archive": "2008-03-21",
+   "age_months": 237,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "cutout.pro",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 80.92038738825639,
+    "keywords": 4,
+    "avg_position": 25.5,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai coloring page generator",
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2020-08-24",
+   "first_archive": "2020-12-15",
+   "age_months": 76,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "lockedinai.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 80.59357351956406,
+    "keywords": 2,
+    "avg_position": 16,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai headshot generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2024-04-03",
+   "first_archive": "2024-04-16",
+   "age_months": 32,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "grammarly.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 58.41042961091471,
+    "keywords": 3,
+    "avg_position": 38.333333333333336,
+    "visibility": 0.7,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai pdf summarizer",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2009-07-01",
+   "first_archive": "2009-12-07",
+   "age_months": 209,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "planner5d.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 57.2061540038365,
+    "keywords": 2,
+    "avg_position": 14,
+    "visibility": 0.5,
+    "top_keywords": [
+     "ai landscape design",
+     "ai room design"
+    ]
+   },
+   "registered": "2010-09-20",
+   "first_archive": "2012-02-29",
+   "age_months": 195,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "loopcv.pro",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 56.908316361849884,
+    "keywords": 2,
+    "avg_position": 8.5,
+    "visibility": 0.65,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2018-12-10",
+   "first_archive": "2019-09-16",
+   "age_months": 96,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "shopify.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 54.89524909269846,
+    "keywords": 2,
+    "avg_position": 23.5,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai logo generator",
+     "ai product photography"
+    ]
+   },
+   "registered": "2005-03-11",
+   "first_archive": "2005-11-09",
+   "age_months": 261,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "kickresume.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 52.01973478700548,
+    "keywords": 2,
+    "avg_position": 25,
+    "visibility": 0.5,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2013-02-12",
+   "first_archive": "2013-05-20",
+   "age_months": 166,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "lightxeditor.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 50.92849207591836,
+    "keywords": 3,
+    "avg_position": 42.333333333333336,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai product photography"
+    ]
+   },
+   "registered": "2021-10-04",
+   "first_archive": "2022-08-12",
+   "age_months": 62,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "mockofun.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 43.69663994886851,
+    "keywords": 2,
+    "avg_position": 24,
+    "visibility": 0,
+    "top_keywords": [
+     "ai coloring page generator",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2019-07-04",
+   "first_archive": "2019-11-05",
+   "age_months": 89,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "monica.im",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 42.87950862018428,
+    "keywords": 3,
+    "avg_position": 28.333333333333332,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai audio to text",
+     "ai headshot generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "",
+   "first_archive": "2023-02-25",
+   "age_months": "",
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "注册日期未观察；网页存档 2023 年就有，按老站算",
+   "age_checked": true
+  },
+  {
+   "domain": "mnml.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 42.43415353507868,
+    "keywords": 2,
+    "avg_position": 10,
+    "visibility": 0.25,
+    "top_keywords": [
+     "ai landscape design",
+     "ai room design"
+    ]
+   },
+   "registered": "2022-01-10",
+   "first_archive": "2023-03-20",
+   "age_months": 59,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "tealhq.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 42.15132694733102,
+    "keywords": 2,
+    "avg_position": 12.5,
+    "visibility": 0.55,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2019-10-02",
+   "first_archive": "2020-05-12",
+   "age_months": 86,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "flexclip.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 36.5639519499908,
+    "keywords": 3,
+    "avg_position": 47.666666666666664,
+    "visibility": 0,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2012-05-29",
+   "first_archive": "2004-03-24",
+   "age_months": 175,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "media.io",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 34.72757684911609,
+    "keywords": 3,
+    "avg_position": 42.333333333333336,
+    "visibility": 0,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai photo restoration",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2008-08-25",
+   "first_archive": "2010-11-24",
+   "age_months": 220,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "magichour.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 32.39682017009304,
+    "keywords": 3,
+    "avg_position": 47.333333333333336,
+    "visibility": 0,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai headshot generator",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "2023-01-22",
+   "first_archive": "2023-03-30",
+   "age_months": 47,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "resumeworded.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 28.366981463050244,
+    "keywords": 2,
+    "avg_position": 20,
+    "visibility": 0.2,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2017-07-03",
+   "first_archive": "2017-10-06",
+   "age_months": 113,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "phot.ai",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 20.585560533339326,
+    "keywords": 3,
+    "avg_position": 47.666666666666664,
+    "visibility": 0,
+    "top_keywords": [
+     "ai photo restoration",
+     "ai product photography",
+     "ai tattoo generator"
+    ]
+   },
+   "registered": "2023-02-07",
+   "first_archive": "2023-03-16",
+   "age_months": 46,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "airbrush.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 18.236076688371462,
+    "keywords": 2,
+    "avg_position": 27,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai hairstyle changer",
+     "ai photo restoration"
+    ]
+   },
+   "registered": "1998-07-21",
+   "first_archive": "1996-12-19",
+   "age_months": 341,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "myperfectresume.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 13.50276090327546,
+    "keywords": 2,
+    "avg_position": 27.5,
+    "visibility": 0,
+    "top_keywords": [
+     "ai cover letter generator",
+     "ai resume checker"
+    ]
+   },
+   "registered": "2010-01-02",
+   "first_archive": "2004-04-01",
+   "age_months": 203,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  },
+  {
+   "domain": "quillbot.com",
+   "sources": [
+    "DataForSEO 前十竞品"
+   ],
+   "notes": [],
+   "serp": {
+    "etv": 3.0182420534840158,
+    "keywords": 2,
+    "avg_position": 25,
+    "visibility": 0.05,
+    "top_keywords": [
+     "ai audio to text",
+     "ai pdf summarizer"
+    ]
+   },
+   "registered": "2017-12-21",
+   "first_archive": "2017-12-28",
+   "age_months": 108,
+   "new_site": "否",
+   "suspect_reregistered": "",
+   "note": "",
+   "age_checked": true
+  }
+ ],
+ "metas": [
+  {
+   "step": "competitors",
+   "provider": "aisa",
+   "transport": "AIsa（HTTP 直连）",
+   "date": "2026-12-21",
+   "requests": 1,
+   "failed": 0,
+   "cost_usd": 0.018
+  }
+ ]
+}

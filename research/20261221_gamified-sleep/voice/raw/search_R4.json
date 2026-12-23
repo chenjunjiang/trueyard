@@ -1,0 +1,652 @@
+{
+ "code": 200,
+ "request_id": "a9722c71-75c5-4906-a5c1-8d8997b04f15",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:08",
+ "time_stamp": 1797850088,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/a9722c71-75c5-4906-a5c1-8d8997b04f15?sign=322c5e6eb6992df7cb2354b3ea83d56cab416dec40a0f8fd99ccd938e7587a79",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "sleep tracker app safe",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_fdjubq/styles/profileIcon_4j3vqb6hpaof1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b84f26aaefbb18ecbb21f3c922e0991c0265ef12"
+      },
+      "id": "t2_1xd6xhfwfn",
+      "name": "pnoe_analytics_",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_fdjubq/styles/profileIcon_4j3vqb6hpaof1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=33767f19975568605973249acf1401bc4818ea77"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 11,
+     "content": {
+      "markdown": "For people using wearables like Oura, Whoop, Garmin, or Apple Watch: has sleep tracking actually helped you improve recovery and performance? What metrics do you trust most, HRV, resting heart rate, sleep stages, temperature, respiratory rate, and which ones do you ignore?"
+     },
+     "createdAt": "2026-05-12T10:55:54.380000+0000",
+     "domain": "self.sleep",
+     "id": "t3_1tay1y9",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668631+0000",
+      "url": "https://www.reddit.com/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/"
+     },
+     "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/",
+     "postTitle": "Is sleep tracking actually useful, or just another source of anxiety?",
+     "score": 12,
+     "subreddit": {
+      "id": "t5_2qpyn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleep",
+      "prefixedName": "r/sleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qpyn/styles/bannerBackgroundImage_i1k93vy1cmh81.jpg?frame=1&auto=webp&format=pjpg&s=03dbdfbb8f09da17b519ee819c893918fab92b79",
+       "icon": "https://styles.redditmedia.com/t5_2qpyn/styles/communityIcon_eswiyr1e72h81.jpg?width=64&frame=1&auto=webp&s=2b5d5a84f0204b48fa3fdaa97e7aaa853751fbbe",
+       "primaryColor": "#014980"
+      },
+      "subscribersCount": 716254,
+      "title": "Community for Better Sleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/ac326a26-788b-49f0-b8cb-64d118163221-headshot.png?width=50&height=50&auto=webp&s=a84036245dd6feaaf14e12e3d6aeba9f3a72f286"
+      },
+      "id": "t2_4zh58u85",
+      "name": "bean-jee",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/ac326a26-788b-49f0-b8cb-64d118163221-headshot.png?auto=webp&s=124b05d2f452d44eeff056988e27b2baea788e75"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/ac326a26-788b-49f0-b8cb-64d118163221.png"
+      }
+     },
+     "awardings": [
+      {
+       "award": {
+        "id": "award_free_mindblown",
+        "name": "Mindblown",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_64.png"
+        },
+        "tags": [
+         "award:sort:30",
+         "award:legacy",
+         "award:unlimited_free",
+         "award:quick_give"
+        ]
+       },
+       "total": 2
+      }
+     ],
+     "commentCount": 78,
+     "content": {
+      "markdown": "i hope mods allow this post - i know a lot of us have issues waking up and have used this app and i feel the need to warn everyone!!\n\n\n**TLDR: it is suspiciously running in the background when not in use, even if the app is closed, and it may be using your phone and accounts to data/view bot and may also be opening other apps without your knowledge or consent. it is malicious. uninstall it now!!**\n\n\ni've been using alarmy for years due to an issue I think a lot of us have - i perform basic actions and respond to stimulus while totally unconscious with no memory of doing so, including turning off my alarm. i needed the app and its challenges to force me to get out of bed in order to shut it off so i didn't turn the alarm off in my sleep and end up late for school/work. it had been a godsend in that way. over the years ive recommended it to sooo many family members and friends, even people on this sub.\n\n\nrecently, i noticed a marked increase in predatory pop up ads which would primarily occur when i was trying to turn off my alarm. it would take advantage of the fact that i was half asleep and would accidentally click them to open the pages and get ad revenue. this was quite annoying and bothered me - i felt taken advantage of - but I didn't think it was necessarily dangerous.\n\n\nthen two weeks ago, i woke up and shut off my alarm as usual and noticed that my phone was in the process of \"downloading\" something - an app. i unfortunately do not at all remember what app it was. it was not through google play or the app store, rather \\*through my browser.\\* it had already finished installing by the time i fully became conscious and got wise to it. i immediately uninstalled whatever it was and then had to forget about it because i was of course running late for work and had to get ready lol. but it was almost certainly something alarmy popped up that i accidentally clicked.\n\n\nthen today - i noticed that i had videos in my youtube history that i had absolutely never watched or clicked on, nor would they ever be in my suggested. videos by foreign creators with millions of views but no likes or comments with strange subject matter, ranging from 30 mins long to 12+ hrs. all of these views in my history occurred after i had closed the app and stopped using it for the day, likely while i was asleep. i realized my account was being used for viewbotting, all without me having gotten any notifs that someone else had logged in.\nto make a long story long, after spending the ENTIRE DAY today panicking, deleting caches and cookies, changing passwords, and digging through my phone's apps and downloads, i realized it has to be alarmy. idk if it was the app itself, the strange app i accidentally downloaded half asleep, or what, but this app is MALICIOUS now. i discovered that it's been running in the background of my phone for \\*14-16 hours\\* a day without ever being opened.\n\n\nit's not just me, either. i talked to a friend who also uses it and she discovered the same amount of egregious background usage, and shared that one of her trusted payment apps had been opening on its own and running in the background without her touching it for days at a time as well lately, the culprit probably also being alarmy. i scrounged reddit and the app's reviews in the app store and discovered SO many similar experiences. worse, even. app installs through browsers due to accidental clicks like what happened to me, but also users reporting having WITNESSED it toggle open apps when their phone was not in use right before their alarm went off, the app attempting to get them to say strange phrases and take pictures of strange things, using egregious amounts of data and attempting to connect to wifi while they're asleep, etc. it's so disturbing.\n\n\nsincerely, wtf."
+     },
+     "createdAt": "2026-12-21T01:15:08.600000+0000",
+     "domain": "self.adhdwomen",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"General Question/Discussion\"}]",
+      "template": {
+       "backgroundColor": "#AEE7F8",
+       "id": "edc9d5ee-4437-11ed-9dc0-3e4deb95846f",
+       "isEditable": false
+      },
+      "text": "General Question/Discussion",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1ypu8kf",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668643+0000",
+      "url": "https://www.reddit.com/r/adhdwomen/comments/1ypu8kf/warning_psa_about_alarmy/"
+     },
+     "permalink": "/r/adhdwomen/comments/1ypu8kf/warning_psa_about_alarmy/",
+     "postTitle": "WARNING: PSA ABOUT ALARMY",
+     "score": 619,
+     "subreddit": {
+      "id": "t5_31aao",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "adhdwomen",
+      "prefixedName": "r/adhdwomen",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_31aao/styles/communityIcon_tz9wvwyu1ru61.png?width=64&frame=1&auto=webp&s=03649dc8d89b1d0c44b5ae3e88dce19943760611",
+       "primaryColor": "#0DD3BB"
+      },
+      "subscribersCount": 646792,
+      "title": "ADHD Women",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.9798449612403101,
+     "url": "https://www.reddit.com/r/adhdwomen/comments/1ypu8kf/warning_psa_about_alarmy/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_nzodr4rb",
+      "name": "AutomaticAd6692",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 18,
+     "content": {
+      "markdown": "Hey everyone,  \nI've been seeing a lot of posts and discussions lately about using sleep trackers to monitor sleep. Some people swear by them for improving their sleep hygiene, while others say the constant tracking and \"sleep score anxiety\" actually made their sleep worse.\n\nI'm considering trying one to help with my own inconsistent sleep schedule, but before I jump in, I wanted to ask this community:\n\n* If you use a sleep tracker, has it genuinely improved your sleep?\n* Did it ever cause you more stress or obsession over your sleep data?\n* Are there any tips for using them in a healthy, non-stressful way?\n* Do you feel it's worth the investment long-term?\n\nAny insight, personal experience, or even alternatives would be super helpful. Thanks in advance!"
+     },
+     "createdAt": "2025-05-08T11:34:50.742000+0000",
+     "domain": "self.sleep",
+     "id": "t3_1khnumf",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668629+0000",
+      "url": "https://www.reddit.com/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/"
+     },
+     "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/",
+     "postTitle": "Are sleep trackers actually helping your sleep — or making it worse?",
+     "score": 7,
+     "subreddit": {
+      "id": "t5_2qpyn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleep",
+      "prefixedName": "r/sleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qpyn/styles/bannerBackgroundImage_i1k93vy1cmh81.jpg?frame=1&auto=webp&format=pjpg&s=03dbdfbb8f09da17b519ee819c893918fab92b79",
+       "icon": "https://styles.redditmedia.com/t5_2qpyn/styles/communityIcon_eswiyr1e72h81.jpg?width=64&frame=1&auto=webp&s=2b5d5a84f0204b48fa3fdaa97e7aaa853751fbbe",
+       "primaryColor": "#014980"
+      },
+      "subscribersCount": 716254,
+      "title": "Community for Better Sleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_yf2hi4c3k",
+      "name": "Comfortable_While228",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 21,
+     "content": {
+      "markdown": "My deep sleep has been decreasing. Is there anyone here with deep sleep of more than an hour?"
+     },
+     "createdAt": "2026-12-21T04:14:40.465000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1ypxllp",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "ezca31g59u8i1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 693,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?width=320&auto=webp&s=86957290856c00d47cf17521f14bca5de6cb11bb"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 468,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?width=216&auto=webp&s=784999b6278b07c2698b5e1b18e11917e640cd06"
+       },
+       "small": {
+        "dimensions": {
+         "height": 234,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?width=108&auto=webp&s=1a825ba7f78b7751c95e05543dabd911cc5475d3"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2796,
+         "width": 1290
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?auto=webp&s=94058f37dc4a1ba7934faaa2be4a99c0083eded6"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1387,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?width=640&auto=webp&s=74329cc9a6d924d39dae575977bd98a1f5edf9d9"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 2080,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?width=960&auto=webp&s=d0f58a4ecbadbd498afd081599b59aba4a380ac5"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 2340,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/ezca31g59u8i1.png?width=1080&auto=webp&s=c5e4e92124549efbc73673f37e418f10da6ceaa2"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668653+0000",
+      "url": "https://i.redd.it/ezca31g59u8i1.png"
+     },
+     "permalink": "/r/Adulting/comments/1ypxllp/sleep_tracking/",
+     "postHint": "IMAGE",
+     "postTitle": "Sleep Tracking",
+     "score": 4,
+     "subreddit": {
+      "id": "t5_394gd",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "Adulting",
+      "prefixedName": "r/Adulting",
+      "subscribersCount": 2302520.0,
+      "title": "Adulting: for those who are trying to be an adult.",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/ezca31g59u8i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=e45d10c0eb31d2afe046ff86219849db092e12d5"
+     },
+     "upvoteRatio": 1,
+     "url": "https://i.redd.it/ezca31g59u8i1.png"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_26u72mqkp9",
+      "name": "Competitive_Ice_3352",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 3,
+     "content": {
+      "markdown": "I used the Prime Sleep recorder app to record my sleep at night, and it costs $ 5 per month. It is really good as it organizes recordings into small snippets of important components.\n\nEven though the sleep recording functionality is good, how accurate is the analysis of my sleep quality and tracking of the time I am awake? I got a sleep quality score of only 40%. Was anyone able to improve their score on this?\n\nI attached a recording below, and my snoring seems bad at the early stages of my sleep and gets better later after midnight. I was wearing a backpack for side sleeping and using completely sealed medical tape to avoid mouth breathing. I had a nasal blockage due to the flu at this time; that might also be the reason behind my snoring. "
+     },
+     "createdAt": "2026-07-18T21:24:44.129000+0000",
+     "domain": "self.sleep",
+     "id": "t3_1v07tma",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668635+0000",
+      "url": "https://www.reddit.com/r/sleep/comments/1v07tma/are_sleep_tracker_apps_legit/"
+     },
+     "permalink": "/r/sleep/comments/1v07tma/are_sleep_tracker_apps_legit/",
+     "postTitle": "Are sleep tracker apps legit ?",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_2qpyn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "sleep",
+      "prefixedName": "r/sleep",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qpyn/styles/bannerBackgroundImage_i1k93vy1cmh81.jpg?frame=1&auto=webp&format=pjpg&s=03dbdfbb8f09da17b519ee819c893918fab92b79",
+       "icon": "https://styles.redditmedia.com/t5_2qpyn/styles/communityIcon_eswiyr1e72h81.jpg?width=64&frame=1&auto=webp&s=2b5d5a84f0204b48fa3fdaa97e7aaa853751fbbe",
+       "primaryColor": "#014980"
+      },
+      "subscribersCount": 716254,
+      "title": "Community for Better Sleep",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/sleep/comments/1v07tma/are_sleep_tracker_apps_legit/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/c9853483-2a81-4171-9699-e3220b9db95f-headshot.png?width=50&height=50&auto=webp&s=bf08e299da54a796e32832c9cea80c4bc4ec925d"
+      },
+      "id": "t2_2eljhokkyt",
+      "name": "PieKey1836",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/c9853483-2a81-4171-9699-e3220b9db95f-headshot.png?auto=webp&s=54bff3879ff3834c42fc9eccba8c09b66cb8b3c5"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/c9853483-2a81-4171-9699-e3220b9db95f.png"
+      }
+     },
+     "commentCount": 9,
+     "content": {
+      "markdown": "I've tried basically every wearable and health app out there, and they all have the same problem: they just give you numbers. More scores, more charts, more stuff to stare at, and none of it ever tells you what to actually do.\n\nLike cool, I had a bad night, here's a sleep score of 38. Now go figure out your day, good luck. I don't need a number to confirm I slept bad. I already know. I can feel it the second I wake up, zero energy, zero drive to do anything. The number just confirms what I'm already feeling and then leaves me hanging.\n\nThat gap annoyed me so much I ended up building the thing myself. It's called RizeAI. The whole idea is the opposite of another score, it takes your actual sleep and recovery data and just tells you what to do with your day. Not a number. A plan.\n\nIt pulls your real metrics, sleep, recovery, HRV, resting heart rate, all of it, and builds your day around them. When to have your first coffee and when to hold off. When you're gonna crash and what to do before it hits. Whether to push at the gym or take it easy. When to hydrate. It'll even tell you which supplements actually make sense for you that day, when to take them, and why, instead of the generic \"just take magnesium bro\" everyone repeats. Low recovery day, it adjusts the whole thing. Slept great, it builds on that instead.\n\nAnd honestly the part I'm most proud of: it's actually tailored to you. No two people get the same plan, because no two people have the same data. It reads your numbers and builds a protocol for you specifically, then gets sharper the more you use it. The longer you're on it, the more it learns your patterns.\n\nThe whole thing is just: stop tracking, start fixing. Your wearable already told you the bad night happened. This is the part that comes after, the part that turns a red recovery day into a day you can still get something out of. That was the gap I kept running into, and now it's literally the thing I open every morning.\n\nAnyway, genuinely curious what people here think is still missing in this space, because I'm building in it every day."
+     },
+     "createdAt": "2026-07-03T13:02:01.337000+0000",
+     "domain": "self.shealth",
+     "id": "t3_1umdvvr",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668632+0000",
+      "url": "https://www.reddit.com/r/shealth/comments/1umdvvr/this_is_for_people_who_track_their_sleep/"
+     },
+     "permalink": "/r/shealth/comments/1umdvvr/this_is_for_people_who_track_their_sleep/",
+     "postTitle": "This is for people who track their sleep..",
+     "score": 0,
+     "subreddit": {
+      "id": "t5_37oya",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "shealth",
+      "prefixedName": "r/shealth",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_37oya/styles/communityIcon_fsrvv8gcbnwb1.png?width=64&frame=1&auto=webp&s=813cdeb8ab3ed5725a0339df62f1572da1779efb",
+       "primaryColor": "#94E044"
+      },
+      "subscribersCount": 7962,
+      "title": "S Health",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.2727272727272727,
+     "url": "https://www.reddit.com/r/shealth/comments/1umdvvr/this_is_for_people_who_track_their_sleep/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_h6idfd/styles/profileIcon_80bw2t3uv20h1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=9c7f0b3078a47b504278e3246d7a88cdce55f221"
+      },
+      "id": "t2_2b6l4rlnhc",
+      "name": "SnooNews4Sleep",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_h6idfd/styles/profileIcon_80bw2t3uv20h1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d9ec9d7ec955d810053f4d104e97af9c3c8684fd"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 7,
+     "content": {
+      "markdown": "I built an app that reads you the day's news at bedtime\n\nSnooNews is for people who end the day scrolling headlines in bed. It reads today's headlines aloud in a calm voice, with optional rain or other background sounds, and a sleep timer stops it. You pick your topics and press play.\n\nIt's free on iPhone and Android, and Pro has a free trial for new subscribers. I'd love honest feedback on what would make you use it every night: snoonews.com"
+     },
+     "createdAt": "2026-12-16T14:31:50.567000+0000",
+     "domain": "self.SideProject",
+     "id": "t3_1ymazvq",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:08.668630+0000",
+      "url": "https://www.reddit.com/r/SideProject/comments/1ymazvq/news_sleep_app/"
+     },
+     "permalink": "/r/SideProject/comments/1ymazvq/news_sleep_app/",
+     "postTitle": "News Sleep App",
+     "score": 5,
+     "subreddit": {
+      "id": "t5_2w2vn",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SideProject",
+      "prefixedName": "r/SideProject",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2w2vn/styles/bannerBackgroundImage_ixvnc21itz7g1.png?frame=1&auto=webp&s=6d5b769134390ed61625fe059215cc3c6d9835b6",
+       "icon": "https://styles.redditmedia.com/t5_2w2vn/styles/communityIcon_2rp6f1udtz7g1.png?width=64&frame=1&auto=webp&s=d47d02a7b331fef596d2404f963984eae2342459",
+       "primaryColor": "#1A365D"
+      },
+      "subscribersCount": 948394,
+      "title": "r/SideProject - A community for sharing side projects",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SideProject/comments/1ymazvq/news_sleep_app/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

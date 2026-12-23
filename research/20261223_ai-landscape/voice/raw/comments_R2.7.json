@@ -1,0 +1,430 @@
+{
+ "code": 200,
+ "request_id": "4c407101-76e4-460d-9085-5d73ae4324be",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:41",
+ "time_stamp": 1798000001,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/4c407101-76e4-460d-9085-5d73ae4324be?sign=f9497a5f69407f3a072ddbfb21ba782ae8574a53d6ba8d6df52dc066482dc58f",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1o7x1xg",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 41,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 38,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 3,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "You can do anything for enough money\n\nThe question isn’t so much if these are feasible, more if you or your parents can afford it",
+        "preview": "You can do anything for enough money The question isn’t so much if these are feasible, more if you or your parents can afford it",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You can do anything for enough money\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The question isn\\u2019t so much if these are feasible, more if you or your parents can afford it\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T04:43:12.713000+0000",
+       "editedAt": "2025-10-16T04:44:18.499000+0000",
+       "id": "t1_njqudac",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqudac/",
+       "score": 13,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_6584b84h",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ladywoolf1",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I was just about to say sure, but only if you’ve got like a MEEEELLLLLIIIIOOONNN dollars to invest in it 😆\n\nAlso, from a design aspect, the round grass spots near the koi pond would be dumb to maintain like that.",
+        "preview": "I was just about to say sure, but only if you’ve got like a MEEEELLLLLIIIIOOONNN dollars to invest in it 😆 Also, from a design aspect, the round grass spots near the koi pond would be dumb to maintain like that.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I was just about to say sure, but only if you\\u2019ve got like a MEEEELLLLLIIIIOOONNN dollars to invest in it \\ud83d\\ude06\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Also, from a design aspect, the round grass spots near the koi pond would be dumb to maintain like that.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T04:49:09.205000+0000",
+       "id": "t1_njqv2j6",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqv2j6/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqudac"
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_5v0j5xsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "codethatmatters",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "yeah if this would cost like six figures I guess need to scale down the results a bit lol",
+        "preview": "yeah if this would cost like six figures I guess need to scale down the results a bit lol",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"yeah if this would cost like six figures I guess need to scale down the results a bit lol\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:03:22.153000+0000",
+       "id": "t1_njqwqsk",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqwqsk/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqudac"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "It most certainly would not be cheap. Just the materials, particularly the stone, gravel, and timber will be low/mid 5 figures I’d guess. I’m not a landscaper/contractor, I just lurk, someone more experienced can correct those numbers.",
+        "preview": "It most certainly would not be cheap. Just the materials, particularly the stone, gravel, and timber will be low/mid 5 figures I’d guess. I’m not a landscaper/contractor, I just lurk, someone more experienced can correct those numbers.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It most certainly would not be cheap. Just the materials, particularly the stone, gravel, and timber will be low/mid 5 figures I\\u2019d guess. I\\u2019m not a landscaper/contractor, I just lurk, someone more experienced can correct those numbers.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T05:05:52.397000+0000",
+       "id": "t1_njqx13b",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqx13b/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqwqsk"
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_3qtd3gf1",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "HiFiHut",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Do they have a $100,000 budget? Then sure!",
+        "preview": "Do they have a $100,000 budget? Then sure!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Do they have a $100,000 budget? Then sure!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T04:48:05.958000+0000",
+       "id": "t1_njquy2u",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njquy2u/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_5v0j5xsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "codethatmatters",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "oh damn, yeah maybe this is too fancy XD",
+        "preview": "oh damn, yeah maybe this is too fancy XD",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"oh damn, yeah maybe this is too fancy XD\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:01:57.104000+0000",
+       "id": "t1_njqwkvw",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqwkvw/",
+       "score": 0,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njquy2u"
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "createdAt": "2025-10-16T05:00:21.947000+0000",
+       "isInitiallyCollapsed": false,
+       "removedByCategory": "DELETED"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_5v0j5xsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "codethatmatters",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "🥲",
+        "preview": "🥲",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83e\\udd72\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:04:40.304000+0000",
+       "id": "t1_njqww67",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "und",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqww67/",
+       "score": 0,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqwe5n"
+     },
+     {
+      "childCount": 30,
+      "depth": 0,
+      "more": {
+       "count": 30,
+       "cursor": "commenttree:39b86860,::0:ex:(D7pUv:C:$+g(lf",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1o7x1xg",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "I used AI to redesign my parents garden.. are these results actually realistic?"
+  }
+ }
+}

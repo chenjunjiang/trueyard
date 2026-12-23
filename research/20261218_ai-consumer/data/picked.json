@@ -1,0 +1,1258 @@
+{
+ "rule": "量 ≥ 200，KD ≤ 40；正在冒头的优先，再按价值分",
+ "picked": [
+  {
+   "keyword": "grok video generator",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 2400,
+   "kd": 7,
+   "cpc": 6.78,
+   "intent": "transactional",
+   "trend": "下滑",
+   "yoy": -30,
+   "value_score": 1627.2,
+   "passes": true
+  },
+  {
+   "keyword": "chemistry ai",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 6600,
+   "kd": 21,
+   "cpc": 2.34,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -58,
+   "value_score": 735.4,
+   "passes": true
+  },
+  {
+   "keyword": "humanizador de ia",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0178,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 4400,
+   "kd": 22,
+   "cpc": 1.37,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 0,
+   "value_score": 274.0,
+   "passes": true
+  },
+  {
+   "keyword": "ai math tutor",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 1000,
+   "kd": 30,
+   "cpc": 7.49,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -29,
+   "value_score": 249.7,
+   "passes": true
+  }
+ ],
+ "all": [
+  {
+   "keyword": "grok video generator",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 2400,
+   "kd": 7,
+   "cpc": 6.78,
+   "intent": "transactional",
+   "trend": "下滑",
+   "yoy": -30,
+   "value_score": 1627.2,
+   "passes": true
+  },
+  {
+   "keyword": "chemistry ai",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 6600,
+   "kd": 21,
+   "cpc": 2.34,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -58,
+   "value_score": 735.4,
+   "passes": true
+  },
+  {
+   "keyword": "humanizador de ia",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0178,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 4400,
+   "kd": 22,
+   "cpc": 1.37,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": 0,
+   "value_score": 274.0,
+   "passes": true
+  },
+  {
+   "keyword": "ai math tutor",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 1000,
+   "kd": 30,
+   "cpc": 7.49,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -29,
+   "value_score": 249.7,
+   "passes": true
+  },
+  {
+   "keyword": "ai detector free",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0078000000000000005,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 165000,
+   "kd": 81,
+   "cpc": 2,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -13,
+   "value_score": 4074.1,
+   "passes": false
+  },
+  {
+   "keyword": "humanize",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0087,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 110000,
+   "kd": 73,
+   "cpc": 1.82,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -67,
+   "value_score": 2742.5,
+   "passes": false
+  },
+  {
+   "keyword": "detector de ia",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": true,
+   "share": 0.0165,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": true,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": true,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 18100,
+   "kd": 79,
+   "cpc": 0.96,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -7,
+   "value_score": 219.9,
+   "passes": false
+  },
+  {
+   "keyword": "ai detector",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0832,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 5000000,
+   "kd": 81,
+   "cpc": 1.34,
+   "intent": "transactional",
+   "trend": "平稳",
+   "yoy": -7,
+   "value_score": 82716.0,
+   "passes": false
+  },
+  {
+   "keyword": "ai checker",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.034,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 2740000,
+   "kd": 82,
+   "cpc": 1.21,
+   "intent": "commercial",
+   "trend": "平稳",
+   "yoy": 0,
+   "value_score": 40431.7,
+   "passes": false
+  },
+  {
+   "keyword": "ai humanizer",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.23579999999999998,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 823000,
+   "kd": 74,
+   "cpc": 2.4,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": 0,
+   "value_score": 26691.9,
+   "passes": false
+  },
+  {
+   "keyword": "humanize ai",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.11320000000000001,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 823000,
+   "kd": 71,
+   "cpc": 2.11,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -37,
+   "value_score": 24458.2,
+   "passes": false
+  },
+  {
+   "keyword": "humanizer",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.11689999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 450000,
+   "kd": 73,
+   "cpc": 2.12,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -7,
+   "value_score": 13068.5,
+   "passes": false
+  },
+  {
+   "keyword": "ai video generator free",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 74000,
+   "kd": 50,
+   "cpc": 4.41,
+   "intent": "transactional",
+   "trend": "上涨",
+   "yoy": 39,
+   "value_score": 6526.8,
+   "passes": false
+  },
+  {
+   "keyword": "ai homework helper",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 49500,
+   "kd": 53,
+   "cpc": 3.46,
+   "intent": "commercial",
+   "trend": "下滑",
+   "yoy": -48,
+   "value_score": 3231.5,
+   "passes": false
+  },
+  {
+   "keyword": "ai humanizer free",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0282,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 74000,
+   "kd": 73,
+   "cpc": 2.71,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -13,
+   "value_score": 2747.1,
+   "passes": false
+  },
+  {
+   "keyword": "humanizer ai",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.032,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 90500,
+   "kd": 73,
+   "cpc": 2.18,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -88,
+   "value_score": 2702.6,
+   "passes": false
+  },
+  {
+   "keyword": "paraphrasing tool",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0049,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 74000,
+   "kd": 56,
+   "cpc": 1.7,
+   "intent": "informational",
+   "trend": "上涨",
+   "yoy": -14,
+   "value_score": 2246.4,
+   "passes": false
+  },
+  {
+   "keyword": "free ai humanizer",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.013300000000000001,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 40500,
+   "kd": 63,
+   "cpc": 2.79,
+   "intent": "informational",
+   "trend": "季节性",
+   "yoy": 92,
+   "value_score": 1793.6,
+   "passes": false
+  },
+  {
+   "keyword": "humanize ai text",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0069,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 27100,
+   "kd": 68,
+   "cpc": 3.48,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -45,
+   "value_score": 1386.9,
+   "passes": false
+  },
+  {
+   "keyword": "humanize ai free",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0074,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 33100,
+   "kd": 61,
+   "cpc": 2.42,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -7,
+   "value_score": 1313.1,
+   "passes": false
+  },
+  {
+   "keyword": "ai image to video",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 22200,
+   "kd": 46,
+   "cpc": 2.72,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -24,
+   "value_score": 1312.7,
+   "passes": false
+  },
+  {
+   "keyword": "free humanizer",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0053,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 27100,
+   "kd": 64,
+   "cpc": 2.58,
+   "intent": "informational",
+   "trend": "季节性",
+   "yoy": 135,
+   "value_score": 1092.5,
+   "passes": false
+  },
+  {
+   "keyword": "ai tutor",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 6600,
+   "kd": 41,
+   "cpc": 6.49,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -13,
+   "value_score": 1044.7,
+   "passes": false
+  },
+  {
+   "keyword": "ai paraphraser",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0054,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 18100,
+   "kd": 56,
+   "cpc": 2.23,
+   "intent": "transactional",
+   "trend": "回落后走平",
+   "yoy": -45,
+   "value_score": 720.8,
+   "passes": false
+  },
+  {
+   "keyword": "humanizer ai free",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.004,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 14800,
+   "kd": 61,
+   "cpc": 2.82,
+   "intent": "informational",
+   "trend": "季节性",
+   "yoy": 16,
+   "value_score": 684.2,
+   "passes": false
+  },
+  {
+   "keyword": "ai to human",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.0044,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 18100,
+   "kd": 74,
+   "cpc": 2.22,
+   "intent": "informational",
+   "trend": "回落后走平",
+   "yoy": -52,
+   "value_score": 543.0,
+   "passes": false
+  },
+  {
+   "keyword": "math homework help",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 6600,
+   "kd": 44,
+   "cpc": 3.46,
+   "intent": "informational",
+   "trend": "季节性",
+   "yoy": 29,
+   "value_score": 519.0,
+   "passes": false
+  },
+  {
+   "keyword": "ai whiteboard",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 170,
+   "kd": 1,
+   "cpc": 13.74,
+   "intent": "transactional",
+   "trend": "上涨",
+   "yoy": 40,
+   "value_score": 233.6,
+   "passes": false
+  },
+  {
+   "keyword": "physics ai",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 5400,
+   "kd": 48,
+   "cpc": 2.07,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -67,
+   "value_score": 232.9,
+   "passes": false
+  },
+  {
+   "keyword": "humanise ai",
+   "from": [
+    "cleverhumanizer.ai"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0.004699999999999999,
+   "page_type": "",
+   "semrush_volume": null,
+   "semrush_pos": {},
+   "sources": [
+    {
+     "domain": "cleverhumanizer.ai",
+     "url": "",
+     "page_type": "",
+     "page_new": null,
+     "page_change": null,
+     "page_gt": null,
+     "page_share": null,
+     "rising": false,
+     "via": "Similarweb"
+    }
+   ],
+   "rep": {
+    "domain": "cleverhumanizer.ai",
+    "url": "",
+    "page_type": "",
+    "page_new": null,
+    "page_change": null,
+    "page_gt": null,
+    "page_share": null,
+    "rising": false,
+    "via": "Similarweb"
+   },
+   "page_change": null,
+   "volume": 4400,
+   "kd": 70,
+   "cpc": 2,
+   "intent": "informational",
+   "trend": "平稳",
+   "yoy": -33,
+   "value_score": 125.7,
+   "passes": false
+  },
+  {
+   "keyword": "ai study helper",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 1000,
+   "kd": 60,
+   "cpc": 5.81,
+   "intent": "informational",
+   "trend": "下滑",
+   "yoy": -46,
+   "value_score": 96.8,
+   "passes": false
+  },
+  {
+   "keyword": "veo 3 video generator",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 390,
+   "kd": 68,
+   "cpc": 8.11,
+   "intent": "transactional",
+   "trend": "冲高回落",
+   "yoy": -81,
+   "value_score": 46.5,
+   "passes": false
+  },
+  {
+   "keyword": "all in one ai video generator",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 70,
+   "kd": 65,
+   "cpc": 9.72,
+   "intent": "informational",
+   "trend": "上涨后走平",
+   "yoy": 92,
+   "value_score": 10.5,
+   "passes": false
+  },
+  {
+   "keyword": "ai whiteboard tutor",
+   "from": [
+    "扩词"
+   ],
+   "pages": [],
+   "rising": false,
+   "share": 0,
+   "page_type": "",
+   "volume": 20,
+   "kd": "",
+   "cpc": 5.87,
+   "intent": "commercial",
+   "trend": "平稳",
+   "yoy": "",
+   "value_score": "",
+   "passes": false
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Free Yard Preview · Zone 8b (78704) — TrueYard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); line-height: 1.5;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-5); }
+  .site-header { padding: var(--space-4) 0; border-bottom: 1px solid var(--border-default); background: var(--bg-canvas); }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
+  .brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .brand-mark { width: 9px; height: 9px; border-radius: var(--radius-pill); background: var(--accent-primary); }
+  .free-pill { background: var(--bg-subtle); color: var(--ink-secondary); padding: 6px 12px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; }
+
+  .page-grid {
+    display: grid; grid-template-columns: 1.25fr 1fr; gap: var(--space-8);
+    padding: var(--space-6) 0 var(--space-16); align-items: start;
+  }
+
+  .stage-head { margin-bottom: var(--space-3); }
+  .stage-head h1 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 500; margin: 0 0 4px; }
+  .stage-head p { margin: 0; font-size: var(--text-sm); color: var(--ink-secondary); }
+
+  .stage-card {
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-4); margin-bottom: var(--space-5);
+  }
+  .compare-box {
+    position: relative; width: 100%; aspect-ratio: 4/3; border-radius: var(--radius-md);
+    overflow: hidden; background: var(--bg-subtle); user-select: none;
+  }
+  .compare-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+  .before-layer { position: absolute; inset: 0; width: 45%; overflow: hidden; border-right: 2px solid var(--bg-surface); z-index: 3; }
+  .before-layer img { width: 222.2%; max-width: none; }
+  /* Light corner/tiled watermark so center planting details stay clearly inspectable */
+  .watermark-layer {
+    position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-end; padding: 14px 16px;
+  }
+  .wm-line {
+    font-family: var(--font-display); font-size: 13px; font-weight: 600;
+    color: var(--watermark-ink); letter-spacing: 0.1em; text-transform: uppercase;
+  }
+  .slider-knob {
+    position: absolute; top: 50%; left: 45%; transform: translate(-50%,-50%);
+    width: 44px; height: 44px; border-radius: var(--radius-pill);
+    background: var(--bg-surface); color: var(--ink-primary); box-shadow: var(--shadow-handle);
+    display: grid; place-items: center; pointer-events: none; z-index: 5;
+  }
+  .compare-box input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; margin: 0; }
+  .pill {
+    position: absolute; top: 12px; padding: 5px 10px; border-radius: var(--radius-pill);
+    font-size: var(--text-xs); font-weight: 600; background: var(--badge-dark); color: var(--ink-inverse); z-index: 4;
+  }
+  .pill-l { left: 12px; }
+  .pill-r { right: 12px; background: var(--badge-accent); }
+  .preview-note {
+    margin-top: var(--space-3); font-size: var(--text-xs); color: var(--ink-secondary);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+  }
+
+  /* Plant Guide Preview: Top 2 rows clear + smooth fade-out + lock badge */
+  .plant-preview {
+    position: relative; background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-5); overflow: hidden;
+  }
+  .plant-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3); }
+  .plant-top strong { font-size: 15px; }
+  .zone-chip { background: var(--sage-soft); color: var(--sage-primary); padding: 4px 10px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 700; }
+  .plant-row { display: flex; justify-content: space-between; gap: var(--space-3); padding: 10px 0; border-bottom: 1px solid var(--bg-subtle); font-size: var(--text-sm); }
+  .plant-latin { font-size: var(--text-xs); font-style: italic; color: var(--ink-secondary); }
+  .plant-meta { font-size: var(--text-xs); color: var(--ink-secondary); text-align: right; }
+  .locked-zone { position: relative; }
+  .fade-curtain {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, var(--fade-surface-0) 0%, var(--fade-surface-95) 68%);
+    display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px;
+  }
+  .lock-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--bg-canvas); border: 1px solid var(--border-strong);
+    padding: 6px 14px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 600; color: var(--ink-primary);
+  }
+
+  /* Right: Paywall Conversion Card */
+  .paywall-card {
+    position: sticky; top: var(--space-5);
+    background: var(--bg-surface); border: 2px solid var(--accent-primary);
+    border-radius: var(--radius-lg); padding: var(--space-6);
+    box-shadow: var(--shadow-card);
+  }
+  .hook-tag {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--accent-soft); color: var(--accent-primary);
+    padding: 5px 12px; border-radius: var(--radius-pill); font-size: var(--text-xs); font-weight: 700;
+    margin-bottom: var(--space-3);
+  }
+  .paywall-card h2 {
+    font-family: var(--font-display); font-size: 26px; font-weight: 500;
+    line-height: 1.15; margin: 0 0 var(--space-2);
+  }
+  .paywall-lead { margin: 0 0 var(--space-4); font-size: var(--text-sm); color: var(--ink-secondary); }
+
+  /* Visual 4-Style Mini Strip inside Paywall so "40 HD" feels tangible */
+  .mini-board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: var(--space-4); }
+  .mini-board img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 6px; border: 1px solid var(--border-default); }
+
+  .tier-list { display: grid; gap: var(--space-3); margin-bottom: var(--space-4); }
+  .tier-opt {
+    display: block; padding: 14px; border-radius: var(--radius-md);
+    border: 1.5px solid var(--border-default); background: var(--bg-canvas);
+    cursor: pointer;
+  }
+  .tier-opt.selected { border-color: var(--accent-primary); background: var(--accent-soft); }
+  .tier-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .tier-name { font-weight: 700; font-size: 15px; display: inline-flex; align-items: center; gap: 8px; }
+  .tier-price { font-family: var(--font-display); font-size: 22px; font-weight: 600; }
+  .tier-desc { font-size: var(--text-xs); color: var(--ink-secondary); padding-left: 24px; }
+  .pop-badge { background: var(--accent-primary); color: var(--ink-inverse); font-size: 11px; padding: 2px 8px; border-radius: var(--radius-pill); font-weight: 700; }
+
+  .primary-btn {
+    width: 100%; min-height: 52px; padding: 0 14px; border: none; border-radius: var(--radius-md);
+    background: var(--accent-primary); color: var(--ink-inverse);
+    font-family: var(--font-body); font-size: 15px; font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  }
+  .primary-btn:hover { background: var(--accent-hover); }
+
+  .pay-trust-strip {
+    margin-top: 8px; text-align: center; font-size: var(--text-xs); font-weight: 600; color: var(--ink-primary);
+  }
+  .pay-methods {
+    margin-top: 6px; text-align: center; font-size: var(--text-xs); color: var(--ink-secondary);
+  }
+
+  .reassure-list {
+    list-style: none; padding: 0; margin: var(--space-4) 0 0; display: grid; gap: 8px;
+    font-size: var(--text-xs); color: var(--ink-secondary);
+  }
+  .reassure-list li { display: flex; align-items: center; gap: 7px; }
+  .reassure-list i { color: var(--sage-primary); font-size: 16px; }
+
+  .sample-link {
+    margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--border-default);
+    text-align: center; font-size: var(--text-xs); color: var(--ink-secondary);
+  }
+  .sample-link a { color: var(--ink-primary); font-weight: 600; text-decoration: underline; }
+
+  /* Mobile Sticky Purchase Bar at peak excitement right below slider */
+  .mobile-sticky-buy { display: none; }
+
+  @media (max-width: 900px) {
+    .container { padding: 0 var(--space-4); }
+    .page-grid { grid-template-columns: 1fr; gap: var(--space-5); padding: var(--space-4) 0 120px; }
+    .paywall-card { position: static; padding: var(--space-5); }
+    .mobile-sticky-buy {
+      display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+      background: var(--bg-surface); border-top: 1px solid var(--border-default);
+      padding: 10px var(--space-4) 14px; box-shadow: var(--shadow-float);
+    }
+    .mobile-sticky-buy .pay-trust-strip { margin-top: 4px; font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span>TrueYard</a>
+      <span class="free-pill">Free Preview (1 of 1 used)</span>
+    </div>
+  </header>
+
+  <main class="container page-grid">
+    <section>
+      <div class="stage-head">
+        <h1>Your Backyard Preview · Zone 8b (78704)</h1>
+        <p>Inspect your house and fence first. Unlock the 2K watermark-free image only if you love it.</p>
+      </div>
+
+      <div class="stage-card">
+        <div class="compare-box" id="pw-cmp">
+          <img src="../assets/sample-fence-after.jpg" alt="Watermarked backyard preview">
+          <div class="watermark-layer" aria-hidden="true">
+            <div class="wm-line">TRUEYARD PREVIEW · 768PX</div>
+          </div>
+          <div class="before-layer" id="pw-before">
+            <img src="../assets/sample-fence-before.jpg" alt="Original backyard photo">
+          </div>
+          <div class="slider-knob" id="pw-knob"><i class="ph ph-arrows-left-right"></i></div>
+          <input type="range" id="pw-range" min="4" max="96" value="45" aria-label="Drag to inspect fence and yard">
+          <span class="pill pill-l">Your Photo</span>
+          <span class="pill pill-r">768px Preview</span>
+        </div>
+        <div class="preview-note">
+          <span><strong>Structure check:</strong> Wood fence &amp; neighbors untouched.</span>
+          <span>Free preview auto-deletes after 7 days</span>
+        </div>
+      </div>
+
+      <div class="plant-preview">
+        <div class="plant-top">
+          <strong>Your USDA Zone 8b Plant Guide (4–6 plants)</strong>
+          <span class="zone-chip"><i class="ph ph-map-pin"></i> ZIP 78704</span>
+        </div>
+        <div class="plant-row">
+          <div><strong>1. Texas Sage</strong><div class="plant-latin">Leucophyllum frutescens</div></div>
+          <div class="plant-meta">Full Sun · 4–5 ft</div>
+        </div>
+        <div class="plant-row">
+          <div><strong>2. Gulf Muhly Grass</strong><div class="plant-latin">Muhlenbergia capillaris</div></div>
+          <div class="plant-meta">Full Sun · 3 ft</div>
+        </div>
+        <div class="locked-zone">
+          <div class="plant-row">
+            <div><strong>3. Red Yucca</strong><div class="plant-latin">Hesperaloe parviflora</div></div>
+            <div class="plant-meta">Full Sun · 3–4 ft</div>
+          </div>
+          <div class="plant-row">
+            <div><strong>4. Autumn Sage</strong><div class="plant-latin">Salvia greggii</div></div>
+            <div class="plant-meta">Full Sun · 2–3 ft</div>
+          </div>
+          <div class="fade-curtain">
+            <span class="lock-pill"><i class="ph ph-lock-simple"></i> Full printable PDF included in Complete Plan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="paywall-card" id="checkout-card">
+      <div class="hook-tag"><i class="ph ph-map-pin"></i> Ready for ZIP 78704 · Instant 2K HD Unlock</div>
+      <h2>Remove watermark &amp; compare 4 styles on your yard</h2>
+      <p class="paywall-lead">Pay once — never a monthly subscription. Your email is pre-filled for 1-tap checkout.</p>
+
+      <div class="mini-board" aria-hidden="true">
+        <img src="../assets/sample-fence-after.jpg" alt="">
+        <img src="../assets/sample-garden-after.jpg" alt="">
+        <img src="../assets/sample-brick-after.jpg" alt="">
+        <img src="../assets/sample-fence-after.jpg" alt="">
+      </div>
+
+      <div class="tier-list">
+        <label class="tier-opt selected" data-cta="Unlock 40 HD Designs + Plant Guide ($19.99 One-Time)">
+          <div class="tier-head">
+            <span class="tier-name"><input type="radio" name="pack" checked> Complete Yard Plan <span class="pop-badge">Most Popular</span></span>
+            <span class="tier-price">$19.99</span>
+          </div>
+          <div class="tier-desc">40 HD watermark-free designs · 4-Style Side-by-Side Board · Printable USDA Zone 8b Plant Guide PDF · 180-day cloud download access</div>
+        </label>
+
+        <label class="tier-opt" data-cta="Unlock 15 HD Designs ($9.99 One-Time)">
+          <div class="tier-head">
+            <span class="tier-name"><input type="radio" name="pack"> Start Pack</span>
+            <span class="tier-price">$9.99</span>
+          </div>
+          <div class="tier-desc">15 HD watermark-free designs · All 12 styles · 180-day cloud download access</div>
+        </label>
+      </div>
+
+      <a class="primary-btn" id="pay-cta" href="result.html">
+        Unlock 40 HD Designs + Plant Guide ($19.99 One-Time)
+      </a>
+      <div class="pay-trust-strip">One-time payment · Never renews · 14-day instant refund if unused</div>
+      <div class="pay-methods">Apple Pay · Google Pay · Credit / Debit Card · Email pre-filled</div>
+
+      <ul class="reassure-list">
+        <li><i class="ph ph-check-circle"></i> <strong>180-day download window:</strong> Download your HD files anytime within 180 days before privacy auto-cleanup.</li>
+        <li><i class="ph ph-lock-simple"></i> <strong>Private by default:</strong> House photos never train AI &amp; delete with 1 click.</li>
+      </ul>
+
+      <div class="sample-link">
+        Want to inspect a sample USDA Plant Guide first? <a href="index.html#examples">View sample</a>
+      </div>
+    </aside>
+  </main>
+
+  <div class="mobile-sticky-buy">
+    <a class="primary-btn" id="mobile-pay-cta" href="result.html">
+      Unlock 2K HD + PDF ($19.99 One-Time)
+    </a>
+    <div class="pay-trust-strip">One-time · Zero subscriptions · Apple Pay / Card</div>
+  </div>
+
+<script>
+const r = document.getElementById('pw-range');
+const bl = document.getElementById('pw-before');
+const bi = bl.querySelector('img');
+const kn = document.getElementById('pw-knob');
+function upd(v) {
+  bl.style.width = v + '%';
+  bi.style.width = (10000 / Math.max(v, 1)) + '%';
+  kn.style.left = v + '%';
+}
+r.addEventListener('input', e => upd(Number(e.target.value)));
+upd(45);
+
+const cta = document.getElementById('pay-cta');
+const mcta = document.getElementById('mobile-pay-cta');
+document.querySelectorAll('.tier-opt').forEach(opt => {
+  opt.addEventListener('click', () => {
+    document.querySelectorAll('.tier-opt').forEach(o => o.classList.remove('selected'));
+    opt.classList.add('selected');
+    opt.querySelector('input').checked = true;
+    cta.textContent = opt.dataset.cta;
+    mcta.textContent = opt.dataset.cta;
+  });
+});
+</script>
+</body>
+</html>

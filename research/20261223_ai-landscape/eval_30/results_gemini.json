@@ -1,0 +1,112 @@
+[
+  {
+    "index": 1,
+    "input_file": "yard_01.jpg",
+    "title": "Clarence O. Howard House, Buffalo, New York - 20220421.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 3,
+    "input_file": "yard_03.jpg",
+    "title": "Elbridge Farwell House, Cheektowaga, New York - 20211216.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x960",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 7,
+    "input_file": "yard_07.jpg",
+    "title": "Backyard Patio Brick Townhouse Hancock Village Chestnut Hill Brookline Town Massachusetts New England.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 9,
+    "input_file": "yard_09.jpg",
+    "title": "Backyard (364514284).jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1066",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 12,
+    "input_file": "yard_12.jpg",
+    "title": "774 Redbud Lane Greenwood Indiana.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1082",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 13,
+    "input_file": "yard_13.jpg",
+    "title": "Front yard garden, Los Angeles.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 14,
+    "input_file": "yard_14.jpg",
+    "title": "House and the front yard in Blairgowrie, Victoria 03.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1200x1600",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 20,
+    "input_file": "yard_20.jpg",
+    "title": "Backyard (565991863).jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1066",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 27,
+    "input_file": "yard_27.jpg",
+    "title": "Bungalow.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  },
+  {
+    "index": 30,
+    "input_file": "yard_30.jpg",
+    "title": "Attractive Residences, Stratford, Ontario (21651427068).jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "error",
+    "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li",
+    "latency_s": 0,
+    "out_dims": ""
+  }
+]

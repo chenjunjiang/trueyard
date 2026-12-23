@@ -1,0 +1,6 @@
+Title: Sleepagotchi (Gotchi Labs)
+URL: https://sleepagotchi.com/
+
+White Paper · September 2026: Consumer AI for Everyday Life.
+A multi-vertical Consumer AI platform built around specialized agents, shared consumer context and $CHI utility — written and issued by Gotchi Labs LLC.
+App Store listing: AI-powered wellness and sleep-tracking companion that syncs with Apple Health, Apple Watch, and other major wearables. Features a gamified loop where you check in daily, care for a virtual pet/Dino companion, and earn rewards based on maintaining consistent sleep routines.

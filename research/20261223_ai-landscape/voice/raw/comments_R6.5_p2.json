@@ -1,0 +1,486 @@
+{
+ "code": 200,
+ "request_id": "84d03bb0-cb13-4640-9714-c419d0a7fdb4",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:59",
+ "time_stamp": 1798000019,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/84d03bb0-cb13-4640-9714-c419d0a7fdb4?sign=903d92f6cb598751dfab0c8016189a2572d4a64c09f0bfdd5eefa7a36eda740b",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1lc82r4",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:c6a45d02,::0:ex:(1\\x5S:$Z:#X;E7e$'<4T"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 19,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 11,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_3filpqy7",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "katherine83",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "What prompt did you give it? I try to use AI for this but my results suck haha",
+        "preview": "What prompt did you give it? I try to use AI for this but my results suck haha",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"What prompt did you give it? I try to use AI for this but my results suck haha\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-07-07T18:37:27.397000+0000",
+       "id": "t1_n1uojwn",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/n1uojwn/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/2105983c-e8cf-4bac-9162-7d79375c6e57-headshot.png?width=50&height=50&auto=webp&s=b24401b8c9aed13bf476ba215d5b4daf77cc8251"
+        },
+        "id": "t2_ibw21r1p",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Campeau29",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/2105983c-e8cf-4bac-9162-7d79375c6e57-headshot.png?auto=webp&s=b48dc73ecc582c43552eda7567616d4d91942aae"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/2105983c-e8cf-4bac-9162-7d79375c6e57.png"
+        }
+       },
+       "content": {
+        "markdown": "AI will give you cosmetic results, but retaining walls need to be well anchored and drained or you're going to have a mess after a heavy rain.",
+        "preview": "AI will give you cosmetic results, but retaining walls need to be well anchored and drained or you're going to have a mess after a heavy rain.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"AI will give you cosmetic results, but retaining walls need to be well anchored and drained or you're going to have a mess after a heavy rain.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-09-29T08:46:11.658000+0000",
+       "id": "t1_ngsoxa6",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/ngsoxa6/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 8,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?width=50&height=50&auto=webp&s=cc42b2ece592c2f4eb24628b10f9b796d0744463"
+        },
+        "id": "t2_5dx46",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nikopoleous",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?auto=webp&s=ae39b7593ea5ee9fed0d95faeff81811e6f635f3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c.png"
+        }
+       },
+       "content": {
+        "markdown": "Dude, AI is not your friend. It's terrible for the environment, not to mention fueled by IP theft.",
+        "preview": "Dude, AI is not your friend. It's terrible for the environment, not to mention fueled by IP theft.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Dude, AI is not your friend. It's terrible for the environment, not to mention fueled by IP theft.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:22:51.444000+0000",
+       "id": "t1_mxyhef5",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyhef5/",
+       "score": 0,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 7,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Hate to tell you, but whether OP uses it or not, it's not going anywhere, and the countless people and companies that use it aren't going to stop. It doesn't hurt to use it occasionally for small things.",
+        "preview": "Hate to tell you, but whether OP uses it or not, it's not going anywhere, and the countless people and companies that use it aren't going to stop. It doesn't hurt to use it occasionally for small things.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hate to tell you, but whether OP uses it or not, it's not going anywhere, and the countless people and companies that use it aren't going to stop. It doesn't hurt to use it occasionally for small things.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:25:30.027000+0000",
+       "id": "t1_mxyhwfj",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyhwfj/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxyhef5"
+     },
+     {
+      "childCount": 6,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?width=50&height=50&auto=webp&s=cc42b2ece592c2f4eb24628b10f9b796d0744463"
+        },
+        "id": "t2_5dx46",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nikopoleous",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?auto=webp&s=ae39b7593ea5ee9fed0d95faeff81811e6f635f3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c.png"
+        }
+       },
+       "content": {
+        "markdown": ">It doesn't hurt to use it occasionally for small things.\n\nIf everyone is just \"using it for small things\", that adds up. This really isn't hard to understand.\n\nRobots should not be making art while humans do repetitive tasks, end of story.",
+        "preview": "It doesn't hurt to use it occasionally for small things. If everyone is just \"using it for small things\", that adds up. This really isn't hard to understand. Robots should not be making art while humans do repetitive tasks, end of story.",
+        "richtext": "{\"document\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"It doesn't hurt to use it occasionally for small things.\"}],\"e\":\"par\"}],\"e\":\"blockquote\"},{\"c\":[{\"e\":\"text\",\"t\":\"If everyone is just \\\"using it for small things\\\", that adds up. This really isn't hard to understand.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Robots should not be making art while humans do repetitive tasks, end of story.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:27:53.837000+0000",
+       "id": "t1_mxyicu7",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyicu7/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxyhwfj"
+     },
+     {
+      "childCount": 5,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "I completely get that, but it's a lost cause. You planning on convincing me very single person out there to stop using it one by one? \n\nIt's a useful tool for quick, simple tasks. Nobody said use it ti make full blown art, but I'm also not going to seek out and pay potentially hundreds to a graphic designer or professional artist just to visualize a non-commercial landscaping project that I may not even move forward with.",
+        "preview": "I completely get that, but it's a lost cause. You planning on convincing me very single person out there to stop using it one by one? It's a useful tool for quick, simple tasks. Nobody said use it ti make full blown art, but I'm also not going to seek out and pay potentially hundreds to a graphic de",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I completely get that, but it's a lost cause. You planning on convincing me very single person out there to stop using it one by one?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It's a useful tool for quick, simple tasks. Nobody said use it ti make full blown art, but I'm also not going to seek out and pay potentially hundreds to a graphic designer or professional artist just to visualize a non-commercial landscaping project that I may not even move forward with.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:32:04.793000+0000",
+       "id": "t1_mxyj7ks",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyj7ks/",
+       "score": 0,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxyicu7"
+     },
+     {
+      "childCount": 4,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?width=50&height=50&auto=webp&s=cc42b2ece592c2f4eb24628b10f9b796d0744463"
+        },
+        "id": "t2_5dx46",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nikopoleous",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?auto=webp&s=ae39b7593ea5ee9fed0d95faeff81811e6f635f3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c.png"
+        }
+       },
+       "content": {
+        "markdown": "People have gotten by with napkin sketches for quite some time, you know.",
+        "preview": "People have gotten by with napkin sketches for quite some time, you know.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"People have gotten by with napkin sketches for quite some time, you know.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:33:12.322000+0000",
+       "id": "t1_mxyjfle",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyjfle/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxyj7ks"
+     },
+     {
+      "childCount": 3,
+      "depth": 5,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Yep, but it's 2025. Technology evolves. \n\nEven if I quit using AI completely, good luck stopping Microsoft, Google, Apple, Facebook, Twitter, even the small company I work for, from using AI.",
+        "preview": "Yep, but it's 2025. Technology evolves. Even if I quit using AI completely, good luck stopping Microsoft, Google, Apple, Facebook, Twitter, even the small company I work for, from using AI.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yep, but it's 2025. Technology evolves.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Even if I quit using AI completely, good luck stopping Microsoft, Google, Apple, Facebook, Twitter, even the small company I work for, from using AI.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-06-15T19:34:26.723000+0000",
+       "id": "t1_mxyjo98",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1lc82r4/chatgpt_is_crazy_at_designing_landscape_ideas/mxyjo98/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mxyjfle"
+     },
+     {
+      "childCount": 3,
+      "depth": 6,
+      "more": {
+       "count": 3,
+       "cursor": "commenttree:f64ae79c,::6:d1:t1_mxyjo98",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mxyjo98"
+     }
+    ]
+   },
+   "id": "t3_1lc82r4",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "ChatGPT is crazy at designing landscape ideas based off of real images"
+  }
+ }
+}

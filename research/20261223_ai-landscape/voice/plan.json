@@ -1,0 +1,87 @@
+{
+ "topic": "ai landscape design",
+ "market": "us",
+ "bench": [
+  "Neighborbrite"
+ ],
+ "plays": [
+  "ai landscape design",
+  "ai backyard design",
+  "ai garden design"
+ ],
+ "queries": [
+  {
+   "platform": "reddit",
+   "q": "Neighborbrite",
+   "method": "①"
+  },
+  {
+   "platform": "x",
+   "q": "Neighborbrite review",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "ai yard design accurate",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "ai yard design scam",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "ai yard design safe",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "landscape design app",
+   "method": "③"
+  },
+  {
+   "platform": "reddit",
+   "q": "ai landscape design",
+   "method": "③"
+  },
+  {
+   "platform": "reddit",
+   "q": "subreddit:SideProject ai landscape design",
+   "method": "④"
+  },
+  {
+   "platform": "reddit",
+   "q": "subreddit:buildinpublic ai landscape design",
+   "method": "④"
+  },
+  {
+   "platform": "tiktok",
+   "q": "ai landscape design",
+   "method": "⑤"
+  },
+  {
+   "platform": "tiktok",
+   "q": "ai backyard design",
+   "method": "⑤"
+  },
+  {
+   "platform": "youtube",
+   "q": "ai landscape design",
+   "method": "⑤"
+  },
+  {
+   "platform": "x",
+   "q": "ai landscape design",
+   "method": "③"
+  }
+ ],
+ "longtail": {
+  "from": "Sinyi 机会挖掘的 keyword/kw_<市场>.json、Semrush 导出或 suggest.py",
+  "method": "②"
+ },
+ "local": {
+  "where": "不适用：市场语言是英语",
+  "read_with_browser": []
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "code": 200,
+ "request_id": "2f8e9e85-4a95-4202-9e2b-4d84e9de7224",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:27:00",
+ "time_stamp": 1798000020,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/2f8e9e85-4a95-4202-9e2b-4d84e9de7224?sign=e6d89edfa7f772dc4c8d6ae3f683b62ec34ecb60a403335d36f1c13973508a94",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1tzjqw4",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 14,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 14,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_6hmfy",
+        "isBlocked": false,
+        "isCakeDayNow": true,
+        "isPremiumAvatarTreatment": false,
+        "name": "fecal_impaction",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "The plants in your yard should have some meaning or significance to you. Don't let an algorithm make your decisions for you. Those maple trees could get over 40' tall. They've just crammed in as many plants as possible to inflate your bill.\n\nI mean they replaced your flowers and hostas with nondescript tentacles. What an embarrassment. A professional company should give you a birds eye view drawing, not this garbage.",
+        "preview": "The plants in your yard should have some meaning or significance to you. Don't let an algorithm make your decisions for you. Those maple trees could get over 40' tall. They've just crammed in as many plants as possible to inflate your bill. I mean they replaced your flowers and hostas with nondescri",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The plants in your yard should have some meaning or significance to you. Don't let an algorithm make your decisions for you. Those maple trees could get over 40' tall. They've just crammed in as many plants as possible to inflate your bill.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I mean they replaced your flowers and hostas with nondescript tentacles. What an embarrassment. A professional company should give you a birds eye view drawing, not this garbage.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T18:50:55.996000+0000",
+       "id": "t1_oqbdekl",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbdekl/",
+       "score": 8,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 4,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_9tvmk64m",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "No_Veterinarian_2486",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl8xOTMyNzQ_rare_74833292-753e-4940-aaf6-7d37b12c38ee.png"
+        }
+       },
+       "content": {
+        "markdown": "Hi there! I create designs professionally for residential and commercial landscapes for almost 20 years….. That’s not a landscape design, that’s a conceptual image. \n\nI have started incorporating Ai into my workflows to produce conceptual imagery for people who struggle with visualization to imagine the space better, but by no means would I ever pass that off as a finished product and charge money for it. \n\nThis doesn’t articulate sizing, quantities, square footages, material amounts, dimensions, proper placement or provide any sort of installation information. It’s not a plan at all. It’s a pretty, fake picture. \n\nIf they charged you anymore than $100 to produce this and then don’t credit that back to you on the install I’d be pissed ",
+        "preview": "Hi there! I create designs professionally for residential and commercial landscapes for almost 20 years….. That’s not a landscape design, that’s a conceptual image. I have started incorporating Ai into my workflows to produce conceptual imagery for people who struggle with visualization to imagine t",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi there! I create designs professionally for residential and commercial landscapes for almost 20 years\\u2026.. That\\u2019s not a landscape design, that\\u2019s a conceptual image.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I have started incorporating Ai into my workflows to produce conceptual imagery for people who struggle with visualization to imagine the space better, but by no means would I ever pass that off as a finished product and charge money for it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"This doesn\\u2019t articulate sizing, quantities, square footages, material amounts, dimensions, proper placement or provide any sort of installation information. It\\u2019s not a plan at all. It\\u2019s a pretty, fake picture.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If they charged you anymore than $100 to produce this and then don\\u2019t credit that back to you on the install I\\u2019d be pissed\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T18:40:17.065000+0000",
+       "id": "t1_oqbb5nn",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbb5nn/",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_9tvmk64m",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "No_Veterinarian_2486",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl8xOTMyNzQ_rare_74833292-753e-4940-aaf6-7d37b12c38ee.png"
+        }
+       },
+       "content": {
+        "markdown": "That said, the company can most likely install a beautiful plant bed on that back wall for you from that image. \n\nIt’s not a design but it’s pretty and the people who made it likely put their landscape knowledge into picking the plants and such ",
+        "preview": "That said, the company can most likely install a beautiful plant bed on that back wall for you from that image. It’s not a design but it’s pretty and the people who made it likely put their landscape knowledge into picking the plants and such",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"That said, the company can most likely install a beautiful plant bed on that back wall for you from that image.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It\\u2019s not a design but it\\u2019s pretty and the people who made it likely put their landscape knowledge into picking the plants and such\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T18:44:23.789000+0000",
+       "id": "t1_oqbc0zp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbc0zp/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oqbb5nn"
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_njn3e",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Haleighghielah",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/27f70eeb-1a3c-49fb-8616-75c6d9732144.png"
+        }
+       },
+       "content": {
+        "markdown": "You mentioned sizing and it made me look at the picture again. The space between my shed and the fence is only about 10ft, maybe less. Yet somehow it’s fitting in a whole maple and several other plants.",
+        "preview": "You mentioned sizing and it made me look at the picture again. The space between my shed and the fence is only about 10ft, maybe less. Yet somehow it’s fitting in a whole maple and several other plants.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You mentioned sizing and it made me look at the picture again. The space between my shed and the fence is only about 10ft, maybe less. Yet somehow it\\u2019s fitting in a whole maple and several other plants.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T20:22:36.541000+0000",
+       "id": "t1_oqbw17d",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbw17d/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oqbb5nn"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_9tvmk64m",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "No_Veterinarian_2486",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl8xOTMyNzQ_rare_74833292-753e-4940-aaf6-7d37b12c38ee.png"
+        }
+       },
+       "content": {
+        "markdown": "Oh dang! That’s only 10ft? \n\nYeah that design is trash. You’re better off going to a local nursery with a picture of that space and some dimensions and ask for plant suggestions. \n\n10ft of a bed is never worth paying for a design and that’s the first red flag ",
+        "preview": "Oh dang! That’s only 10ft? Yeah that design is trash. You’re better off going to a local nursery with a picture of that space and some dimensions and ask for plant suggestions. 10ft of a bed is never worth paying for a design and that’s the first red flag",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Oh dang! That\\u2019s only 10ft?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Yeah that design is trash. You\\u2019re better off going to a local nursery with a picture of that space and some dimensions and ask for plant suggestions.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"10ft of a bed is never worth paying for a design and that\\u2019s the first red flag\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T21:18:08.772000+0000",
+       "id": "t1_oqc7340",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqc7340/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oqbw17d"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_9tvmk64m",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "No_Veterinarian_2486",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYjljMDQyYzMyNzViYzQ5Nzk5Njg4ZWVhMWEyOWIxNDA1ZDAyOTQ2Yl8xOTMyNzQ_rare_74833292-753e-4940-aaf6-7d37b12c38ee.png"
+        }
+       },
+       "content": {
+        "markdown": "I’d have sketched you a layout during our consultation and left it with you to do yourself if you wanted. ",
+        "preview": "I’d have sketched you a layout during our consultation and left it with you to do yourself if you wanted.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019d have sketched you a layout during our consultation and left it with you to do yourself if you wanted.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T21:18:40.848000+0000",
+       "id": "t1_oqc76td",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqc76td/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oqc7340"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_89896c/styles/profileIcon_snoofbd8bfac-5501-4f2e-9052-979233a6ed92-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=bf2a6b89679f4cbf0ea422e327f3b34a64b76c52"
+        },
+        "id": "t2_fceiaj4e",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "oyecomovaca",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_89896c/styles/profileIcon_snoofbd8bfac-5501-4f2e-9052-979233a6ed92-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=7aa12b7df2a735ce4717d66af06350cfddff0d25"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/fbd8bfac-5501-4f2e-9052-979233a6ed92.png"
+        }
+       },
+       "content": {
+        "markdown": "The presentation is irrelevant, the design is crap. There's no structure, no unity, and everything doesn't all bloom at the same time like the image shows. As a designer with 20+ years of experience, this is an embarrassment. ",
+        "preview": "The presentation is irrelevant, the design is crap. There's no structure, no unity, and everything doesn't all bloom at the same time like the image shows. As a designer with 20+ years of experience, this is an embarrassment.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The presentation is irrelevant, the design is crap. There's no structure, no unity, and everything doesn't all bloom at the same time like the image shows. As a designer with 20+ years of experience, this is an embarrassment.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-07T19:42:39.368000+0000",
+       "id": "t1_oqbnxy4",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbnxy4/",
+       "score": 5,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_f41j2",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "h11233",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "AI is a useful tool.\n\n\nWe have a landscape architect that does most of the designs for big projects. He draws everything by hand for the concepts. It's beautiful, but it's labor and time intensive, when AI can do it in minutes and get the point across. We don't really reference the concept drawings for install anyways, we use blueprints.\n\n\nIf this is just a concept to show you an idea, it's fine.",
+        "preview": "AI is a useful tool. We have a landscape architect that does most of the designs for big projects. He draws everything by hand for the concepts. It's beautiful, but it's labor and time intensive, when AI can do it in minutes and get the point across. We don't really reference the concept drawings fo",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"AI is a useful tool.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"We have a landscape architect that does most of the designs for big projects. He draws everything by hand for the concepts. It's beautiful, but it's labor and time intensive, when AI can do it in minutes and get the point across. We don't really reference the concept drawings for install anyways, we use blueprints.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If this is just a concept to show you an idea, it's fine.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-06-07T20:29:57.935000+0000",
+       "id": "t1_oqbxil4",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1tzjqw4/landscape_design_company_using_ai_to_create/oqbxil4/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 6,
+      "depth": 0,
+      "more": {
+       "count": 6,
+       "cursor": "commenttree:aed079d0,::0:ex:(f^r\",:$X:-,YZpkU]d",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1tzjqw4",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Landscape Design company using AI to create designs"
+  }
+ }
+}

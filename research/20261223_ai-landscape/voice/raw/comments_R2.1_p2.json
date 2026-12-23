@@ -1,0 +1,87 @@
+{
+ "code": 200,
+ "request_id": "b4e3abb1-a118-4a35-9e91-d24fb41e1005",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:35",
+ "time_stamp": 1797999995,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/b4e3abb1-a118-4a35-9e91-d24fb41e1005?sign=936e35366f465a5e526b806e45fa887aac889a7b4fd6e6f9def8a5465a8763e5",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1toafj1",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:3bffa823,::0:ex:(djT(R:Eq:%Kg)LRU;W'O6O"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 10,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 1,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_1hjdwwb6",
+        "name": "My_Names_are_Taken"
+       },
+       "content": {
+        "markdown": "I'm skeptical about AI tools as the ones I tried don't really follow their own paths of thinking, so to speak. Granted, these were free online tools but I wasn't impressed, my go-to so far has been Gardenbox 3d which is just your regular landscaping software where you draw a plan yourself but it works good for visualizations and 3d models. I think AI tools will become more impressive soon but it hasn't happened yet.",
+        "preview": "I'm skeptical about AI tools as the ones I tried don't really follow their own paths of thinking, so to speak. Granted, these were free online tools but I wasn't impressed, my go-to so far has been Gardenbox 3d which is just your regular landscaping software where you draw a plan yourself but it wor",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm skeptical about AI tools as the ones I tried don't really follow their own paths of thinking, so to speak. Granted, these were free online tools but I wasn't impressed, my go-to so far has been\\u00a0Gardenbox 3d\\u00a0which is just your regular landscaping software where you draw a plan yourself but it works good for visualizations and 3d models. I think AI tools will become more impressive soon but it hasn't happened yet.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-01T04:36:54.321000+0000",
+       "id": "t1_op2j4ge",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/op2j4ge/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1toafj1",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED",
+     "VIDEO"
+    ],
+    "id": "t5_523cqk",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscapedesign",
+    "prefixedName": "r/landscapedesign"
+   },
+   "title": "Best AI tools for realistic garden renderings?"
+  }
+ }
+}

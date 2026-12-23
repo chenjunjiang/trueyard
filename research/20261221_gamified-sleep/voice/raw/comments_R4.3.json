@@ -1,0 +1,543 @@
+{
+ "code": 200,
+ "request_id": "afffd96b-fbe6-4e26-9881-82c7aacac99a",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:50",
+ "time_stamp": 1797850250,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/afffd96b-fbe6-4e26-9881-82c7aacac99a?sign=eef7d319d7287b2b1b59d4f284975f133fee7c470fec290dc6edc78daac4dccf",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1khnumf",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 18,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 16,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_uf666",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Vivasanti",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfMDAxZmQ0MmY4MzJhZmNiMGU2Y2ExN2Y1NjNmODhkNjRiZjkwM2Y5NF8zNjI_rare_17bbe8a3-5f43-437e-96d4-3833823fea72.png"
+        }
+       },
+       "content": {
+        "markdown": "Its been proven that for \"most people\" sleep trackers create sleep anxiety and only exacerbate or create sleep issues.",
+        "preview": "Its been proven that for \"most people\" sleep trackers create sleep anxiety and only exacerbate or create sleep issues.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Its been proven that for \\\"most people\\\" sleep trackers create sleep anxiety and only exacerbate or create sleep issues.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-05-08T12:19:57.121000+0000",
+       "id": "t1_mr8e54h",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mr8e54h/",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2kf0r2/styles/profileIcon_cuqomplizwif1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=732ca25f4a56cae9d28511da641f71bdfa310eb3"
+        },
+        "id": "t2_51zc8noi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "bliss-pete",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2kf0r2/styles/profileIcon_cuqomplizwif1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=a64a2cadf49afb142feef191aac86e37691f02f5"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I think \"most people\" getting orthosomnia (anxiety about your sleep score) is overstating it, however it is common.\n\nI would say \"most people\" don't get value from their sleep tracker, and I'd throw orthosomnia sufferers in there.",
+        "preview": "I think \"most people\" getting orthosomnia (anxiety about your sleep score) is overstating it, however it is common. I would say \"most people\" don't get value from their sleep tracker, and I'd throw orthosomnia sufferers in there.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I think \\\"most people\\\" getting orthosomnia (anxiety about your sleep score) is overstating it, however it is common.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I would say \\\"most people\\\" don't get value from their sleep tracker, and I'd throw orthosomnia sufferers in there.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-05-08T22:53:31.841000+0000",
+       "id": "t1_mrbtuq1",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mrbtuq1/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mr8e54h"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_fvdagn6l",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Vegetable_Original16",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xNDkzOTA5_rare_77d7a94d-af92-4452-ad9b-3bc12ad46295.png"
+        }
+       },
+       "content": {
+        "markdown": "can you share your findings? Would love to read these findings",
+        "preview": "can you share your findings? Would love to read these findings",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"can you share your findings? Would love to read these findings\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-05-08T19:14:38.173000+0000",
+       "id": "t1_mranx9s",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mranx9s/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mr8e54h"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_gukuh9rfu",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "gringo_escobar",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        }
+       },
+       "content": {
+        "markdown": "It's useful if you're doing CBTI and gathering some initial data so you can determine your sleep restriction hours and such. Long-term I don't think it's that useful. I mainly keep track of it because I find the data interesting and it gives me something to do in the morning",
+        "preview": "It's useful if you're doing CBTI and gathering some initial data so you can determine your sleep restriction hours and such. Long-term I don't think it's that useful. I mainly keep track of it because I find the data interesting and it gives me something to do in the morning",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It's useful if you're doing CBTI and gathering some initial data so you can determine your sleep restriction hours and such. Long-term I don't think it's that useful. I mainly keep track of it because I find the data interesting and it gives me something to do in the morning\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-05-08T11:52:23.339000+0000",
+       "id": "t1_mr8a0r0",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mr8a0r0/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2kf0r2/styles/profileIcon_cuqomplizwif1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=732ca25f4a56cae9d28511da641f71bdfa310eb3"
+        },
+        "id": "t2_51zc8noi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "bliss-pete",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2kf0r2/styles/profileIcon_cuqomplizwif1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=a64a2cadf49afb142feef191aac86e37691f02f5"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I got into the field of neurotech/sleeptech after getting an Oura ring at xmas 2020.\n\nI'm a lifelong chronic insomniac and wanted to understand my sleep. \n\nI remember the first night wearing it, and looking at my data in the morning, I had maybe had 3-4 hours of sleep, and the great insight from the ring was \"you didn't sleep enough\". I thought, this is a really bad purchase for an insomniac.\n\nAs I continued wearing it, it would say \"you didn't get enough deep sleep\", your REM sleep was too low, etc. etc. Even on the occasions that I would get a full night sleep.\n\nI tried all sorts of supplements, weighted blanket, hot shower, cold shower, you name it. \n\nI had been a software engineer in healthtech at a research agency and had a curiosity about neuroscience, so I had some experience reading research papers. \n\nThe more I thought about sleep, and the more I looked through research, the more disenfranchised I got with the circadian rhythm and time focused talk about sleep. There isn't one diet for everyone, or one exercise regiment, so why do we think we can just say \"everyone needs 8 hours, 1.25 hrs, deep, 1.5 hrs REM\". It just didn't make sense.\n\nSleep is about the restorative function of your brain during sleep. Not the amount of time, and your tracker is only telling you about time. Additionally, it is only telling you about what happened last night, not what will happen tomorrow.\n\nIf it helps you find a routine, that's great, but realistically, you should be judging your sleep based on how you feel, or potentially biomarkers like your HRV (which trackers do give you), not just on time.\n\nI have softened this stance a bit recently, and I'll be writing a blog post about it on the Affectable Sleep blog hopefully in the next few days. It isn't that sleep time isn't important, but the important thing is your sleep schedule, and particularly wake time, and figuring out what you need, not what a generalized population needs. \n\nThe population data, like the average man needs 2800 calories a day, and the average woman needs 2300 calories a day. So does that mean YOU should eat that amount?\n\nSorry, this has been a long rant, but as you can maybe tell, I feel quite strongly about this, and have built my business on trying to move us from measuring sleep based on time, to not only focusing on restorative function, but actively enhancing the brain's restorative function during sleep.\n\nIf you want more info (and I can't imagine you would), check out the affectable sleep blog or instagram.",
+        "preview": "I got into the field of neurotech/sleeptech after getting an Oura ring at xmas 2020. I'm a lifelong chronic insomniac and wanted to understand my sleep. I remember the first night wearing it, and looking at my data in the morning, I had maybe had 3-4 hours of sleep, and the great insight from the ri",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I got into the field of neurotech/sleeptech after getting an Oura ring at xmas 2020.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'm a lifelong chronic insomniac and wanted to understand my sleep.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I remember the first night wearing it, and looking at my data in the morning, I had maybe had 3-4 hours of sleep, and the great insight from the ring was \\\"you didn't sleep enough\\\". I thought, this is a really bad purchase for an insomniac.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"As I continued wearing it, it would say \\\"you didn't get enough deep sleep\\\", your REM sleep was too low, etc. etc. Even on the occasions that I would get a full night sleep.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I tried all sorts of supplements, weighted blanket, hot shower, cold shower, you name it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I had been a software engineer in healthtech at a research agency and had a curiosity about neuroscience, so I had some experience reading research papers.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The more I thought about sleep, and the more I looked through research, the more disenfranchised I got with the circadian rhythm and time focused talk about sleep. There isn't one diet for everyone, or one exercise regiment, so why do we think we can just say \\\"everyone needs 8 hours, 1.25 hrs, deep, 1.5 hrs REM\\\". It just didn't make sense.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Sleep is about the restorative function of your brain during sleep. Not the amount of time, and your tracker is only telling you about time. Additionally, it is only telling you about what happened last night, not what will happen tomorrow.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If it helps you find a routine, that's great, but realistically, you should be judging your sleep based on how you feel, or potentially biomarkers like your HRV (which trackers do give you), not just on time.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I have softened this stance a bit recently, and I'll be writing a blog post about it on the Affectable Sleep blog hopefully in the next few days. It isn't that sleep time isn't important, but the important thing is your sleep schedule, and particularly wake time, and figuring out what you need, not what a generalized population needs.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The population data, like the average man needs 2800 calories a day, and the average woman needs 2300 calories a day. So does that mean YOU should eat that amount?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Sorry, this has been a long rant, but as you can maybe tell, I feel quite strongly about this, and have built my business on trying to move us from measuring sleep based on time, to not only focusing on restorative function, but actively enhancing the brain's restorative function during sleep.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you want more info (and I can't imagine you would), check out the affectable sleep blog or instagram.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-05-08T23:10:41.275000+0000",
+       "id": "t1_mrbwrbt",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mrbwrbt/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_bgmhh/styles/profileIcon_mjg2i04l5ykf1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3d7e9642b67e56e488c7074b1b514177c56bacff"
+        },
+        "id": "t2_148r9g",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "waltzon",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_bgmhh/styles/profileIcon_mjg2i04l5ykf1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=78aeaab5982e010a90bf817b4cac78577fc1ba59"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Have you been able to improve your sleep?",
+        "preview": "Have you been able to improve your sleep?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Have you been able to improve your sleep?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-03-25T12:12:44.774000+0000",
+       "id": "t1_ocdn1f8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/ocdn1f8/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mrbwrbt"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_fvdagn6l",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Vegetable_Original16",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xNDkzOTA5_rare_77d7a94d-af92-4452-ad9b-3bc12ad46295.png"
+        }
+       },
+       "content": {
+        "markdown": "This year, I've started to think it is. The less I wear them, the more I sleep better because I obsess over the data less. It's become a smartphone I have to check once I wake up. Without it, I'm thinking of nothing, which has made a tremendous impact.\n\nIt definitely was good to track my average hours in the beginning, but I absolutely will not get any tracker again. I don't need it. Will do fine without it after this battery on my fitbit dies completely, which is very very close.",
+        "preview": "This year, I've started to think it is. The less I wear them, the more I sleep better because I obsess over the data less. It's become a smartphone I have to check once I wake up. Without it, I'm thinking of nothing, which has made a tremendous impact. It definitely was good to track my average hour",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"This year, I've started to think it is. The less I wear them, the more I sleep better because I obsess over the data less. It's become a smartphone I have to check once I wake up. Without it, I'm thinking of nothing, which has made a tremendous impact.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It definitely was good to track my average hours in the beginning, but I absolutely will not get any tracker again. I don't need it. Will do fine without it after this battery on my fitbit dies completely, which is very very close.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-05-08T19:14:16.580000+0000",
+       "id": "t1_mranups",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/mranups/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/990ff914-303e-4240-880b-e9413dc0b882-headshot.png?width=50&height=50&auto=webp&s=c92a72722324575076bbded1637f54da7dfc5334"
+        },
+        "id": "t2_3ku9ldwp",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Silverchica70",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/990ff914-303e-4240-880b-e9413dc0b882-headshot.png?auto=webp&s=dee233ac382febda535081f538faf84cee3403b8"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/990ff914-303e-4240-880b-e9413dc0b882.png"
+        }
+       },
+       "content": {
+        "markdown": "I'm not a sleep physician, but an EM physician. I work in the ER, have done nights for past 20+ years. my schedule is erratic, sometimes working 2 nights off one on 3, etc. Its basically the jetlag equivalent of flying to Hong Kong twice a week and back and trying to work full time. \n\nDoing shift work, I found that sleep hygiene is the biggest thing that helps one sleep better. Everything that people *observe* on a sleep tracker are obvious cause/effect things that one would notice in terms of sleep quality if they followed good sleep etiquette. \n\nA sleep tracker isn't going to make your room dark or cool. It isn't going to stop your spouse from snoring. Its not going to turn off your back-lit device or stop a dog from barking or play white noise for you. It's not going to stop you from eating a huge meal with shit tons of garlic in it before bedtime, make you lose weight  get a better pillow or stop drinking a nightcap to relax. It won't stop you from drinking extra energy drinks in the early evening.  It doesn't keep you from taking useless sleeping pills (although it may tell you that your sleep quality is crap with those.)\n\nBut *you* doing all the things you know you have to do will help you sleep better. The tracker doesn't do it for you. \n\nGoing to sleep doesn't have to be expensive or glitzy, and it definately doesn't have to come with a subscription to a service. Gamifying it is fun if you want to spend the money on the snooze game button. \n\nThose with sleep apnea on CPAP may have a legit medical rationale for tracking sleep for purposes of device titration.\n\nEveryone who buys these devices tells me they want to find out what habits to modify to get better sleep. All of that info is truly common knowledge, similar to the common knowledge that not smoking reduces one's risk for cardiovascular disease and cancer. One does not need a device to \"tell\" you what to do, thats the marketing gimmick for sheep. \n\nIf you want to sleep well, make your bedroom an environment for sleep and change your habits according to known promoters of good sleep. Spend this money on a good vacation. \n ",
+        "preview": "I'm not a sleep physician, but an EM physician. I work in the ER, have done nights for past 20+ years. my schedule is erratic, sometimes working 2 nights off one on 3, etc. Its basically the jetlag equivalent of flying to Hong Kong twice a week and back and trying to work full time. Doing shift work",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm not a sleep physician, but an EM physician. I work in the ER, have done nights for past 20+ years. my schedule is erratic, sometimes working 2 nights off one on 3, etc. Its basically the jetlag equivalent of flying to Hong Kong twice a week and back and trying to work full time.\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[2,118,7]],\"t\":\"Doing shift work, I found that sleep hygiene is the biggest thing that helps one sleep better. Everything that people observe on a sleep tracker are obvious cause/effect things that one would notice in terms of sleep quality if they followed good sleep etiquette.\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A sleep tracker isn't going to make your room dark or cool. It isn't going to stop your spouse from snoring. Its not going to turn off your back-lit device or stop a dog from barking or play white noise for you. It's not going to stop you from eating a huge meal with shit tons of garlic in it before bedtime, make you lose weight\\u00a0 get a better pillow or stop drinking a nightcap to relax. It won't stop you from drinking extra energy drinks in the early evening.\\u00a0 It doesn't keep you from taking useless sleeping pills (although it may tell you that your sleep quality is crap with those.)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[2,4,3]],\"t\":\"But you doing all the things you know you have to do will help you sleep better. The tracker doesn't do it for you.\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Going to sleep doesn't have to be expensive or glitzy, and it definately doesn't have to come with a subscription to a service. Gamifying it is fun if you want to spend the money on the snooze game button.\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Those with sleep apnea on CPAP may have a legit medical rationale for tracking sleep for purposes of device titration.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Everyone who buys these devices tells me they want to find out what habits to modify to get better sleep. All of that info is truly common knowledge, similar to the common knowledge that not smoking reduces one's risk for cardiovascular disease and cancer. One does not need a device to \\\"tell\\\" you what to do, thats the marketing gimmick for sheep.\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you want to sleep well, make your bedroom an environment for sleep and change your habits according to known promoters of good sleep. Spend this money on a good vacation.\\u00a0 \\u00a0\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-22T09:56:18.324000+0000",
+       "editedAt": "2026-10-22T11:14:53.921000+0000",
+       "id": "t1_19rh8c0zsegbp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1khnumf/are_sleep_trackers_actually_helping_your_sleep_or/19rh8c0zsegbp/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "more": {
+       "count": 2,
+       "cursor": "commenttree:d628f0de,::1:d1:t1_19rh8c0zsegbp",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_19rh8c0zsegbp"
+     },
+     {
+      "childCount": 6,
+      "depth": 0,
+      "more": {
+       "count": 6,
+       "cursor": "commenttree:2c50c64b,::0:exr:mr8e54h,mr8a0r0,mrbwrbt,mranups,19rh8c0zsegbp",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1khnumf",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2qpyn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "sleep",
+    "prefixedName": "r/sleep"
+   },
+   "title": "Are sleep trackers actually helping your sleep — or making it worse?"
+  }
+ }
+}

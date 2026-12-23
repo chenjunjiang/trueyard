@@ -1,0 +1,790 @@
+{
+ "code": 200,
+ "request_id": "3334a556-02f1-4843-a4e3-53ddc8a0afab",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:02",
+ "time_stamp": 1797850082,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/3334a556-02f1-4843-a4e3-53ddc8a0afab?sign=2a699a168feb34c5da1bd39606736e71502583190c1d8391a931d50bff871b3a",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "SleepTown",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/be980ee8-0d78-415b-8018-31f1dac0e23c-headshot.png?width=50&height=50&auto=webp&s=96c7fc5b2111a64ac96c8f7c386867734743eec3"
+      },
+      "id": "t2_ws6ywctho",
+      "name": "Few_Koala8537",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/be980ee8-0d78-415b-8018-31f1dac0e23c-headshot.png?auto=webp&s=b6a92038edae49b463f098438ea5bffb17cce58d"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/be980ee8-0d78-415b-8018-31f1dac0e23c.png"
+      }
+     },
+     "commentCount": 10,
+     "content": {
+      "markdown": "I know what the developers are doing.I advise everyone to find alternative apps or apps that truly offer lifetime access and don't ignore users. Anyone here who plays a lot of gacha games will know they are, and will soon be, earning money through battle passes or utility features. Like gacha games, you spend money to avoid doing tedious daily tasks and use money it to unlock characters/skins and in Forest :features, but this is just a Pomodoro countdown app, not Genshin Impact or PUBG. \n\nI'm gradually shifting to Notion and replacing Forest with a simpler Pomodoro app. If pro users continue to see ads and mods stop working, Forest will no longer be on my phone."
+     },
+     "createdAt": "2026-04-05T22:33:30.845000+0000",
+     "domain": "self.forestapp",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+      "template": {
+       "backgroundColor": "#800080",
+       "id": "3765edc0-c126-11e9-ac7d-0ec2aec67746",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_1sdh7t9",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777818+0000",
+      "url": "https://www.reddit.com/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/"
+     },
+     "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/",
+     "postTitle": "From Pro user of Forest, SleepTown,WaterDo.",
+     "score": 42,
+     "subreddit": {
+      "id": "t5_3kv8c",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "forestapp",
+      "prefixedName": "r/forestapp",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3kv8c/styles/bannerBackgroundImage_pqr843p6qev41.png?frame=1&auto=webp&s=ed97ba55ea92996bbaa46e4d496805815c1bec0f",
+       "icon": "https://styles.redditmedia.com/t5_3kv8c/styles/communityIcon_43pwmd8408331.png?width=64&frame=1&auto=webp&s=62fcef15bf0c6164002b2e16f3074df7f5c5abde",
+       "legacyPrimaryColor": "#46D160",
+       "primaryColor": "#73AD34"
+      },
+      "subscribersCount": 26574,
+      "title": "Forest - Stay focused, be present",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.92,
+     "url": "https://www.reddit.com/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/"
+    }
+   },
+   {
+    "post": {
+     "authorFlair": {
+      "richtext": "[{\"a\":\":cedar:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/g7cc8r5zewx31_t5_3kv8c/cedar\"}]",
+      "template": {
+       "backgroundColor": "transparent",
+       "id": "4280c26e-8a91-11e9-bdea-0ef50c6b25e8"
+      },
+      "text": ":cedar:",
+      "textColor": "DARK"
+     },
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_3caqa86q",
+      "name": "chilliboomba",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/20929577-9e62-4472-bba4-e8cc51b34e25.png"
+      }
+     },
+     "commentCount": 8,
+     "content": {
+      "markdown": "SleepTown is an app for gamifying the sleep schedule and helping you maintain a disclipined sleep cycle.\nJoin r/SleepTown if you also use the other app. \nThere's a possibility that the two apps might be merged in the future."
+     },
+     "createdAt": "2019-09-09T01:29:35.436000+0000",
+     "domain": "self.forestapp",
+     "editedAt": "2019-09-09T01:50:21.930000+0000",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+      "template": {
+       "backgroundColor": "#800080",
+       "id": "3765edc0-c126-11e9-ac7d-0ec2aec67746",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_d1k3s6",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777804+0000",
+      "url": "https://www.reddit.com/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/"
+     },
+     "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/",
+     "postTitle": "Anyone here use SleepTown app?",
+     "score": 8,
+     "subreddit": {
+      "id": "t5_3kv8c",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "forestapp",
+      "prefixedName": "r/forestapp",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3kv8c/styles/bannerBackgroundImage_pqr843p6qev41.png?frame=1&auto=webp&s=ed97ba55ea92996bbaa46e4d496805815c1bec0f",
+       "icon": "https://styles.redditmedia.com/t5_3kv8c/styles/communityIcon_43pwmd8408331.png?width=64&frame=1&auto=webp&s=62fcef15bf0c6164002b2e16f3074df7f5c5abde",
+       "legacyPrimaryColor": "#46D160",
+       "primaryColor": "#73AD34"
+      },
+      "subscribersCount": 26574,
+      "title": "Forest - Stay focused, be present",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/"
+    }
+   },
+   {
+    "post": {
+     "authorFlair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Snooze Sniper \"},{\"a\":\":building_77:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/jmycxblo1l361_t5_2475jq/building_77\"},{\"a\":\":building_82:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/9pqwf247rk361_t5_2475jq/building_82\"},{\"a\":\":building_75:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/50qfdrz6rk361_t5_2475jq/building_75\"}]",
+      "template": {
+       "backgroundColor": "#46D160",
+       "id": "a49d4f12-3553-11eb-93b1-0ec4ca27ad75"
+      },
+      "text": "Snooze Sniper :building_77::building_82::building_75:",
+      "textColor": "DARK"
+     },
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_2hw47v/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=e9bfe5124cf8d4893741ba6860ba31f677e15a32"
+      },
+      "id": "t2_4ew3t2gs",
+      "name": "SuperRoby",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_2hw47v/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fd8c6d61c8e1415162336f54075cde87ea8dc301"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6.png"
+      }
+     },
+     "commentCount": 14,
+     "createdAt": "2021-06-05T18:28:51.823000+0000",
+     "domain": "i.redd.it",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Show your Town\"}]",
+      "template": {
+       "backgroundColor": "#FD81B9",
+       "id": "7c0fb8fe-34aa-11eb-ab44-0e23f027727f",
+       "isEditable": false
+      },
+      "text": "Show your Town",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_nt23o5",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "Cxv1dSGahsQNUvaGwfL6Vmyg9f1jWK_w9xv1ik18Uv8",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 207,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?width=320&auto=webp&s=764ef6be8e0368e01cdefe0d94d234dd6a1fd903"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 139,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?width=216&auto=webp&s=aa8a15bfe019314ac3304e33927fdf0914c6bbac"
+       },
+       "small": {
+        "dimensions": {
+         "height": 69,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?width=108&auto=webp&s=3f02f892b9c35c8d4a4f98487a0c72f01874ed2f"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1080,
+         "width": 1668
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?auto=webp&s=bf1d29b01f6e1890d6126adc882d1cf6f93b8667"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 414,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?width=640&auto=webp&s=6fc71ffcc9c9f39d66a65ed983b57695a0f62bfc"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 621,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?width=960&auto=webp&s=36284a85908b1253c084db5e2645cfea81a900fa"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 699,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/gz927ds3ph371.jpg?width=1080&auto=webp&s=911e4098f9c4d6554269accbece8b6a42d0bf908"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777800+0000",
+      "url": "https://i.redd.it/gz927ds3ph371.jpg"
+     },
+     "permalink": "/r/SleepTown/comments/nt23o5/my_custom_town_now_with_one_of_each_building_and/",
+     "postHint": "IMAGE",
+     "postTitle": "My custom town, now with one of each building and wonder type! The complete Buildex! :D",
+     "score": 49,
+     "subreddit": {
+      "id": "t5_2475jq",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SleepTown",
+      "prefixedName": "r/SleepTown",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2475jq/styles/bannerBackgroundImage_6e0o7s395qc61.png?frame=1&auto=webp&s=5a6d908222583a2b639508332eaca9ce3daae826",
+       "icon": "https://styles.redditmedia.com/t5_2475jq/styles/communityIcon_glfap1s1ks261.png?width=64&frame=1&auto=webp&s=62539c9f67b648aebaaf175dd2c1d1f4467e6531",
+       "legacyPrimaryColor": "#24A0ED",
+       "primaryColor": "#0079D3"
+      },
+      "subscribersCount": 976,
+      "title": "SleepTown",
+      "type": "RESTRICTED"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 90,
+       "width": 140
+      },
+      "url": "https://a.thumbs.redditmedia.com/v_zbKGp3SLDZdfxtEBDoIBtC8XiPH8bVhpHLMjKfkr0.jpg"
+     },
+     "upvoteRatio": 1,
+     "url": "https://i.redd.it/gz927ds3ph371.jpg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/55f063f1-aafc-4f02-9e20-7f7035f990e5-headshot.png?width=50&height=50&auto=webp&s=30b44920f65729ab4cd5e03e3e5a6e5709c20982"
+      },
+      "id": "t2_1hobhp4a0q",
+      "name": "Moist_Zucchini_9555",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/55f063f1-aafc-4f02-9e20-7f7035f990e5-headshot.png?auto=webp&s=ae0dd0c8e4c165f8531342c57e8bb8cf57731613"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/55f063f1-aafc-4f02-9e20-7f7035f990e5.png"
+      }
+     },
+     "commentCount": 8,
+     "content": {
+      "markdown": "dm me if interested!"
+     },
+     "createdAt": "2025-11-27T11:43:35.997000+0000",
+     "domain": "self.SleepTown",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"New Circle\"}]",
+      "template": {
+       "backgroundColor": "#FFD635",
+       "id": "5f36fd96-34aa-11eb-8fff-0efa77c24201",
+       "isEditable": false
+      },
+      "text": "New Circle",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1p807e8",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777776+0000",
+      "url": "https://www.reddit.com/r/SleepTown/comments/1p807e8/1130pm_to_815am/"
+     },
+     "permalink": "/r/SleepTown/comments/1p807e8/1130pm_to_815am/",
+     "postTitle": "11.30pm to 8:15am",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_2475jq",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SleepTown",
+      "prefixedName": "r/SleepTown",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2475jq/styles/bannerBackgroundImage_6e0o7s395qc61.png?frame=1&auto=webp&s=5a6d908222583a2b639508332eaca9ce3daae826",
+       "icon": "https://styles.redditmedia.com/t5_2475jq/styles/communityIcon_glfap1s1ks261.png?width=64&frame=1&auto=webp&s=62539c9f67b648aebaaf175dd2c1d1f4467e6531",
+       "legacyPrimaryColor": "#24A0ED",
+       "primaryColor": "#0079D3"
+      },
+      "subscribersCount": 976,
+      "title": "SleepTown",
+      "type": "RESTRICTED"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SleepTown/comments/1p807e8/1130pm_to_815am/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_qclogrlb",
+      "name": "SAC_1991",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 4,
+     "createdAt": "2022-08-03T02:30:24.426000+0000",
+     "domain": "i.redd.it",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Question\"}]",
+      "template": {
+       "backgroundColor": "#68A8D9",
+       "id": "afa54314-34aa-11eb-96a7-0ef579906a6f",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_weuh70",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "media": {
+      "previewMediaId": "sPr7_Qe0_HIA2A8j1NrpRtC67tN6ImQJN9GrbVRtuXw",
+      "still": {
+       "medium": {
+        "dimensions": {
+         "height": 227,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/tgr32ramtef91.jpg?width=216&auto=webp&s=5e2df73dae3776848b5bb673f10f2d7dd789735b"
+       },
+       "small": {
+        "dimensions": {
+         "height": 113,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/tgr32ramtef91.jpg?width=108&auto=webp&s=2cf6bbd3ad40e623e916921f9a326205f01d4648"
+       },
+       "source": {
+        "dimensions": {
+         "height": 304,
+         "width": 289
+        },
+        "url": "https://preview.redd.it/tgr32ramtef91.jpg?auto=webp&s=b6fe79e80d3e3d5033d2a9c8714ebe8010dc6772"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777814+0000",
+      "url": "https://i.redd.it/tgr32ramtef91.jpg"
+     },
+     "permalink": "/r/SleepTown/comments/weuh70/what_is_this_object/",
+     "postHint": "IMAGE",
+     "postTitle": "What is this object?",
+     "score": 3,
+     "subreddit": {
+      "id": "t5_2475jq",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SleepTown",
+      "prefixedName": "r/SleepTown",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2475jq/styles/bannerBackgroundImage_6e0o7s395qc61.png?frame=1&auto=webp&s=5a6d908222583a2b639508332eaca9ce3daae826",
+       "icon": "https://styles.redditmedia.com/t5_2475jq/styles/communityIcon_glfap1s1ks261.png?width=64&frame=1&auto=webp&s=62539c9f67b648aebaaf175dd2c1d1f4467e6531",
+       "legacyPrimaryColor": "#24A0ED",
+       "primaryColor": "#0079D3"
+      },
+      "subscribersCount": 976,
+      "title": "SleepTown",
+      "type": "RESTRICTED"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://b.thumbs.redditmedia.com/DnIVwvxzQgvmugGIsHHNV-rUYI_PA-186FDDUbCM22w.jpg"
+     },
+     "upvoteRatio": 1,
+     "url": "https://i.redd.it/tgr32ramtef91.jpg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_0",
+      "name": "[deleted]"
+     },
+     "commentCount": 6,
+     "content": {
+      "markdown": "Please help me decide by answering some question.\n\n1. There are a lot of complaints about the battery drain. How bad is the issue?\n2. Do buildings with water have animation? \n3. Up to how many minutes after the scheduled time I can start sleep.\n4. If I start sleep two hours before the scheduled time, will my wake up time also move backwards?\n5. Are new buildings regularly added to the catalogue?\n6. Can I play Spotify before starting my sleep?\n\nThank You"
+     },
+     "createdAt": "2020-11-22T10:03:30.706000+0000",
+     "domain": "self.SleepTown",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Question\"}]",
+      "template": {
+       "backgroundColor": "#68A8D9",
+       "id": "afa54314-34aa-11eb-96a7-0ef579906a6f",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_jytbii",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777793+0000",
+      "url": "https://www.reddit.com/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/"
+     },
+     "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/",
+     "postTitle": "Is Sleep Town as good as Forest? And is the premium worth it?",
+     "score": 10,
+     "subreddit": {
+      "id": "t5_2475jq",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SleepTown",
+      "prefixedName": "r/SleepTown",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2475jq/styles/bannerBackgroundImage_6e0o7s395qc61.png?frame=1&auto=webp&s=5a6d908222583a2b639508332eaca9ce3daae826",
+       "icon": "https://styles.redditmedia.com/t5_2475jq/styles/communityIcon_glfap1s1ks261.png?width=64&frame=1&auto=webp&s=62539c9f67b648aebaaf175dd2c1d1f4467e6531",
+       "legacyPrimaryColor": "#24A0ED",
+       "primaryColor": "#0079D3"
+      },
+      "subscribersCount": 976,
+      "title": "SleepTown",
+      "type": "RESTRICTED"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_9nsh5d/styles/profileIcon_snoo56e03bee-7778-4276-920d-e5942f372f67-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ec7ebad478ac6eb040031fecff95749c90fb1210"
+      },
+      "id": "t2_mqt1i6us",
+      "name": "Katunik-yt",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_9nsh5d/styles/profileIcon_snoo56e03bee-7778-4276-920d-e5942f372f67-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=cf056547ce1ceee7a15e4ad7a30ea08db66277de"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/56e03bee-7778-4276-920d-e5942f372f67.png"
+      }
+     },
+     "commentCount": 5,
+     "content": {
+      "markdown": "Let’s make this community alive again hahah :) post pictures of your small towns and big cities! It’s super interesting to look at new buildings :)\nMy town after 2 weeks"
+     },
+     "createdAt": "2023-11-10T10:59:11.806000+0000",
+     "domain": "i.redd.it",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Show your Town\"}]",
+      "template": {
+       "backgroundColor": "#FD81B9",
+       "id": "7c0fb8fe-34aa-11eb-ab44-0e23f027727f",
+       "isEditable": false
+      },
+      "text": "Show your Town",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_17s1l1k",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "media": {
+      "previewMediaId": "RVx6Br71Ot7Ck7tbGDgC5rBtTNFF5BSnBVUrBBnhxvY",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 198,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?width=320&auto=webp&s=53096acc0f361697e8c979f5d9286e2253ea8bd2"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 134,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?width=216&auto=webp&s=4902ba25943f42e629439a80bb440b4924afdbcb"
+       },
+       "small": {
+        "dimensions": {
+         "height": 67,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?width=108&auto=webp&s=5bde2f92ea72ef764e3230ef963d2100202dfa71"
+       },
+       "source": {
+        "dimensions": {
+         "height": 746,
+         "width": 1200
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?auto=webp&s=8be942d59248ed1350e54eb0c37c1f3951722933"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 397,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?width=640&auto=webp&s=4902da5b28a95c5a780f0e94353a869412634922"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 596,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?width=960&auto=webp&s=f9b9c819c4f408fc65c5cd8ca77e4875f5a9b8f7"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 671,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/gmuituxv4izb1.jpg?width=1080&auto=webp&s=c84cdcffc6e09c641fb298b39b598c14f4a5a26e"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:01.777763+0000",
+      "url": "https://i.redd.it/gmuituxv4izb1.jpg"
+     },
+     "permalink": "/r/SleepTown/comments/17s1l1k/my_little_town/",
+     "postHint": "IMAGE",
+     "postTitle": "My little town",
+     "score": 6,
+     "subreddit": {
+      "id": "t5_2475jq",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "SleepTown",
+      "prefixedName": "r/SleepTown",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2475jq/styles/bannerBackgroundImage_6e0o7s395qc61.png?frame=1&auto=webp&s=5a6d908222583a2b639508332eaca9ce3daae826",
+       "icon": "https://styles.redditmedia.com/t5_2475jq/styles/communityIcon_glfap1s1ks261.png?width=64&frame=1&auto=webp&s=62539c9f67b648aebaaf175dd2c1d1f4467e6531",
+       "legacyPrimaryColor": "#24A0ED",
+       "primaryColor": "#0079D3"
+      },
+      "subscribersCount": 976,
+      "title": "SleepTown",
+      "type": "RESTRICTED"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 87,
+       "width": 140
+      },
+      "url": "https://a.thumbs.redditmedia.com/MrnSrMNpeYyqxf0Qe0MUpmZxrYeOAkUf_4CGakMAFg8.jpg"
+     },
+     "upvoteRatio": 1,
+     "url": "https://i.redd.it/gmuituxv4izb1.jpg"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9keW5hbWljXzFfcG9zdF9zZWFyY2hcIjpcIjdcIn0iLCJleHBlcmllbmNlX3NlbGVjdGlvbiI6InBvc3RzX3YyIiwiZXhwZXJpZW5jZV92ZXJzaW9uIjoiZGVmYXVsdCIsInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaCI6IjcifQ==",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

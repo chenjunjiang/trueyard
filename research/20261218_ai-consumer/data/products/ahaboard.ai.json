@@ -1,0 +1,414 @@
+{
+ "domain": "ahaboard.ai",
+ "source": "Similarweb、Semrush（中转）",
+ "meta": {
+  "provider": "relay",
+  "files": [
+   "关键词.csv",
+   "出站.csv",
+   "品牌.csv",
+   "国家.csv",
+   "渠道.csv",
+   "着陆页.csv",
+   "走势.csv"
+  ],
+  "date": "2026-12-21",
+  "period": "2026-06 到 2026-11",
+  "change_basis": "对比上一期（中转导出里的“变动”列）"
+ },
+ "brand_tokens": [
+  "ahaboard",
+  "aha board",
+  "ahaborad",
+  "アハボード",
+  "아하보드"
+ ],
+ "fetched": "2026-12-21",
+ "traffic": {
+  "series": [
+   [
+    "2026-06",
+    0.0
+   ],
+   [
+    "2026-07",
+    0.0
+   ],
+   [
+    "2026-08",
+    0.0
+   ],
+   [
+    "2026-09",
+    0.0
+   ],
+   [
+    "2026-10",
+    4125.0
+   ],
+   [
+    "2026-11",
+    853561.0
+   ]
+  ],
+  "growth": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "visits": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4125.0,
+    853561.0
+   ],
+   "start_month": "2026-11",
+   "last3": 285895,
+   "prev3": 0,
+   "change": null,
+   "label": "刚起量",
+   "peak": 853561.0,
+   "total": 857686.0,
+   "window": 3,
+   "last_mom": 205.924
+  }
+ },
+ "geo": [
+  {
+   "country": "台湾",
+   "share": 0.4131,
+   "change": 50.0
+  },
+  {
+   "country": "印度尼西亚",
+   "share": 0.28859999999999997,
+   "change": null
+  },
+  {
+   "country": "印度",
+   "share": 0.0783,
+   "change": null
+  },
+  {
+   "country": "美国",
+   "share": 0.041100000000000005,
+   "change": null
+  },
+  {
+   "country": "马来西亚",
+   "share": 0.0316,
+   "change": null
+  }
+ ],
+ "channels": [
+  {
+   "channel": "直接访问",
+   "share": 0.5084000000000001,
+   "visits": null
+  },
+  {
+   "channel": "自然搜索",
+   "share": 0.392,
+   "visits": null
+  },
+  {
+   "channel": "外链",
+   "share": 0.045899999999999996,
+   "visits": null
+  },
+  {
+   "channel": "自然社媒",
+   "share": 0.0248,
+   "visits": null
+  },
+  {
+   "channel": "付费社交",
+   "share": 0.0089,
+   "visits": null
+  },
+  {
+   "channel": "付费搜索",
+   "share": 0.0060999999999999995,
+   "visits": null
+  },
+  {
+   "channel": "生成式 AI",
+   "share": 0.0051,
+   "visits": null
+  },
+  {
+   "channel": "邮件",
+   "share": 0.0048,
+   "visits": null
+  },
+  {
+   "channel": "展示广告",
+   "share": 0.0040999999999999995,
+   "visits": null
+  },
+  {
+   "channel": "联盟",
+   "share": 0.0,
+   "visits": null
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "ai study websites for students with whiteboard",
+   "share": 0.0215,
+   "clicks": 220.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": null,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "just flomi 學習 網站",
+   "share": 0.0137,
+   "clicks": 140.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 74.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "ai的教學網站 一邊講解一邊畫圖",
+   "share": 0.0137,
+   "clicks": 140.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": null,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "como saber mi motherboard",
+   "share": 0.0166,
+   "clicks": 170.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": null,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "measured",
+   "share": 0.0127,
+   "clicks": 130.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 37.0,
+   "cpc": 1.06,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  }
+ ],
+ "pages": [
+  {
+   "url": "ahaboard.ai",
+   "share": 0.5724,
+   "change": 34.22,
+   "clicks": 74300.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "ahaboard.ai/zh-TW",
+   "share": 0.21710000000000002,
+   "change": 50.0,
+   "clicks": 28200.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/ja",
+   "share": 0.0433,
+   "change": null,
+   "clicks": 5600.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "ahaboard.ai/ms",
+   "share": 0.0388,
+   "change": null,
+   "clicks": 5000.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/ko",
+   "share": 0.0345,
+   "change": null,
+   "clicks": 4500.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "ahaboard.ai/es",
+   "share": 0.030699999999999998,
+   "change": null,
+   "clicks": 4000.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "ahaboard.ai/pricing",
+   "share": 0.018500000000000003,
+   "change": null,
+   "clicks": 2400.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "定价"
+  },
+  {
+   "url": "ahaboard.ai/schools",
+   "share": 0.0174,
+   "change": 4.65,
+   "clicks": 2300.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/parents",
+   "share": 0.004,
+   "change": null,
+   "clicks": 520.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/physics-ai",
+   "share": 0.0026,
+   "change": null,
+   "clicks": 340.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/ai-homework-helper",
+   "share": 0.0025,
+   "change": null,
+   "clicks": 320.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/zh",
+   "share": 0.0024,
+   "change": null,
+   "clicks": 310.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "ahaboard.ai/ai-math-tutor",
+   "share": 0.0004,
+   "change": null,
+   "clicks": 50.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "ahaboard.ai/chemistry-ai",
+   "share": 0.0004,
+   "change": null,
+   "clicks": 50.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  }
+ ],
+ "semrush": null,
+ "brand_share": {
+  "share": 0.92,
+  "basis": "Similarweb 品牌和非品牌（中转）"
+ },
+ "sitemap": null,
+ "outbound": [
+  {
+   "domain": "accounts.google.com",
+   "share": 0.42219999999999996,
+   "visits": null
+  },
+  {
+   "domain": "stripe.com",
+   "share": 0.3861,
+   "visits": null
+  },
+  {
+   "domain": "appleid.apple.com",
+   "share": 0.1081,
+   "visits": null
+  },
+  {
+   "domain": "api.whatsapp.com",
+   "share": 0.0836,
+   "visits": null
+  }
+ ],
+ "missing": []
+}

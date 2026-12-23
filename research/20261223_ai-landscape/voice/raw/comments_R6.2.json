@@ -1,0 +1,511 @@
+{
+ "code": 200,
+ "request_id": "4e605dc7-dcbe-4cc7-aa42-20efce71bc37",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:54",
+ "time_stamp": 1798000014,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/4e605dc7-dcbe-4cc7-aa42-20efce71bc37?sign=370d250aaf9ddcd59728fbd8b956dd6a99f79e07ba53328a0e4051ec6c88bf4c",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1ol4o11",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 101,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 89,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 8,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_a4i7vnu3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Soupfan323",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "It would be more convincing if the “after” photo was of the garden actually built and planted, instead of an AI render. Like show a before, ai render, and then an actual “after” photo. I’m so tired of seeing renders as the end result.",
+        "preview": "It would be more convincing if the “after” photo was of the garden actually built and planted, instead of an AI render. Like show a before, ai render, and then an actual “after” photo. I’m so tired of seeing renders as the end result.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It would be more convincing if the \\u201cafter\\u201d photo was of the garden actually built and planted, instead of an AI render. Like show a before, ai render, and then an actual \\u201cafter\\u201d photo. I\\u2019m so tired of seeing renders as the end result.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T20:43:17.355000+0000",
+       "id": "t1_nmfm858",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfm858/",
+       "score": 185,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 5,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/62b05ec0-1862-4ae9-bcb8-d280d66f84fb-headshot.png?width=50&height=50&auto=webp&s=0c942df3fcdf75e8cbd05f26234026b1c6a77fd5"
+        },
+        "id": "t2_12og5s",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RandoReddit16",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/62b05ec0-1862-4ae9-bcb8-d280d66f84fb-headshot.png?auto=webp&s=cfbb49171524daadef12cf59222e9d7bcdb23b24"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/62b05ec0-1862-4ae9-bcb8-d280d66f84fb.png"
+        }
+       },
+       "content": {
+        "markdown": "> Like show a before, ai render, and then an actual “after” photo.\n\nThe problem is the after photo isn't \"right after planting\"... often the images used in a design will be full mature plants, while the plants actually put in the ground will be fairly small young plants (this is done both due to cost and survivability). You often don't get the full \"design\" in real life until a season or two later (at minimum). After one of my wife's clients fresh installs the customer goes \"all I see is dirt\".... When literally dozens of fresh plants were planted with new mulch, etc. Of course it is going to look plain.",
+        "preview": "Like show a before, ai render, and then an actual “after” photo. The problem is the after photo isn't \"right after planting\"... often the images used in a design will be full mature plants, while the plants actually put in the ground will be fairly small young plants (this is done both due to cost a",
+        "richtext": "{\"document\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Like show a before, ai render, and then an actual \\u201cafter\\u201d photo.\"}],\"e\":\"par\"}],\"e\":\"blockquote\"},{\"c\":[{\"e\":\"text\",\"t\":\"The problem is the after photo isn't \\\"right after planting\\\"... often the images used in a design will be full mature plants, while the plants actually put in the ground will be fairly small young plants (this is done both due to cost and survivability). You often don't get the full \\\"design\\\" in real life until a season or two later (at minimum). After one of my wife's clients fresh installs the customer goes \\\"all I see is dirt\\\".... When literally dozens of fresh plants were planted with new mulch, etc. Of course it is going to look plain.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:20:38.522000+0000",
+       "id": "t1_nmfsxt8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfsxt8/",
+       "score": 42,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfm858"
+     },
+     {
+      "childCount": 4,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_a4i7vnu3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Soupfan323",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Yes it will take a couple of years but op should do it down the road if they can",
+        "preview": "Yes it will take a couple of years but op should do it down the road if they can",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yes it will take a couple of years but op should do it down the road if they can\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:38:57.085000+0000",
+       "editedAt": "2025-10-31T22:36:49.818000+0000",
+       "id": "t1_nmfw2zv",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfw2zv/",
+       "score": 23,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfsxt8"
+     },
+     {
+      "childCount": 3,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "id": "t2_3ursg",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "DigiSmackd",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "100% agree.\n\nAnd honestly, it'd be a breathe of fresh air if such a rendering showed how an area may look at different times of the year.  Yes, we all want to see what it looks like at it's \"peak\" - but often times that look is only present for a few weeks out of the year.  What do these plants look like the rest of the time? Nothing? Brown? Wilted?  Green coverage?   And how long before it really fills out (if plants from seed/small cut)?  \n\nProgressive pictures that account for season change would be amazing.",
+        "preview": "100% agree. And honestly, it'd be a breathe of fresh air if such a rendering showed how an area may look at different times of the year. Yes, we all want to see what it looks like at it's \"peak\" - but often times that look is only present for a few weeks out of the year. What do these plants look li",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"100% agree.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"And honestly, it'd be a breathe of fresh air if such a rendering showed how an area may look at different times of the year.  Yes, we all want to see what it looks like at it's \\\"peak\\\" - but often times that look is only present for a few weeks out of the year.  What do these plants look like the rest of the time? Nothing? Brown? Wilted?  Green coverage?   And how long before it really fills out (if plants from seed/small cut)?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Progressive pictures that account for season change would be amazing.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T22:42:51.137000+0000",
+       "id": "t1_nmg69w7",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmg69w7/",
+       "score": 17,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfw2zv"
+     },
+     {
+      "childCount": 1,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "id": "t2_1xx3s1r502",
+        "name": "GreenGardenGremlin"
+       },
+       "content": {
+        "markdown": "Yes this would be a great feature, thank you for the idea.",
+        "preview": "Yes this would be a great feature, thank you for the idea.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yes this would be a great feature, thank you for the idea.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-11-01T12:48:20.027000+0000",
+       "id": "t1_nmixk76",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmixk76/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmg69w7"
+     },
+     {
+      "childCount": 0,
+      "depth": 5,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_849q6a/styles/profileIcon_snooc33ab334-e010-49bf-894b-de007f52d65b-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=5cf5e1afbd01ae0db0b29c2ac121926f1ac15c76"
+        },
+        "id": "t2_w9k1r4ml",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "StreetTailor7596",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_849q6a/styles/profileIcon_snooc33ab334-e010-49bf-894b-de007f52d65b-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=8c1eca3e1ffba0e86dfd00ebc2be1fbe99424625"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/c33ab334-e010-49bf-894b-de007f52d65b.png"
+        }
+       },
+       "content": {
+        "markdown": "It would be wonderful if the tool would be capable of taking that into consideration during the design. I personally would want to select plants that would vary as to blooming/colorful foliage seasons so that every month has something drawing attention while something else fades into the background.",
+        "preview": "It would be wonderful if the tool would be capable of taking that into consideration during the design. I personally would want to select plants that would vary as to blooming/colorful foliage seasons so that every month has something drawing attention while something else fades into the background.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It would be wonderful if the tool would be capable of taking that into consideration during the design. I personally would want to select plants that would vary as to blooming/colorful foliage seasons so that every month has something drawing attention while something else fades into the background.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-03-07T19:14:41.470000+0000",
+       "id": "t1_o96wb0x",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/o96wb0x/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmixk76"
+     },
+     {
+      "childCount": 0,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/f45c159b-1240-48e4-aab6-c6bbfcd5e75d-headshot.png?width=50&height=50&auto=webp&s=11517568149b09602c91ab8f4cb653e951fb83c5"
+        },
+        "id": "t2_654fchp7",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Potential_Beach305",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/f45c159b-1240-48e4-aab6-c6bbfcd5e75d-headshot.png?auto=webp&s=a7b8b896606996231ab524efc953ebda6758834f"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/f45c159b-1240-48e4-aab6-c6bbfcd5e75d.png"
+        }
+       },
+       "content": {
+        "markdown": "I know this thread is old but I want to share my solution to filling in the gaps. I put in a mix of annuals and biennials like foxglove. Snapdragons are really good for this along with violas because they reseed. ",
+        "preview": "I know this thread is old but I want to share my solution to filling in the gaps. I put in a mix of annuals and biennials like foxglove. Snapdragons are really good for this along with violas because they reseed.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I know this thread is old but I want to share my solution to filling in the gaps. I put in a mix of annuals and biennials like foxglove. Snapdragons are really good for this along with violas because they reseed.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-04-20T02:41:11.277000+0000",
+       "id": "t1_oh6xd1v",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/oh6xd1v/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmg69w7"
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_1xx3s1r502",
+        "name": "GreenGardenGremlin"
+       },
+       "content": {
+        "markdown": "Thank you, great idea and one I will definitely try to implement.",
+        "preview": "Thank you, great idea and one I will definitely try to implement.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Thank you, great idea and one I will definitely try to implement.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:04:08.759000+0000",
+       "id": "t1_nmfq25t",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfq25t/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfm858"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:8f81f877,::2:d1:t1_nmfq25t",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_nmfq25t"
+     },
+     {
+      "childCount": 80,
+      "depth": 0,
+      "more": {
+       "count": 80,
+       "cursor": "commenttree:0cba1413,::0:ex:(FHwmE",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1ol4o11",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "New AI Landscape Design tool. Would love your honest feedback."
+  }
+ }
+}

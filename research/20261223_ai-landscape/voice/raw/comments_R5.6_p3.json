@@ -1,0 +1,447 @@
+{
+ "code": 200,
+ "request_id": "ae9dbdfd-788e-44f6-b2fe-e36543c9fa85",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:52",
+ "time_stamp": 1798000012,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/ae9dbdfd-788e-44f6-b2fe-e36543c9fa85?sign=93a9134e262a82284b19b854f2f58205b302bdf7306bea0fdf0a115cca4e820c",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_152yjf1",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:544828e6,::0:ex:'2tmd#:$:O6-"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 96,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 61,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 8,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_516crphp",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Ambitious_Impact",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Sketch up?",
+        "preview": "Sketch up?",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Sketch up?\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T13:58:49.765000+0000",
+       "id": "t1_jsgd5rj",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsgd5rj/",
+       "score": 24,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Sketch up is good Tinkercad is easier.",
+        "preview": "Sketch up is good Tinkercad is easier.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Sketch up is good Tinkercad is easier.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T14:52:11.260000+0000",
+       "id": "t1_jsgkpmh",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsgkpmh/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgd5rj"
+     },
+     {
+      "childCount": 6,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "I’ve tried using sketch up when it first came out but was difficult for my little brain to learn to work, but man, it’s a great tool if you do know how!",
+        "preview": "I’ve tried using sketch up when it first came out but was difficult for my little brain to learn to work, but man, it’s a great tool if you do know how!",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I\\u2019ve tried using sketch up when it first came out but was difficult for my little brain to learn to work, but man, it\\u2019s a great tool if you do know how!\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T16:22:35.665000+0000",
+       "id": "t1_jsgy5q1",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsgy5q1/",
+       "score": 7,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgd5rj"
+     },
+     {
+      "childCount": 3,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_fdqtp55w",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "foxandgold",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Idk if you’re at all good with computers/design software, but my fiancé designs our room layouts and stuff like that all the time by using Affinity Designer. You can set your image to use actual measurements, so for example if I’m making a room design and my bed is 4’ x 6’, I draw a square and set the measurements manually so it’ll be mathematically exact. It’s not as helpful for “real life view,” but if space is your problem, it’s so freaking helpful to be able to\nmake your shapes and then just drag/drop where you want instead of drawing/erasing several times. Not sure if there’s a free version, though.",
+        "preview": "Idk if you’re at all good with computers/design software, but my fiancé designs our room layouts and stuff like that all the time by using Affinity Designer. You can set your image to use actual measurements, so for example if I’m making a room design and my bed is 4’ x 6’, I draw a square and set t",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Idk if you\\u2019re at all good with computers/design software, but my fianc\\u00e9 designs our room layouts and stuff like that all the time by using Affinity Designer. You can set your image to use actual measurements, so for example if I\\u2019m making a room design and my bed is 4\\u2019 x 6\\u2019, I draw a square and set the measurements manually so it\\u2019ll be mathematically exact. It\\u2019s not as helpful for \\u201creal life view,\\u201d but if space is your problem, it\\u2019s so freaking helpful to be able to make your shapes and then just drag/drop where you want instead of drawing/erasing several times. Not sure if there\\u2019s a free version, though.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T16:54:45.003000+0000",
+       "id": "t1_jsh31a5",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsh31a5/",
+       "score": 4,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgy5q1"
+     },
+     {
+      "childCount": 2,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "That sounds awesome, I’ll look into. Hopefully it’s affordable 😅",
+        "preview": "That sounds awesome, I’ll look into. Hopefully it’s affordable 😅",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"That sounds awesome, I\\u2019ll look into. Hopefully it\\u2019s affordable \\ud83d\\ude05\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T19:21:49.825000+0000",
+       "id": "t1_jshqawr",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jshqawr/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsh31a5"
+     },
+     {
+      "childCount": 0,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_fdqtp55w",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "foxandgold",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "You know, a cheap alternative would maybe be to get a plan of your house/yard area at a pretty comfortable size printed out and then laminated. You could use a dry erase marker to “plot” things out without constantly having to redraw the main layout time and again. Affinity is nice, but no reason to push the budget if it’s not something you’ll use multiple times!",
+        "preview": "You know, a cheap alternative would maybe be to get a plan of your house/yard area at a pretty comfortable size printed out and then laminated. You could use a dry erase marker to “plot” things out without constantly having to redraw the main layout time and again. Affinity is nice, but no reason to",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"You know, a cheap alternative would maybe be to get a plan of your house/yard area at a pretty comfortable size printed out and then laminated. You could use a dry erase marker to \\u201cplot\\u201d things out without constantly having to redraw the main layout time and again. Affinity is nice, but no reason to push the budget if it\\u2019s not something you\\u2019ll use multiple times!\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T21:26:36.924000+0000",
+       "id": "t1_jsi9l13",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsi9l13/",
+       "score": 12,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jshqawr"
+     },
+     {
+      "childCount": 0,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Tinkercad is free if you want to try it out. Very easy to learn how to use with YouTube tutorials.",
+        "preview": "Tinkercad is free if you want to try it out. Very easy to learn how to use with YouTube tutorials.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Tinkercad is free if you want to try it out. Very easy to learn how to use with YouTube tutorials.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T20:05:07.398000+0000",
+       "id": "t1_jshx0hp",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jshx0hp/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jshqawr"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/f7c944f2-46a6-4f72-8c8a-18e1e40233cd-headshot.png?width=50&height=50&auto=webp&s=678137041fedd71479ca08786cabc592a7a7d1a6"
+        },
+        "id": "t2_k0rcq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "jrharte",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/f7c944f2-46a6-4f72-8c8a-18e1e40233cd-headshot.png?auto=webp&s=1ca51ec1bcffd8b83328caf19967cb4317864d5e"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/f7c944f2-46a6-4f72-8c8a-18e1e40233cd.png"
+        }
+       },
+       "content": {
+        "markdown": "I picked it up in 3 or 4 youtube videos, have modeled part of my yard to scale and built a pergola:\n\nhttps://ibb.co/album/2Ymt3b\n\nThe image with photo background has the pergola I made, the others just have a model from someone else I dropped in after making the yard area to scale.",
+        "preview": "I picked it up in 3 or 4 youtube videos, have modeled part of my yard to scale and built a pergola: https://ibb.co/album/2Ymt3b The image with photo background has the pergola I made, the others just have a model from someone else I dropped in after making the yard area to scale.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I picked it up in 3 or 4 youtube videos, have modeled part of my yard to scale and built a pergola:\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"https://ibb.co/album/2Ymt3b\",\"u\":\"https://ibb.co/album/2Ymt3b\",\"e\":\"link\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"The image with photo background has the pergola I made, the others just have a model from someone else I dropped in after making the yard area to scale.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-07-18T22:29:01.160000+0000",
+       "id": "t1_jsiixsq",
+       "isAdminTakedown": false,
+       "isArchived": true,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/jsiixsq/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_jsgy5q1"
+     },
+     {
+      "childCount": 1,
+      "depth": 3,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:75227084,::3:d1:t1_jsiixsq",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_jsiixsq"
+     },
+     {
+      "childCount": 52,
+      "depth": 0,
+      "more": {
+       "count": 52,
+       "cursor": "commenttree:7c3b9bc0,::0:ex:'2tVsG:C:7o\\O6-",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_152yjf1",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Does anyone know of a good landscaping app that will allow me to design my backyard?"
+  }
+ }
+}

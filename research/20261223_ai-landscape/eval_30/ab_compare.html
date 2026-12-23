@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>TrueYard A/B 盲测：Seedream 5.5 vs gemini-3.1-flash-image</title>
+<style>
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#0f172a; color:#e2e8f0; margin:0; padding:24px; }
+  .top { background:#1e293b; border:1px solid #334155; border-radius:12px; padding:16px 20px; margin-bottom:20px; }
+  .card { background:#1e293b; border:1px solid #334155; border-radius:12px; padding:14px; margin-bottom:20px; }
+  .head { margin-bottom:10px; font-size:14px; }
+  .tag { background:#334155; padding:2px 8px; border-radius:6px; font-size:12px; }
+  .muted { color:#94a3b8; font-size:12px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+  .col img { width:100%; height:280px; object-fit:contain; background:#020617; border-radius:8px; border:1px solid #334155; }
+  .lbl { font-size:12px; font-weight:600; margin-bottom:6px; color:#cbd5e1; }
+  .lbl.sd { color:#38bdf8; }
+  .lbl.gm { color:#a78bfa; }
+  .err { background:#450a0a; color:#fecaca; padding:12px; border-radius:8px; font-size:12px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <h2 style="margin:0 0 6px 0;">TrueYard 10张同图 A/B 盲测：Seedream 5.5 vs gemini-3.1-flash-image</h2>
+    <div style="font-size:14px; color:#cbd5e1;">
+      Seedream 5.5：平均耗时 <strong>24.21s</strong> · 约 <strong>$0.018/张</strong>（国内 ¥0.13） &nbsp;|&nbsp;
+      gemini-3.1-flash-image：成功 <strong>0/10</strong> · 平均耗时 <strong>0.0s</strong> · 约 <strong>$0.067–$0.10/张</strong>（海外直连合规）
+    </div>
+  </div>
+  
+        <div class="card">
+          <div class="head">
+            <div><strong>#01</strong> · <span class="tag">Modern Low-Maintenance American Backyard</span> · <span class="muted">Clarence O. Howard House, Buffalo, New York - 20220421.jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1200)</div>
+              <a href="inputs/yard_01.jpg" target="_blank"><img src="inputs/yard_01.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (25.93s · 2368x1776 · ≈$0.018)</div>
+              <a href="outputs/yard_01_after.jpg" target="_blank"><img src="outputs/yard_01_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#03</strong> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span> · <span class="muted">Elbridge Farwell House, Cheektowaga, New York - 20211216.jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x960)</div>
+              <a href="inputs/yard_03.jpg" target="_blank"><img src="inputs/yard_03.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (20.23s · 2640x1584 · ≈$0.018)</div>
+              <a href="outputs/yard_03_after.jpg" target="_blank"><img src="outputs/yard_03_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#07</strong> · <span class="tag">Modern Low-Maintenance American Backyard</span> · <span class="muted">Backyard Patio Brick Townhouse Hancock Village Chestnut Hill Brookline Town Massachus</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1200)</div>
+              <a href="inputs/yard_07.jpg" target="_blank"><img src="inputs/yard_07.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (26.3s · 2368x1776 · ≈$0.018)</div>
+              <a href="outputs/yard_07_after.jpg" target="_blank"><img src="outputs/yard_07_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#09</strong> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span> · <span class="muted">Backyard (364514284).jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1066)</div>
+              <a href="inputs/yard_09.jpg" target="_blank"><img src="inputs/yard_09.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (20.08s · 2496x1664 · ≈$0.018)</div>
+              <a href="outputs/yard_09_after.jpg" target="_blank"><img src="outputs/yard_09_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#12</strong> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span> · <span class="muted">774 Redbud Lane Greenwood Indiana.jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1082)</div>
+              <a href="inputs/yard_12.jpg" target="_blank"><img src="inputs/yard_12.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (23.5s · 2368x1600 · ≈$0.018)</div>
+              <a href="outputs/yard_12_after.jpg" target="_blank"><img src="outputs/yard_12_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#13</strong> · <span class="tag">Modern Low-Maintenance American Backyard</span> · <span class="muted">Front yard garden, Los Angeles.jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1200)</div>
+              <a href="inputs/yard_13.jpg" target="_blank"><img src="inputs/yard_13.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (28.49s · 2368x1776 · ≈$0.018)</div>
+              <a href="outputs/yard_13_after.jpg" target="_blank"><img src="outputs/yard_13_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#14</strong> · <span class="tag">Cottage Garden &amp; Native Perennials</span> · <span class="muted">House and the front yard in Blairgowrie, Victoria 03.jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1200x1600)</div>
+              <a href="inputs/yard_14.jpg" target="_blank"><img src="inputs/yard_14.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (25.59s · 1776x2368 · ≈$0.018)</div>
+              <a href="outputs/yard_14_after.jpg" target="_blank"><img src="outputs/yard_14_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#20</strong> · <span class="tag">Cottage Garden &amp; Native Perennials</span> · <span class="muted">Backyard (565991863).jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1066)</div>
+              <a href="inputs/yard_20.jpg" target="_blank"><img src="inputs/yard_20.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (23.09s · 2496x1664 · ≈$0.018)</div>
+              <a href="outputs/yard_20_after.jpg" target="_blank"><img src="outputs/yard_20_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#27</strong> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span> · <span class="muted">Bungalow.jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1200)</div>
+              <a href="inputs/yard_27.jpg" target="_blank"><img src="inputs/yard_27.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (24.02s · 2368x1776 · ≈$0.018)</div>
+              <a href="outputs/yard_27_after.jpg" target="_blank"><img src="outputs/yard_27_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="head">
+            <div><strong>#30</strong> · <span class="tag">Warm Entertaining Patio &amp; Drought-Tolerant Yard</span> · <span class="muted">Attractive Residences, Stratford, Ontario (21651427068).jpg</span></div>
+          </div>
+          <div class="cols">
+            <div class="col">
+              <div class="lbl">原图 Before (1600x1200)</div>
+              <a href="inputs/yard_30.jpg" target="_blank"><img src="inputs/yard_30.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl sd">Seedream 5.5 (24.83s · 2368x1776 · ≈$0.018)</div>
+              <a href="outputs/yard_30_after.jpg" target="_blank"><img src="outputs/yard_30_after.jpg" loading="lazy"></a>
+            </div>
+            <div class="col">
+              <div class="lbl gm">gemini-3.1-flash-image (0s ·  · ≈$0.067–$0.10)</div>
+              <div class="err">失败：HTTP 429: {
+  &quot;error&quot;: {
+    &quot;code&quot;: 429,
+    &quot;message&quot;: &quot;You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li</div>
+            </div>
+          </div>
+        </div>
+        
+</body>
+</html>

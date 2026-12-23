@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set Your Yard Details — TrueYard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); line-height: 1.5;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-5); }
+  .site-header { padding: var(--space-4) 0; border-bottom: 1px solid var(--border-default); background: var(--bg-canvas); }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); }
+  .brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .brand-mark { width: 9px; height: 9px; border-radius: var(--radius-pill); background: var(--accent-primary); }
+  .step-pill { font-size: var(--text-xs); font-weight: 600; color: var(--ink-secondary); background: var(--bg-subtle); padding: 5px 12px; border-radius: var(--radius-pill); }
+
+  .studio-grid {
+    display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: var(--space-8);
+    padding: var(--space-6) 0 var(--space-16); align-items: start;
+  }
+  .studio-grid > * { min-width: 0; max-width: 100%; }
+
+  .photo-panel {
+    position: sticky; top: var(--space-6);
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-4);
+  }
+  .photo-frame {
+    position: relative; border-radius: var(--radius-md); overflow: hidden;
+    aspect-ratio: 4/3; background: var(--bg-subtle); margin-bottom: var(--space-3);
+  }
+  .photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+  .lock-badge {
+    position: absolute; bottom: 10px; left: 10px;
+    background: var(--badge-dark); color: var(--ink-inverse);
+    padding: 5px 11px; border-radius: var(--radius-pill);
+    font-size: var(--text-xs); font-weight: 600; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .photo-meta { display: flex; justify-content: space-between; align-items: center; font-size: var(--text-xs); color: var(--ink-secondary); }
+  .replace-btn {
+    border: 1px solid var(--border-default); background: var(--bg-canvas); color: var(--ink-primary);
+    border-radius: var(--radius-sm); padding: 6px 10px; font-size: var(--text-xs); font-weight: 600; cursor: pointer;
+  }
+
+  .form-panel h1 {
+    font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 500;
+    margin: 0 0 var(--space-2); letter-spacing: -0.02em;
+  }
+  .form-sub { margin: 0 0 var(--space-5); font-size: var(--text-sm); color: var(--ink-secondary); }
+
+  .block {
+    background: var(--bg-surface); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: var(--space-5); margin-bottom: var(--space-4);
+    min-width: 0; max-width: 100%; overflow: hidden;
+  }
+  .block-title { font-size: 15px; font-weight: 700; margin: 0 0 var(--space-3); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .block-title span { font-size: var(--text-xs); font-weight: 500; color: var(--ink-secondary); }
+
+  .zip-row { display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
+  .zip-input {
+    width: 140px; height: 46px; padding: 0 14px; border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--text-base); font-weight: 600;
+    background: var(--bg-surface); color: var(--ink-primary);
+  }
+  .zip-input:focus { outline: 2px solid var(--accent-primary); outline-offset: 1px; }
+  .zone-detected {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--sage-soft); color: var(--sage-primary);
+    padding: 8px 14px; border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 600;
+  }
+  .manual-zone { margin-top: var(--space-2); font-size: var(--text-xs); color: var(--ink-secondary); }
+  .manual-zone a { color: var(--accent-primary); text-decoration: underline; }
+
+  .chip-group { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
+  .chip {
+    min-height: 40px; padding: 8px 14px; border-radius: var(--radius-pill);
+    border: 1px solid var(--border-default); background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; cursor: pointer;
+  }
+  .chip.active { background: var(--ink-primary); color: var(--ink-inverse); border-color: var(--ink-primary); }
+
+  /* Horizontal Visual Style Rail (replaces long text-only grid) */
+  .style-rail {
+    display: flex; gap: var(--space-3); overflow-x: auto; padding-bottom: var(--space-2);
+    scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+  }
+  .style-card {
+    flex: 0 0 156px; scroll-snap-align: start;
+    border: 1.5px solid var(--border-default); border-radius: var(--radius-md);
+    background: var(--bg-canvas); overflow: hidden; cursor: pointer; padding: 0; text-align: left;
+    font-family: var(--font-body); color: var(--ink-primary);
+  }
+  .style-card.active { border: 2px solid var(--accent-primary); background: var(--accent-soft); }
+  .style-card img { width: 100%; height: 96px; object-fit: cover; }
+  .style-card-body { padding: 8px 10px; }
+  .style-card-body strong { display: block; font-size: 13px; line-height: 1.25; }
+  .style-card-body span { font-size: 11px; color: var(--ink-secondary); }
+
+  .toggle-row {
+    display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);
+    padding: 10px 0; border-bottom: 1px solid var(--bg-subtle);
+  }
+  .toggle-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .toggle-row strong { display: block; font-size: var(--text-sm); }
+  .toggle-row small { color: var(--ink-secondary); font-size: var(--text-xs); }
+  .switch { width: 22px; height: 22px; accent-color: var(--accent-primary); cursor: pointer; flex-shrink: 0; }
+
+  /* Smooth Email Delivery & 6-Box Auto-Advance OTP */
+  .email-grid { display: grid; grid-template-columns: 1fr 140px; gap: var(--space-2); }
+  .text-input {
+    height: 46px; padding: 0 14px; border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--text-base);
+    background: var(--bg-surface); color: var(--ink-primary); width: 100%;
+  }
+  .send-code-btn {
+    height: 46px; border: 1.5px solid var(--ink-primary); border-radius: var(--radius-sm);
+    background: var(--bg-surface); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; cursor: pointer;
+  }
+  .otp-row { margin-top: var(--space-3); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .otp-boxes { display: flex; gap: 6px; }
+  .otp-box {
+    width: 42px; height: 46px; text-align: center; font-size: 18px; font-weight: 700;
+    border: 1.5px solid var(--border-strong); border-radius: var(--radius-sm);
+    background: var(--bg-surface); color: var(--ink-primary); font-family: var(--font-body);
+  }
+  .otp-box:focus { outline: 2px solid var(--accent-primary); border-color: var(--accent-primary); }
+  .hint-small { font-size: var(--text-xs); color: var(--ink-secondary); }
+  .optin-label {
+    display: flex; align-items: flex-start; gap: 10px; margin-top: var(--space-4);
+    font-size: var(--text-xs); color: var(--ink-secondary); cursor: pointer;
+  }
+
+  .submit-bar { margin-top: var(--space-5); }
+  .primary-btn {
+    width: 100%; min-height: 52px; border: none; border-radius: var(--radius-md);
+    background: var(--accent-primary); color: var(--ink-inverse);
+    font-family: var(--font-body); font-size: var(--text-base); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  }
+  .primary-btn:hover { background: var(--accent-hover); }
+  .submit-note { margin-top: var(--space-2); text-align: center; font-size: var(--text-xs); color: var(--ink-secondary); }
+
+  /* Mobile Sticky Bottom CTA */
+  .mobile-sticky-cta { display: none; }
+
+  @media (max-width: 900px) {
+    .container { padding: 0 var(--space-4); }
+    .studio-grid { grid-template-columns: 1fr; gap: var(--space-4); padding: var(--space-4) 0 110px; }
+    .photo-panel { position: static; padding: var(--space-3); }
+    .photo-frame { max-height: 200px; }
+    .email-grid { grid-template-columns: 1fr; }
+    .submit-bar { display: none; }
+    .mobile-sticky-cta {
+      display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+      background: var(--bg-surface); border-top: 1px solid var(--border-default);
+      padding: 10px var(--space-4) 14px; box-shadow: var(--shadow-float);
+    }
+    .mobile-sticky-cta .submit-note { margin-top: 4px; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span>TrueYard</a>
+      <span class="step-pill">Step 2 of 2 · Yard Details</span>
+    </div>
+  </header>
+
+  <main class="container studio-grid">
+    <aside class="photo-panel">
+      <div class="photo-frame">
+        <img src="../assets/sample-fence-before.jpg" alt="Uploaded homeowner backyard photo">
+        <span class="lock-badge"><i class="ph ph-shield-check"></i> House &amp; fence kept intact</span>
+      </div>
+      <div class="photo-meta">
+        <span>backyard-photo.jpg · 1.2 MB</span>
+        <button class="replace-btn" type="button">Change Photo</button>
+      </div>
+    </aside>
+
+    <section class="form-panel">
+      <h1>Set Your Yard Details</h1>
+      <p class="form-sub">Enter your 5-digit US ZIP code and pick a look — we'll match real plants for your climate and keep your house and fence unchanged.</p>
+
+      <div class="block">
+        <div class="block-title">1. US ZIP Code <span>Matches local USDA plants</span></div>
+        <div class="zip-row">
+          <input class="zip-input" id="zip-input" type="text" value="78704" maxlength="5" inputmode="numeric" aria-label="5-digit US ZIP code">
+          <span class="zone-detected" id="zone-badge"><i class="ph ph-map-pin"></i> USDA Zone 8b · Austin, TX</span>
+        </div>
+        <div class="manual-zone">Not in the US? <a href="#">Pick USDA Zone manually (3a–11b)</a></div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">2. Space &amp; Style <span>Swipe to pick a look</span></div>
+        <div class="chip-group">
+          <button class="chip active" type="button">Backyard</button>
+          <button class="chip" type="button">Front Yard</button>
+          <button class="chip" type="button">Patio</button>
+          <button class="chip" type="button">Garden</button>
+        </div>
+
+        <div class="style-rail" role="radiogroup" aria-label="Choose landscape style">
+          <button class="style-card active" type="button">
+            <img src="../assets/sample-fence-after.jpg" alt="Native Cottage Garden">
+            <div class="style-card-body"><strong>Native Cottage</strong><span>Layered perennials</span></div>
+          </button>
+          <button class="style-card" type="button">
+            <img src="../assets/sample-garden-after.jpg" alt="Modern Low-Maintenance">
+            <div class="style-card-body"><strong>Modern Gravel</strong><span>Low-water hardscape</span></div>
+          </button>
+          <button class="style-card" type="button">
+            <img src="../assets/sample-brick-after.jpg" alt="Clean Curb Appeal">
+            <div class="style-card-body"><strong>Clean Curb Appeal</strong><span>Tidy lawn &amp; beds</span></div>
+          </button>
+          <button class="style-card" type="button">
+            <img src="../assets/sample-garden-after.jpg" alt="Drought-Tolerant Desert">
+            <div class="style-card-body"><strong>Drought Desert</strong><span>Gravel &amp; agave</span></div>
+          </button>
+          <button class="style-card" type="button">
+            <img src="../assets/sample-fence-after.jpg" alt="Family Lawn">
+            <div class="style-card-body"><strong>Family Lawn</strong><span>Open grass + borders</span></div>
+          </button>
+          <button class="style-card" type="button">
+            <img src="../assets/sample-brick-after.jpg" alt="Shade Woodland">
+            <div class="style-card-body"><strong>Shade Woodland</strong><span>Hostas &amp; ferns</span></div>
+          </button>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">3. Practical Scope</div>
+        <div class="toggle-row">
+          <div>
+            <strong>Low-Maintenance Hardscape</strong>
+            <small>Favor gravel, stone paths, and hardy shrubs over thirsty grass</small>
+          </div>
+          <input class="switch" type="checkbox" checked aria-label="Low-Maintenance Hardscape">
+        </div>
+        <div class="toggle-row">
+          <div>
+            <strong>Budget-Friendly DIY Scope</strong>
+            <small>Realistic homeowner ideas — no luxury pools or $100k rebuilds</small>
+          </div>
+          <input class="switch" type="checkbox" checked aria-label="Budget-Friendly DIY Scope">
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">4. Where should we send your free preview? <span>No password needed</span></div>
+        <div class="email-grid">
+          <input class="text-input" type="email" placeholder="you@example.com" aria-label="Email address">
+          <button class="send-code-btn" type="button">Send Code</button>
+        </div>
+        <div class="otp-row">
+          <div class="otp-boxes" aria-label="6-digit code">
+            <input class="otp-box" type="text" maxlength="1" inputmode="numeric">
+            <input class="otp-box" type="text" maxlength="1" inputmode="numeric">
+            <input class="otp-box" type="text" maxlength="1" inputmode="numeric">
+            <input class="otp-box" type="text" maxlength="1" inputmode="numeric">
+            <input class="otp-box" type="text" maxlength="1" inputmode="numeric">
+            <input class="otp-box" type="text" maxlength="1" inputmode="numeric">
+          </div>
+          <span class="hint-small">Paste 6-digit code — we'll also email your preview link when ready.</span>
+        </div>
+        <label class="optin-label">
+          <input type="checkbox">
+          <span>Optional: Allow TrueYard to feature my anonymized before/after on the homepage (unchecked by default).</span>
+        </label>
+      </div>
+
+      <div class="submit-bar">
+        <a class="primary-btn" href="result--paywall.html">
+          Generate My Free Preview <i class="ph ph-arrow-right"></i>
+        </a>
+        <div class="submit-note">Takes ~25 seconds · Photo auto-deletes in 7 days (free) · Never trains AI</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-sticky-cta">
+    <a class="primary-btn" href="result--paywall.html">
+      Generate My Free Preview <i class="ph ph-arrow-right"></i>
+    </a>
+    <div class="submit-note">1st preview free · ~25 sec · Never trains AI</div>
+  </div>
+
+<script>
+// Live ZIP demo lookup
+const ZIP_MAP = { "78704": "USDA Zone 8b · Austin, TX", "55401": "USDA Zone 4b · Minneapolis, MN", "90026": "USDA Zone 10a · Los Angeles, CA", "10001": "USDA Zone 7b · New York, NY" };
+const zipEl = document.getElementById("zip-input");
+const zoneBadge = document.getElementById("zone-badge");
+zipEl.addEventListener("input", () => {
+  const v = zipEl.value.trim();
+  if (ZIP_MAP[v]) zoneBadge.innerHTML = '<i class="ph ph-map-pin"></i> ' + ZIP_MAP[v];
+});
+
+document.querySelectorAll('.chip').forEach(c => {
+  c.addEventListener('click', () => {
+    document.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+    c.classList.add('active');
+  });
+});
+document.querySelectorAll('.style-card').forEach(s => {
+  s.addEventListener('click', () => {
+    document.querySelectorAll('.style-card').forEach(x => x.classList.remove('active'));
+    s.classList.add('active');
+  });
+});
+// 6-box OTP auto-advance + paste support
+const boxes = [...document.querySelectorAll('.otp-box')];
+boxes.forEach((box, i) => {
+  box.addEventListener('input', () => {
+    if (box.value && i < boxes.length - 1) boxes[i + 1].focus();
+  });
+  box.addEventListener('paste', e => {
+    const txt = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, '').slice(0, 6);
+    if (txt.length > 1) {
+      e.preventDefault();
+      txt.split('').forEach((ch, idx) => { if (boxes[idx]) boxes[idx].value = ch; });
+      boxes[Math.min(txt.length, 5)].focus();
+    }
+  });
+});
+</script>
+</body>
+</html>

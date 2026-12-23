@@ -1,0 +1,491 @@
+{
+ "code": 200,
+ "request_id": "bf2d994f-fb8c-405c-8dfa-9f647d589793",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:47",
+ "time_stamp": 1797850247,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/bf2d994f-fb8c-405c-8dfa-9f647d589793?sign=eee3ad9faf1059c66a456c4a6cd1ca508189bcf936f7a522938e92960f251237",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1tay1y9",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 11,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 10,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_7i0gny/styles/profileIcon_snoo9376ef2d-554a-4ce3-a877-551ef3ef4419-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=8c3dd444e7d8dccd0636ee070517b8522e9239a2"
+        },
+        "id": "t2_droadoqx",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "unabashed_nuance",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_7i0gny/styles/profileIcon_snoo9376ef2d-554a-4ce3-a877-551ef3ef4419-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c28f534ab54d49da5fcc71434c98e77c50b8e017"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/9376ef2d-554a-4ce3-a877-551ef3ef4419.png"
+        }
+       },
+       "content": {
+        "markdown": "It is more what you do with the data. \n\nIf you stare at it and do nothing, then it is a source of anxiety. \n\nIf you analyze it and take action based on insights gained from the data then it can be helpful. ",
+        "preview": "It is more what you do with the data. If you stare at it and do nothing, then it is a source of anxiety. If you analyze it and take action based on insights gained from the data then it can be helpful.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It is more what you do with the data.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you stare at it and do nothing, then it is a source of anxiety.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you analyze it and take action based on insights gained from the data then it can be helpful.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-12T11:05:52.785000+0000",
+       "id": "t1_olckxg8",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olckxg8/",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_t3ly8uk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "AvocadoYogi",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "This. There are a million things that can be reasons for poor sleep. Having data to draw on (in addition to how you feel) when you try something out can be helpful in knowing whether it made a difference.",
+        "preview": "This. There are a million things that can be reasons for poor sleep. Having data to draw on (in addition to how you feel) when you try something out can be helpful in knowing whether it made a difference.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"This. There are a million things that can be reasons for poor sleep. Having data to draw on (in addition to how you feel) when you try something out can be helpful in knowing whether it made a difference.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-12T12:13:45.649000+0000",
+       "id": "t1_olcvu4h",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olcvu4h/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_olckxg8"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_fdjubq/styles/profileIcon_4j3vqb6hpaof1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b84f26aaefbb18ecbb21f3c922e0991c0265ef12"
+        },
+        "id": "t2_1xd6xhfwfn",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "pnoe_analytics_",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_fdjubq/styles/profileIcon_4j3vqb6hpaof1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=33767f19975568605973249acf1401bc4818ea77"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Exactly. The value is in turning the data into a feedback loop. A bad sleep score by itself means nothing if you don’t change anything. But if it helps you connect the dots, late caffeine, alcohol, stress, room temperature, meal timing, inconsistent bedtime, then it becomes useful.",
+        "preview": "Exactly. The value is in turning the data into a feedback loop. A bad sleep score by itself means nothing if you don’t change anything. But if it helps you connect the dots, late caffeine, alcohol, stress, room temperature, meal timing, inconsistent bedtime, then it becomes useful.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Exactly. The value is in turning the data into a feedback loop. A bad sleep score by itself means nothing if you don\\u2019t change anything. But if it helps you connect the dots, late caffeine, alcohol, stress, room temperature, meal timing, inconsistent bedtime, then it becomes useful.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-12T17:08:13.708000+0000",
+       "id": "t1_olemk0i",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olemk0i/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_olckxg8"
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "createdAt": "2026-05-12T11:24:17.013000+0000",
+       "id": "t1_olcnptv",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": true,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olcnptv/",
+       "removedByCategory": "MODERATOR",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_6ajm9",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "LowFat_Brainstew",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "It's easy to be stressed by the info too, even though it's always been more useful than not for me, even just on the basis of sleep logging, emotions can get to me a little and I'm fairly even keel and learned to be very apathetic about my sleep. \n\nAlways remember to take the data with a grain of salt, they're pretty impressive trackers for what they are but I've caught definite errors and the sleep cycle stuff is a bit of a guessing game.",
+        "preview": "It's easy to be stressed by the info too, even though it's always been more useful than not for me, even just on the basis of sleep logging, emotions can get to me a little and I'm fairly even keel and learned to be very apathetic about my sleep. Always remember to take the data with a grain of salt",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It's easy to be stressed by the info too, even though it's always been more useful than not for me, even just on the basis of sleep logging, emotions can get to me a little and I'm fairly even keel and learned to be very apathetic about my sleep.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Always remember to take the data with a grain of salt, they're pretty impressive trackers for what they are but I've caught definite errors and the sleep cycle stuff is a bit of a guessing game.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-05-12T12:01:37.660000+0000",
+       "id": "t1_olctqtf",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olctqtf/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_olcnptv"
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_fdjubq/styles/profileIcon_4j3vqb6hpaof1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b84f26aaefbb18ecbb21f3c922e0991c0265ef12"
+        },
+        "id": "t2_1xd6xhfwfn",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "pnoe_analytics_",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_fdjubq/styles/profileIcon_4j3vqb6hpaof1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=33767f19975568605973249acf1401bc4818ea77"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Totally agree. The data should reduce uncertainty, not create a new source of stress. I think the healthiest use is looking at trends over weeks, not obsessing over one bad night’s score. If the tracking helps you spot patterns, alcohol, late meals, stress, sleep timing, possible sleep apnea, etc, it’s useful. If it just makes you anxious every morning, it probably defeats the purpose.",
+        "preview": "Totally agree. The data should reduce uncertainty, not create a new source of stress. I think the healthiest use is looking at trends over weeks, not obsessing over one bad night’s score. If the tracking helps you spot patterns, alcohol, late meals, stress, sleep timing, possible sleep apnea, etc, i",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Totally agree. The data should reduce uncertainty, not create a new source of stress. I think the healthiest use is looking at trends over weeks, not obsessing over one bad night\\u2019s score. If the tracking helps you spot patterns, alcohol, late meals, stress, sleep timing, possible sleep apnea, etc, it\\u2019s useful. If it just makes you anxious every morning, it probably defeats the purpose.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-12T17:07:31.985000+0000",
+       "id": "t1_olemecq",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olemecq/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_olcnptv"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_71e6h",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Sweeney1",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I would say CBTi programs yes. The rings and wearables themselves, less so. ",
+        "preview": "I would say CBTi programs yes. The rings and wearables themselves, less so.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I would say CBTi programs yes. The rings and wearables themselves, less so.\\u00a0\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-05-12T23:09:16.117000+0000",
+       "id": "t1_olgrcug",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olgrcug/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2kf0r2/styles/profileIcon_cuqomplizwif1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=732ca25f4a56cae9d28511da641f71bdfa310eb3"
+        },
+        "id": "t2_51zc8noi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "bliss-pete",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2kf0r2/styles/profileIcon_cuqomplizwif1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=a64a2cadf49afb142feef191aac86e37691f02f5"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "We have this strange idea that if we just knew more about our bodies, we'd be healthier. \n\nHowever, we've had bathroom scales for more than a century, and all the data and \"insights\" into healthy eating and exercise did nothing to prevent the obesity epidemic. \n\nSleep tracking itself is not useful. Not only because the data is highly inconsistent, but because even if you see a trend in the data, are you actually able to do anything about it?\n\nSleep regularity is now recognized as the predictor of morbidity, not sleep duration. Do you need a device to tell you if you are sleeping regularly? \n\nThe Neural Function of Sleep dictates how restorative and rejuvenating your sleep is. Not time. Even if your device said your Neural Function was low (it naturally declines as we age, gets impacted by stress, diet, etc etc) what would you do about it?\n\nNext generation wearables don't just track data. They directly affect your biology/physiology/neurology in real-time to improve health outcomes. \n\nI write about this on the Affectable Sleep blog if you're curious to know more about next-gen wearables or the Neural Function of Sleep.",
+        "preview": "We have this strange idea that if we just knew more about our bodies, we'd be healthier. However, we've had bathroom scales for more than a century, and all the data and \"insights\" into healthy eating and exercise did nothing to prevent the obesity epidemic. Sleep tracking itself is not useful. Not ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"We have this strange idea that if we just knew more about our bodies, we'd be healthier.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"However, we've had bathroom scales for more than a century, and all the data and \\\"insights\\\" into healthy eating and exercise did nothing to prevent the obesity epidemic.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Sleep tracking itself is not useful. Not only because the data is highly inconsistent, but because even if you see a trend in the data, are you actually able to do anything about it?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Sleep regularity is now recognized as the predictor of morbidity, not sleep duration. Do you need a device to tell you if you are sleeping regularly?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The Neural Function of Sleep dictates how restorative and rejuvenating your sleep is. Not time. Even if your device said your Neural Function was low (it naturally declines as we age, gets impacted by stress, diet, etc etc) what would you do about it?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Next generation wearables don't just track data. They directly affect your biology/physiology/neurology in real-time to improve health outcomes.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I write about this on the Affectable Sleep blog if you're curious to know more about next-gen wearables or the Neural Function of Sleep.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-13T01:27:58.821000+0000",
+       "id": "t1_olhggns",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleep/comments/1tay1y9/is_sleep_tracking_actually_useful_or_just_another/olhggns/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "more": {
+       "count": 2,
+       "cursor": "commenttree:6cabf0ed,::0:ex:(b]^A8:$c:0$o)VI@\"LJ*",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1tay1y9",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2qpyn",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "sleep",
+    "prefixedName": "r/sleep"
+   },
+   "title": "Is sleep tracking actually useful, or just another source of anxiety?"
+  }
+ }
+}

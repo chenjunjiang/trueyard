@@ -1,0 +1,572 @@
+[
+  {
+    "index": 1,
+    "input_file": "yard_01.jpg",
+    "output_file": "yard_01_after.jpg",
+    "subreddit": "brick-house",
+    "title": "Clarence O. Howard House, Buffalo, New York - 20220421.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 25.93,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 2,
+    "input_file": "yard_02.jpg",
+    "output_file": "yard_02_after.jpg",
+    "subreddit": "brick-house",
+    "title": "Dowling House in Lawrenceburg.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1064",
+    "status": "ok",
+    "latency_s": 22.67,
+    "out_dims": "2624x1744",
+    "api_size": "2624x1744",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 17876,
+      "total_tokens": 17876
+    }
+  },
+  {
+    "index": 3,
+    "input_file": "yard_03.jpg",
+    "output_file": "yard_03_after.jpg",
+    "subreddit": "brick-house",
+    "title": "Elbridge Farwell House, Cheektowaga, New York - 20211216.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x960",
+    "status": "ok",
+    "latency_s": 20.23,
+    "out_dims": "2640x1584",
+    "api_size": "2640x1584",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16335,
+      "total_tokens": 16335
+    }
+  },
+  {
+    "index": 4,
+    "input_file": "yard_04.jpg",
+    "output_file": "yard_04_after.jpg",
+    "subreddit": "brick-house",
+    "title": "Grover-Chambers House -- Galveston.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1333",
+    "status": "ok",
+    "latency_s": 25.45,
+    "out_dims": "2208x1840",
+    "api_size": "2208x1840",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 15870,
+      "total_tokens": 15870
+    }
+  },
+  {
+    "index": 5,
+    "input_file": "yard_05.jpg",
+    "output_file": "yard_05_after.jpg",
+    "subreddit": "backyard-patio",
+    "title": "2023-09-17 Backyard of 35b Nino Ramishvili Street.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x931",
+    "status": "ok",
+    "latency_s": 23.09,
+    "out_dims": "2640x1536",
+    "api_size": "2640x1536",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 15840,
+      "total_tokens": 15840
+    }
+  },
+  {
+    "index": 6,
+    "input_file": "yard_06.jpg",
+    "output_file": "yard_06_after.jpg",
+    "subreddit": "backyard-patio",
+    "title": "Backyard Patio Brick Townhouse Hancock Village Brookline Town Massachusetts New England.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 23.41,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 7,
+    "input_file": "yard_07.jpg",
+    "output_file": "yard_07_after.jpg",
+    "subreddit": "backyard-patio",
+    "title": "Backyard Patio Brick Townhouse Hancock Village Chestnut Hill Brookline Town Massachusetts New England.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 26.3,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 8,
+    "input_file": "yard_08.jpg",
+    "output_file": "yard_08_after.jpg",
+    "subreddit": "backyard-patio",
+    "title": "Backyard Patio Hancock Village Brookline Town Massachusetts New England.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 22.86,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 9,
+    "input_file": "yard_09.jpg",
+    "output_file": "yard_09_after.jpg",
+    "subreddit": "backyard-deck",
+    "title": "Backyard (364514284).jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1066",
+    "status": "ok",
+    "latency_s": 20.08,
+    "out_dims": "2496x1664",
+    "api_size": "2496x1664",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16224,
+      "total_tokens": 16224
+    }
+  },
+  {
+    "index": 10,
+    "input_file": "yard_10.jpg",
+    "output_file": "yard_10_after.jpg",
+    "subreddit": "backyard-deck",
+    "title": "Backyard deck.JPG",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 19.35,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 11,
+    "input_file": "yard_11.jpg",
+    "output_file": "yard_11_after.jpg",
+    "subreddit": "backyard-deck",
+    "title": "Brick Wall With a Basketball Hoop and Backyard Deck in Prospect Heights, Brooklyn, New York City (MV-NYC-0124).jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1066",
+    "status": "ok",
+    "latency_s": 19.47,
+    "out_dims": "2496x1664",
+    "api_size": "2496x1664",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16224,
+      "total_tokens": 16224
+    }
+  },
+  {
+    "index": 12,
+    "input_file": "yard_12.jpg",
+    "output_file": "yard_12_after.jpg",
+    "subreddit": "front-yard",
+    "title": "774 Redbud Lane Greenwood Indiana.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1082",
+    "status": "ok",
+    "latency_s": 23.5,
+    "out_dims": "2368x1600",
+    "api_size": "2368x1600",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 14800,
+      "total_tokens": 14800
+    }
+  },
+  {
+    "index": 13,
+    "input_file": "yard_13.jpg",
+    "output_file": "yard_13_after.jpg",
+    "subreddit": "front-yard",
+    "title": "Front yard garden, Los Angeles.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 28.49,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 14,
+    "input_file": "yard_14.jpg",
+    "output_file": "yard_14_after.jpg",
+    "subreddit": "front-yard",
+    "title": "House and the front yard in Blairgowrie, Victoria 03.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1200x1600",
+    "status": "ok",
+    "latency_s": 25.59,
+    "out_dims": "1776x2368",
+    "api_size": "1776x2368",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 15,
+    "input_file": "yard_15.jpg",
+    "output_file": "yard_15_after.jpg",
+    "subreddit": "front-yard",
+    "title": "House and the front yard in Blairgowrie, Victoria 04.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 18.8,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 16,
+    "input_file": "yard_16.jpg",
+    "output_file": "yard_16_after.jpg",
+    "subreddit": "front-yard",
+    "title": "House and the front yard in Blairgowrie, Victoria 09.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 23.74,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 17,
+    "input_file": "yard_17.jpg",
+    "output_file": "yard_17_after.jpg",
+    "subreddit": "backyard-lawn",
+    "title": "Autumn backyard in Kleinburg (15807322738).jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 29.63,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 18,
+    "input_file": "yard_18.jpg",
+    "output_file": "yard_18_after.jpg",
+    "subreddit": "backyard-lawn",
+    "title": "Backyard Lawn Trees Hancock Village Brookline Town Massachusetts New England.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 24.77,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 19,
+    "input_file": "yard_19.jpg",
+    "output_file": "yard_19_after.jpg",
+    "subreddit": "backyard-lawn",
+    "title": "Backyard Lawn Trees Hancock Village Brookline town Massachusetts New England.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 22.48,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 20,
+    "input_file": "yard_20.jpg",
+    "output_file": "yard_20_after.jpg",
+    "subreddit": "backyard-fence",
+    "title": "Backyard (565991863).jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1066",
+    "status": "ok",
+    "latency_s": 23.09,
+    "out_dims": "2496x1664",
+    "api_size": "2496x1664",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16224,
+      "total_tokens": 16224
+    }
+  },
+  {
+    "index": 21,
+    "input_file": "yard_21.jpg",
+    "output_file": "yard_21_after.jpg",
+    "subreddit": "backyard-fence",
+    "title": "Backyard Jam-N-Soak NOLA.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1044",
+    "status": "ok",
+    "latency_s": 19.56,
+    "out_dims": "2624x1712",
+    "api_size": "2624x1712",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 17548,
+      "total_tokens": 17548
+    }
+  },
+  {
+    "index": 22,
+    "input_file": "yard_22.jpg",
+    "output_file": "yard_22_after.jpg",
+    "subreddit": "backyard-fence",
+    "title": "Backyard Nature Jackrabbits (13974803400).jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 25.8,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 23,
+    "input_file": "yard_23.jpg",
+    "output_file": "yard_23_after.jpg",
+    "subreddit": "house-lawn",
+    "title": "11 & 12 Beach Lawn, Waterloo (Hapwood House).jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1017",
+    "status": "ok",
+    "latency_s": 26.81,
+    "out_dims": "2592x1648",
+    "api_size": "2592x1648",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16686,
+      "total_tokens": 16686
+    }
+  },
+  {
+    "index": 24,
+    "input_file": "yard_24.jpg",
+    "output_file": "yard_24_after.jpg",
+    "subreddit": "house-lawn",
+    "title": "2026-10-12 White House South Lawn from the Washington Monument.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1566",
+    "status": "ok",
+    "latency_s": 25.45,
+    "out_dims": "2160x2112",
+    "api_size": "2160x2112",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 17820,
+      "total_tokens": 17820
+    }
+  },
+  {
+    "index": 25,
+    "input_file": "yard_25.jpg",
+    "output_file": "yard_25_after.jpg",
+    "subreddit": "house-lawn",
+    "title": "Lawn, House at 6 Glade Place.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1066",
+    "status": "ok",
+    "latency_s": 20.09,
+    "out_dims": "2496x1664",
+    "api_size": "2496x1664",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16224,
+      "total_tokens": 16224
+    }
+  },
+  {
+    "index": 26,
+    "input_file": "yard_26.jpg",
+    "output_file": "yard_26_after.jpg",
+    "subreddit": "bungalow-house",
+    "title": "1960s Bungalow House in Calgary community of Bonavista Downs.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1200x1600",
+    "status": "ok",
+    "latency_s": 19.58,
+    "out_dims": "1776x2368",
+    "api_size": "1776x2368",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 27,
+    "input_file": "yard_27.jpg",
+    "output_file": "yard_27_after.jpg",
+    "subreddit": "bungalow-house",
+    "title": "Bungalow.jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 24.02,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  },
+  {
+    "index": 28,
+    "input_file": "yard_28.jpg",
+    "output_file": "yard_28_after.jpg",
+    "subreddit": "bungalow-house",
+    "title": "Row of five red wooden bungalows on stilts with terraces and steep roofs Otherside guesthouse Vang Vieng Laos.jpg",
+    "style": "Modern Low-Maintenance American Backyard",
+    "in_dims": "1600x1000",
+    "status": "ok",
+    "latency_s": 22.79,
+    "out_dims": "2560x1600",
+    "api_size": "2560x1600",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16000,
+      "total_tokens": 16000
+    }
+  },
+  {
+    "index": 29,
+    "input_file": "yard_29.jpg",
+    "output_file": "yard_29_after.jpg",
+    "subreddit": "porch-lawn",
+    "title": "Andrew Eshelman House aka Birch Lawn, Clarence, New York - 20201005.jpg",
+    "style": "Cottage Garden & Native Perennials",
+    "in_dims": "1600x1600",
+    "status": "ok",
+    "latency_s": 19.32,
+    "out_dims": "2048x2048",
+    "api_size": "2048x2048",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16384,
+      "total_tokens": 16384
+    }
+  },
+  {
+    "index": 30,
+    "input_file": "yard_30.jpg",
+    "output_file": "yard_30_after.jpg",
+    "subreddit": "porch-lawn",
+    "title": "Attractive Residences, Stratford, Ontario (21651427068).jpg",
+    "style": "Warm Entertaining Patio & Drought-Tolerant Yard",
+    "in_dims": "1600x1200",
+    "status": "ok",
+    "latency_s": 24.83,
+    "out_dims": "2368x1776",
+    "api_size": "2368x1776",
+    "usage": {
+      "input_images": 1,
+      "generated_images": 1,
+      "output_tokens": 16428,
+      "total_tokens": 16428
+    }
+  }
+]

@@ -1,0 +1,953 @@
+{
+ "code": 200,
+ "request_id": "18071757-a197-4be2-9441-e2637e494593",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:48:17",
+ "time_stamp": 1797850097,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/18071757-a197-4be2-9441-e2637e494593?sign=d0782df39aa8ccadd6e68128436dd21b3c197356aafa2558bc5f2967efd491af",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "subreddit:buildinpublic gamified sleep app",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_6kee30/styles/profileIcon_e4aeft5ey0nh1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ddde4d988fbd8f1729a21843e9c9865d7b575ead"
+      },
+      "id": "t2_oyggdodo",
+      "name": "Whole_Reindeer2164",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_6kee30/styles/profileIcon_e4aeft5ey0nh1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=a9d58251f081f5846e52adf0c9732761734b32af"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 6,
+     "content": {
+      "markdown": "Hi all. Would you play games in order to unlock potential networking contacts?\n\nI created LUKE [www.lukewarm.us](http://www.lukewarm.us) a networking platform that leverages games in order to break the ice.\n\nFor example, I honestly think that the hardest part of job search isn't the application. It is making a warm connection. Cold outreach feels awkward, and most requests go unanswered.  \n  \nWhat if we made it simpler and used a game to break the ice? I built a tool that lets you play a short game, and passing it unlocks people who passed the same game, ranked by whether they work at the companies you are targeting.\n\nIf interested, please check it out, fill out a quick anonymous onboarding and provide feedback via the \"Feedback\" button. Really appreciate your input. Thank you!!"
+     },
+     "createdAt": "2026-10-11T04:56:57.907000+0000",
+     "domain": "self.buildinpublic",
+     "id": "t3_1x2zddz",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.973557+0000",
+      "url": "https://www.reddit.com/r/buildinpublic/comments/1x2zddz/gamified_networking_app/"
+     },
+     "permalink": "/r/buildinpublic/comments/1x2zddz/gamified_networking_app/",
+     "postTitle": "Gamified Networking App",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/buildinpublic/comments/1x2zddz/gamified_networking_app/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/525549e7-d05a-4f25-a73e-5cb45453cf70-headshot.png?width=50&height=50&auto=webp&s=8f4de26f4d2fafc35a77a31ea968cf634a2f6f7e"
+      },
+      "id": "t2_81j3gan9",
+      "name": "RamyGomaa",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/525549e7-d05a-4f25-a73e-5cb45453cf70-headshot.png?auto=webp&s=a5aea140dc6b506ec6731ddae9bc121cb0ae7cf7"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/525549e7-d05a-4f25-a73e-5cb45453cf70.png"
+      }
+     },
+     "commentCount": 15,
+     "content": {
+      "markdown": "So, I'm trying to cope here. \n\nMy app has around 33 reviews on Google Play with a 4.9 rating, and 10 ratings on the App Store with a 4.6.\n\nThe moment I saw that 1-star rating on iOS, my heart dropped a little.\n\nWhere did that come from? Was it spam? Someone having a terrible experience? Did something break?\n\nAnd I couldn't understand why someone would give an app a 1-star rating without even leaving a comment, especially when it has a pretty generous free tier.\n\nSo I decided to dig deeper.\n\nI checked the country the rating came from, looked at the user sessions and analytics from that region, and managed to identify what I believe was the user's journey.\n\nA little context: FirstPage is a gamified reading app that helps you build a reading habit. It also has an optional app-blocking feature that keeps distracting apps locked until you reach your reading goal.\n\nMy review prompt isn't shown during onboarding. I intentionally wait until users have experienced the app and reached their first little milestone: going from a 0-day streak to a 1-day streak. It's supposed to be a happy moment worth celebrating.\n\nBut here's what happened.\n\nThis particular user hit one of the free-tier limitations **right before reaching that first streak milestone**.\n\nAnd I suspect that frustration carried over into the rating. Maybe the user wasn't unhappy with the app itself, but simply frustrated by hitting a limitation.\n\nIt was a little frustrating to discover, but it also taught me something important.\n\n**Don't ask users for a review immediately after they've experienced friction.**\n\nI'm now adding a small mechanism:\n\n* If a user hits a free-tier limitation, I'll delay the review prompt by 30 minutes.\n* Instead of showing it at the next available opportunity, I'll wait for another positive moment in their journey.\n\nIt's a small change, but one I probably wouldn't have thought about without that 1-star rating.\n\nAnd if you're curious, here's the app: [tryfirstpage.app](http://tryfirstpage.app)"
+     },
+     "createdAt": "2026-12-06T10:32:08.773000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1ye7343",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "brzc5nps2x5i1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 64,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=320&auto=webp&s=d8abf891d6dc4670610d1ed9313713aecf4edc50"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 43,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=216&auto=webp&s=9efd228eab2ffb24ec997ab3409991378e79357a"
+       },
+       "small": {
+        "dimensions": {
+         "height": 21,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=108&auto=webp&s=36032773ac470d390e0d5a11dae187c82f692d66"
+       },
+       "source": {
+        "dimensions": {
+         "height": 224,
+         "width": 1103
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?auto=webp&s=4c2f08503b3f9b00ac4e27a62c59e46210912b38"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 129,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=640&auto=webp&s=d871c2031890af1b390319f3455f0fd3395dd01f"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 194,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=960&auto=webp&s=c87e764bbb262a2d1d890c24bb316779ed15d87a"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 219,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=1080&auto=webp&s=91fe7fda629a5eec5fd814802e3529bc7f7961d0"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.973654+0000",
+      "url": "https://i.redd.it/brzc5nps2x5i1.png"
+     },
+     "permalink": "/r/buildinpublic/comments/1ye7343/i_got_my_first_1star_review_ever_on_my_app_and/",
+     "postHint": "IMAGE",
+     "postTitle": "I got my first 1-star review ever on my app. And it's devastating, but I learned a valuable lesson",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 28,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/brzc5nps2x5i1.png?width=140&height=28&auto=webp&s=85e1fdc3aa9ae408a0d32e5cf8342aedb075735e"
+     },
+     "upvoteRatio": 0.3333333333333333,
+     "url": "https://i.redd.it/brzc5nps2x5i1.png"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_2f4lr3ynnp",
+      "name": "Successful-Log-6529"
+     },
+     "commentCount": 3,
+     "content": {
+      "markdown": "Shipped **Limit Breaker**, a gamified focus/blocker app, almost a month ago. Did a Reddit push and saw real numbers move: 9.46K impressions, 589 store listing visitors, 44 install clicks.\n\nThen I checked 7-day retention: **2 users.**\n\nThat was a gut check. Traffic wasn't the problem — something after install was killing it. So I went through my own onboarding as a brand-new user would, and found the issue immediately: 5 steps (signup, name, gender, exact age, \"how did you hear about us\") before anyone saw a single second of the actual app. Someone installs because the store listing promised an RPG, and instead gets a registration form.\n\n**What I did:**\n\n* Cut the age question and \"how did you hear about us\" entirely — neither served the user, only my own curiosity\n* Kept gender, since it's tied into existing title/achievement content, not just for the sake of asking\n* New onboarding: signup → name → gender → straight into the app\n\nHaven't had time to measure the retention impact yet, but the logic seems obvious in hindsight — I was gating access to the exact thing I was promoting, before anyone got to see it.\n\nPlay Store if curious: [https://play.google.com/store/apps/details?id=com.aistudio.limitbreaker.fntslg](https://play.google.com/store/apps/details?id=com.aistudio.limitbreaker.fntslg)\n\nAnyone else catch something similarly dumb-in-hindsight after their first real batch of users?"
+     },
+     "createdAt": "2026-09-15T11:14:18.695000+0000",
+     "domain": "self.buildinpublic",
+     "id": "t3_1wgxfgm",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "z2ycEme_3KkGR23-iqvXAgeiIpGGxfn2zKZtkct_aOk",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 320,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/z2ycEme_3KkGR23-iqvXAgeiIpGGxfn2zKZtkct_aOk.png?width=320&auto=webp&s=7cc7b5d50ca75d6713351254e2d139838dc48759"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 216,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/z2ycEme_3KkGR23-iqvXAgeiIpGGxfn2zKZtkct_aOk.png?width=216&auto=webp&s=44107145bc41af2a2283c4e7bd59276a4dd813dc"
+       },
+       "small": {
+        "dimensions": {
+         "height": 108,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/z2ycEme_3KkGR23-iqvXAgeiIpGGxfn2zKZtkct_aOk.png?width=108&auto=webp&s=26cd02b4812b8e6bceed5e2f5ea7b92afda87bdc"
+       },
+       "source": {
+        "dimensions": {
+         "height": 512,
+         "width": 512
+        },
+        "url": "https://external-preview.redd.it/z2ycEme_3KkGR23-iqvXAgeiIpGGxfn2zKZtkct_aOk.png?auto=webp&s=5baf0115e9aac0f2ae382b420cf54c265a80bf30"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.973742+0000",
+      "url": "https://www.reddit.com/r/buildinpublic/comments/1wgxfgm/launched_my_app_got_installs_then_found_out_why/"
+     },
+     "permalink": "/r/buildinpublic/comments/1wgxfgm/launched_my_app_got_installs_then_found_out_why/",
+     "postHint": "SELF",
+     "postTitle": "Launched my app, got installs, then found out why nobody stuck around",
+     "score": 2,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/buildinpublic/comments/1wgxfgm/launched_my_app_got_installs_then_found_out_why/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "id": "t2_txpzr7dx",
+      "name": "Efficient-Age8725",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 49,
+     "content": {
+      "markdown": "Hey everyone,\n\nSmall milestone but I’m pretty hyped: I just got my first paying user on my app **Habitum**, a gamified habit tracker.\n\nIt’s my first app, first side project, and first time building in public. Seeing a stranger actually pay for something I coded is a good dopamine shot.\n\n**The Pitch:** The idea is simple: Turn your life into a video game. You track habits, gain XP, build streaks, and level up in 4 life areas (Body, Mind, Heart, Will).\n\nI built it because I found most trackers either too \"spreadsheet-like\" or too cluttered. I wanted something clean and premium, without the heavy pixel-art style you see in apps like Habitica.\n\n**The Tech Stack:**\n\n* **Frontend:** Expo + React Native\n* **State:** Zustand (local storage only for now, no backedn)\n* **Payments:** RevenueCat\n\n**What I learned (Marketing/Growth):**\n\nI started by posting daily devlogs on [Instagram](https://www.instagram.com/kierandev_/) and [TikTok](https://www.tiktok.com/@kierandev_).\n\n* **Pros:** 1,000 downloads in the first month and a small Discord community for beta testing.\n* **Cons:** It’s exhausting and time-consuming. Recording and editing videos really slowed down my dev speed. Also, views have been stagnating lately on social media, which is honestly pretty discouraging after all that effort. I’m not sure I’d recommend doing daily devlogs that early.\n\n**Current Status:**\n\n* Premium launched 2 days ago (1.99e / month or 14.99e / year).\n* First paid user today (exclusive lifetime offer for launch, priced at 39.99) 🎉\n* Manual work only (no AI slop or vibe coded, though Claude code helped with some tricky features 😅).\n\nSince this is my first real project, I’d genuinely love any feedback — UI/UX, tech, or even marketing tips.\n\n**Links:**\n\n* iOS: [https://apps.apple.com/fr/app/habit-tracker-habitum/id6756134779](https://apps.apple.com/fr/app/habit-tracker-habitum/id6756134779)\n* Android: [https://play.google.com/store/apps/details?id=com.kilelx.habitum](https://play.google.com/store/apps/details?id=com.kilelx.habitum)\n\nThanks for reading! 🙏"
+     },
+     "createdAt": "2026-03-07T17:19:42.326000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1rnfk2y",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "80045dbipnng1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 693,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?width=320&auto=webp&s=7fe3a33a384649138d92b3015ae568de241baf46"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 468,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?width=216&auto=webp&s=37e9249b420c36160b2a80832eefb6a7d14c9593"
+       },
+       "small": {
+        "dimensions": {
+         "height": 234,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?width=108&auto=webp&s=0f14c4c0e0efd17b239b1989ef6a41746866ba04"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2556,
+         "width": 1179
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?auto=webp&s=ab61d4120919ace7263118ae563d97db3eb5296a"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1387,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?width=640&auto=webp&s=0eb893954aee12cdd62a8af920c37cd10c7469d9"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 2081,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?width=960&auto=webp&s=50df16d5ec86f442c4d6f915eccf9a31e203060f"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 2341,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/80045dbipnng1.png?width=1080&auto=webp&s=049a99373dccd6c656c2e2f9a555513bfb11a6f6"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.973847+0000",
+      "url": "https://i.redd.it/80045dbipnng1.png"
+     },
+     "permalink": "/r/buildinpublic/comments/1rnfk2y/my_first_app_just_got_its_first_paying_user/",
+     "postHint": "IMAGE",
+     "postTitle": "My first app just got its first paying user 🥳",
+     "score": 74,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/80045dbipnng1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=2d5a642bb5eaed3c230dc0f1bec5f5e2e42fbe37"
+     },
+     "upvoteRatio": 0.9625,
+     "url": "https://i.redd.it/80045dbipnng1.png"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_27iq39ry9m",
+      "name": "ActiveElectrical3193"
+     },
+     "commentCount": 0,
+     "content": {
+      "markdown": "Play Store: [https://play.google.com/store/apps/details?id=com.aktarstudio.taskpia](https://play.google.com/store/apps/details?id=com.aktarstudio.taskpia) "
+     },
+     "createdAt": "2026-06-15T13:30:19.297000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1u6goif",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "ad7ui0xv7g7h1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 376,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=320&auto=webp&s=01ef262f209d330f4323ef9633dae6d4282a16e7"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 254,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=216&auto=webp&s=2c1ef0a5a9f60b7beff39f544c5c1412b83e02e2"
+       },
+       "small": {
+        "dimensions": {
+         "height": 127,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=108&auto=webp&s=6d219fd2abcd54d3bc299cb9c05ed296a0859ac5"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1272,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?auto=webp&s=3a42173e130e2c417e635020d9b6cbcbfba73a31"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 753,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=640&auto=webp&s=1889d273084f8f1615fc620679378dd77d9a438a"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 1130,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=960&auto=webp&s=39f25ca931a6ded80a71bd71b152e4182a5ec3b5"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 1272,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=1080&auto=webp&s=8880bc3364dee1c6ca9a750fa2e1840df5765846"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.973960+0000",
+      "url": "https://i.redd.it/ad7ui0xv7g7h1.jpeg"
+     },
+     "permalink": "/r/buildinpublic/comments/1u6goif/i_made_a_gamified_focus_app/",
+     "postHint": "IMAGE",
+     "postTitle": "I made a gamified focus app",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/ad7ui0xv7g7h1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=72185f21105508b36df3b0f12e0b48d829539939"
+     },
+     "upvoteRatio": 1,
+     "url": "https://i.redd.it/ad7ui0xv7g7h1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+      },
+      "id": "t2_1h63tfq1fw",
+      "name": "StrengthClan",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "Hi guys, I’ve been building a gamified fitness app for a while and finally launched the polished app a few days ago. I was so stuck on making it “perfect” which delayed it ALOT. Don’t do what I did, your app will never be perfect just launch and improve as you go. \n\nI got comfortable with telling people “oh yeh I’m still working on development, haven’t started marketing yet” so there was no pressure yet to actually get downloads. I was scared of finding out if this whole thing was a good idea with a bunch of friends and family watching. You just have to rip the band aid and try your hardest who cares what other people think.\n\nI’m going to be sharing my journey and hopefully learn more as I go.\n\n\\#buildinpublic"
+     },
+     "createdAt": "2026-05-25T03:31:44.705000+0000",
+     "domain": "i.redd.it",
+     "editedAt": "2026-05-25T03:37:55.315000+0000",
+     "id": "t3_1tmx4gj",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "h7tjtje2e73h1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 319,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=320&auto=webp&s=5e1e463ea6cb9b8113d331f7e81bcf905da20bae"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 215,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=216&auto=webp&s=81bca3f72920f22d1dc8a80e8230deb3112758a7"
+       },
+       "small": {
+        "dimensions": {
+         "height": 107,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=108&auto=webp&s=6ac2f37aae33f361f9683fcfca5d30dabb72472d"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2728,
+         "width": 2732
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?auto=webp&s=bf41f70e0c4240615c52e578f2f4691d1cb623c5"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 639,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=640&auto=webp&s=df0738d0fa3f6054f17ecef2a08a22a1b8da3670"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 958,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=960&auto=webp&s=d50777bc45707af95b17a8387d9505f7a92184b6"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 1078,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=1080&auto=webp&s=5486f0a39a7045e68c83598fe177496ecea6d2de"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.974054+0000",
+      "url": "https://i.redd.it/h7tjtje2e73h1.jpeg"
+     },
+     "permalink": "/r/buildinpublic/comments/1tmx4gj/finally_launched_my_app/",
+     "postHint": "IMAGE",
+     "postTitle": "Finally launched my app",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 139,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/h7tjtje2e73h1.jpeg?width=140&height=139&auto=webp&s=5169b687f5fa9c5b0bc1818267fa679ca04a1e07"
+     },
+     "upvoteRatio": 1,
+     "url": "https://i.redd.it/h7tjtje2e73h1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_949bpktl",
+      "name": "Professional-Box8745",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "My web app [www.habithub.co](https://www.habithub.co) is a virtual running community based around bespoke monthly running games that keep people consistent with their running and allow you access to our community chats \n\nAnd this week I opened up subscriptions to our monthly games \n\nAnd I know it’s not much, but this is the first time any of my projects has been making any MRR and I’m over the moon \n\nNow I know the concept works I’m going to double down on marketing \n\nHopefully the next update has more good news "
+     },
+     "createdAt": "2026-07-02T10:38:50.704000+0000",
+     "domain": "reddit.com",
+     "gallery": {
+      "items": [
+       {
+        "id": "980287793",
+        "media": {
+         "height": 2532,
+         "id": "fmrej3lwosah1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=320&auto=webp&s=3530fba4ce714a03bbcef485451d13bcff7b8d33"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=216&auto=webp&s=319ab8e5ac4e86407edbb79b30b2b1c59a552062"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=108&auto=webp&s=6d1c593362c9a774c4fcb33b87034bc9aa961ffc"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/fmrej3lwosah1.jpg",
+         "userId": "t2_949bpktl",
+         "width": 1170,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=640&auto=webp&s=6468419bbe6e393040f5e70c5612c6e726bdba97"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2077,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=960&auto=webp&s=4e56d777c037c59d9eff01f33ca1a6d6a58ec623"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2337,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=1080&auto=webp&s=c036f72f99dad18608e1d0a14153a86dab436278"
+         }
+        }
+       },
+       {
+        "id": "980287794",
+        "media": {
+         "height": 2075,
+         "id": "yvjtu2lwosah1",
+         "large": {
+          "dimensions": {
+           "height": 567,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/yvjtu2lwosah1.jpg?width=320&auto=webp&s=7704049c0de95899d098980b4c67beeda105f067"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 383,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/yvjtu2lwosah1.jpg?width=216&auto=webp&s=716623e5403d08bcc0c249c1ef808587e031fb8d"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 191,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/yvjtu2lwosah1.jpg?width=108&auto=webp&s=243c5451e99c4e9918c0c3f435adde6c008fe6dc"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/yvjtu2lwosah1.jpg",
+         "userId": "t2_949bpktl",
+         "width": 1170,
+         "xlarge": {
+          "dimensions": {
+           "height": 1135,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/yvjtu2lwosah1.jpg?width=640&auto=webp&s=15e1ccb4efb1e72f7a0113aec017a05083062cf4"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1702,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/yvjtu2lwosah1.jpg?width=960&auto=webp&s=52dc2d0b2b2215b29fa121b6bee1b1fce619b90b"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1915,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/yvjtu2lwosah1.jpg?width=1080&auto=webp&s=7bf170c3e53f4d8b3f3a3bed6bfba19dec358496"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1ulemz6",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-21T15:48:16.974065+0000",
+      "url": "https://www.reddit.com/gallery/1ulemz6"
+     },
+     "permalink": "/r/buildinpublic/comments/1ulemz6/week_4_of_building_my_gamified_virtual_running/",
+     "postTitle": "Week 4 of building my gamified virtual running community & app - we’ve started making money!",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 139734,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/fmrej3lwosah1.jpg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=ccc72f2a722ee069a9d6088090266b47aa2aabe5"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/gallery/1ulemz6"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfdXh0c191bml0XCI6XCIwXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ==",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

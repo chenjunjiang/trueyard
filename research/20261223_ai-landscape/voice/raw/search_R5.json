@@ -1,0 +1,644 @@
+{
+ "code": 200,
+ "request_id": "ab675edd-d78c-4934-8823-7cb5884d7698",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:25",
+ "time_stamp": 1797999925,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/ab675edd-d78c-4934-8823-7cb5884d7698?sign=7cbc4aaf560eb38bbdb8e1ce59eb4eac248ed68f7da8110563e9b8a9c5512f16",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "landscape design app",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_epvrzwei",
+      "name": "Cookiebunny3",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 25,
+     "content": {
+      "markdown": "Does anyone use a free program or website they like to play around with landscape design ideas for our new yard? We’d like to stay away from AI. Thanks!\n\nETA- thanks for all the resources! I never expected there to be so many.   \nI’ll check some out and see if my husband and I can get on the same page for what we want the yard to look like before we get our hands in the dirt. "
+     },
+     "createdAt": "2026-07-16T02:32:13.817000+0000",
+     "domain": "i.redd.it",
+     "editedAt": "2026-07-16T22:42:51.641000+0000",
+     "id": "t3_1uxq688",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "pgysxppu6idh1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 265,
+         "width": 320
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?width=320&auto=webp&s=87ce6816b57cac064757c813ea1ee1dacdf2a33d"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 179,
+         "width": 216
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?width=216&auto=webp&s=1849f382448c7217dcd124c5737dbf71ba8aa577"
+       },
+       "small": {
+        "dimensions": {
+         "height": 89,
+         "width": 108
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?width=108&auto=webp&s=803988edbf9622804d7fb106ad4b76a4d566ca88"
+       },
+       "source": {
+        "dimensions": {
+         "height": 971,
+         "width": 1170
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?auto=webp&s=2798b6709eee2a8380d2ca7916042f2fd6137e65"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 531,
+         "width": 640
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?width=640&auto=webp&s=d62e2a18a05c82bfe27792534bee8208edd67968"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 796,
+         "width": 960
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?width=960&auto=webp&s=9d3dc5ac9ef35c71a2591e2a76f466c9346ac238"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 896,
+         "width": 1080
+        },
+        "url": "https://cf.preview.redd.it/pgysxppu6idh1.jpeg?width=1080&auto=webp&s=f45a1a241ce2b98e2dab2688501e0bc8a0e252f3"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.375088+0000",
+      "url": "https://i.redd.it/pgysxppu6idh1.jpeg"
+     },
+     "permalink": "/r/landscaping/comments/1uxq688/landscape_design_website_or_program/",
+     "postHint": "IMAGE",
+     "postTitle": "Landscape design website or program?",
+     "score": 83,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 116,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/pgysxppu6idh1.jpeg?width=140&height=116&auto=webp&s=15070b6170de0688b06e72e3c98abfd15f9ef3b6"
+     },
+     "upvoteRatio": 0.9662921348314607,
+     "url": "https://i.redd.it/pgysxppu6idh1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_i4yw75dc",
+      "name": "Ma23peas",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 20,
+     "content": {
+      "markdown": "I have to present my landscape plans (new construction) to an architectural review board- my drawings are on grid paper and in pen- they want blueprints style- just not hand drawn. I've used Canva and similar apps- just need ideas to get these completed. \nThanks!"
+     },
+     "createdAt": "2025-11-15T00:36:38.188000+0000",
+     "domain": "self.landscaping",
+     "id": "t3_1oxdmpa",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.375182+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/1oxdmpa/any_good_landscaping_design_apps/"
+     },
+     "permalink": "/r/landscaping/comments/1oxdmpa/any_good_landscaping_design_apps/",
+     "postTitle": "Any good landscaping design apps?",
+     "score": 3,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/landscaping/comments/1oxdmpa/any_good_landscaping_design_apps/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_9j0x69/styles/profileIcon_snoob3303aab-9dd0-42b6-ae17-5d5f607c916c-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3698a8a65ec7a23789f68108d5320bdf7fddf5fb"
+      },
+      "id": "t2_l6007acem",
+      "name": "GardenEssence",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_9j0x69/styles/profileIcon_snoob3303aab-9dd0-42b6-ae17-5d5f607c916c-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=3da59f8778514e41a8003120f431b4f2aa5430c5"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/b3303aab-9dd0-42b6-ae17-5d5f607c916c.png"
+      }
+     },
+     "commentCount": 10,
+     "content": {
+      "markdown": "I would like to design the landscaping around my house and be able to place trees, shrubs, and flowers. Bonus points if I could see the care requirements for the plants. \n\nWhat app do you recommend? iScape looks great but not sure I can justify the annual subscription cost."
+     },
+     "createdAt": "2026-12-13T13:37:29.820000+0000",
+     "domain": "self.landscaping",
+     "flair": {
+      "template": {
+       "backgroundColor": "#ECE237",
+       "id": "cdd2bac8-3976-11e4-9d27-12313d167053",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1yjv507",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.374891+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/"
+     },
+     "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/",
+     "postTitle": "Do you have a recommendation for a good low-cost landscaping app?",
+     "score": 6,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.65,
+     "url": "https://www.reddit.com/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://cf.preview.redd.it/snoovatar/avatars/75c20c43-32f8-4cb4-8893-8da3256e83e2-headshot.png?width=50&height=50&auto=webp&s=5ba43918e603d1268a205d70e17f1bf2d8daedba"
+      },
+      "id": "t2_t3pm2zew0",
+      "name": "Firm-Date-852",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://cf.preview.redd.it/snoovatar/avatars/75c20c43-32f8-4cb4-8893-8da3256e83e2-headshot.png?auto=webp&s=475fea7852e44bb181365488d2aa1ded4017af89"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/75c20c43-32f8-4cb4-8893-8da3256e83e2.png"
+      }
+     },
+     "commentCount": 11,
+     "content": {
+      "markdown": "I live on an acreage and my neighbors too, I am in the process of designing my own backyard. I don't want AI stuff that I can't edit. I know I need to have AutoCAD-like drawing so the helpers would know where to place the stuff from Home Depot/nurseries, with the measurements. And, my boss, AKA my husband, would like to see a 3D rendering before he would approve my Home Depot purchases. \n\nIs there a good landscape design software that you can design in 3D with a vast plant 3D model library and then able to translate it to 2D CAD drawings? \n\n"
+     },
+     "createdAt": "2026-12-12T16:04:32.675000+0000",
+     "domain": "self.landscapedesign",
+     "flair": {
+      "template": {
+       "backgroundColor": "#DADADA",
+       "id": "7e0c66e8-50bf-11f1-a40c-1e1881deb590",
+       "isEditable": false
+      },
+      "text": "DIY",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1yj74m3",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.375146+0000",
+      "url": "https://www.reddit.com/r/landscapedesign/comments/1yj74m3/user_friendly_landscape_design_software/"
+     },
+     "permalink": "/r/landscapedesign/comments/1yj74m3/user_friendly_landscape_design_software/",
+     "postTitle": "User Friendly Landscape Design Software",
+     "score": 0,
+     "subreddit": {
+      "id": "t5_523cqk",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscapedesign",
+      "prefixedName": "r/landscapedesign",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_523cqk/styles/bannerBackgroundImage_3a5xkcmug8ob1.png?frame=1&auto=webp&s=255ff726d025092fdd9fa58e73cbf1e5c3e3b3c8",
+       "icon": "https://styles.redditmedia.com/t5_523cqk/styles/communityIcon_26pgq14pg8ob1.png?width=64&frame=1&auto=webp&s=b6e4a199ba02c0b7d2f61b9b9725abc37b754b82",
+       "primaryColor": "#46D160"
+      },
+      "subscribersCount": 9172,
+      "title": "Landscape Design",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.5,
+     "url": "https://www.reddit.com/r/landscapedesign/comments/1yj74m3/user_friendly_landscape_design_software/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_txori0bhn",
+      "name": "Dapper-Web-1262"
+     },
+     "commentCount": 17,
+     "content": {
+      "markdown": "I’m after some advice please on the best ai app for landscape design from a photo."
+     },
+     "createdAt": "2025-08-27T09:31:11.276000+0000",
+     "domain": "self.landscaping",
+     "id": "t3_1n1cdga",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.375013+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/"
+     },
+     "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/",
+     "postTitle": "Best ai app for landscape design from a photo",
+     "score": 5,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8571428571428571,
+     "url": "https://www.reddit.com/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_0",
+      "name": "[deleted]"
+     },
+     "commentCount": 96,
+     "content": {
+      "markdown": "I bought a new tract home and have a very basics backyard. I’d like to find an app where I can place plants and bushes etc, visually see where they would go and just build a good design and layout? Thank you all."
+     },
+     "createdAt": "2023-07-18T13:29:53.072000+0000",
+     "domain": "self.landscaping",
+     "flair": {
+      "template": {
+       "backgroundColor": "#ECE237",
+       "id": "cdd2bac8-3976-11e4-9d27-12313d167053",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_152yjf1",
+     "isArchived": true,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.374971+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/"
+     },
+     "permalink": "/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/",
+     "postTitle": "Does anyone know of a good landscaping app that will allow me to design my backyard?",
+     "score": 142,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "upvoteRatio": 0.9797297297297297,
+     "url": "https://www.reddit.com/r/landscaping/comments/152yjf1/does_anyone_know_of_a_good_landscaping_app_that/"
+    }
+   },
+   {
+    "post": {
+     "authorFlair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Beginner\"}]",
+      "template": {
+       "backgroundColor": "transparent",
+       "id": "bfdf933c-a09e-11eb-bb8d-0ec656b30c47"
+      },
+      "text": "Beginner",
+      "textColor": "DARK"
+     },
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://cf.preview.redd.it/snoovatar/avatars/3bc4449e-7278-4a02-a82a-c847de5026bb-headshot.png?width=50&height=50&auto=webp&s=6900db3ccb792c6eeb3847c0c9902fc90a72dec0"
+      },
+      "id": "t2_e8uhivi9s",
+      "name": "RandomBoxOfCables",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://cf.preview.redd.it/snoovatar/avatars/3bc4449e-7278-4a02-a82a-c847de5026bb-headshot.png?auto=webp&s=d0af277c6e936e9e91fbf37421e56aac210700f4"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/3bc4449e-7278-4a02-a82a-c847de5026bb.png"
+      }
+     },
+     "commentCount": 5,
+     "content": {
+      "markdown": "Hi all, I was wondering if anyone had any recommendations for a planning app for the yard.\nI've tried a few \"free\" ones which all turned out to be garbage. I don't care if it's for mobile or pc, I just need something that is decent to help me plan the beds and garden as well as place trees & bushes.\nThanks in advance!"
+     },
+     "createdAt": "2025-03-23T08:39:26.421000+0000",
+     "domain": "self.NoLawns",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"👩‍🌾 Questions\"}]",
+      "template": {
+       "backgroundColor": "#1CE3B1",
+       "id": "039ccc92-33dd-11e9-8a6f-0e0fed069e02",
+       "isEditable": false
+      },
+      "text": "👩‍🌾 Questions",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1jhut3l",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:25.374943+0000",
+      "url": "https://www.reddit.com/r/NoLawns/comments/1jhut3l/landscape_planning_app/"
+     },
+     "permalink": "/r/NoLawns/comments/1jhut3l/landscape_planning_app/",
+     "postTitle": "Landscape planning app?",
+     "score": 11,
+     "subreddit": {
+      "id": "t5_u037o",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "NoLawns",
+      "prefixedName": "r/NoLawns",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_u037o/styles/bannerBackgroundImage_c4q1bie1266b1.png?frame=1&auto=webp&s=27919c767c1fa506c3cd3f0e0dee1454202e8ae7",
+       "icon": "https://styles.redditmedia.com/t5_u037o/styles/communityIcon_tdrihelg566b1.png?width=64&frame=1&auto=webp&s=6c7cb0446f007655cade57083a0f30019be9f69d",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/niDCJAk8vtUF7VutL7IXftCVKouG8PJfBj_jYxzwbQI.png"
+       },
+       "legacyPrimaryColor": "#46D160",
+       "primaryColor": "#257034"
+      },
+      "subscribersCount": 341088,
+      "title": "No Lawns",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/NoLawns/comments/1jhut3l/landscape_planning_app/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

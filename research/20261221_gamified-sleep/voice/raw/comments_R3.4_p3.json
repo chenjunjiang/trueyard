@@ -1,0 +1,546 @@
+{
+ "code": 200,
+ "request_id": "17b872f9-3a0a-4574-a9ba-2a3c296675c3",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:45",
+ "time_stamp": 1797850245,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/17b872f9-3a0a-4574-a9ba-2a3c296675c3?sign=e82d71bb6dc6985ec3fad7d666250e19d8218512aa74e6c9e8ce16d9aa215470",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1x0rg7x",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:45f368ae,::0:ex:(z?SHk:%.G=:*z7%0b#3#%l1Aa.4qb/c,"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 27,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 9,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"e\":\"text\",\"t\":\"SE 2 • \"},{\"a\":\":al:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/v3r33o7wwfvg1_t5_2wav7/al\"},{\"e\":\"text\",\"t\":\" • Midnight • 44mm\"}]",
+        "template": {
+         "backgroundColor": "#1C2526",
+         "id": "dd4c1c44-3872-11f1-841c-6eed2787493f"
+        },
+        "text": "SE 2 • :al: • Midnight • 44mm",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_25op7mf4mp",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "TurbulentWing3820",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        }
+       },
+       "content": {
+        "markdown": "mostly, yes.",
+        "preview": "mostly, yes.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"mostly, yes.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-08T13:51:21.121000+0000",
+       "id": "t1_pen0b1h",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen0b1h/",
+       "score": -1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 5,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_brjjj/styles/profileIcon_j261vo4yxhac1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=47b12f693f34172a37c3675afecfef3808589564"
+        },
+        "id": "t2_i77o6",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Audible484",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_brjjj/styles/profileIcon_j261vo4yxhac1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fa5ede9cc2eb7fbc4ee5d6d116f95a9ecb1315e2"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "They have sleep apps that can give you a better idea of how your sleep was fyi, but to answer your question yeah sorta lol",
+        "preview": "They have sleep apps that can give you a better idea of how your sleep was fyi, but to answer your question yeah sorta lol",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"They have sleep apps that can give you a better idea of how your sleep was fyi, but to answer your question yeah sorta lol\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:02:07.098000+0000",
+       "id": "t1_pen2qtl",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen2qtl/",
+       "score": -1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"e\":\"text\",\"t\":\"S12 • \"},{\"a\":\":al:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/v3r33o7wwfvg1_t5_2wav7/al\"},{\"e\":\"text\",\"t\":\" • Black • 46mm\"}]",
+        "template": {
+         "backgroundColor": "#1C1C21",
+         "id": "31e1854a-ad86-11f1-a9fe-164a301d595e"
+        },
+        "text": "S12 • :al: • Black • 46mm",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_e6ix6/styles/profileIcon_snoo3c992adb-61dc-49b8-8676-57d28bb59d1c-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=fbd5c936cb6dc360b4e7f5e613ad9db64da3c66e"
+        },
+        "id": "t2_p0pwj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "MC_chrome",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_e6ix6/styles/profileIcon_snoo3c992adb-61dc-49b8-8676-57d28bb59d1c-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=a07972e639bc750f377e02cc6acdb527f44d6a0e"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/3c992adb-61dc-49b8-8676-57d28bb59d1c.png"
+        }
+       },
+       "content": {
+        "markdown": "You realize those sleep apps use the exact same data as Apple’s solution, right?",
+        "preview": "You realize those sleep apps use the exact same data as Apple’s solution, right?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You realize those sleep apps use the exact same data as Apple\\u2019s solution, right?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-08T14:19:05.974000+0000",
+       "id": "t1_pen6mwd",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen6mwd/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen2qtl"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_brjjj/styles/profileIcon_j261vo4yxhac1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=47b12f693f34172a37c3675afecfef3808589564"
+        },
+        "id": "t2_i77o6",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Audible484",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_brjjj/styles/profileIcon_j261vo4yxhac1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fa5ede9cc2eb7fbc4ee5d6d116f95a9ecb1315e2"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "You realize it uses the same data but shows more information right?",
+        "preview": "You realize it uses the same data but shows more information right?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You realize it uses the same data but shows more information right?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:57:47.998000+0000",
+       "id": "t1_penfqgb",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/penfqgb/",
+       "score": 0,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen6mwd"
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab-headshot.png?width=50&height=50&auto=webp&s=38695e67067d0f1d3175819ba3b4c35d279e9416"
+        },
+        "id": "t2_l41najwa6",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Silly-Good-2530",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab-headshot.png?auto=webp&s=e80efa5a77877314fd0563130d276207387cfc9b"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/71f852a4-3699-44db-94e1-3f7c449a9bab.png"
+        }
+       },
+       "content": {
+        "markdown": "What’s a good one to use?",
+        "preview": "What’s a good one to use?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"What\\u2019s a good one to use?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:02:57.114000+0000",
+       "id": "t1_pen2xhr",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen2xhr/",
+       "score": -2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen2qtl"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "id": "t2_6a9vk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ashrafazlan",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        }
+       },
+       "content": {
+        "markdown": "Autosleep is a good one. I prefer it over Apple’s solution.",
+        "preview": "Autosleep is a good one. I prefer it over Apple’s solution.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Autosleep is a good one. I prefer it over Apple\\u2019s solution.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:14:03.958000+0000",
+       "id": "t1_pen5gm0",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen5gm0/",
+       "score": 0,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen2xhr"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_f6n1a9o3u",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Basic-Afternoon65",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Do you have to manually turn the sleep setting on?\n\nOr does it automatically track when you slept and woke up? Sorry I have never used other sleep tracking apps. ",
+        "preview": "Do you have to manually turn the sleep setting on? Or does it automatically track when you slept and woke up? Sorry I have never used other sleep tracking apps.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Do you have to manually turn the sleep setting on?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Or does it automatically track when you slept and woke up? Sorry I have never used other sleep tracking apps.\\u00a0\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-10-08T14:20:35.666000+0000",
+       "id": "t1_pen6zeq",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen6zeq/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_pen5gm0"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_4ttz0v/styles/profileIcon_fdxzfskxpo1g1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=07ae4c4806a0b10c3e5527526e91c68406b17f8d"
+        },
+        "id": "t2_dlqpc5lw",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": true,
+        "name": "yuriyuriK",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_4ttz0v/styles/profileIcon_fdxzfskxpo1g1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=1ca3cd48f01c95f184e9a3926c7fe1c51e6b0ed4"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Not exactly a scam but yes.. ",
+        "preview": "Not exactly a scam but yes..",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Not exactly a scam but yes..\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-10-08T14:02:47.027000+0000",
+       "id": "t1_pen2w4r",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/AppleWatch/comments/1x0rg7x/is_sleep_score_a_scam/pen2w4r/",
+       "score": -1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:1f056d6d,::0:ex:(z?K`l:NI_m#:(f~&H<l!$f{%0b#3#%l1Aa.4qb/c,",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1x0rg7x",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "EXPRESSION",
+     "VIDEO"
+    ],
+    "id": "t5_2wav7",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "AppleWatch",
+    "prefixedName": "r/AppleWatch"
+   },
+   "title": "is sleep score a scam?"
+  }
+ }
+}

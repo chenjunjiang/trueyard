@@ -1,0 +1,472 @@
+{
+ "code": 200,
+ "request_id": "2457f0ee-830e-423c-aa9e-340c5e8d65d4",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:55",
+ "time_stamp": 1797850255,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/2457f0ee-830e-423c-aa9e-340c5e8d65d4?sign=22e098b1c733f77778a0e4fc48efd7f6c39fb44fc8db8e90ecc801424b36f468",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_17ljnii",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 8,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 7,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_61t9t7/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYmZkNjcwNjY3MDUzZTUxN2E5N2FmZTU2YzkxZTRmODNmMTE2MGJkM18zNzU1MTE_rare_746808e6-dbb5-477c-85ff-71ac1b4ee1c8-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=addf7b329dcd41a18ca28e0c2d92aee9f8b00942"
+        },
+        "id": "t2_l28j51oi",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Veriliann",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_61t9t7/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYmZkNjcwNjY3MDUzZTUxN2E5N2FmZTU2YzkxZTRmODNmMTE2MGJkM18zNzU1MTE_rare_746808e6-dbb5-477c-85ff-71ac1b4ee1c8-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=342254d21d0453b9b3b207e71157ba138398f8ae"
+        },
+        "profile": {
+         "isNsfw": true
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYmZkNjcwNjY3MDUzZTUxN2E5N2FmZTU2YzkxZTRmODNmMTE2MGJkM18zNzU1MTE_rare_746808e6-dbb5-477c-85ff-71ac1b4ee1c8.png"
+        }
+       },
+       "content": {
+        "markdown": "why do you need to gamify a necessary human function?",
+        "preview": "why do you need to gamify a necessary human function?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"why do you need to gamify a necessary human function?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-11-01T20:39:07.398000+0000",
+       "id": "t1_k7eyppl",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/k7eyppl/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_hgeua/styles/profileIcon_kw2g28sveyva1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=c63b44216015e6693e63e12053f1bca43d624393"
+        },
+        "id": "t2_q6y8p",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "xiaohk",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_hgeua/styles/profileIcon_kw2g28sveyva1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c629670b25ba6107e504ed51494a7beb01bd0197"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Hahahah I need more motivation to go to bed early 😆",
+        "preview": "Hahahah I need more motivation to go to bed early 😆",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hahahah I need more motivation to go to bed early \\ud83d\\ude06\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-11-01T20:43:11.114000+0000",
+       "id": "t1_k7ezec0",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/k7ezec0/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_k7eyppl"
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_6g8h9u/styles/profileIcon_snoo31b362a0-db6b-4cb8-90b9-cb1043b8679b-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=7a9b8f4fd36212943892f9414beb7cb479d7caef"
+        },
+        "id": "t2_ngrfio8o",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Life-Room318",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_6g8h9u/styles/profileIcon_snoo31b362a0-db6b-4cb8-90b9-cb1043b8679b-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=1bc902b5b792da7e2a929459294598fe94b35f60"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/31b362a0-db6b-4cb8-90b9-cb1043b8679b.png"
+        }
+       },
+       "content": {
+        "markdown": "Also on the search for one of these, I get where you're coming from lol any luck? I'll post if I find anything too lol",
+        "preview": "Also on the search for one of these, I get where you're coming from lol any luck? I'll post if I find anything too lol",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Also on the search for one of these, I get where you're coming from lol any luck? I'll post if I find anything too lol\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2024-05-15T04:25:07.951000+0000",
+       "id": "t1_l4411qv",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/l4411qv/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_hgeua/styles/profileIcon_kw2g28sveyva1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=c63b44216015e6693e63e12053f1bca43d624393"
+        },
+        "id": "t2_q6y8p",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "xiaohk",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_hgeua/styles/profileIcon_kw2g28sveyva1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c629670b25ba6107e504ed51494a7beb01bd0197"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Nah. It seems pokemon sleep is still the only game out there.",
+        "preview": "Nah. It seems pokemon sleep is still the only game out there.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Nah. It seems pokemon sleep is still the only game out there.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2024-05-15T07:19:41.510000+0000",
+       "id": "t1_l44hya2",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/l44hya2/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_l4411qv"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2it0xk/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18xMDA2MTUx_rare_d1d92828-3eb1-4b6e-aba6-cc03e14562ce-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=f408ae34644f862befaea85a0bea55e0e4384c50"
+        },
+        "id": "t2_5h0jd7dn",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "raynethedark",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2it0xk/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18xMDA2MTUx_rare_d1d92828-3eb1-4b6e-aba6-cc03e14562ce-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=901a483907c6886b16c9b56263bc6949972b5489"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18xMDA2MTUx_rare_d1d92828-3eb1-4b6e-aba6-cc03e14562ce.png"
+        }
+       },
+       "content": {
+        "markdown": "I think it now can use Apple Watch to track sleep",
+        "preview": "I think it now can use Apple Watch to track sleep",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I think it now can use Apple Watch to track sleep\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-03-27T11:21:14.175000+0000",
+       "id": "t1_mjzrkkb",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/mjzrkkb/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_10hblg/styles/profileIcon_snooeec843e1-823e-4ff3-a4fb-6bbeca940804-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2f273001710616c283e587f84a7e2e954814e464"
+        },
+        "id": "t2_3o8e0hlt",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Dragongirl25",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_10hblg/styles/profileIcon_snooeec843e1-823e-4ff3-a4fb-6bbeca940804-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d292e674c2396141d16cbafcc233020b12314d81"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/eec843e1-823e-4ff3-a4fb-6bbeca940804.png"
+        }
+       },
+       "content": {
+        "markdown": "Sleep Town :)",
+        "preview": "Sleep Town :)",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Sleep Town :)\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-07-12T12:58:44.081000+0000",
+       "id": "t1_n2pz210",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/n2pz210/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2ehkkn/styles/profileIcon_6sdxrxfdksd81.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=5fdbd5357ccbc9ba2211a0f6c986a07e3e1e31cb"
+        },
+        "id": "t2_4b0j8tiq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "appleditz",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2ehkkn/styles/profileIcon_6sdxrxfdksd81.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=6bddafadd0e87f70e7e99db357ceb58ed2daeec2"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "If you found an app that could gamify sleep, it would probably keep you awake.",
+        "preview": "If you found an app that could gamify sleep, it would probably keep you awake.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"If you found an app that could gamify sleep, it would probably keep you awake.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2023-11-02T06:37:17.997000+0000",
+       "id": "t1_k7h4war",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ios/comments/17ljnii/any_sleep_gamification_app_recommendation_similar/k7h4war/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_17ljnii",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_2ru5b",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "ios",
+    "prefixedName": "r/ios"
+   },
+   "title": "Any sleep gamification app recommendation? Similar to Pokemon Sleep"
+  }
+ }
+}

@@ -1,0 +1,692 @@
+{
+ "domain": "cleverhumanizer.ai",
+ "source": "Similarweb、Semrush（中转）",
+ "meta": {
+  "provider": "relay",
+  "files": [
+   "关键词.csv",
+   "出站.csv",
+   "品牌.csv",
+   "国家.csv",
+   "渠道.csv",
+   "着陆页.csv",
+   "走势.csv"
+  ],
+  "date": "2026-12-21",
+  "period": "2026-06 到 2026-11",
+  "change_basis": "对比上一期（中转导出里的“变动”列）"
+ },
+ "brand_tokens": [
+  "cleverhumanizer",
+  "clever humanizer",
+  "clever ai"
+ ],
+ "fetched": "2026-12-21",
+ "traffic": {
+  "series": [
+   [
+    "2026-06",
+    698850.0
+   ],
+   [
+    "2026-07",
+    1374000.0
+   ],
+   [
+    "2026-08",
+    2902000.0
+   ],
+   [
+    "2026-09",
+    5927000.0
+   ],
+   [
+    "2026-10",
+    8565000.0
+   ],
+   [
+    "2026-11",
+    11850000.0
+   ]
+  ],
+  "growth": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "visits": [
+    698850.0,
+    1374000.0,
+    2902000.0,
+    5927000.0,
+    8565000.0,
+    11850000.0
+   ],
+   "start_month": "2026-07",
+   "last3": 8780667,
+   "prev3": 1658283,
+   "change": 4.295,
+   "label": "在涨",
+   "peak": 11850000.0,
+   "total": 31316850.0,
+   "window": 3,
+   "last_mom": 0.384
+  }
+ },
+ "geo": [
+  {
+   "country": "菲律宾",
+   "share": 0.2914,
+   "change": -0.0232
+  },
+  {
+   "country": "美国",
+   "share": 0.1946,
+   "change": 0.4586
+  },
+  {
+   "country": "印度",
+   "share": 0.1506,
+   "change": 0.491
+  },
+  {
+   "country": "巴基斯坦",
+   "share": 0.028999999999999998,
+   "change": 0.5019
+  },
+  {
+   "country": "加拿大",
+   "share": 0.023399999999999997,
+   "change": 0.6119
+  }
+ ],
+ "channels": [
+  {
+   "channel": "直接访问",
+   "share": 0.30829999999999996,
+   "visits": null
+  },
+  {
+   "channel": "自然搜索",
+   "share": 0.44789999999999996,
+   "visits": null
+  },
+  {
+   "channel": "付费搜索",
+   "share": 0.1458,
+   "visits": null
+  },
+  {
+   "channel": "外链",
+   "share": 0.0236,
+   "visits": null
+  },
+  {
+   "channel": "展示广告",
+   "share": 0.0319,
+   "visits": null
+  },
+  {
+   "channel": "自然社媒",
+   "share": 0.0152,
+   "visits": null
+  },
+  {
+   "channel": "付费社交",
+   "share": 0.0039000000000000003,
+   "visits": null
+  },
+  {
+   "channel": "生成式 AI",
+   "share": 0.0192,
+   "visits": null
+  },
+  {
+   "channel": "邮件",
+   "share": 0.0042,
+   "visits": null
+  },
+  {
+   "channel": "联盟",
+   "share": 0.0001,
+   "visits": null
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "ai humanizer",
+   "share": 0.23579999999999998,
+   "clicks": 1400000.0,
+   "change": 35.49,
+   "new": false,
+   "gt": false,
+   "kd": 92.0,
+   "cpc": 0.71,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanizer",
+   "share": 0.11689999999999999,
+   "clicks": 694400.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 90.0,
+   "cpc": 0.41,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanize ai",
+   "share": 0.11320000000000001,
+   "clicks": 672100.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 92.0,
+   "cpc": 0.38,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai detector",
+   "share": 0.0832,
+   "clicks": 493800.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 93.0,
+   "cpc": 0.45,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai checker",
+   "share": 0.034,
+   "clicks": 201700.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 92.0,
+   "cpc": 0.55,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanizer ai",
+   "share": 0.032,
+   "clicks": 190300.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 92.0,
+   "cpc": 0.42,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai humanizer free",
+   "share": 0.0282,
+   "clicks": 167200.0,
+   "change": 36.4,
+   "new": false,
+   "gt": false,
+   "kd": 92.0,
+   "cpc": 0.63,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanizador de ia",
+   "share": 0.0178,
+   "clicks": 105800.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 34.0,
+   "cpc": 0.1,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "detector de ia",
+   "share": 0.0165,
+   "clicks": 98200.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 42.0,
+   "cpc": 0.1,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "free ai humanizer",
+   "share": 0.013300000000000001,
+   "clicks": 78900.0,
+   "change": 10.22,
+   "new": false,
+   "gt": false,
+   "kd": 92.0,
+   "cpc": 1.26,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanize",
+   "share": 0.0087,
+   "clicks": 51600.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 89.0,
+   "cpc": 0.39,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "ai detector free",
+   "share": 0.0078000000000000005,
+   "clicks": 46400.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 93.0,
+   "cpc": 0.45,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "humanize ai free",
+   "share": 0.0074,
+   "clicks": 44200.0,
+   "change": 39.39,
+   "new": false,
+   "gt": false,
+   "kd": 92.0,
+   "cpc": 0.4,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanize ai text",
+   "share": 0.0069,
+   "clicks": 41100.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 91.0,
+   "cpc": 0.56,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai paraphraser",
+   "share": 0.0054,
+   "clicks": 32200.000000000004,
+   "change": 25.93,
+   "new": false,
+   "gt": false,
+   "kd": 78.0,
+   "cpc": 0.83,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "free humanizer",
+   "share": 0.0053,
+   "clicks": 31300.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 92.0,
+   "cpc": 1.25,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "paraphrasing tool",
+   "share": 0.0049,
+   "clicks": 28800.0,
+   "change": 24.37,
+   "new": false,
+   "gt": false,
+   "kd": 85.0,
+   "cpc": 0.28,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanise ai",
+   "share": 0.004699999999999999,
+   "clicks": 27700.0,
+   "change": 50.0,
+   "new": false,
+   "gt": true,
+   "kd": 92.0,
+   "cpc": 0.34,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai to human",
+   "share": 0.0044,
+   "clicks": 26400.0,
+   "change": 16.3,
+   "new": false,
+   "gt": false,
+   "kd": 92.0,
+   "cpc": 0.6,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "humanizer ai free",
+   "share": 0.004,
+   "clicks": 23600.0,
+   "change": 19.68,
+   "new": false,
+   "gt": false,
+   "kd": 92.0,
+   "cpc": 0.74,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  }
+ ],
+ "pages": [
+  {
+   "url": "cleverhumanizer.ai",
+   "share": 0.6703,
+   "change": 0.41,
+   "clicks": 1900000.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "cleverhumanizer.ai/ai-detector",
+   "share": 0.16949999999999998,
+   "change": 0.061,
+   "clicks": 472700.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/es",
+   "share": 0.055999999999999994,
+   "change": 2.07,
+   "clicks": 156300.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "cleverhumanizer.ai/es/ai-detector",
+   "share": 0.041100000000000005,
+   "change": 1.66,
+   "clicks": 114700.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/paraphrase-tool",
+   "share": 0.0292,
+   "change": 0.37,
+   "clicks": 81500.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/pdf-to-jpg",
+   "share": 0.0049,
+   "change": 50.0,
+   "clicks": 13600.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/es/paraphrase-tool",
+   "share": 0.0024,
+   "change": 1.9,
+   "clicks": 6700.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/image-compressor",
+   "share": 0.0021,
+   "change": 50.0,
+   "clicks": 5700.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/grammar-checker",
+   "share": 0.0018,
+   "change": 1.9,
+   "clicks": 5000.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/jpg-to-pdf",
+   "share": 0.0013,
+   "change": null,
+   "clicks": 3700.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/compress-pdf",
+   "share": 0.0013,
+   "change": 50.0,
+   "clicks": 3600.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/webp-to-jpg",
+   "share": 0.0013,
+   "change": 50.0,
+   "clicks": 3600.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/image-resizer",
+   "share": 0.001,
+   "change": 50.0,
+   "clicks": 2700.0,
+   "new": false,
+   "gt": true,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/tools/text-to-speech",
+   "share": 0.0009,
+   "change": null,
+   "clicks": 2400.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "cleverhumanizer.ai/pt-br",
+   "share": 0.0008,
+   "change": 13.13,
+   "clicks": 2300.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  }
+ ],
+ "semrush": null,
+ "brand_share": {
+  "share": 0.09,
+  "basis": "Similarweb 品牌和非品牌（中转）"
+ },
+ "sitemap": null,
+ "outbound": [
+  {
+   "domain": "quillbot.com",
+   "share": 0.30870000000000003,
+   "visits": null
+  },
+  {
+   "domain": "dataannotation.tech",
+   "share": 0.2925,
+   "visits": null
+  },
+  {
+   "domain": "google.com",
+   "share": 0.114,
+   "visits": null
+  },
+  {
+   "domain": "zerogpt.com",
+   "share": 0.0633,
+   "visits": null
+  },
+  {
+   "domain": "cleverfiles.com",
+   "share": 0.037599999999999995,
+   "visits": null
+  },
+  {
+   "domain": "humanizeai.pro",
+   "share": 0.0334,
+   "visits": null
+  },
+  {
+   "domain": "grammarly.com",
+   "share": 0.029300000000000003,
+   "visits": null
+  },
+  {
+   "domain": "chatgpt.com",
+   "share": 0.0226,
+   "visits": null
+  },
+  {
+   "domain": "gptzero.me",
+   "share": 0.0129,
+   "visits": null
+  },
+  {
+   "domain": "solvely.ai",
+   "share": 0.0102,
+   "visits": null
+  }
+ ],
+ "missing": []
+}

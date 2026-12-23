@@ -1,0 +1,20 @@
+{
+ "pages": [
+  {
+   "name": "SleepTown",
+   "kind": "首页",
+   "url": "https://sleeptown.seekrtech.com/",
+   "date": "2026-12-21",
+   "how": "浏览器读取",
+   "text": "Title: SleepTown\nURL: https://sleeptown.seekrtech.com/\n\nSleep Town - Build Healthy Sleep Habits.\nWe are the creator of Forest.\n- Early to bed and early to wake up to build houses.\n- Your house will collapse if you fail.\n- Persist for more days to get rare houses.\n- Keep good hours every day to build your city!\nApp Store/Google Play Reviews highlighted:\n\"Keeps me from going on my phone til late and I can stick to a regular sleep schedule.\"\n\"I love the core concept, which is somewhat addictive. Successfully gamified sleep for me.\""
+  },
+  {
+   "name": "Sleepagotchi",
+   "kind": "首页",
+   "url": "https://sleepagotchi.com/",
+   "date": "2026-12-21",
+   "how": "浏览器读取",
+   "text": "Title: Sleepagotchi (Gotchi Labs)\nURL: https://sleepagotchi.com/\n\nWhite Paper · September 2026: Consumer AI for Everyday Life.\nA multi-vertical Consumer AI platform built around specialized agents, shared consumer context and $CHI utility — written and issued by Gotchi Labs LLC.\nApp Store listing: AI-powered wellness and sleep-tracking companion that syncs with Apple Health, Apple Watch, and other major wearables. Features a gamified loop where you check in daily, care for a virtual pet/Dino companion, and earn rewards based on maintaining consistent sleep routines."
+  }
+ ]
+}

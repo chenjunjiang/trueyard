@@ -1,0 +1,87 @@
+{
+ "topic": "gamified sleep app",
+ "market": "us",
+ "bench": [
+  "SleepTown"
+ ],
+ "plays": [
+  "gamified sleep app",
+  "bedtime procrastination app",
+  "stop scrolling before bed app"
+ ],
+ "queries": [
+  {
+   "platform": "reddit",
+   "q": "SleepTown",
+   "method": "①"
+  },
+  {
+   "platform": "x",
+   "q": "SleepTown review",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "sleep tracker app accurate",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "sleep tracker app scam",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "sleep tracker app safe",
+   "method": "①"
+  },
+  {
+   "platform": "reddit",
+   "q": "pokemon sleep alternative",
+   "method": "③"
+  },
+  {
+   "platform": "reddit",
+   "q": "gamified sleep app",
+   "method": "③"
+  },
+  {
+   "platform": "reddit",
+   "q": "subreddit:SideProject gamified sleep app",
+   "method": "④"
+  },
+  {
+   "platform": "reddit",
+   "q": "subreddit:buildinpublic gamified sleep app",
+   "method": "④"
+  },
+  {
+   "platform": "tiktok",
+   "q": "gamified sleep app",
+   "method": "⑤"
+  },
+  {
+   "platform": "tiktok",
+   "q": "bedtime procrastination app",
+   "method": "⑤"
+  },
+  {
+   "platform": "youtube",
+   "q": "gamified sleep app",
+   "method": "⑤"
+  },
+  {
+   "platform": "x",
+   "q": "gamified sleep app",
+   "method": "③"
+  }
+ ],
+ "longtail": {
+  "from": "Sinyi 机会挖掘的 keyword/kw_<市场>.json、Semrush 导出或 suggest.py",
+  "method": "②"
+ },
+ "local": {
+  "where": "不适用：市场语言是英语",
+  "read_with_browser": []
+ }
+}

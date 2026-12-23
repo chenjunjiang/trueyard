@@ -1,0 +1,1287 @@
+{
+ "batch_id": "batch_9bc5b65d983fe2cfecc514ac",
+ "error_count": 0,
+ "next_steps_guidance": [
+  "Report the returned business results and any known charges from customer_cost_micros_usd. Omitted charges are unknown, not zero.",
+  "Do not automatically retry or expand the call set. Further billable actions still need a matching quote and covering authorization."
+ ],
+ "results": [
+  {
+   "call_id": "comp",
+   "customer_cost_micros_usd": 18000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "0.0653 sec.",
+    "cost": 0.018,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12181137-2439-0383-0000-06e94c001981",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "0.0598 sec.",
+      "cost": 0.018,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "dataforseo_labs",
+       "google",
+       "serp_competitors",
+       "live"
+      ],
+      "data": {
+       "api": "dataforseo_labs",
+       "function": "serp_competitors",
+       "se_type": "google",
+       "item_types": [
+        "organic"
+       ],
+       "keywords": [
+        "ai face rating",
+        "ai color analysis",
+        "ai headshot generator",
+        "ai photo editor",
+        "ai video generator",
+        "ai image to video",
+        "ai tattoo generator",
+        "ai interior design",
+        "ai hairstyle",
+        "ai baby generator",
+        "ai palm reading",
+        "ai humanizer",
+        "ai detector",
+        "ai homework helper",
+        "ai resume builder"
+       ],
+       "language_code": "en",
+       "limit": 50,
+       "location_code": 2840
+      },
+      "result": [
+       {
+        "se_type": "google",
+        "seed_keywords": [
+         "ai face rating",
+         "ai color analysis",
+         "ai headshot generator",
+         "ai photo editor",
+         "ai video generator",
+         "ai image to video",
+         "ai tattoo generator",
+         "ai interior design",
+         "ai hairstyle",
+         "ai baby generator",
+         "ai palm reading",
+         "ai humanizer",
+         "ai detector",
+         "ai homework helper",
+         "ai resume builder"
+        ],
+        "location_code": 2840,
+        "language_code": "en",
+        "total_count": 739,
+        "items_count": 50,
+        "items": [
+         {
+          "se_type": "google",
+          "domain": "www.youtube.com",
+          "avg_position": 15.642857142857142,
+          "median_position": 15,
+          "rating": 1181,
+          "etv": 32851.767272598096,
+          "keywords_count": 14,
+          "visibility": 1.2000000000000002,
+          "relevant_serp_items": 14,
+          "keywords_positions": {
+           "ai video generator": [
+            18
+           ],
+           "ai tattoo generator": [
+            16
+           ],
+           "ai photo editor": [
+            26
+           ],
+           "ai interior design": [
+            15
+           ],
+           "ai image to video": [
+            13
+           ],
+           "ai headshot generator": [
+            15
+           ],
+           "ai hairstyle": [
+            9
+           ],
+           "ai face rating": [
+            13
+           ],
+           "ai color analysis": [
+            6
+           ],
+           "ai resume builder": [
+            15
+           ],
+           "ai palm reading": [
+            16
+           ],
+           "ai humanizer": [
+            23
+           ],
+           "ai homework helper": [
+            15
+           ],
+           "ai detector": [
+            19
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "play.google.com",
+          "avg_position": 19.4,
+          "median_position": 11,
+          "rating": 806,
+          "etv": 14140.58671673129,
+          "keywords_count": 10,
+          "visibility": 2.05,
+          "relevant_serp_items": 10,
+          "keywords_positions": {
+           "ai video generator": [
+            15
+           ],
+           "ai tattoo generator": [
+            9
+           ],
+           "ai photo editor": [
+            11
+           ],
+           "ai interior design": [
+            45
+           ],
+           "ai color analysis": [
+            9
+           ],
+           "ai resume builder": [
+            18
+           ],
+           "ai palm reading": [
+            1
+           ],
+           "ai humanizer": [
+            30
+           ],
+           "ai homework helper": [
+            6
+           ],
+           "ai detector": [
+            50
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.canva.com",
+          "avg_position": 3.625,
+          "median_position": 2,
+          "rating": 771,
+          "etv": 45224.99773435023,
+          "keywords_count": 8,
+          "visibility": 5.8999999999999995,
+          "relevant_serp_items": 8,
+          "keywords_positions": {
+           "ai video generator": [
+            2
+           ],
+           "ai tattoo generator": [
+            3
+           ],
+           "ai photo editor": [
+            6
+           ],
+           "ai interior design": [
+            7
+           ],
+           "ai image to video": [
+            1
+           ],
+           "ai headshot generator": [
+            1
+           ],
+           "ai hairstyle": [
+            1
+           ],
+           "ai resume builder": [
+            8
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.adobe.com",
+          "avg_position": 7.375,
+          "median_position": 2,
+          "rating": 741,
+          "etv": 54707.23768227655,
+          "keywords_count": 8,
+          "visibility": 5.800000000000001,
+          "relevant_serp_items": 8,
+          "keywords_positions": {
+           "ai video generator": [
+            4
+           ],
+           "ai tattoo generator": [
+            2
+           ],
+           "ai photo editor": [
+            1
+           ],
+           "ai interior design": [
+            40
+           ],
+           "ai image to video": [
+            2
+           ],
+           "ai headshot generator": [
+            2
+           ],
+           "ai hairstyle": [
+            6
+           ],
+           "ai resume builder": [
+            2
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.reddit.com",
+          "avg_position": 6,
+          "median_position": 5,
+          "rating": 564,
+          "etv": 2732.5568945518085,
+          "keywords_count": 6,
+          "visibility": 3.45,
+          "relevant_serp_items": 6,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            15
+           ],
+           "ai interior design": [
+            2
+           ],
+           "ai color analysis": [
+            1
+           ],
+           "ai resume builder": [
+            5
+           ],
+           "ai palm reading": [
+            5
+           ],
+           "ai homework helper": [
+            8
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "notegpt.io",
+          "avg_position": 26.285714285714285,
+          "median_position": 29,
+          "rating": 516,
+          "etv": 40096.29510636254,
+          "keywords_count": 7,
+          "visibility": 1.9,
+          "relevant_serp_items": 7,
+          "keywords_positions": {
+           "ai video generator": [
+            58
+           ],
+           "ai photo editor": [
+            38
+           ],
+           "ai headshot generator": [
+            5
+           ],
+           "ai face rating": [
+            8
+           ],
+           "ai humanizer": [
+            45
+           ],
+           "ai homework helper": [
+            1
+           ],
+           "ai detector": [
+            29
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.fotor.com",
+          "avg_position": 13.8,
+          "median_position": 10,
+          "rating": 431,
+          "etv": 484.8193798544314,
+          "keywords_count": 5,
+          "visibility": 0.9,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            22
+           ],
+           "ai photo editor": [
+            23
+           ],
+           "ai headshot generator": [
+            9
+           ],
+           "ai hairstyle": [
+            10
+           ],
+           "ai face rating": [
+            5
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "visualgpt.io",
+          "avg_position": 18.8,
+          "median_position": 17,
+          "rating": 406,
+          "etv": 513.3986128058716,
+          "keywords_count": 5,
+          "visibility": 0.7,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            17
+           ],
+           "ai photo editor": [
+            29
+           ],
+           "ai interior design": [
+            30
+           ],
+           "ai headshot generator": [
+            13
+           ],
+           "ai hairstyle": [
+            5
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.cutout.pro",
+          "avg_position": 27.4,
+          "median_position": 30,
+          "rating": 363,
+          "etv": 587.712365840578,
+          "keywords_count": 5,
+          "visibility": 0.05,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            32
+           ],
+           "ai photo editor": [
+            14
+           ],
+           "ai headshot generator": [
+            30
+           ],
+           "ai face rating": [
+            37
+           ],
+           "ai color analysis": [
+            24
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.imagine.art",
+          "avg_position": 21,
+          "median_position": 10,
+          "rating": 316,
+          "etv": 3242.2936188733865,
+          "keywords_count": 4,
+          "visibility": 0.5,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai video generator": [
+            10
+           ],
+           "ai photo editor": [
+            45
+           ],
+           "ai interior design": [
+            22
+           ],
+           "ai hairstyle": [
+            7
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "deepai.org",
+          "avg_position": 26,
+          "median_position": 15,
+          "rating": 296,
+          "etv": 16901.39117123074,
+          "keywords_count": 4,
+          "visibility": 0.75,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai video generator": [
+            30
+           ],
+           "ai photo editor": [
+            4
+           ],
+           "ai humanizer": [
+            15
+           ],
+           "ai detector": [
+            55
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.media.io",
+          "avg_position": 42,
+          "median_position": 42,
+          "rating": 290,
+          "etv": 159.1275054958048,
+          "keywords_count": 5,
+          "visibility": 0.1,
+          "relevant_serp_items": 5,
+          "keywords_positions": {
+           "ai video generator": [
+            81
+           ],
+           "ai tattoo generator": [
+            53
+           ],
+           "ai face rating": [
+            15
+           ],
+           "ai color analysis": [
+            42
+           ],
+           "ai palm reading": [
+            19
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "quillbot.com",
+          "avg_position": 4.666666666666667,
+          "median_position": 4,
+          "rating": 286,
+          "etv": 950305.1222739102,
+          "keywords_count": 3,
+          "visibility": 1.9,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo editor": [
+            8
+           ],
+           "ai humanizer": [
+            4
+           ],
+           "ai detector": [
+            2
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "zapier.com",
+          "avg_position": 33,
+          "median_position": 14,
+          "rating": 268,
+          "etv": 8907.861045028407,
+          "keywords_count": 4,
+          "visibility": 0.1,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai video generator": [
+            13
+           ],
+           "ai photo editor": [
+            61
+           ],
+           "ai resume builder": [
+            14
+           ],
+           "ai detector": [
+            44
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "medium.com",
+          "avg_position": 33.25,
+          "median_position": 18,
+          "rating": 267,
+          "etv": 146.25526446508545,
+          "keywords_count": 4,
+          "visibility": 0.1,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            28
+           ],
+           "ai photo editor": [
+            75
+           ],
+           "ai interior design": [
+            12
+           ],
+           "ai headshot generator": [
+            18
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "picsart.com",
+          "avg_position": 13,
+          "median_position": 7,
+          "rating": 261,
+          "etv": 18934.46155926066,
+          "keywords_count": 3,
+          "visibility": 1.3,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai video generator": [
+            7
+           ],
+           "ai tattoo generator": [
+            30
+           ],
+           "ai photo editor": [
+            2
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "pixlr.com",
+          "avg_position": 13.666666666666666,
+          "median_position": 13,
+          "rating": 259,
+          "etv": 2496.326106930604,
+          "keywords_count": 3,
+          "visibility": 0.30000000000000004,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai video generator": [
+            19
+           ],
+           "ai photo editor": [
+            13
+           ],
+           "ai image to video": [
+            9
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.grammarly.com",
+          "avg_position": 15,
+          "median_position": 7,
+          "rating": 255,
+          "etv": 272873.608311283,
+          "keywords_count": 3,
+          "visibility": 1.1,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai resume builder": [
+            34
+           ],
+           "ai humanizer": [
+            7
+           ],
+           "ai detector": [
+            4
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "leonardo.ai",
+          "avg_position": 16,
+          "median_position": 19,
+          "rating": 252,
+          "etv": 1910.398552274457,
+          "keywords_count": 3,
+          "visibility": 0.35,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai video generator": [
+            21
+           ],
+           "ai photo editor": [
+            19
+           ],
+           "ai image to video": [
+            8
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "overchat.ai",
+          "avg_position": 37.5,
+          "median_position": 41,
+          "rating": 250,
+          "etv": 25.219671158737263,
+          "keywords_count": 4,
+          "visibility": 0,
+          "relevant_serp_items": 4,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            41
+           ],
+           "ai face rating": [
+            44
+           ],
+           "ai color analysis": [
+            41
+           ],
+           "ai palm reading": [
+            24
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "magichour.ai",
+          "avg_position": 17,
+          "median_position": 22,
+          "rating": 249,
+          "etv": 924.6368779644328,
+          "keywords_count": 3,
+          "visibility": 0.6,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo editor": [
+            22
+           ],
+           "ai image to video": [
+            5
+           ],
+           "ai headshot generator": [
+            24
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "raphael.app",
+          "avg_position": 22.666666666666668,
+          "median_position": 27,
+          "rating": 232,
+          "etv": 1039.747059577911,
+          "keywords_count": 3,
+          "visibility": 0.5,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai video generator": [
+            35
+           ],
+           "ai photo editor": [
+            27
+           ],
+           "ai image to video": [
+            6
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "monica.im",
+          "avg_position": 22.666666666666668,
+          "median_position": 16,
+          "rating": 232,
+          "etv": 14317.312504717316,
+          "keywords_count": 3,
+          "visibility": 0.1,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai headshot generator": [
+            16
+           ],
+           "ai humanizer": [
+            12
+           ],
+           "ai detector": [
+            40
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.pixelbin.io",
+          "avg_position": 24.666666666666668,
+          "median_position": 21,
+          "rating": 226,
+          "etv": 329.3035749653722,
+          "keywords_count": 3,
+          "visibility": 0.05,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            39
+           ],
+           "ai photo editor": [
+            21
+           ],
+           "ai headshot generator": [
+            14
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "decopy.ai",
+          "avg_position": 24.666666666666668,
+          "median_position": 24,
+          "rating": 226,
+          "etv": 12177.869042901062,
+          "keywords_count": 3,
+          "visibility": 0.6,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai humanizer": [
+            24
+           ],
+           "ai homework helper": [
+            5
+           ],
+           "ai detector": [
+            45
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.instagram.com",
+          "avg_position": 31,
+          "median_position": 19,
+          "rating": 207,
+          "etv": 79.344615716198,
+          "keywords_count": 3,
+          "visibility": 0.25,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai face rating": [
+            19
+           ],
+           "ai palm reading": [
+            9
+           ],
+           "ai homework helper": [
+            65
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "poe.com",
+          "avg_position": 33,
+          "median_position": 20,
+          "rating": 201,
+          "etv": 91.73454331728959,
+          "keywords_count": 3,
+          "visibility": 0.1,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai photo editor": [
+            68
+           ],
+           "ai interior design": [
+            20
+           ],
+           "ai color analysis": [
+            11
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "chatgpt.com",
+          "avg_position": 34.333333333333336,
+          "median_position": 37,
+          "rating": 197,
+          "etv": 11889.990676463345,
+          "keywords_count": 3,
+          "visibility": 0.05,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai resume builder": [
+            37
+           ],
+           "ai humanizer": [
+            14
+           ],
+           "ai detector": [
+            52
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.zerogpt.com",
+          "avg_position": 4.5,
+          "median_position": 1,
+          "rating": 191,
+          "etv": 2498329.8443051027,
+          "keywords_count": 2,
+          "visibility": 1.3,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            8
+           ],
+           "ai detector": [
+            1
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "cleverhumanizer.ai",
+          "avg_position": 5,
+          "median_position": 1,
+          "rating": 190,
+          "etv": 505893.16002239933,
+          "keywords_count": 2,
+          "visibility": 1.2,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            1
+           ],
+           "ai detector": [
+            9
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "higgsfield.ai",
+          "avg_position": 5.5,
+          "median_position": 1,
+          "rating": 189,
+          "etv": 47598.076994931194,
+          "keywords_count": 2,
+          "visibility": 1.1,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            1
+           ],
+           "ai headshot generator": [
+            10
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.aragon.ai",
+          "avg_position": 6,
+          "median_position": 4,
+          "rating": 188,
+          "etv": 597.5116167455478,
+          "keywords_count": 2,
+          "visibility": 1,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai headshot generator": [
+            4
+           ],
+           "ai hairstyle": [
+            8
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "phrasly.ai",
+          "avg_position": 8,
+          "median_position": 6,
+          "rating": 184,
+          "etv": 81130.67204399766,
+          "keywords_count": 2,
+          "visibility": 0.6,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            6
+           ],
+           "ai detector": [
+            10
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "apps.apple.com",
+          "avg_position": 9,
+          "median_position": 7,
+          "rating": 182,
+          "etv": 3142.4496269698257,
+          "keywords_count": 2,
+          "visibility": 0.45,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            11
+           ],
+           "ai tattoo generator": [
+            7
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "solvely.ai",
+          "avg_position": 9,
+          "median_position": 7,
+          "rating": 182,
+          "etv": 115080.82721301769,
+          "keywords_count": 2,
+          "visibility": 0.45,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            11
+           ],
+           "ai detector": [
+            7
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "openart.ai",
+          "avg_position": 9.5,
+          "median_position": 5,
+          "rating": 181,
+          "etv": 7100.855073172687,
+          "keywords_count": 2,
+          "visibility": 0.65,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            5
+           ],
+           "ai tattoo generator": [
+            14
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "felo.ai",
+          "avg_position": 9.5,
+          "median_position": 7,
+          "rating": 181,
+          "etv": 3076.462406511903,
+          "keywords_count": 2,
+          "visibility": 0.45,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            12
+           ],
+           "ai image to video": [
+            7
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "humbot.ai",
+          "avg_position": 40.666666666666664,
+          "median_position": 41,
+          "rating": 178,
+          "etv": 8026.216212549953,
+          "keywords_count": 3,
+          "visibility": 0,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai humanizer": [
+            41
+           ],
+           "ai homework helper": [
+            30
+           ],
+           "ai detector": [
+            51
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.heygen.com",
+          "avg_position": 12,
+          "median_position": 4,
+          "rating": 176,
+          "etv": 2735.9295213105042,
+          "keywords_count": 2,
+          "visibility": 0.75,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            20
+           ],
+           "ai image to video": [
+            4
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.scribbr.com",
+          "avg_position": 12,
+          "median_position": 9,
+          "rating": 176,
+          "etv": 48333.82358098771,
+          "keywords_count": 2,
+          "visibility": 0.25,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            9
+           ],
+           "ai detector": [
+            15
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "deevid.ai",
+          "avg_position": 13,
+          "median_position": 12,
+          "rating": 174,
+          "etv": 2714.488239560363,
+          "keywords_count": 2,
+          "visibility": 0.1,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            14
+           ],
+           "ai tattoo generator": [
+            12
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.humanizeai.pro",
+          "avg_position": 15,
+          "median_position": 5,
+          "rating": 170,
+          "etv": 42021.47965584223,
+          "keywords_count": 2,
+          "visibility": 0.6,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            5
+           ],
+           "ai detector": [
+            25
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "edubrain.ai",
+          "avg_position": 17.5,
+          "median_position": 7,
+          "rating": 165,
+          "etv": 4267.651748392782,
+          "keywords_count": 2,
+          "visibility": 0.4,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            28
+           ],
+           "ai homework helper": [
+            7
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "artlist.io",
+          "avg_position": 19,
+          "median_position": 11,
+          "rating": 162,
+          "etv": 935.2221628734478,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            27
+           ],
+           "ai image to video": [
+            11
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "remaker.ai",
+          "avg_position": 20.5,
+          "median_position": 8,
+          "rating": 159,
+          "etv": 352.5422038085874,
+          "keywords_count": 2,
+          "visibility": 0.3,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai tattoo generator": [
+            8
+           ],
+           "ai photo editor": [
+            33
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "kling.ai",
+          "avg_position": 21,
+          "median_position": 8,
+          "rating": 158,
+          "etv": 4008.414764142747,
+          "keywords_count": 2,
+          "visibility": 0.3,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai video generator": [
+            8
+           ],
+           "ai photo editor": [
+            34
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "yce.perfectcorp.com",
+          "avg_position": 22,
+          "median_position": 3,
+          "rating": 156,
+          "etv": 699.4582356062785,
+          "keywords_count": 2,
+          "visibility": 0.8,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai photo editor": [
+            41
+           ],
+           "ai hairstyle": [
+            3
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "www.iweaver.ai",
+          "avg_position": 22,
+          "median_position": 18,
+          "rating": 156,
+          "etv": 116.97553880395188,
+          "keywords_count": 2,
+          "visibility": 0.05,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai palm reading": [
+            18
+           ],
+           "ai homework helper": [
+            26
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "surfer.ai",
+          "avg_position": 23.5,
+          "median_position": 21,
+          "rating": 153,
+          "etv": 19812.469851629066,
+          "keywords_count": 2,
+          "visibility": 0,
+          "relevant_serp_items": 2,
+          "keywords_positions": {
+           "ai humanizer": [
+            21
+           ],
+           "ai detector": [
+            26
+           ]
+          }
+         },
+         {
+          "se_type": "google",
+          "domain": "magicshot.ai",
+          "avg_position": 49.333333333333336,
+          "median_position": 56,
+          "rating": 152,
+          "etv": 179.19093708753246,
+          "keywords_count": 3,
+          "visibility": 0.05,
+          "relevant_serp_items": 3,
+          "keywords_positions": {
+           "ai video generator": [
+            73
+           ],
+           "ai tattoo generator": [
+            56
+           ],
+           "ai headshot generator": [
+            19
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_48bdca145b6e1d11ccd6ee36f0b0cffdb24cc181b8604577a03a564eac846488",
+   "successful": true,
+   "tool": "post_dataforseo_labs_google_serp_competitors_live",
+   "upstream_status": 200
+  }
+ ],
+ "session_id": "ses_ceee69b8-5167-46c7-9f67-3a5691e9ed0f",
+ "success_count": 1,
+ "total_count": 1
+}

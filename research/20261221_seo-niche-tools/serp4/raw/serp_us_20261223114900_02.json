@@ -1,0 +1,554 @@
+{
+ "batch_id": "batch_a97df1f949bc924d7029688c",
+ "error_count": 0,
+ "next_steps_guidance": [
+  "Report the returned business results and any known charges from customer_cost_micros_usd. Omitted charges are unknown, not zero.",
+  "Do not automatically retry or expand the call set. Further billable actions still need a matching quote and covering authorization."
+ ],
+ "results": [
+  {
+   "call_id": "s5",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "3.3259 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-76f5344d1771",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.2759 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai bathroom design",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai bathroom design",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20bathroom%20design&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:15 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "images"
+        ],
+        "se_results_count": 77,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Bathroom Design | Bathroom Remodel Visualizer",
+          "description": "Upload a bathroom photo and preview AI bathroom design ideas in seconds. Visualize tile, vanities, fixtures, paint, lighting, hardware, and complete remodel ...",
+          "url": "https://google.com/goto?url=CAESbwHEIkXXTsggXqcPP356UgoOSDhs42JSP_scFcApRQAJc36GxSX1CJtjDOeXEKhBkMsiad0edLwttVidQep6CNXQxnKfGxPJ0Cy8_4FllZ_8NRq2lwaUMTAPPM5_Im3XV_o4AEjcXc6xF2oO1QnStg&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://www.homevisualizer.ai › bathroom-visualizer"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free Online AI Bathroom Design (No Signup)",
+          "description": "AI Bathroom Design lets you redesign your bathroom effortlessly with realistic AI previews of layouts, fixtures, and color schemes.",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXFWgkRci4sImRrc6Cox5vvFEJ0KmCVFbRxwErctIDOI5kVPcjWUwEH-tW0UCUOVVVNUo-LgfkaU-xgxsfJC5SOjbJPOLn48RcbPXp0okVXxiMoKwqq0KQHMinsKUQo_8GrnQ&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://home-design.ai › ai-bathroom-design"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI bathroom design app in 2026 (tested - Remodel AI",
+          "description": "Apr 27, 2026 — Remodel AI lets you see your bathroom in 30+ styles for free (3 designs). Upload a photo and try Modern, Traditional, Coastal, Spa, Scandinavian ... Read more",
+          "url": "https://google.com/goto?url=CAESdwHEIkXX-b61JXkb16E_0r9euKgvBYt4oeOP-xNgNpNWhnDJ0WfZLt7gTYvgn-KaOo_JM-Y3NVi2czvg5Qvo9MfV9wqSxHuU7EJXz9pKdzlAi9JDV4-rZKY-9DmfQmv6LFuH3Eb1Sq14ng2j_7lv4s7d00ky1Xsh&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://www.remodelai.io › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free Virtual Bathroom Design Tool and Planner (3D Tool)",
+          "description": "Create the bathroom of your dreams with our easy-to-use room visualizer. Utilize photorealistic and interactive renderings to create the bathroom of your ...",
+          "url": "https://google.com/goto?url=CAESswEBxCJF1zdAPogcuGd0uhWJYQ7GLAXa3T_tI2Cs90oe3Odu3rDlhvgaaAT3_Npz6CpwZSJkVZBt8ILSwfPb1dJg1M7A3QpPd-RjKHq5YqY1vDbDvy2TLu18357uffoc8cZYtI3rb4CYka4-1MKsvcRqLi0kfiGaalC0hoUej2YzLVQAa3XfR591rcyLd7EPrCllSxT2dhln_nCExzeobS9ygA4N-zrVJhHhTj8UYQ7pAMlZHQ&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://www.americanstandard-us.com › roomcreate"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Bathroom Design Tool & Layout Planner",
+          "description": "Struggling with a tight layout? Use Planner 5D's free AI bathroom design tool to instantly generate stunning 3D room layouts, fixtures, and floor plans.",
+          "url": "https://google.com/goto?url=CAESagHEIkXXo-HuV_yCAi-pXi887gPzSI8pHy4BrPCerHrizladAVYmcxTIH3mscg2md4GqbljtXE6Ah6oi4MNw2tUh00CBOESEsOP17EAlL8V0kbH-hyLbqUVw4En5cS32gMtIkx3MxrmtMxM&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://planner5d.com › AI"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Bathroom Design From a Photo, Free | RoomsGPT",
+          "description": "Upload your bathroom photo and compare tile, vanity, lighting and color ideas in 61+ styles. Free daily credits. No signup required.",
+          "url": "https://google.com/goto?url=CAEScQHEIkXX5PA6_NewtaRZ_wREpLVh0_8sGRnJbBazPL3yLOktyRXHrsfFd_mxxS__W4qKgMWbxHidAr7xHkjWQZDi_5UXdeofWIiO7zi368Fz8ULDyAZM9l2u1Cm41jOEVQAb1KG67LybFZf8IfQJyD6J&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://www.roomsgpt.io › AI Interior Design"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI Bathroom Design Tools (2026) — 6 Tested, 3 Worth It",
+          "description": "Jun 1, 2026 — MyArchitectAI offers a free AI bathroom design generator with no login required — you can experiment with styles, materials, and textures, then ... Read more",
+          "url": "https://google.com/goto?url=CAEScwHEIkXXBHXiCLG0wCzezkEGuzQI-Z_S73ofwQbZZEKoBrfUGdrwiIiYDw-5BBPWbD7cUTlvZMzT5Aj0cJ8L4Wq-GPLt8fVg5rYi8u6pECaL9Jkg-P70BEMvwIFepzoeCs_2T2bZGjNr39KEtJGINm09vb4&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://genroom.io › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Bathroom Design Free | Remodel & Layout Planner",
+          "description": "Use AI bathroom design from photo to preview tiles, vanities, mirrors, showers, tubs, fixtures, faucets, lighting, storage, and wall finishes.",
+          "url": "https://google.com/goto?url=CAESXwHEIkXXIjznOX6HDpQrXdBd-WvUd8t_RjbQuPdg1kXxTqcuCSohKqnYM8B0-Ba5-QZcrGAx9l9W-CoEAOVagLZOThhOkqsNRekeTkYuTWY6hH7rAmMQw4UiqhKPW0vb&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "https://dehome.ai › bathroom-design"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 12,
+          "page": 1,
+          "domain": "play.google.com",
+          "title": "AI Bathroom Makeover & Design - Apps on Google Play",
+          "description": "Oct 23, 2026 — With Bathroom AI Makeover Design, you can transform ordinary bathroom photos into premium interior design ideas. Choose a bathroom style, add ... Read more",
+          "url": "https://play.google.com/store/apps/details?id=com.makeover.bathroom.ai.design&hl=en_US",
+          "breadcrumb": "https://play.google.com › store › apps › details › id=com..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 13,
+          "page": 1,
+          "domain": "google.com",
+          "title": "I Let AI Design Our Bathroom - Here's What Happened",
+          "description": "In this video, I'll show you how we've been using AI tools to reimagine and redesign our new property. Chapters 0:00 – Intro: Using AI for ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXa5Or7NmBsx03gxE18sAYhaiyFOgNptco7HJ2JH__W5ykQ4UgVCdcXJyqoi6qSCmmptXUmYXiq_oEnEn9FIYm60I-wfN89di2gCRZYQqD3RkpXyP17L7rLHb8KHzu0gx4uGP6bg&gsessionid=xC9_e9Hyvrd9ztzppdnbQogVjPfhzXUjXKdA0KKTAF2h-7oxsdcjhg",
+          "breadcrumb": "5.6K+ views  ·  1 year ago"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_28525b9034964f64053e7e5d3042bbe398024640a53ca4fd54e0910c31b9a563",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s6",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "6.8024 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-436ab9ce2f72",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "6.7415 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai floor plan generator",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai floor plan generator",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20floor%20plan%20generator&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:19 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "ai_overview",
+         "related_searches"
+        ],
+        "se_results_count": 87,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Floor Plan Generator – Create 2D & 3D Floor Plans Online",
+          "description": "AI Floor Plan Generator for Any Space. Create detailed 2D and 3D floor plans from your ideas, dimensions, or reference images. Design homes, offices, and ... Read more",
+          "url": "https://google.com/goto?url=CAESXAHEIkXXXM5hcC5QrH40uwYp2CXm1l4DTP0vddR3qVtu2h-Ys-NRZ24FV-8Vw5dp39TVxrJiA9X-481i-HI29rrbky0JcriqoOWw0W60FtJy780_R2Ll16xRL7AT&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://floorplangenerator.io"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Floor Plan Generator – Create 2D & 3D Plans",
+          "description": "Generate custom floor plans with AI for free without login. Use templates, text prompts or reference images and customize dimensions, shapes and drawing ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXmToe2qv9HiAdhjwFjZIcKIDEVhJIF6ZLDe2756kI17-EsiBELSGKRrRHR2vA-uz-_qV9GMO2Fc_afJW29HybxDmcKrzhd07k0IAH2Z-DTi_ylLbxmo4EYrRToiij2Rn23axccA&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://home-design.ai › floor-plan-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Floor Plan Generator – Best AI Interior Design Tool Online",
+          "description": "Create stunning layouts in minutes with our AI floor plan generator and interior design tool. Easy, fast, and free to use – no design skills needed.",
+          "url": "https://google.com/goto?url=CAESbwHEIkXXTMl7ds638kjPWo3RNFPvgqZZe4-nGhaxm5znpTxKQcXSps5PWjFnEFq-pNXYUIpbAPDJwWQ83xMbz5_k-GmNuXfYW9FDLP5X6rtPVTDsVmLAiVbncaW5dApnn6tlCgP4njLBjb6a_QN9PA&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://planner5d.com › AI"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Floor Plan Maker - Create 2D & 3D Layouts Online for Free",
+          "description": "A Floor Plan Maker is an AI-powered design platform that helps you create floor plans, visualize spaces, and bring your design ideas to life.",
+          "url": "https://google.com/goto?url=CAESWAHEIkXXuiLfcSB1tzEHrgTF7bXk69tuA0n-bCL32gIjpDwdsL2e-5_xkBgT4JJhZ1rzfIBZlteTvzaJ7nFGP9EKIWZFPvNjgc1I8zE1OwJiLL7uIQNYVpk&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://floorplanmaker.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Floor Plan Generator – 2D & 3D Layouts",
+          "description": "Generate 2D floor plans from text, room dimensions, or home specs with our AI floor plan generator. Customize layouts and export in JPG, PDF, DXF, or DWG.",
+          "url": "https://google.com/goto?url=CAESaAHEIkXXYYma3282yT7OzQXCOGfoGiqWeBoM7clwz3hnn0va5Nvq3EXJ3jtVwaKFamCuhsoSthmF5veZED0Hh4279qs2hp8i6skfy69X1bYXcNZetOZYLx7ey9oW28QRwnbBXK3Z6UYw&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://floor-plan.ai › floor-plan-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "NEW Floor Plan Generation with AI (Insane Results!)",
+          "description": "The AI floor plan generator turns a boundary and a text prompt into a functional, editable layout. The camera tool converts any floor",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXlJx79N4Vj-cwBoqUl9hujvLfvroZpLS7HN_vTygEDlqjfgJ5rheFwJnyYsuzIZ6X4hhYsLzi7XX4ufsyjkEdGxT5HF2n7LeWNJ-BCfeeUj4tXhDlCTdUkCluS95W0NF6AE5NQg&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "20.4K+ views  ·  6 months ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "9 AI Floor Plan Generators Compared for 2027",
+          "description": "Dec 5, 2026 — Home Planner is a plan reader, not a layout generator. Upload a photo, image or PDF of a floor plan and trace over it or let AI read walls, ... Read more",
+          "url": "https://google.com/goto?url=CAESegHEIkXXdq-1fn0ywANrDtNzfJtdptZqa_CoVmtp8tFfubXpS677hh5e_AAaj_8EAngKUQnrCgQaZuixLiGBzRYDoDbRoR5tGj4d-xBhHbky7XDJHVKFBRk__4J6Tq9X7FoTxOroJ0hiXY41hn1p8XHCa7lCKryaR8CL&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://homeplannerapp.com › Blog › Comparisons"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Floor Plan Generator? Concept Tool & Limits",
+          "description": "Explore an AI floor-plan concept, check current Flowith credits, and verify every dimension, code, structure, access, permit, and construction decision.",
+          "url": "https://google.com/goto?url=CAESdAHEIkXX2_p9zHmfQsjALH0u7uIJKz51VqZnwo69lPcj56HWvbaQ9aZ5ZSLG6IfPXX0BmpsSbwJkWyy7cH2YJTCyD9NLo73BL1PqDQY_blgyaMU4GKgrCdoCpk0XzGkhTgYZXFWIlc9ODwxW1P7aJ5KkqFdj&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://flowith.io › tools › ai-floor-plan-generator-free"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Home Design: Floor Plans & 3D Visualization | Maket",
+          "description": "Maket is an AI home design studio: generate floor plans, edit by chat, and visualize your space in minutes. Start free today.",
+          "url": "https://google.com/goto?url=CAESUwHEIkXXJkievl1CETleH1i_u4N0dUe_-x_5qP69G_b5ZKmNxj4yseB381_p9iR-K0Tz7Wnt7WYFWUAipSUvvQWm-uPa-JUInaaV1imBmdv-SfeI&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://www.maket.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Drafted: AI Floor Plan Generator & Home Design",
+          "description": "Design floor plans and exterior renders with AI from an idea, an existing plan, or your lot. Compare layouts and share a project PDF.",
+          "url": "https://google.com/goto?url=CAESVQHEIkXXPhyuo4sjC2xtfK2R4-a_E4-s629gI8dzcJ1-aDBrxBTB4r1TpvNCAv5cu-uQtNbi4utKhrBautCcZdWYqHAFYhL71Df1Hfxt57ENPuWZAYk&gsessionid=S-AGRiqbpzuohVsXayXj9ERKOqUdI5Micfn_MRogmz_x48uH-wne0w",
+          "breadcrumb": "https://www.drafted.ai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_3fe030b6f71d64e4bc339a9363630972f8698a595dbe0adc9067b8f27b5f433f",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s7",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "18.5295 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-c4655bb257df",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "18.1678 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "virtual staging ai",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "virtual staging ai",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=virtual%20staging%20ai&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:30 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask"
+        ],
+        "se_results_count": 82,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Virtual Staging AI",
+          "description": "Virtual Staging by AI for only $1 per image. Try for free and get instant results. Highly realistic furnishings. Developed at Harvard Innovation Lab.",
+          "url": "https://google.com/goto?url=CAESXwHEIkXX_8Eb5Tw8olflPjYVvTW0SSwfCmMPlb1jt0u_5sKN8qGfCHJ6pjg3G8Wd8Tr_COK5BKWJJUlXlnjgZ-iYve2guK2iPVv-F8hcBh4k3l-cTypyRDWRtWlW1lc5&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://www.virtualstagingai.app"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Virtual Staging for Real Estate Photos | VirtualStaging.AI",
+          "description": "Stage empty rooms in under a minute with AI. Remove furniture, turn day photos into twilight and make listing videos. Unlimited revisions, from $25/month.",
+          "url": "https://google.com/goto?url=CAESWAHEIkXXyB56ARibtrBjqpnFn5ViCtIzCWz9TYajY3QGmgd-tiDIE4nCmp6jTYAmlCHQAMjq6frK7J7hXGQuI9jPuDKkDp2rze98yKyzquZZn_hlZbYNDRM&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://virtualstaging.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Virtual Staging: Furnish Any Room Online",
+          "description": "Stage an empty or cluttered room photo with Canva's AI virtual staging for real estate, then build the flyer, social post, and email all in one place.",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXmStjfwakpjG0ztDy8xlkoHBBolfd_YP6Bo2X6BNQqPCZruZpB6v-YUB7S5rLlz2LU5D73Zj7-TxZCMxiJ7U0vdna6TjujAa0gct1Wb1HV6t-7IERL4SK0v56eY2_d5FNA8k&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://www.canva.com › ai-virtual-staging"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "play.google.com",
+          "title": "Virtual Staging AI - Stager - Apps on Google Play",
+          "description": "With our virtual staging solution, you simply upload photos of the empty spaces and let the app work its magic, instantly transforming them into fully designed ... Read more",
+          "url": "https://play.google.com/store/apps/details?id=ai.reimage.staging&hl=en_US",
+          "breadcrumb": "https://play.google.com › store › apps › details › id=ai.re..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Stager AI: AI Real Estate Photo Editing & Virtual Staging",
+          "description": "HDR edits in minutes. Virtual staging, retouching and video in seconds. For real estate photographers, media companies and agents. Try Stager AI free.",
+          "url": "https://google.com/goto?url=CAESUwHEIkXX3x5jg6Ux_FQdMyS6wOZYvJGvvR1UxyrQNO0f-4OoVKpM_zwEfVvSvlMYU9Rq3FAGOhss6L2DzuZlJCvAygL0jbAob1vmUZ5JJFkVhI8b&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://stagerai.com"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Virtual Staging: The Best Apps for 2026 + Mind-Blowing AI ...",
+          "description": "These six mind-blowing virtual staging apps will help you stage your listing faster and for less money so you can focus on getting it sold.",
+          "url": "https://google.com/goto?url=CAESggEBxCJF11p3N1vNfR-Yq2-TB-fMrmW3FuXNCVjXogFdOliK3eBHaOszlsbh5aP0Z71qDvGRrWuXCrVe87v4RoePsO121ZXJWTTeZiTNivjzHtTO6DBmZqaMcxFnymuZAJPSXReJHWPO53qBuyjZMT6rg3pqXR1mHeT2L7b7XjP09RFo&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://www.housingwire.com › articles › virtual-stagin..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best Free AI Virtual Staging Apps 2026 (We Tested Every Free ...",
+          "description": "May 1, 2026 — We tested every free AI virtual staging tier in 2026: Remodel AI, VirtualStagingAI, REimagine Home, ApplyDesign, BoxBrownie.",
+          "url": "https://google.com/goto?url=CAESfQHEIkXXKpfzjh6DyziqFHjCWoHV8UJb0Q3XKQwNQl7_U_IOKUsflOZfdHVL4gWG7BEE4vw-5NVcjZJ059CbrvHbHXZdX5tAt6xY1vfFQzCXliqo9LzN2VSr3cSG7-Kk7wf34heeLB0yVySjnKtzjbKwU85npHqjvd9iqc0R&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://www.remodelai.io › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Virtual Staging AI : Elevate Your Real Estate Listings | Collov AI",
+          "description": "Transform empty spaces into stunning, market-ready homes with our cutting-edge virtual staging AI. Fast, cost-effective, and realistic virtual furniture ...",
+          "url": "https://google.com/goto?url=CAESUAHEIkXXMvNGWd6aeaDuQDAK-HkGnR4bamW5uD_FtPmZhwakQgW2wIo8msJpjT4cSOhnWyAqbaZgVqft8P96yG71Gbzve2T74zIVEImBGvUm&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://collov.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Powered Virtual Staging | Try Now For Free",
+          "description": "AI virtual staging for real estate. Create photorealistic renders in 10 minutes. From $10.50/image. 18000+ furniture pieces. Try free today.",
+          "url": "https://google.com/goto?url=CAESWQHEIkXX5kxC-uNwMWtLJN0gipo9kCS70ykfsx3dCkgXAlmnlEAfv5BjJMDeILj2nbFIMeUD2kbUdMlZdhVS-DMtvpbOqgrU1BwngI9F0Zo4EvFqcZz129LT&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://www.applydesign.io"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 12,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Rethinking Virtual Staging for Today's Real Estate Agents",
+          "description": "Jun 12, 2025 — AI virtual staging platforms, such as Collov AI, leverage proprietary model training to generate realistic, fully furnished room designs in ... Read more",
+          "url": "https://google.com/goto?url=CAESpgEBxCJF1_hC1D_wjd75ri_ZMh8lzf1woygxm1yzFeoPCnXXxlF2uwF9GHY53bspyFmUDAG8XTnAYOSIktJ68-AcR4-CWZqO-dk9DYLVvdxK1ZP4048uSAyh3af-J-jgm4K5BE6B_45VoAxApYwMZlApj9ENDwH9Qhk0ZkjoLEIPUmK370ZDdW3FhE0vnfLTfQAXiHx93sh7Tlb4qFWiIM7vBuP6UjwQ&gsessionid=v1bjFquXNghzODEBJCrMmKmjF--HhE-LW_KtITNZg6QCgAjh5l3Zdw",
+          "breadcrumb": "https://www.nar.realtor › news › styled-staged-sold › ret..."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_e87efaa8c020ec91b1a134ce1cd951896098e6828ffbd9c4aecfe58513134de0",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  }
+ ],
+ "session_id": "ses_7dae120b-f6a3-4e7f-86f2-69ca3a31a1c5",
+ "success_count": 3,
+ "total_count": 3
+}

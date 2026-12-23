@@ -1,0 +1,549 @@
+{
+ "code": 200,
+ "request_id": "9e30fa64-d251-480f-b3d4-5bc2be208e21",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:46",
+ "time_stamp": 1798000006,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/9e30fa64-d251-480f-b3d4-5bc2be208e21?sign=64a1fca70aefd47bdc299dbb76080ace6ab8af287e69588d93fb0f1d90fbd774",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1yjv507",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 10,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 9,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_8sg6tnl1",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Zitob9",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Before paying for anything: watch your yard at morning, noon and afternoon to map sun vs shade, then check your extension service's free plant lists for your zone. They give water needs, mature size and spacing, which covers the plant care part.\n\nTo see how it'll actually look, a month of iScape is a fair option. Full disclosure, I'm building a small app called [YardPeek](https://yardpeek.com/): take a photo of your yard, pick an area, and it shows a realistic version with new plants or a different style. The first few tries are free, so you can test ideas on your own house before paying anything.",
+        "preview": "Before paying for anything: watch your yard at morning, noon and afternoon to map sun vs shade, then check your extension service's free plant lists for your zone. They give water needs, mature size and spacing, which covers the plant care part. To see how it'll actually look, a month of iScape is a",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Before paying for anything: watch your yard at morning, noon and afternoon to map sun vs shade, then check your extension service's free plant lists for your zone. They give water needs, mature size and spacing, which covers the plant care part.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"To see how it'll actually look, a month of iScape is a fair option. Full disclosure, I'm building a small app called \",\"e\":\"text\"},{\"t\":\"YardPeek\",\"u\":\"https://yardpeek.com/\",\"e\":\"link\"},{\"t\":\": take a photo of your yard, pick an area, and it shows a realistic version with new plants or a different style. The first few tries are free, so you can test ideas on your own house before paying anything.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-13T16:48:11.758000+0000",
+       "id": "t1_19u2ik08jmkis",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u2ik08jmkis/",
+       "score": 5,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_n13c1",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "notnotbrowsing",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/6c2ed404-b470-46c6-83e5-64ae52094f85.png"
+        }
+       },
+       "content": {
+        "markdown": "I don't know anything about this, but it seems for $30 you can get iscape for a month.  use the heck outta it for that month and cancel?\n\n",
+        "preview": "I don't know anything about this, but it seems for $30 you can get iscape for a month. use the heck outta it for that month and cancel?",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I don't know anything about this, but it seems for $30 you can get iscape for a month.\\u00a0 use the heck outta it for that month and cancel?\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-12-13T13:41:03.144000+0000",
+       "id": "t1_19u2a7idthu90",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u2a7idthu90/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/316dc9f2-d349-4641-8e82-c77773baf239-headshot.png?width=50&height=50&auto=webp&s=667acc003d55d8a6498c9e869971e7e07876c008"
+        },
+        "id": "t2_2qkn01cqe5",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "AnyReason2588",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/316dc9f2-d349-4641-8e82-c77773baf239-headshot.png?auto=webp&s=5a8a2a42ba687a5193e5884db0e0f32ef404c50c"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/316dc9f2-d349-4641-8e82-c77773baf239.png"
+        }
+       },
+       "content": {
+        "markdown": "At $30 for a month I didnt think it was that bad, especially since I got to work on the whole yard. I did a different tool last year and made a big mood board with pictures of all the plants I liked, and figured out which areas were shade and which were sun. Having that to work from I felt I was able to get a lot done in a short period of time.",
+        "preview": "At $30 for a month I didnt think it was that bad, especially since I got to work on the whole yard. I did a different tool last year and made a big mood board with pictures of all the plants I liked, and figured out which areas were shade and which were sun. Having that to work from I felt I was abl",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"At $30 for a month I didnt think it was that bad, especially since I got to work on the whole yard. I did a different tool last year and made a big mood board with pictures of all the plants I liked, and figured out which areas were shade and which were sun. Having that to work from I felt I was able to get a lot done in a short period of time.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-13T13:50:37.794000+0000",
+       "id": "t1_19u2amw0h2qn9",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u2amw0h2qn9/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19u2a7idthu90"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_9j0x69/styles/profileIcon_snoob3303aab-9dd0-42b6-ae17-5d5f607c916c-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3698a8a65ec7a23789f68108d5320bdf7fddf5fb"
+        },
+        "id": "t2_l6007acem",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "GardenEssence",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_9j0x69/styles/profileIcon_snoob3303aab-9dd0-42b6-ae17-5d5f607c916c-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=3da59f8778514e41a8003120f431b4f2aa5430c5"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/b3303aab-9dd0-42b6-ae17-5d5f607c916c.png"
+        }
+       },
+       "content": {
+        "markdown": "That may be the way to do it! Thank you.",
+        "preview": "That may be the way to do it! Thank you.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"That may be the way to do it! Thank you.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-12-16T16:16:37.327000+0000",
+       "id": "t1_19u7ttx4ydvtu",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u7ttx4ydvtu/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19u2amw0h2qn9"
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_if4adt/styles/profileIcon_m4cqrkfo9qih1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3588ae4d29bae51d37aa7bd491ac96e305200732"
+        },
+        "id": "t2_2giesnet1t",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "vanceferry_dev",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_if4adt/styles/profileIcon_m4cqrkfo9qih1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=5c5966a0af87961533cbc6c5f11575b078810f8a"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Annual pricing for a one time yard design doesn't sit right with me either. I'd look for any of them that offer a monthly plan, pay for one month, get the trees and shrubs placed, then cancel before it renews. Is this a whole yard redo or mostly the beds along the house?",
+        "preview": "Annual pricing for a one time yard design doesn't sit right with me either. I'd look for any of them that offer a monthly plan, pay for one month, get the trees and shrubs placed, then cancel before it renews. Is this a whole yard redo or mostly the beds along the house?",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Annual pricing for a one time yard design doesn't sit right with me either. I'd look for any of them that offer a monthly plan, pay for one month, get the trees and shrubs placed, then cancel before it renews. Is this a whole yard redo or mostly the beds along the house?\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-13T21:37:31.528000+0000",
+       "id": "t1_19u2vgkyhiule",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u2vgkyhiule/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_9j0x69/styles/profileIcon_snoob3303aab-9dd0-42b6-ae17-5d5f607c916c-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3698a8a65ec7a23789f68108d5320bdf7fddf5fb"
+        },
+        "id": "t2_l6007acem",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "GardenEssence",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_9j0x69/styles/profileIcon_snoob3303aab-9dd0-42b6-ae17-5d5f607c916c-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=3da59f8778514e41a8003120f431b4f2aa5430c5"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/b3303aab-9dd0-42b6-ae17-5d5f607c916c.png"
+        }
+       },
+       "content": {
+        "markdown": "I’m starting completely from scratch actually. There is no landscaping at the moment.",
+        "preview": "I’m starting completely from scratch actually. There is no landscaping at the moment.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I\\u2019m starting completely from scratch actually. There is no landscaping at the moment.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-12-16T16:17:25.151000+0000",
+       "id": "t1_19u7tv77o7jvo",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u7tv77o7jvo/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_19u2vgkyhiule"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/52cc9013-48a9-478c-ae67-5085d07eb8f0-headshot.png?width=50&height=50&auto=webp&s=f1e75e19af65ad304f98466e5c7ae4811228af9a"
+        },
+        "id": "t2_s3isr553",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Cape-cod-guy",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/52cc9013-48a9-478c-ae67-5085d07eb8f0-headshot.png?auto=webp&s=d196d8cb7305f80502060fc96ae2b0d0ab8b32c9"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/52cc9013-48a9-478c-ae67-5085d07eb8f0.png"
+        }
+       },
+       "content": {
+        "markdown": "Goto a nursery and ask questions.  Buy something and just start ",
+        "preview": "Goto a nursery and ask questions. Buy something and just start",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Goto a nursery and ask questions.  Buy something and just start\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-13T23:46:47.958000+0000",
+       "id": "t1_19u3185n6ehyd",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u3185n6ehyd/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_42prcu8z",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "chef_hk",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "As a pro I’ve used a lot of these apps to streamline quick designs and estimates. Like using AI or Google lens for plant ID, this technology is not totally trustworthy.\n\nYour property and neighborhood is its own micro-environment, and you’re better off having a local professional give you a consultation and offer their insights. These apps don’t really do a good job differentiating between regions, and there are exceptions to so many rules in plant care that it’s very hard to automate this kind of thing.\n\nIf you’re set on doing things yourself, I would go to a local nursery and bring photos. A sales associate would be happy to help you if there is a plant material sale in it for them. I find seeing plant material in person is always a grounding experience in the design process.\n\nThat being said… iScapes was my favorite. When you consider the costs of professional design work and landscape contracting, the cost of iScapes is dirt cheap in comparison.",
+        "preview": "As a pro I’ve used a lot of these apps to streamline quick designs and estimates. Like using AI or Google lens for plant ID, this technology is not totally trustworthy. Your property and neighborhood is its own micro-environment, and you’re better off having a local professional give you a consultat",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"As a pro I\\u2019ve used a lot of these apps to streamline quick designs and estimates. Like using AI or Google lens for plant ID, this technology is not totally trustworthy.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"Your property and neighborhood is its own micro-environment, and you\\u2019re better off having a local professional give you a consultation and offer their insights. These apps don\\u2019t really do a good job differentiating between regions, and there are exceptions to so many rules in plant care that it\\u2019s very hard to automate this kind of thing.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"If you\\u2019re set on doing things yourself, I would go to a local nursery and bring photos. A sales associate would be happy to help you if there is a plant material sale in it for them. I find seeing plant material in person is always a grounding experience in the design process.\",\"e\":\"text\"}],\"e\":\"par\"},{\"c\":[{\"t\":\"That being said\\u2026 iScapes was my favorite. When you consider the costs of professional design work and landscape contracting, the cost of iScapes is dirt cheap in comparison.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-12-16T19:01:37.588000+0000",
+       "id": "t1_19u816v8c1g81",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1yjv507/do_you_have_a_recommendation_for_a_good_lowcost/19u816v8c1g81/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:fff3dda0,::0:ex:,Y*~Y.0WCj:u]:FFrKfRYZ;*H7lD;.19Gy{)JcuXD`X",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1yjv507",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "Do you have a recommendation for a good low-cost landscaping app?"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Render Timed Out — TrueYard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-base); line-height: 1.5;
+    min-height: 100vh; display: flex; flex-direction: column;
+  }
+  a { color: inherit; text-decoration: none; }
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-5); width: 100%; }
+  .site-header { padding: var(--space-4) 0; border-bottom: 1px solid var(--border-default); }
+  .brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .brand-mark { width: 9px; height: 9px; border-radius: var(--radius-pill); background: var(--accent-primary); }
+
+  .center-wrap { flex: 1; display: grid; place-items: center; padding: var(--space-8) var(--space-4); }
+  .error-card {
+    width: 100%; max-width: 480px; background: var(--bg-surface);
+    border: 1px solid var(--border-default); border-radius: var(--radius-lg);
+    padding: var(--space-8); box-shadow: var(--shadow-card); text-align: center;
+  }
+  .err-icon {
+    width: 52px; height: 52px; border-radius: var(--radius-pill);
+    background: var(--status-danger-bg); color: var(--status-danger);
+    display: grid; place-items: center; font-size: 26px; margin: 0 auto var(--space-4);
+  }
+  h1 { font-family: var(--font-display); font-size: 26px; font-weight: 500; margin: 0 0 var(--space-2); }
+  p { margin: 0 0 var(--space-6); font-size: var(--text-sm); color: var(--ink-secondary); }
+  .actions { display: grid; gap: var(--space-3); }
+  .primary-btn {
+    min-height: 48px; border: none; border-radius: var(--radius-md);
+    background: var(--accent-primary); color: var(--ink-inverse);
+    font-family: var(--font-body); font-size: var(--text-base); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  }
+  .secondary-btn {
+    min-height: 46px; border: 1px solid var(--border-strong); border-radius: var(--radius-md);
+    background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"></span>TrueYard</a>
+    </div>
+  </header>
+
+  <main class="center-wrap">
+    <div class="error-card">
+      <div class="err-icon"><i class="ph ph-warning-circle"></i></div>
+      <h1>Render timed out — nothing was used</h1>
+      <p>We automatically retried once, but our image server took longer than expected on this photo. Your photo and settings are still saved.</p>
+      <div class="actions">
+        <a class="primary-btn" href="result--loading.html"><i class="ph ph-arrow-clockwise"></i> Retry Render Now</a>
+        <a href="studio.html" style="font-size: var(--text-xs); color: var(--ink-secondary); text-decoration: underline; margin-top: 4px;">Back to yard settings</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

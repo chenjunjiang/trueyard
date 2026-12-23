@@ -1,0 +1,622 @@
+{
+ "domain": "home-design.ai",
+ "source": "Similarweb、Semrush（中转）",
+ "meta": {
+  "provider": "relay",
+  "files": [
+   "关键词.csv",
+   "出站.csv",
+   "品牌.csv",
+   "国家.csv",
+   "渠道.csv",
+   "着陆页.csv",
+   "走势.csv"
+  ],
+  "date": "2026-12-23",
+  "period": "2026-06 到 2026-11",
+  "change_basis": "对比上一期（中转导出里的“变动”列）"
+ },
+ "brand_tokens": [
+  "home-design",
+  "homedesign",
+  "home design ai"
+ ],
+ "fetched": "2026-12-23",
+ "traffic": {
+  "series": [
+   [
+    "2026-06",
+    353850.0
+   ],
+   [
+    "2026-07",
+    285395.0
+   ],
+   [
+    "2026-08",
+    240070.0
+   ],
+   [
+    "2026-09",
+    296208.0
+   ],
+   [
+    "2026-10",
+    289062.0
+   ],
+   [
+    "2026-11",
+    257890.0
+   ]
+  ],
+  "growth": {
+   "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ],
+   "visits": [
+    353850.0,
+    285395.0,
+    240070.0,
+    296208.0,
+    289062.0,
+    257890.0
+   ],
+   "start_month": "早于2026-06",
+   "last3": 281053,
+   "prev3": 293105,
+   "change": -0.041,
+   "label": "持平",
+   "peak": 353850.0,
+   "total": 1722475.0,
+   "window": 3,
+   "last_mom": -0.108
+  }
+ },
+ "geo": [
+  {
+   "country": "印度",
+   "share": 0.149,
+   "change": 0.0858
+  },
+  {
+   "country": "美国",
+   "share": 0.1206,
+   "change": 0.2869
+  },
+  {
+   "country": "南非",
+   "share": 0.0408,
+   "change": -0.6206
+  },
+  {
+   "country": "法国",
+   "share": 0.0361,
+   "change": -0.23879999999999998
+  },
+  {
+   "country": "澳大利亚",
+   "share": 0.0287,
+   "change": 0.8223
+  }
+ ],
+ "channels": [
+  {
+   "channel": "自然搜索",
+   "share": 0.7127,
+   "visits": null
+  },
+  {
+   "channel": "直接访问",
+   "share": 0.203,
+   "visits": null
+  },
+  {
+   "channel": "外链",
+   "share": 0.0608,
+   "visits": null
+  },
+  {
+   "channel": "生成式 AI",
+   "share": 0.0096,
+   "visits": null
+  },
+  {
+   "channel": "自然社媒",
+   "share": 0.0066,
+   "visits": null
+  },
+  {
+   "channel": "邮件",
+   "share": 0.0034000000000000002,
+   "visits": null
+  },
+  {
+   "channel": "付费搜索",
+   "share": 0.0034000000000000002,
+   "visits": null
+  },
+  {
+   "channel": "展示广告",
+   "share": 0.0005,
+   "visits": null
+  },
+  {
+   "channel": "付费社交",
+   "share": null,
+   "visits": null
+  },
+  {
+   "channel": "联盟",
+   "share": null,
+   "visits": null
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "ai room makeover",
+   "share": 0.0496,
+   "clicks": 8600.0,
+   "change": 0.83,
+   "new": false,
+   "gt": false,
+   "kd": 53.0,
+   "cpc": 1.07,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai floor plan generator",
+   "share": 0.04769999999999999,
+   "clicks": 8200.0,
+   "change": 0.47,
+   "new": false,
+   "gt": false,
+   "kd": 51.0,
+   "cpc": 0.69,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "floor plan ai",
+   "share": 0.0407,
+   "clicks": 7000.0,
+   "change": 0.33,
+   "new": false,
+   "gt": false,
+   "kd": 50.0,
+   "cpc": 0.16,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "redesign my room with ai",
+   "share": 0.036699999999999997,
+   "clicks": 6300.0,
+   "change": 0.12,
+   "new": false,
+   "gt": false,
+   "kd": 55.0,
+   "cpc": 1.0,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "floorplanner",
+   "share": 0.0278,
+   "clicks": 4800.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 71.0,
+   "cpc": 1.0,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "ai floor plan",
+   "share": 0.013300000000000001,
+   "clicks": 2300.0,
+   "change": 0.071,
+   "new": false,
+   "gt": false,
+   "kd": 36.0,
+   "cpc": 0.13,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai floor plan generator free",
+   "share": 0.009399999999999999,
+   "clicks": 1600.0,
+   "change": 1.0,
+   "new": false,
+   "gt": false,
+   "kd": 37.0,
+   "cpc": 0.15,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "ai room visualizer",
+   "share": 0.008199999999999999,
+   "clicks": 1400.0,
+   "change": 0.82,
+   "new": false,
+   "gt": false,
+   "kd": 58.0,
+   "cpc": 2.01,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "floor planner",
+   "share": 0.0075,
+   "clicks": 1300.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 75.0,
+   "cpc": 1.3,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "free ai floor plan generator",
+   "share": 0.0074,
+   "clicks": 1300.0,
+   "change": 1.73,
+   "new": false,
+   "gt": false,
+   "kd": 48.0,
+   "cpc": 0.18,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "floor plan generator",
+   "share": 0.0066,
+   "clicks": 1100.0,
+   "change": 0.77,
+   "new": false,
+   "gt": false,
+   "kd": 44.0,
+   "cpc": 2.78,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "de imagen a dwg",
+   "share": 0.0059,
+   "clicks": 1000.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 68.0,
+   "cpc": null,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "imagen a dwg",
+   "share": 0.0058,
+   "clicks": 1000.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 61.0,
+   "cpc": 0.58,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  },
+  {
+   "keyword": "ai house plan generator",
+   "share": 0.0043,
+   "clicks": 750.0,
+   "change": 1.13,
+   "new": false,
+   "gt": false,
+   "kd": 69.0,
+   "cpc": 0.85,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": false
+  },
+  {
+   "keyword": "floor plan creator",
+   "share": 0.004,
+   "clicks": 690.0,
+   "change": null,
+   "new": true,
+   "gt": false,
+   "kd": 73.0,
+   "cpc": 1.54,
+   "volume": null,
+   "url": "",
+   "prev_share": null,
+   "brand": false,
+   "page_type": "",
+   "rising": true
+  }
+ ],
+ "pages": [
+  {
+   "url": "home-design.ai/room-design-ai",
+   "share": 0.1816,
+   "change": 0.91,
+   "clicks": 20200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai",
+   "share": 0.1183,
+   "change": 0.38,
+   "clicks": 13100.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "home-design.ai/floor-plan-generator",
+   "share": 0.0935,
+   "change": 0.3,
+   "clicks": 10400.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "工具页"
+  },
+  {
+   "url": "home-design.ai/home-design-ai",
+   "share": 0.0604,
+   "change": 0.92,
+   "clicks": 6700.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/ai-kitchen-design",
+   "share": 0.0596,
+   "change": 1.03,
+   "clicks": 6600.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/ai-bathroom-design",
+   "share": 0.0493,
+   "change": 0.8,
+   "clicks": 5500.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/ai-bedroom-design",
+   "share": 0.0462,
+   "change": 0.47,
+   "clicks": 5100.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/es/image-to-dwg",
+   "share": 0.044000000000000004,
+   "change": 1.48,
+   "clicks": 4900.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/floor-planner",
+   "share": 0.036699999999999997,
+   "change": 0.12,
+   "clicks": 4100.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/fr",
+   "share": 0.022000000000000002,
+   "change": 0.61,
+   "clicks": 2400.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "home-design.ai/image-to-dwg",
+   "share": 0.019799999999999998,
+   "change": 1.39,
+   "clicks": 2200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/3d-home-design",
+   "share": 0.0191,
+   "change": 0.71,
+   "clicks": 2100.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/fr/ai-kitchen-design",
+   "share": 0.0155,
+   "change": 2.25,
+   "clicks": 1700.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/exterior-design-ai",
+   "share": 0.0152,
+   "change": 0.21,
+   "clicks": 1700.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/es",
+   "share": 0.0138,
+   "change": 0.96,
+   "clicks": 1500.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "首页"
+  },
+  {
+   "url": "home-design.ai/room-perspective-changer",
+   "share": 0.011699999999999999,
+   "change": null,
+   "clicks": 1300.0,
+   "new": true,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/floor-plan-editor",
+   "share": 0.0115,
+   "change": 11.8,
+   "clicks": 1300.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/paint-color-visualizer",
+   "share": 0.0104,
+   "change": -0.073,
+   "clicks": 1200.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  },
+  {
+   "url": "home-design.ai/ai-landscape-design",
+   "share": 0.0085,
+   "change": 10.75,
+   "clicks": 940.0,
+   "new": false,
+   "gt": false,
+   "prev_share": null,
+   "type": "其他"
+  }
+ ],
+ "semrush": null,
+ "brand_share": {
+  "share": 0.49,
+  "basis": "Similarweb 品牌和非品牌（中转）"
+ },
+ "sitemap": null,
+ "outbound": [
+  {
+   "domain": "google.com",
+   "share": 0.7943000000000001,
+   "visits": null
+  },
+  {
+   "domain": "checkout.clinkbill.com",
+   "share": 0.128,
+   "visits": null
+  },
+  {
+   "domain": "french-property.com",
+   "share": 0.077,
+   "visits": null
+  },
+  {
+   "domain": "ideal.house",
+   "share": 0.0006,
+   "visits": null
+  }
+ ],
+ "missing": []
+}

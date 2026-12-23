@@ -1,0 +1,1071 @@
+{
+ "code": 200,
+ "request_id": "d2bd3b2a-fdb1-455f-aaae-0f7a4c163bf1",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:16",
+ "time_stamp": 1797999916,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/d2bd3b2a-fdb1-455f-aaae-0f7a4c163bf1?sign=2602ad25a46749d57ff5430aa077ce6382118413996b1dbbfd25e2a0a7ca0913",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "Neighborbrite",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_5mlhzqex",
+      "name": "EssYouJAyEn",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 1,
+     "content": {
+      "markdown": "**Pricing**: Free/USD\n\n**Category**: garden design\n\n**Release Date**: 2023\n\n**About Tool:** Neighborbrite is an AI-powered garden and landscape design application. The service enables users to visualize and personalize designs for their outdoor spaces.  By simply uploading a photo of the prospective garden, users are provided with a basis for the design process. Users can then select and customize their preferred style, tailoring specific elements like trees and other garden features, ensuring their new outdoor area aligns with their personal taste and the aesthetic of their home.  Neighborbrite helps users by suggesting a variety of garden styles from which to choose. The application takes into consideration the user's location and climate for its recommendation, making sure that suggested plants will thrive under specific yard conditions.  This way, Neighborbrite provides a user-friendly, intuitive, and optimized garden design process. Users can then visualize their prospective yards, share suggestions with friends and family, and be part of an growing community of users who gather inspiration from real-life examples within the platform.\n\n**Product Link:** [Visit Neighborbrite](https://toolwave.io/tool/neighborbrite)"
+     },
+     "createdAt": "2025-06-09T15:40:56.047000+0000",
+     "domain": "self.FutureTechFinds",
+     "id": "t3_1l782uv",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "9qzzpKFykS0sGgoT5g0iC54d6PJmqgZTVKml7fCCHH0",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 166,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?width=320&auto=webp&s=f0b2b2f5712cf6160a58db988a6d7c27ed3a76e5"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 112,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?width=216&auto=webp&s=1d8c8c951ac04a023db42daa5da7b76801a2afd8"
+       },
+       "small": {
+        "dimensions": {
+         "height": 56,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?width=108&auto=webp&s=eaa65ab950228faf32054dbf50df3f6d2a58180d"
+       },
+       "source": {
+        "dimensions": {
+         "height": 768,
+         "width": 1473
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?auto=webp&s=2e329c4cbe84988d57e5669c2347389228ca75e3"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 333,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?width=640&auto=webp&s=33af0867050375a1ffd23fcd7b37571226e32384"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 500,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?width=960&auto=webp&s=ac1d4e3f6a8184004210896e001ef198a812aa96"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 563,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/-TeqGVEXYL0OM5XP04_lj-q9RBzhrLhLic6IRXJ1WN4.jpg?width=1080&auto=webp&s=5a02d30ea9cd726aae43f12e0cddaa7399913a94"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228559+0000",
+      "url": "https://www.reddit.com/r/FutureTechFinds/comments/1l782uv/neighborbrite_tool_for_garden_design/"
+     },
+     "permalink": "/r/FutureTechFinds/comments/1l782uv/neighborbrite_tool_for_garden_design/",
+     "postHint": "SELF",
+     "postTitle": "Neighborbrite - Tool for garden design",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_dcef8r",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "FutureTechFinds",
+      "prefixedName": "r/FutureTechFinds",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_dcef8r/styles/communityIcon_u6jquunajqce1.png?width=64&frame=1&auto=webp&s=01f08d98154eb1dc83eefb240bf4115d846512d9",
+       "legacyPrimaryColor": "#FF8717"
+      },
+      "subscribersCount": 5432,
+      "title": "FutureTechFinds - Directory for the Latest AI Tools & Startups",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/FutureTechFinds/comments/1l782uv/neighborbrite_tool_for_garden_design/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_5mlhzqex",
+      "name": "EssYouJAyEn",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 0,
+     "content": {
+      "markdown": "**Pricing**: Free + from $14.99/m...\n\n**Category**: Garden design\n\n**Release Date**: 2023\n\n**About Tool:** Neighborbrite is an AI-powered garden and landscape design application.\n\n**Product Link:** [Visit Neighborbrite](https://neighborbrite.com/)"
+     },
+     "createdAt": "2025-03-21T13:45:33.666000+0000",
+     "domain": "self.FutureTechFinds",
+     "id": "t3_1jgh68q",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "vb8QMbT6N27hDRan0rkOk8aueI16KZeiNyv_75J536E",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 168,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?width=320&auto=webp&s=61a55678cb1c0e2a8e67d7bc594e8111b88e1b71"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 113,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?width=216&auto=webp&s=950d8e3bd98ae5f9133e633253c5deaf90a1cdc5"
+       },
+       "small": {
+        "dimensions": {
+         "height": 56,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?width=108&auto=webp&s=1c5ce7f45c3d980c9acb1d97503dfbe118a0467c"
+       },
+       "source": {
+        "dimensions": {
+         "height": 630,
+         "width": 1200
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?auto=webp&s=34b2bb4cb716ec7605fbd07d18e16b5c20553dbd"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 336,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?width=640&auto=webp&s=85c8a8881d6242d22c6e4c36d132095a370850f5"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 504,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?width=960&auto=webp&s=2e4b11c9bd82b1d9aa2ed0436128161c94b0857d"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 567,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/R2Kpjlb5igP0mcHeOBM8BJ6zebZyhh5SAN66oXW5dOI.jpg?width=1080&auto=webp&s=bc1e850d6253799d5885534d97b808e5712cbd86"
+       }
+      }
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228612+0000",
+      "url": "https://www.reddit.com/r/FutureTechFinds/comments/1jgh68q/neighborbrite_tool_for_garden_design/"
+     },
+     "permalink": "/r/FutureTechFinds/comments/1jgh68q/neighborbrite_tool_for_garden_design/",
+     "postHint": "SELF",
+     "postTitle": "Neighborbrite - Tool for Garden design",
+     "score": 1,
+     "subreddit": {
+      "id": "t5_dcef8r",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "FutureTechFinds",
+      "prefixedName": "r/FutureTechFinds",
+      "styles": {
+       "icon": "https://styles.redditmedia.com/t5_dcef8r/styles/communityIcon_u6jquunajqce1.png?width=64&frame=1&auto=webp&s=01f08d98154eb1dc83eefb240bf4115d846512d9",
+       "legacyPrimaryColor": "#FF8717"
+      },
+      "subscribersCount": 5432,
+      "title": "FutureTechFinds - Directory for the Latest AI Tools & Startups",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/FutureTechFinds/comments/1jgh68q/neighborbrite_tool_for_garden_design/"
+    }
+   },
+   {
+    "post": {
+     "authorFlair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"🗝 Host\"}]",
+      "template": {
+       "backgroundColor": "#FE6F73",
+       "id": "719898f8-cbb5-11eb-8b2c-0e5cca6d4c19"
+      },
+      "text": "🗝 Host",
+      "textColor": "DARK"
+     },
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_8eu3hx6w",
+      "name": "Competitive_Oil5227",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      }
+     },
+     "commentCount": 19,
+     "content": {
+      "markdown": "I run several Airbnb units in a big building. It’s a very regulated industry here and we do everything above board. \n\nIt works out well for everyone; we lease out the worst units in the building, Airbnb them, and the owner gets a little bump on the rent. It’s an insanely loud area next to a stadium, so they have historically had yearly turnover. The other tenants don’t really care as the units are all on the ground level. \n\nThe building is now cleaned every week by my cleaners and we painted and furnished the building lobby. \n\nBut there is one lady…she is just determined to be angry. Every week she send photos, complaints, is upset. \n\nShe takes pictures of guests getting food delivery and claims they are drug dealing, sticks up tacky scrawled signs all over the building that all start with ‘to Airbnb people’, and claims that she no longer is able to get mail because the guests prevent the mailman from doing it. \n\nRecently I was there and noticed 6 ring cameras stuck all over the lobby and all over the rear garden. She is now sending me screenshots from the cameras. Yesterday I got a picture of a 40 year old lady sitting on a rolling suitcase and eating string cheese. I’m guessing she was waiting on an uber…my only question was why she sat on her suitcase instead of the bench that I out there for that purpose. Her caption said ‘this is why I am now terrified for my own safety’\n\nI’ll admit, I responded with ‘you must be terribly lactose intolerant if string cheese is such a danger’. \n\nJust, shut up lady. \n\n"
+     },
+     "createdAt": "2025-06-24T18:35:19.051000+0000",
+     "domain": "self.airbnb_hosts",
+     "id": "t3_1ljj3tv",
+     "isArchived": true,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228557+0000",
+      "url": "https://www.reddit.com/r/airbnb_hosts/comments/1ljj3tv/that_neighbor/"
+     },
+     "permalink": "/r/airbnb_hosts/comments/1ljj3tv/that_neighbor/",
+     "postTitle": "‘That’ neighbor.",
+     "score": 85,
+     "subreddit": {
+      "id": "t5_3ji5s",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "airbnb_hosts",
+      "prefixedName": "r/airbnb_hosts",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3ji5s/styles/bannerBackgroundImage_jbxx959amzv41.png?frame=1&auto=webp&s=0b6fe149ea87ee338486289b355b584830435ddf",
+       "icon": "https://styles.redditmedia.com/t5_3ji5s/styles/communityIcon_ijwvhdlikzv41.png?width=64&frame=1&auto=webp&s=e5b7cb2193ff90859975da0ba51439106d14aac1",
+       "legacyPrimaryColor": "#EA0027",
+       "primaryColor": "#FF5A5F"
+      },
+      "subscribersCount": 157351,
+      "title": "Airbnb Hosts",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8244274809160306,
+     "url": "https://www.reddit.com/r/airbnb_hosts/comments/1ljj3tv/that_neighbor/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+      },
+      "id": "t2_jwxoz76lq",
+      "name": "SpiltTheInk",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 16,
+     "content": {
+      "markdown": "To my tastes... They are getting out there, finding some melodic current, giving a few nods to the familiar forebears of the jam space, then all diving in and riding these waves of energy better than they ever have and I have been a big fan going back to the 2019 residency days. This is a formidable jam band and their songs are fun as hell and heavy too! Love this stuff!"
+     },
+     "createdAt": "2026-05-23T23:05:57.681000+0000",
+     "domain": "v.redd.it",
+     "flair": {
+      "template": {
+       "id": "fee14552-f96c-11e8-8c14-0e6a42d55320",
+       "isEditable": false
+      },
+      "text": "Recent Show",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1tlv0jf",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/gimgmmhnwy2h1/dl/m2-res_470p.mp4?m=DASHPlaylist.mpd&v=1&e=1798016400&s=60112500e2defd2c59d089cfc3562e9e78c97077"
+      },
+      "previewMediaId": "MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 176,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=320&format=pjpg&auto=webp&s=3b8348214beb1adaab82d7f04e600a267b217f0f"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 119,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=216&format=pjpg&auto=webp&s=f323b0b49526956faf75d129dde609cd0ac1d2d8"
+       },
+       "small": {
+        "dimensions": {
+         "height": 59,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=108&format=pjpg&auto=webp&s=3f9f64a48d42056a584f74e5cb7ca518e360f533"
+       },
+       "source": {
+        "dimensions": {
+         "height": 708,
+         "width": 1284
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?format=pjpg&auto=webp&s=c0b77d4f72f8d7ba38096e11cb383c292dbb0821"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 352,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=640&format=pjpg&auto=webp&s=82d3a9a02db6683c0af1cbc06e27c823f774bba3"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 529,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=960&format=pjpg&auto=webp&s=fba7e39867ac34e50a4daa7c0a75f32750c12dfc"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 595,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=1080&format=pjpg&auto=webp&s=5f8b484abbe404414274fef399ed10fcd4151531"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/gimgmmhnwy2h1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591916%2COGMxZmMzN2U0Nzk4NzhmNDgzMWMwMjE1NjhiMjY4OTY2OTNjYzkwZWE3NWY0NzYxYTE0MWQwZTRkODM5NzU3MQ%3D%3D",
+       "dimensions": {
+        "height": 470,
+        "width": 854
+       },
+       "duration": 127,
+       "hlsUrl": "https://v.redd.it/gimgmmhnwy2h1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591916%2CMDBiZDNjZTYwOTc2MTI4MWUwZTJhMTcxNTAyYmYyODIxMTg3ZGVlZjdiYmZjMjg4Y2IyMTIwYTJmNjE3ZWI5NQ%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/gimgmmhnwy2h1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228698+0000",
+      "url": "https://v.redd.it/gimgmmhnwy2h1"
+     },
+     "permalink": "/r/jambands/comments/1tlv0jf/why_neighbor_is_so_fun_right_now/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Why Neighbor is so fun right now!",
+     "score": 42,
+     "subreddit": {
+      "id": "t5_2ql65",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "jambands",
+      "prefixedName": "r/jambands",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ql65/styles/bannerBackgroundImage_8ed8hnee03w31.png?frame=1&auto=webp&s=e63b80e5158dd544945b75e17f778fbb825b27fc",
+       "icon": "https://styles.redditmedia.com/t5_2ql65/styles/communityIcon_k3asen94v0zc1.png?width=64&frame=1&auto=webp&s=9b80d4b424bac45ed3e4d36b21f27c34bbdbf2f4",
+       "primaryColor": "#373C3F"
+      },
+      "subscribersCount": 90334,
+      "title": "r/JamBands",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "CONFIDENCE",
+     "thumbnail": {
+      "dimensions": {
+       "height": 77,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/MnZmemtzZm53eTJoMYouax1bUroxM2FjK3REJwPKrgA2zN46z6lYthvYthwm.png?width=140&height=77&format=jpg&auto=webp&s=c8e8fbfd77c7c1fd0b7b55dbe6e8b7d2ee196f4f"
+     },
+     "upvoteRatio": 0.8888888888888888,
+     "url": "https://v.redd.it/gimgmmhnwy2h1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "id": "t2_9gtr88dz",
+      "name": "indecisivennyl",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/a58f9ac3-35db-44b5-b548-c01b1579c7dc.png"
+      }
+     },
+     "awardings": [
+      {
+       "award": {
+        "id": "award_free_mindblown",
+        "name": "Mindblown",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/mindblown_64.png"
+        },
+        "tags": [
+         "award:sort:30",
+         "award:legacy",
+         "award:unlimited_free",
+         "award:quick_give"
+        ]
+       },
+       "total": 1
+      }
+     ],
+     "commentCount": 428,
+     "content": {
+      "markdown": "For this college program I'm in, we have a trip where we visit businesses in cities\n\nThe group split an Airbnb and we all arrived around 7pm went to sleep around 10pm-11pm\n\nAt 4am, some of us woke up to a loud bang in the backyard. When all of us woke up, we noticed there were multiple trashbags and glass bottles broken on the steps\n\nA random lady decided to walk back and take a picture with her digital camera. We didn't think too much about it.\n\nWe told the host and they said the trash would be cleaned soon\n\nA few minutes later, we all go outside to get our Uber and the same lady rushes outside to take pictures of us at 8am\n\nNext day, same thing\n\nWe told the host about it and they said \"Oh we have a crazy neighbor that does that because she thinks Airbnb's are illegal\" ??? Wish they could have mentioned that\n\nShe also put this sign up\n\nLuckily, we leave soon but we feel like a zoo animal. "
+     },
+     "createdAt": "2026-03-03T17:52:31.466000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1rjw6mb",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "w724p64zbvmg1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 568,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=320&auto=webp&s=e4a8748f0b476a31ff12e962846c2360e9d98728"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 384,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=216&auto=webp&s=a56dd6efd377112e2121fcf9ab20dbe0309f60c6"
+       },
+       "small": {
+        "dimensions": {
+         "height": 192,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=108&auto=webp&s=b5de10c7f0699b44e6c6338a90868ea5d238fb25"
+       },
+       "source": {
+        "dimensions": {
+         "height": 2080,
+         "width": 1170
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?auto=webp&s=cd4511830c444f43c0b2f5558451c4b877d90ae0"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 1137,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=640&auto=webp&s=39a0a0bafec04daac7c4513a7e32a77e191c4b33"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 1706,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=960&auto=webp&s=60747f33827e310bc60c6ff22160e70ec3674a30"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 1920,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=1080&auto=webp&s=5604aec5511369f15c48c0aa98ad23bf153ca9e4"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228555+0000",
+      "url": "https://i.redd.it/w724p64zbvmg1.jpeg"
+     },
+     "permalink": "/r/mildlyinfuriating/comments/1rjw6mb/weird_airbnb_neighbor/",
+     "postHint": "IMAGE",
+     "postTitle": "Weird Airbnb Neighbor",
+     "score": 3890,
+     "subreddit": {
+      "id": "t5_2ubgg",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "mildlyinfuriating",
+      "prefixedName": "r/mildlyinfuriating",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ubgg/styles/bannerBackgroundImage_qhj1ts036d811.jpg?frame=1&auto=webp&format=pjpg&s=31363e2d75e0b81fbb67509be5f50f0b95fab763",
+       "icon": "https://styles.redditmedia.com/t5_2ubgg/styles/communityIcon_lkxajjefezh51.png?width=64&frame=1&auto=webp&s=bdfd65b2f59f7142ece138c6aeb5dd04be4ef92d",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/6EKfzU5PYmvE4USNgMZaBR6iCS5NnJ3YFTkZyPbXnZM.png"
+       },
+       "legacyPrimaryColor": "#FF8717"
+      },
+      "subscribersCount": 12868034.0,
+      "title": "jukmifgguggh",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/w724p64zbvmg1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=e82bce8fdabc4cb85686d6239c84efd6f15847b3"
+     },
+     "upvoteRatio": 0.9396270396270396,
+     "url": "https://i.redd.it/w724p64zbvmg1.jpeg"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_mts4dept",
+      "name": "Civil-Box9344",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/0af81cb0-9d6c-4b1a-85cd-802d3f8fdb31.png"
+      }
+     },
+     "awardings": [
+      {
+       "award": {
+        "id": "award_free_bravo",
+        "name": "Bravo",
+        "static_icon_16": {
+         "dimensions": {
+          "height": 16,
+          "width": 16
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_16.png"
+        },
+        "static_icon_24": {
+         "dimensions": {
+          "height": 24,
+          "width": 24
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_24.png"
+        },
+        "static_icon_32": {
+         "dimensions": {
+          "height": 32,
+          "width": 32
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_32.png"
+        },
+        "static_icon_48": {
+         "dimensions": {
+          "height": 48,
+          "width": 48
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_48.png"
+        },
+        "static_icon_64": {
+         "dimensions": {
+          "height": 64,
+          "width": 64
+         },
+         "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_64.png"
+        },
+        "tags": [
+         "award:quick_give",
+         "award:unlimited_free",
+         "award:legacy",
+         "award:sort:10"
+        ]
+       },
+       "total": 1
+      }
+     ],
+     "commentCount": 435,
+     "content": {
+      "markdown": "My new neighbors from a different country don't know where the trash is. They do now. "
+     },
+     "createdAt": "2026-10-25T20:43:35.340000+0000",
+     "domain": "reddit.com",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Winter is Coming\"}]",
+      "template": {
+       "backgroundColor": "transparent",
+       "id": "af18e556-9da7-11f1-8a38-da4649b8c926",
+       "isEditable": false
+      },
+      "text": "Winter is Coming",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "gallery": {
+      "items": [
+       {
+        "id": "1079905193",
+        "media": {
+         "height": 4000,
+         "id": "w0o5nqlmdoxh1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=320&auto=webp&s=388bfc404d6823cc511b44866dc8c0dcad79cf3a"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=216&auto=webp&s=675d9e80e6156e41a2e88f613a8688682780e9de"
+         },
+         "mimetype": "image/jpeg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=108&auto=webp&s=730fa641cf4fa4b87181ce2d483642ea76ecd7c0"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/w0o5nqlmdoxh1.jpeg",
+         "userId": "t2_mts4dept",
+         "width": 1848,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=640&auto=webp&s=8982c873dee7d8017f411ecb9bf58d9aef14c33d"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2077,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=960&auto=webp&s=5b9b787b1d0dd9d494763d6cdf09a533297cb0a4"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2337,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=1080&auto=webp&s=9c8287df7e423da993822fae78d3ad5c72f64f31"
+         }
+        }
+       },
+       {
+        "id": "1079905194",
+        "media": {
+         "height": 4000,
+         "id": "o2qfi3pmdoxh1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/o2qfi3pmdoxh1.jpeg?width=320&auto=webp&s=0c51b4102ff86680c04854f7634870ff9d773c5b"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/o2qfi3pmdoxh1.jpeg?width=216&auto=webp&s=ff59425761e4d17a5d54a765d75776848c00d6f8"
+         },
+         "mimetype": "image/jpeg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/o2qfi3pmdoxh1.jpeg?width=108&auto=webp&s=73d0811dbde098793d2a1c24d6ac531499400d6f"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/o2qfi3pmdoxh1.jpeg",
+         "userId": "t2_mts4dept",
+         "width": 1848,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/o2qfi3pmdoxh1.jpeg?width=640&auto=webp&s=9b0c3575c7972f3a4b20c39249750a196b51a040"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2077,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/o2qfi3pmdoxh1.jpeg?width=960&auto=webp&s=cbb623ce1dfbe3b4624007e75669dbb06bd96e42"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2337,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/o2qfi3pmdoxh1.jpeg?width=1080&auto=webp&s=2977909dda41638db521e03886d712f924d83634"
+         }
+        }
+       },
+       {
+        "id": "1079905195",
+        "media": {
+         "height": 4000,
+         "id": "stphg3qmdoxh1",
+         "large": {
+          "dimensions": {
+           "height": 692,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/stphg3qmdoxh1.jpeg?width=320&auto=webp&s=597677623229c157406b2f3f4808b879989221a1"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 467,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/stphg3qmdoxh1.jpeg?width=216&auto=webp&s=14479bbbe217dea4ae540d101c5aeb1d5e2f7d09"
+         },
+         "mimetype": "image/jpeg",
+         "small": {
+          "dimensions": {
+           "height": 233,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/stphg3qmdoxh1.jpeg?width=108&auto=webp&s=18ce660fb300e94aa8dde86c5fe0b1b2731893bd"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/stphg3qmdoxh1.jpeg",
+         "userId": "t2_mts4dept",
+         "width": 1848,
+         "xlarge": {
+          "dimensions": {
+           "height": 1385,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/stphg3qmdoxh1.jpeg?width=640&auto=webp&s=7f185f746759dfffb4731efc822fc4e8987b6c5f"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2077,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/stphg3qmdoxh1.jpeg?width=960&auto=webp&s=b856f6369224dcb0ddb4a2509db4202bc8117b43"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2337,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/stphg3qmdoxh1.jpeg?width=1080&auto=webp&s=f75189a27aad63bf10c9c790795b2812d5010617"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1xfda88",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228606+0000",
+      "url": "https://www.reddit.com/gallery/1xfda88"
+     },
+     "permalink": "/r/mildlyinfuriating/comments/1xfda88/my_new_neighbors/",
+     "postTitle": "My new Neighbors.",
+     "score": 2305,
+     "subreddit": {
+      "id": "t5_2ubgg",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "mildlyinfuriating",
+      "prefixedName": "r/mildlyinfuriating",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ubgg/styles/bannerBackgroundImage_qhj1ts036d811.jpg?frame=1&auto=webp&format=pjpg&s=31363e2d75e0b81fbb67509be5f50f0b95fab763",
+       "icon": "https://styles.redditmedia.com/t5_2ubgg/styles/communityIcon_lkxajjefezh51.png?width=64&frame=1&auto=webp&s=bdfd65b2f59f7142ece138c6aeb5dd04be4ef92d",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/6EKfzU5PYmvE4USNgMZaBR6iCS5NnJ3YFTkZyPbXnZM.png"
+       },
+       "legacyPrimaryColor": "#FF8717"
+      },
+      "subscribersCount": 12868034.0,
+      "title": "jukmifgguggh",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/w0o5nqlmdoxh1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=a0ad13d06e34316c7d23ceaf6eb6ac0099a3af5b"
+     },
+     "upvoteRatio": 0.964969450101833,
+     "url": "https://www.reddit.com/gallery/1xfda88"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_txori0bhn",
+      "name": "Dapper-Web-1262"
+     },
+     "commentCount": 17,
+     "content": {
+      "markdown": "I’m after some advice please on the best ai app for landscape design from a photo."
+     },
+     "createdAt": "2025-08-27T09:31:11.276000+0000",
+     "domain": "self.landscaping",
+     "id": "t3_1n1cdga",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:16.228592+0000",
+      "url": "https://www.reddit.com/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/"
+     },
+     "permalink": "/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/",
+     "postTitle": "Best ai app for landscape design from a photo",
+     "score": 5,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "🍁 Fall is upon us! Time to grab those CoverAlls and belly slide down the wet leafy hills...I mean load the leaves into the truck."
+       },
+       "emoji": {
+        "name": "orly",
+        "url": "https://emoji.redditmedia.com/crum4urt1guz_t5_3nqvj/orly"
+       }
+      },
+      "id": "t5_2qndi",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "landscaping",
+      "prefixedName": "r/landscaping",
+      "subscribersCount": 1745655.0,
+      "title": "The Reddit For Landscapers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8571428571428571,
+     "url": "https://www.reddit.com/r/landscaping/comments/1n1cdga/best_ai_app_for_landscape_design_from_a_photo/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfdXh0c191bml0XCI6XCIwXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ==",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

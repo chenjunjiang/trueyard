@@ -1,0 +1,220 @@
+{
+ "entry": "https://dash.3ue.com",
+ "created": "2026-12-21T11:21:14",
+ "gap_seconds": 12,
+ "sw_cap": 30,
+ "confirmed": "2026-12-21T11:28:39",
+ "pages": [
+  {
+   "id": "P1",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "traffic",
+   "where": "网站分析 > 网站表现 > 随着时间的访问（按月，最近 6 个月）",
+   "read": "月份、访问量",
+   "to": "relay/cleverhumanizer.ai/走势.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P2",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "geo",
+   "where": "网站表现页往下 > 热门国家/地区",
+   "read": "国家、份额、变动",
+   "to": "relay/cleverhumanizer.ai/国家.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P3",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "channels",
+   "where": "网站表现页 > 流量来源渠道",
+   "read": "渠道、份额（N/A 照写）",
+   "to": "relay/cleverhumanizer.ai/渠道.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P4",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "brand",
+   "where": "搜索 > 品牌和非品牌",
+   "read": "品牌、非品牌各占多少",
+   "to": "relay/cleverhumanizer.ai/品牌.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P5",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "keywords",
+   "where": "关键词研究 > 关键词，自然流量，筛非品牌，按点击量排",
+   "read": "关键词、点击量、份额、变动、KD、CPC、量",
+   "to": "relay/cleverhumanizer.ai/关键词.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P6",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "landing",
+   "where": "关键词研究 > 着陆页，最近一个月，自然落地页",
+   "read": "网址、点击量、份额、变动",
+   "to": "relay/cleverhumanizer.ai/着陆页.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P7",
+   "tool": "Similarweb",
+   "target": "cleverhumanizer.ai",
+   "kind": "outbound",
+   "where": "外链 > 出站流量（最近 6 个月）",
+   "read": "去哪些站、份额，记下出站总量",
+   "to": "relay/cleverhumanizer.ai/出站.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P8",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "traffic",
+   "where": "网站分析 > 网站表现 > 随着时间的访问（按月，最近 6 个月）",
+   "read": "月份、访问量",
+   "to": "relay/vidogrid.ai/走势.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P9",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "geo",
+   "where": "网站表现页往下 > 热门国家/地区",
+   "read": "国家、份额、变动",
+   "to": "relay/vidogrid.ai/国家.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P10",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "channels",
+   "where": "网站表现页 > 流量来源渠道",
+   "read": "渠道、份额（N/A 照写）",
+   "to": "relay/vidogrid.ai/渠道.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P11",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "brand",
+   "where": "搜索 > 品牌和非品牌",
+   "read": "品牌、非品牌各占多少",
+   "to": "relay/vidogrid.ai/品牌.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P12",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "keywords",
+   "where": "关键词研究 > 关键词，自然流量，筛非品牌，按点击量排",
+   "read": "关键词、点击量、份额、变动、KD、CPC、量",
+   "to": "relay/vidogrid.ai/关键词.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P13",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "landing",
+   "where": "关键词研究 > 着陆页，最近一个月，自然落地页",
+   "read": "网址、点击量、份额、变动",
+   "to": "relay/vidogrid.ai/着陆页.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P14",
+   "tool": "Similarweb",
+   "target": "vidogrid.ai",
+   "kind": "outbound",
+   "where": "外链 > 出站流量（最近 6 个月）",
+   "read": "去哪些站、份额，记下出站总量",
+   "to": "relay/vidogrid.ai/出站.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P15",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "traffic",
+   "where": "网站分析 > 网站表现 > 随着时间的访问（按月，最近 6 个月）",
+   "read": "月份、访问量",
+   "to": "relay/ahaboard.ai/走势.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P16",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "geo",
+   "where": "网站表现页往下 > 热门国家/地区",
+   "read": "国家、份额、变动",
+   "to": "relay/ahaboard.ai/国家.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P17",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "channels",
+   "where": "网站表现页 > 流量来源渠道",
+   "read": "渠道、份额（N/A 照写）",
+   "to": "relay/ahaboard.ai/渠道.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P18",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "brand",
+   "where": "搜索 > 品牌和非品牌",
+   "read": "品牌、非品牌各占多少",
+   "to": "relay/ahaboard.ai/品牌.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P19",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "keywords",
+   "where": "关键词研究 > 关键词，自然流量，筛非品牌，按点击量排",
+   "read": "关键词、点击量、份额、变动、KD、CPC、量",
+   "to": "relay/ahaboard.ai/关键词.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P20",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "landing",
+   "where": "关键词研究 > 着陆页，最近一个月，自然落地页",
+   "read": "网址、点击量、份额、变动",
+   "to": "relay/ahaboard.ai/着陆页.csv",
+   "status": "待读"
+  },
+  {
+   "id": "P21",
+   "tool": "Similarweb",
+   "target": "ahaboard.ai",
+   "kind": "outbound",
+   "where": "外链 > 出站流量（最近 6 个月）",
+   "read": "去哪些站、份额，记下出站总量",
+   "to": "relay/ahaboard.ai/出站.csv",
+   "status": "待读"
+  }
+ ],
+ "log": []
+}

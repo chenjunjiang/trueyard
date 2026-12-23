@@ -1,0 +1,459 @@
+{
+ "code": 200,
+ "request_id": "7ee47af2-c2d3-49ac-b1d7-d57f0be38e90",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:51:02",
+ "time_stamp": 1797850262,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/7ee47af2-c2d3-49ac-b1d7-d57f0be38e90?sign=0974fdf8ae6a57a7b84f081aa500292941e528f6621ae61719dfe0290bd750c1",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_scqs6p",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:b67b1fd6,::0:ex:&X+yed:%.GH:eQ8#Xa6\\!)L2=7F#5I?#[VK"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 31,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 8,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 3,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_yz0ep",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "deckertlab",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Actually there's an app called sleep cycle that lets you pick different variables and asks you to check them off for each day when you activate it to go to bed (e.g. did I have caffeine late in the day?) and I found this interface way better to see the statistical impact.  Oura has better data since sleep cycle is only listening but I thought sleep cycle did a far better job to help investigate the statistical significance of different variables.  Tagging things on oura leads to anecdotal thinking.\n\nOf course with oura you don't have to remember a process every night..",
+        "preview": "Actually there's an app called sleep cycle that lets you pick different variables and asks you to check them off for each day when you activate it to go to bed (e.g. did I have caffeine late in the day?) and I found this interface way better to see the statistical impact. Oura has better data since ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Actually there's an app called sleep cycle that lets you pick different variables and asks you to check them off for each day when you activate it to go to bed (e.g. did I have caffeine late in the day?) and I found this interface way better to see the statistical impact.  Oura has better data since sleep cycle is only listening but I thought sleep cycle did a far better job to help investigate the statistical significance of different variables.  Tagging things on oura leads to anecdotal thinking.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Of course with oura you don't have to remember a process every night..\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2022-01-26T20:04:07.721000+0000",
+       "id": "t1_huc8fac",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/huc8fac/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?width=50&height=50&auto=webp&s=0f716c73a5441817789ae3c2537d03907f1c1a45"
+        },
+        "id": "t2_hcq4r8f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "dylan3867",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?auto=webp&s=ace05eb17d3a2c1652afa62ca06e817887381150"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408.png"
+        }
+       },
+       "content": {
+        "markdown": "I use sleep cycle and this in combo! I pay for sleep cycle but the only thing is I use the audio and not accelerometer which is nice for picking up snoring but I've got a noisy fish tank and it messes with my data, plus if my girlfriend is over it tracks more than one person's data.\n\nMain thing I use sleep cycle for though is the wakeup window so it can vary my alarm time by sleep stage",
+        "preview": "I use sleep cycle and this in combo! I pay for sleep cycle but the only thing is I use the audio and not accelerometer which is nice for picking up snoring but I've got a noisy fish tank and it messes with my data, plus if my girlfriend is over it tracks more than one person's data. Main thing I use",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I use sleep cycle and this in combo! I pay for sleep cycle but the only thing is I use the audio and not accelerometer which is nice for picking up snoring but I've got a noisy fish tank and it messes with my data, plus if my girlfriend is over it tracks more than one person's data.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Main thing I use sleep cycle for though is the wakeup window so it can vary my alarm time by sleep stage\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2022-01-26T20:08:43.500000+0000",
+       "id": "t1_huc97mn",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/huc97mn/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_huc8fac"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_yz0ep",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "deckertlab",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I stopped turning on sleep cycle after a few days with oura..  wasn't using the alarm and I had pretty good data for the things I was tracking.  I had paid for it a long time ago so it has some features permanently but I think there's some stuff I'm missing.",
+        "preview": "I stopped turning on sleep cycle after a few days with oura.. wasn't using the alarm and I had pretty good data for the things I was tracking. I had paid for it a long time ago so it has some features permanently but I think there's some stuff I'm missing.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I stopped turning on sleep cycle after a few days with oura..  wasn't using the alarm and I had pretty good data for the things I was tracking.  I had paid for it a long time ago so it has some features permanently but I think there's some stuff I'm missing.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2022-01-26T20:15:22.592000+0000",
+       "id": "t1_hucac6l",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/hucac6l/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_huc97mn"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?width=50&height=50&auto=webp&s=0f716c73a5441817789ae3c2537d03907f1c1a45"
+        },
+        "id": "t2_hcq4r8f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "dylan3867",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?auto=webp&s=ace05eb17d3a2c1652afa62ca06e817887381150"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408.png"
+        }
+       },
+       "content": {
+        "markdown": "I really wish oura had a sleep stage based alarm, would make perfect sense. It'd stop all these people from waking up out of REM and feeling miserable in the mornings",
+        "preview": "I really wish oura had a sleep stage based alarm, would make perfect sense. It'd stop all these people from waking up out of REM and feeling miserable in the mornings",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I really wish oura had a sleep stage based alarm, would make perfect sense. It'd stop all these people from waking up out of REM and feeling miserable in the mornings\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2022-01-27T00:19:30.320000+0000",
+       "id": "t1_hudd5te",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/hudd5te/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_hucac6l"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Yes. I've had my ring since 2019 and my sleep has definitely improved. I realized that hours in bed did not equal actual sleep time, and I learned what time I needed to go to bed to fall asleep more quickly and get better quality sleep.",
+        "preview": "Yes. I've had my ring since 2019 and my sleep has definitely improved. I realized that hours in bed did not equal actual sleep time, and I learned what time I needed to go to bed to fall asleep more quickly and get better quality sleep.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yes. I've had my ring since 2019 and my sleep has definitely improved. I realized that hours in bed did not equal actual sleep time, and I learned what time I needed to go to bed to fall asleep more quickly and get better quality sleep.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2022-01-26T21:47:39.572000+0000",
+       "id": "t1_hucpwch",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/hucpwch/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Oura caught that my sleep was crap (OuraSleep=70-79) when my vitamin D was below 40ng/ml   And improved when I got into the 60ng/ml range.  (OuraSleep=90-95).\n\nThen winter came and the 10,000IU/day of D3 didn't keep me above 60ng/ml.  And then OuraSleep score caught that drop by falling to 80-89.\n\nSo I started taking 20,000IU/day and that did the trick to get both my D and OuraSleep score back up to what it was before.",
+        "preview": "Oura caught that my sleep was crap (OuraSleep=70-79) when my vitamin D was below 40ng/ml And improved when I got into the 60ng/ml range. (OuraSleep=90-95). Then winter came and the 10,000IU/day of D3 didn't keep me above 60ng/ml. And then OuraSleep score caught that drop by falling to 80-89. So I st",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Oura caught that my sleep was crap (OuraSleep=70-79) when my vitamin D was below 40ng/ml   And improved when I got into the 60ng/ml range.  (OuraSleep=90-95).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Then winter came and the 10,000IU/day of D3 didn't keep me above 60ng/ml.  And then OuraSleep score caught that drop by falling to 80-89.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So I started taking 20,000IU/day and that did the trick to get both my D and OuraSleep score back up to what it was before.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2022-01-26T22:27:26.484000+0000",
+       "id": "t1_hucwckx",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/hucwckx/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?width=50&height=50&auto=webp&s=0f716c73a5441817789ae3c2537d03907f1c1a45"
+        },
+        "id": "t2_hcq4r8f",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "dylan3867",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408-headshot.png?auto=webp&s=ace05eb17d3a2c1652afa62ca06e817887381150"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/a1a69f3f-c980-4bc2-b587-b11a6f830408.png"
+        }
+       },
+       "content": {
+        "markdown": "That's pretty cool, I didn't know vitamin D played a big role in sleep quality",
+        "preview": "That's pretty cool, I didn't know vitamin D played a big role in sleep quality",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"That's pretty cool, I didn't know vitamin D played a big role in sleep quality\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2022-01-27T00:21:25.225000+0000",
+       "id": "t1_huddfv7",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/huddfv7/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_hucwckx"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "It's huge.   Not only does your body burn Vitamin D in the brain stem to run all the switches required to run your sleep but it is critical to keep the microbiome fed properly.   The good bacteria in your gut make the raw materials your body needs to make neurotransmitters that drive sleep....\n\n[https://www.youtube.com/watch?v=74F22bjBmqE](https://www.youtube.com/watch?v=74F22bjBmqE)\n\n[https://drgominak.com/rightsleep-method/](https://drgominak.com/rightsleep-method/)",
+        "preview": "It's huge. Not only does your body burn Vitamin D in the brain stem to run all the switches required to run your sleep but it is critical to keep the microbiome fed properly. The good bacteria in your gut make the raw materials your body needs to make neurotransmitters that drive sleep.... https://w",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It's huge.   Not only does your body burn Vitamin D in the brain stem to run all the switches required to run your sleep but it is critical to keep the microbiome fed properly.   The good bacteria in your gut make the raw materials your body needs to make neurotransmitters that drive sleep....\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://www.youtube.com/watch?v=74F22bjBmqE\",\"u\":\"https://www.youtube.com/watch?v=74F22bjBmqE\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://drgominak.com/rightsleep-method/\",\"u\":\"https://drgominak.com/rightsleep-method/\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2022-01-27T22:50:26.735000+0000",
+       "id": "t1_hui69io",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/ouraring/comments/scqs6p/anyone_have_success_stories_with_this_sleep/hui69io/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_huddfv7"
+     }
+    ]
+   },
+   "id": "t3_scqs6p",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "VIDEO"
+    ],
+    "id": "t5_mcb6w",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "ouraring",
+    "prefixedName": "r/ouraring"
+   },
+   "title": "Anyone have success stories with this sleep \"gamification?\""
+  }
+ }
+}

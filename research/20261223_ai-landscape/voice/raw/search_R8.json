@@ -1,0 +1,1098 @@
+{
+ "code": 200,
+ "request_id": "d66129ac-6e6a-46cc-b9d3-3a97b2f603e3",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:32",
+ "time_stamp": 1797999932,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/d66129ac-6e6a-46cc-b9d3-3a97b2f603e3?sign=4bd592b7537b701bc27199d8da55bcc5b788bbc79e8d63f08d36078e5bb4ebc9",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "subreddit:buildinpublic ai landscape design",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_37bd5z/styles/profileIcon_en0hvevqm3wh1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=2f2f37cf25d5f1d4bbe707b9228d3466aad05202"
+      },
+      "id": "t2_8bvvz4vq",
+      "name": "Sandeep0978",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_37bd5z/styles/profileIcon_en0hvevqm3wh1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=20f009284beb6f5e3d09767445aec48ba77492a9"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 5,
+     "content": {
+      "markdown": "Last month I paid around $2700 to a freelance motion graphics designer for my SaaS launch video... and man!!! he was just amazing, genuinely loved the work he did...\n\nBut paying that much for every single video... especially as an indie developer... isn't really possible lol.\n\nSo I've been experimenting with [minaar.pro](http://minaar.pro) (a tool I'm involved with) for my recent product videos...\n\nAnd here's something interesting...\n\nThe freelancer-created video got around 33.66% CTR, while the AI-generated one got 33.09% CTR...\n\nI mean that's almost the same performance... which I genuinely wasn't expecting.\n\nOfcourse it's just a few videos, so can't really conclude much from this...\n\nAnd I'm definitely not saying motion designers aren't worth it... the guy I hired was amazing.\n\nBut man... being able to create those smooth UI animations and motion graphics without spending hundreds of dollars every time is pretty interesting..."
+     },
+     "createdAt": "2026-10-29T18:15:37.497000+0000",
+     "domain": "v.redd.it",
+     "editedAt": "2026-10-30T18:57:33.933000+0000",
+     "id": "t3_1xirp1a",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/izpzkhvn6gyh1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1798012800&s=657d1980d2641f8a96b6ae4774fc6d3ca261660c"
+      },
+      "previewMediaId": "YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 180,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=320&format=pjpg&auto=webp&s=9eef370c8a084928e0bb920f5db3c903f6a28b9f"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 121,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=216&format=pjpg&auto=webp&s=7ce58416bb1dbc18d6c0bc18135de5a84aa127e5"
+       },
+       "small": {
+        "dimensions": {
+         "height": 60,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=108&format=pjpg&auto=webp&s=b8b49616591587282bc90f31f22571f7e0460744"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1080,
+         "width": 1920
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?format=pjpg&auto=webp&s=10b58630bf436767bf72585b6c4384274f003930"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 360,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=640&format=pjpg&auto=webp&s=100e5c121f14f54a4e733fb4e48d974bf8db96a0"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 540,
+         "width": 960
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=960&format=pjpg&auto=webp&s=16eb4df90a3789565904e507ab95f5bfc31dc958"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 607,
+         "width": 1080
+        },
+        "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=1080&format=pjpg&auto=webp&s=4f193ec636758534e9a2786710e6bba41b62423a"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/izpzkhvn6gyh1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591931%2CZGQ4OGRhMGM3NThlYWVlNjIwZjhiOGU0NmRiMmE4YWVmZGViZjM1NmFjZGFiYmY1ZjM1ZDZhOTk1NWZkNTExMA%3D%3D",
+       "dimensions": {
+        "height": 1080,
+        "width": 1920
+       },
+       "duration": 146,
+       "hlsUrl": "https://v.redd.it/izpzkhvn6gyh1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591931%2CNjAwZDI5ZDI1NmZiODQ3NjFkNTdjMWQ1NTNmYjBhNDkwOGM0ZGM5MmU2NjUxMTVmOTY3M2E2ZDM0MWZiOTNjNA%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/izpzkhvn6gyh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678630+0000",
+      "url": "https://v.redd.it/izpzkhvn6gyh1"
+     },
+     "permalink": "/r/buildinpublic/comments/1xirp1a/man_i_spent_2700on_a_motion_designer_last_month/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Man!!! I spent $2700on a motion designer last month... and now AI is getting surprisingly close",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 78,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/YWF5ODdvdm42Z3loMZevcoS-Rhy_ANIN3V7-1d8bhLO1audv2rpKT8pZW3i2.png?width=140&height=78&format=jpg&auto=webp&s=19d49dea9edc2aa865b6a48199eb610d22f63343"
+     },
+     "upvoteRatio": 0.4166666666666667,
+     "url": "https://v.redd.it/izpzkhvn6gyh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "id": "t2_bdca6x9k",
+      "name": "Aggressive-Isopod159",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 179,
+     "content": {
+      "markdown": "Most weather apps show you a number. This one shows you a world.\n\nAtlantis AI generates a real-time 3D scene of your city based on actual weather. Rain animates on the streets, snow covers rooftops, fog rolls in, day turns to night. Every condition looks completely different.\n\nIt also works as a home screen widget so your phone literally looks like the weather outside right now.\n\nI’ve been working on this for a while and finally feel good enough about it to share here. Would love to know what you think.\n\nApp Store (free): https://apps.apple.com/us/app/atlantis-ai-3d-weather-app/id6760232627\n\nOne more thing: we’re building toward 10,000 cities on a global map. Only 40 exist right now. If you want to be one of the first founders and get Lifetime Pro join us\n\nAlso, drop your city below 👇"
+     },
+     "createdAt": "2026-03-13T11:02:10.402000+0000",
+     "domain": "reddit.com",
+     "gallery": {
+      "items": [
+       {
+        "id": "885184324",
+        "media": {
+         "height": 1920,
+         "id": "a8783n4vnsog1",
+         "large": {
+          "dimensions": {
+           "height": 568,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=320&auto=webp&s=eb0de0014c9d86adea14e7de462cc1c92bd282c1"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 384,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=216&auto=webp&s=129e157d30d784a8b0b9f164d18f0112b88b5157"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 192,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=108&auto=webp&s=a21a715273a81a97f099db2390ff788e4b797950"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/a8783n4vnsog1.jpg",
+         "userId": "t2_bdca6x9k",
+         "width": 1080,
+         "xlarge": {
+          "dimensions": {
+           "height": 1137,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=640&auto=webp&s=e353a06c504f3d569e2e5ca458924c9a1abf7021"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1706,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=960&auto=webp&s=327b3d91fc017c843eb26c99308bd5461b2d01b2"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1920,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=1080&auto=webp&s=a8d16b0445060ec5be4172ad3c2eac08108aaa4f"
+         }
+        }
+       },
+       {
+        "id": "885184325",
+        "media": {
+         "height": 2622,
+         "id": "m18t9o4vnsog1",
+         "large": {
+          "dimensions": {
+           "height": 695,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/m18t9o4vnsog1.jpg?width=320&auto=webp&s=98cf02ad6fcf29cf707cfcc0c21c1bf113cb8b77"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 469,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/m18t9o4vnsog1.jpg?width=216&auto=webp&s=efe115a216fb9a1a6dc3d25903f48ae8348421e7"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/m18t9o4vnsog1.jpg?width=108&auto=webp&s=4dd6f5c657081034027188bcf1847424e9784812"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/m18t9o4vnsog1.jpg",
+         "userId": "t2_bdca6x9k",
+         "width": 1206,
+         "xlarge": {
+          "dimensions": {
+           "height": 1391,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/m18t9o4vnsog1.jpg?width=640&auto=webp&s=8df56d8def0f1e0856c9a8c3adc47f4ac7ac3c77"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2087,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/m18t9o4vnsog1.jpg?width=960&auto=webp&s=1601690d0df7c8ee0c20badb2da928448bd04567"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2348,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/m18t9o4vnsog1.jpg?width=1080&auto=webp&s=7aa30ff303988c2d3e1e59222bfb153bfbb7e874"
+         }
+        }
+       },
+       {
+        "id": "885184326",
+        "media": {
+         "height": 2622,
+         "id": "65lv1o4vnsog1",
+         "large": {
+          "dimensions": {
+           "height": 695,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/65lv1o4vnsog1.jpg?width=320&auto=webp&s=2af28ff116cc26065d26651cfd7ff301715985a2"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 469,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/65lv1o4vnsog1.jpg?width=216&auto=webp&s=6ca2520c9c920d9bda2632d31ed5575d275c97ed"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/65lv1o4vnsog1.jpg?width=108&auto=webp&s=99da7f81691499f05fd7e514d9968c56fbd03156"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/65lv1o4vnsog1.jpg",
+         "userId": "t2_bdca6x9k",
+         "width": 1206,
+         "xlarge": {
+          "dimensions": {
+           "height": 1391,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/65lv1o4vnsog1.jpg?width=640&auto=webp&s=1925a02e8db0bde301165cbc0b83ce99fc946dce"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2087,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/65lv1o4vnsog1.jpg?width=960&auto=webp&s=63c54f817aa8bde92d806ed47b910a093c717edd"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2348,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/65lv1o4vnsog1.jpg?width=1080&auto=webp&s=3ba635b54e2d754d536abccc9658bc91c6f5a8c5"
+         }
+        }
+       },
+       {
+        "id": "885184327",
+        "media": {
+         "height": 2622,
+         "id": "3v2z3o4vnsog1",
+         "large": {
+          "dimensions": {
+           "height": 695,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/3v2z3o4vnsog1.jpg?width=320&auto=webp&s=98c54f784605cb2a756a014ff5523fb8b0bc8981"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 469,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/3v2z3o4vnsog1.jpg?width=216&auto=webp&s=38cc7ea17f56acb27f6e2956213afa614e2e4e27"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/3v2z3o4vnsog1.jpg?width=108&auto=webp&s=f699287dfa440ae0e3cb71e1748e751a6ca344ba"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/3v2z3o4vnsog1.jpg",
+         "userId": "t2_bdca6x9k",
+         "width": 1206,
+         "xlarge": {
+          "dimensions": {
+           "height": 1391,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/3v2z3o4vnsog1.jpg?width=640&auto=webp&s=ee0a1d0c1d8c5003b0bd2b758f1d1dd64ef0565e"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2087,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/3v2z3o4vnsog1.jpg?width=960&auto=webp&s=bb8999a0a8eb821919fbdcbd6f1c9b1593eb58d5"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2348,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/3v2z3o4vnsog1.jpg?width=1080&auto=webp&s=fa6d5a0c0fd111f5ecedac99f95ce5be9ad504ce"
+         }
+        }
+       },
+       {
+        "id": "885184328",
+        "media": {
+         "height": 2622,
+         "id": "5xt71n4vnsog1",
+         "large": {
+          "dimensions": {
+           "height": 695,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/5xt71n4vnsog1.jpg?width=320&auto=webp&s=2ecc33ea93f8ffb994077d6356c954e0b2d50679"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 469,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/5xt71n4vnsog1.jpg?width=216&auto=webp&s=327ad789eab9270babe7ac5feb85fa6afc113387"
+         },
+         "mimetype": "image/jpg",
+         "small": {
+          "dimensions": {
+           "height": 234,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/5xt71n4vnsog1.jpg?width=108&auto=webp&s=12c50ccacac188564e8c8ac8b50b306197d78606"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/5xt71n4vnsog1.jpg",
+         "userId": "t2_bdca6x9k",
+         "width": 1206,
+         "xlarge": {
+          "dimensions": {
+           "height": 1391,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/5xt71n4vnsog1.jpg?width=640&auto=webp&s=652d5b2f3a9bbe3be33679197dd6eeee81a91f4b"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 2087,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/5xt71n4vnsog1.jpg?width=960&auto=webp&s=81db25bf7b8907c647098c8b745015302e88d765"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 2348,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/5xt71n4vnsog1.jpg?width=1080&auto=webp&s=e263f05e38f2a164f0da3393c8f165489d3c3fd3"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1rsk9ki",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678714+0000",
+      "url": "https://www.reddit.com/gallery/1rsk9ki"
+     },
+     "permalink": "/r/buildinpublic/comments/1rsk9ki/i_made_a_weather_app_that_generates_a_live_3d_ai/",
+     "postTitle": "I made a weather app that generates a live 3D AI diorama of your city",
+     "score": 494,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/a8783n4vnsog1.jpg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=d6b1a8ee5f8ecf7cc4207d74fd2d0fbbfd65121e"
+     },
+     "upvoteRatio": 0.847887323943662,
+     "url": "https://www.reddit.com/gallery/1rsk9ki"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_78i2uv/styles/profileIcon_snoobc05bf00-6cad-459f-b66a-ffe7557b8ba3-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=4149e751dd24e5306efce351dea562af42cafd78"
+      },
+      "id": "t2_tjujqn33",
+      "name": "BugaDugaBuga",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_78i2uv/styles/profileIcon_snoobc05bf00-6cad-459f-b66a-ffe7557b8ba3-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=1adcee497a82126a68b1bc39d00d1cdc298e109e"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/bc05bf00-6cad-459f-b66a-ffe7557b8ba3.png"
+      }
+     },
+     "commentCount": 4,
+     "content": {
+      "markdown": "I built Nakshanjali app (playstore) on my own. No dev team, marketing, designers and no co-founder. My background is in product management but that too fairly late in career. Without AI, I don't think I'd have been able to build and ship it myself.\n\nThe early part was genuinely fun and liberating and the earning from the app was the goal but building felt exciting as well. I could go from an idea to a working screen, then ask for a version in Hindi and actually try it. I wanted the app to feel a bit like walking into a temple, with Indian miniature paintings and marble inlay. AI let me try out that idea instead of leaving it in a brief.\n\n\nThe thing that's harder to admit is that the AI mania has got to me too. I can spend a whole day working on the app and still feel like I should be creating something else. Someone's always shipping a new thing. Now that my app is live, I thought that feeling would go away. It hasn't.\n\nIf you're curious, I built [Nakshanjali](https://nakshanjali.app/), a Vedic astrology app for birth charts, Kundli Milan and questions based on your own chart. It's live on Android, with paid features.\n\nFor other solo builders using AI: any project management tips - I am just trying to maintain some context and task repos but this is probably the biggest blunder. Also testing and UI/UX is tough if you want it appealing for a D2C app. Look forward to connecting with folks here- reach out if you want to understand anything.\n\n"
+     },
+     "createdAt": "2026-11-30T11:43:48.331000+0000",
+     "domain": "self.buildinpublic",
+     "editedAt": "2026-11-30T14:00:03.033000+0000",
+     "id": "t3_1y963op",
+     "isArchived": false,
+     "isCommercialCommunication": true,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678678+0000",
+      "url": "https://www.reddit.com/r/buildinpublic/comments/1y963op/quit_my_job_and_i_shipped_an_android_app_with_ai/"
+     },
+     "permalink": "/r/buildinpublic/comments/1y963op/quit_my_job_and_i_shipped_an_android_app_with_ai/",
+     "postTitle": "Quit my job and I shipped an Android app with AI. AI mania is real.",
+     "score": 0,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.2222222222222222,
+     "url": "https://www.reddit.com/r/buildinpublic/comments/1y963op/quit_my_job_and_i_shipped_an_android_app_with_ai/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_ar3zl/styles/profileIcon_snoo0d0acb33-88b6-4ec1-bc09-cd23c482e1e0-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=ca5ca6787a7b747de5a28172187af5fb37cd54cf"
+      },
+      "id": "t2_5z8pt",
+      "name": "schabe",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_ar3zl/styles/profileIcon_snoo0d0acb33-88b6-4ec1-bc09-cd23c482e1e0-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=2b3266d7150a2bb854166b303c65f37fed55d99e"
+      },
+      "profile": {
+       "isNsfw": true
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/0d0acb33-88b6-4ec1-bc09-cd23c482e1e0.png"
+      }
+     },
+     "commentCount": 24,
+     "content": {
+      "markdown": "Six months ago I built an AI and gave it a bankroll to see whether it could find decent sports bets.\n\nThis has gone about as insanely as you’d expect.\n\nThere have been stretches where I thought I’d accidentally invented a money printer, followed by stretches where the machine appeared to develop a personal vendetta against its own bankroll.\n\nBut somewhere in the middle of all that, I built up a bit of a Discord community and **ProphetAI turned into an actual product**.\n\nAt the point I wrote [this retrospective](https://medium.com/@viss23/six-months-of-prophetai-685-tracked-bets-four-models-and-a-much-more-sceptical-machine-aea09bc6a1e0) it had made **685 tracked bets and over 3600 tips across four generations of AI models**, with every pick published before the event, including the odds, stake, confidence and reasoning.\n\nNothing gets quietly deleted when it loses. The machine even writes a daily diary reviewing what it got right, what it got spectacularly wrong, and what it thinks it should learn from it.\n\nBuilding it has also taught me a ridiculous amount about AI agents.\n\n\\- Too much memory can make them worse.  \n\\- They learn strange behaviours from the metrics you give them.  \n\\- Changing to a smarter model doesn't magically fix bad system design.  \n\\- And, rather annoyingly, deterministic software is absolutely needed for success.\n\nThe project has now grown into a proper service with live picks, a public ledger, Bet Builder, deep performance stats, bankroll tools, a Discord community and an API/AI mode so other agents can work with the data too.\n\nFull six-month write-up, including the good runs, horrible runs and some genuinely bizarre AI behaviour:\n\n[https://medium.com/@viss23/six-months-of-prophetai-685-tracked-bets-four-models-and-a-much-more-sceptical-machine-aea09bc6a1e0](https://medium.com/@viss23/six-months-of-prophetai-685-tracked-bets-four-models-and-a-much-more-sceptical-machine-aea09bc6a1e0)\n\nAnd the thing itself:\n\n[https://prophetai.club](https://prophetai.club/)\n\nLet me know what you think, happy to answer any questions!!"
+     },
+     "createdAt": "2026-10-16T19:15:54.375000+0000",
+     "domain": "i.redd.it",
+     "id": "t3_1x7p8xm",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "previewMediaId": "i4yt5tbrpvvh1",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 169,
+         "width": 320
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=320&auto=webp&s=e9d5f9c80808970248273a12640fe5febd274342"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 114,
+         "width": 216
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=216&auto=webp&s=aa6fcacb16db708e8e92b804f63bd75e0a3b16b5"
+       },
+       "small": {
+        "dimensions": {
+         "height": 57,
+         "width": 108
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=108&auto=webp&s=947e6ab61b02555fde83a81238f71c498ecbae00"
+       },
+       "source": {
+        "dimensions": {
+         "height": 1534,
+         "width": 2900
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?auto=webp&s=cc9e5f574580646f4ebc32cce4b892acdd962fed"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 338,
+         "width": 640
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=640&auto=webp&s=6a2388c1556d4c2174148180628404a7fa327c8f"
+       },
+       "xxlarge": {
+        "dimensions": {
+         "height": 507,
+         "width": 960
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=960&auto=webp&s=fb2d4e2be842c26ac140a6720291200e986d62b5"
+       },
+       "xxxlarge": {
+        "dimensions": {
+         "height": 571,
+         "width": 1080
+        },
+        "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=1080&auto=webp&s=6e6271f20429a1d62db5a4a8cd59d42c000222f5"
+       }
+      },
+      "typeHint": "IMAGE"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678802+0000",
+      "url": "https://i.redd.it/i4yt5tbrpvvh1.png"
+     },
+     "permalink": "/r/buildinpublic/comments/1x7p8xm/ive_had_an_ai_running_its_own_betting_account/",
+     "postHint": "IMAGE",
+     "postTitle": "I've had an AI running it's own betting account since April",
+     "score": 2,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 74,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/i4yt5tbrpvvh1.png?width=140&height=74&auto=webp&s=8674068caaa5f29041bdfb5c6df66d27ee77a479"
+     },
+     "upvoteRatio": 0.5833333333333334,
+     "url": "https://i.redd.it/i4yt5tbrpvvh1.png"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://styles.redditmedia.com/t5_3qeklb/styles/profileIcon_snoof87b9a0c-f1e7-43b3-a107-601627f66dee-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=bfb03d391eed481bdead70e7683fca27c707dc94"
+      },
+      "id": "t2_9esvz2p3",
+      "name": "Dense-Bar-2341",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://styles.redditmedia.com/t5_3qeklb/styles/profileIcon_snoof87b9a0c-f1e7-43b3-a107-601627f66dee-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=efdcea82cc561b22357633f3305768e29b132c9f"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/f87b9a0c-f1e7-43b3-a107-601627f66dee.png"
+      }
+     },
+     "commentCount": 42,
+     "content": {
+      "markdown": "A few people here have made some interesting claims that my entire game was generated by AI.\n\nIf that's the case, why have I been working on it for 72 days, and why is it still not finished? 😄\n\nFirst, a little background about me.\n\nI've been a full-stack software developer for over 30 years, primarily working on Android applications, Unity projects, and SaaS platforms. I've also been developing games with Unity for more than 10 years.\n\nSo I'm not someone who discovered AI yesterday, typed a prompt, and suddenly became a \"game developer.\"\n\nI was building software and games long before generative AI existed.\n\nAI is another tool in my development workflow, not a replacement for my decades of programming experience.\n\nSo I thought I'd show you some of the actual hard work happening behind the scenes. Because there's a massive difference between using AI as a development tool and having AI magically generate an entire game for you.\n\nI'm currently rebuilding a section of Budapest for my car combat game, Brutal Derby.\n\nI automate whatever I can with custom tools. But everything that can't be automated? That's where the real, time-consuming manual work begins.\n\nI'm talking about:\n\nManually placing and adjusting roads, bridges, intersections, sidewalks, and bus lanes with extremely high precision.\n\nConstantly switching between Unity and Google Maps to compare real-world locations with my in-game environment.\n\nRebuilding road layouts and correcting terrain to make the map resemble the actual city.\n\nDeveloping my own road generation system that supports multiple roads simultaneously — and still having to manually fix, align, and optimize countless sections.\n\nMaking sure the entire environment is optimized enough to actually run smoothly during gameplay.\n\nHere's a short video showing some of that work.\n\nI've already spent 90 hours building, fixing, and optimizing this one map, and I expect to spend at least another 90 hours on it before it's finished.\n\nAnd remember, this isn't a walking simulator or a static city showcase.\n\nIt's a car combat game.\n\nThat means performance matters enormously. The environment needs to look reasonably good, but I can't afford buildings with millions of polygons or ridiculously expensive geometry everywhere.\n\nOn top of that, my game features vehicle deformation, destruction, and collision physics, which consume a significant amount of CPU time.\n\nMy destruction and deformation system is already on its 8th major iteration.\n\nThe crowd system? 7th iteration.\n\nAnd this particular map will eventually feature thousands of spectators, alongside 12 vehicles fighting, crashing, shooting, and destroying each other.\n\nMy goal is to make all of this run at a decent frame rate on a relatively ordinary RTX 3070.\n\nAnd that's exactly why optimization takes so much time. Every road segment, building, spectator, physics calculation, and draw call matters.\n\nSo yes, I use AI. I use it for generating certain assets, helping with code, and accelerating parts of development.\n\nBut AI isn't placing every road, fixing every intersection, optimizing thousands of objects, debugging physics, or making hundreds of design decisions for me.\n\nThat's still my job.\n\nAnd it's a hell of a lot of work.\n\nAfter more than 30 years in software development, I can tell you one thing: AI can make certain tasks faster, but it doesn't magically solve the difficult engineering problems.\n\nYou still need to understand what you're building, how everything works together, why something breaks, and how to fix it.\n\nAnd when you're developing a physics-heavy car combat game as a solo developer, there are a LOT of problems to solve.\n\nUsing AI doesn't mean the hard work disappears. It just changes which parts of the work you spend your time on.\n\nYou can dislike AI-generated assets. That's completely fair. But dismissing months of actual engineering, optimization, level design, and manual work as \"AI slop\" simply because AI was involved is a pretty unfair assessment.\n\nI'm not claiming AI does nothing. Quite the opposite — it helps me achieve things that would otherwise take much longer as a solo developer.\n\nBut there's a huge difference between AI-assisted game development and a game created entirely by AI.\n\nAnyway, here's what 90 hours of work on a single map actually looks like — with another 90 hours still ahead of me.\n\nStill think AI made the whole game with one prompt? 😄\nhttps://store.steampowered.com/app/5083440/BRUTAL_DERBY/"
+     },
+     "createdAt": "2026-10-12T12:57:13.803000+0000",
+     "domain": "v.redd.it",
+     "editedAt": "2026-10-13T10:22:47.940000+0000",
+     "id": "t3_1x415a8",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "media": {
+      "download": {
+       "url": "https://packaged-media.redd.it/mvt38b3ka1vh1/dl/m2-res_692p.mp4?m=DASHPlaylist.mpd&v=1&e=1798009200&s=415fd37059f9091f934571f051744e52c10f0608"
+      },
+      "previewMediaId": "N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU",
+      "still": {
+       "large": {
+        "dimensions": {
+         "height": 173,
+         "width": 320
+        },
+        "url": "https://external-preview.redd.it/N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU.png?width=320&format=pjpg&auto=webp&s=d3c905a3aae8241dc5f8f9b4e1ea798a7386e453"
+       },
+       "medium": {
+        "dimensions": {
+         "height": 116,
+         "width": 216
+        },
+        "url": "https://external-preview.redd.it/N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU.png?width=216&format=pjpg&auto=webp&s=bfd6d2656e3d0c67b96cec77bb4f9dfcfb870c19"
+       },
+       "small": {
+        "dimensions": {
+         "height": 58,
+         "width": 108
+        },
+        "url": "https://external-preview.redd.it/N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU.png?width=108&format=pjpg&auto=webp&s=e3d8dd509e87d0fee3cac4ad372ea7c6d1479846"
+       },
+       "source": {
+        "dimensions": {
+         "height": 389,
+         "width": 719
+        },
+        "url": "https://external-preview.redd.it/N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU.png?format=pjpg&auto=webp&s=ab17dee8c47c1560f499f51a4638e1b843d4b4ce"
+       },
+       "xlarge": {
+        "dimensions": {
+         "height": 346,
+         "width": 640
+        },
+        "url": "https://external-preview.redd.it/N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU.png?width=640&format=pjpg&auto=webp&s=190d5cd0c399871921b55e33531e04a3c36c9eda"
+       }
+      },
+      "streaming": {
+       "dashUrl": "https://v.redd.it/mvt38b3ka1vh1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591931%2CMjdhMmE1YzE2YWVkMGQ0YzBkY2U5ZWI2MmI2YjBkMWY0OGU2ZTM3ZjQ0M2JjYjEyMjYxYTM1YWY4NGRjNDI0NQ%3D%3D",
+       "dimensions": {
+        "height": 692,
+        "width": 1280
+       },
+       "duration": 126,
+       "hlsUrl": "https://v.redd.it/mvt38b3ka1vh1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1800591931%2CZTM5OTgwZmYwNmNiNzE3MjAzNDkyNTM3YTkxZWU0NzM1ODQ4NTUyMGQ2MjhjZGU0MjAzZDU3MmMyNTUxYmUxOQ%3D%3D",
+       "isGif": false,
+       "scrubberMediaUrl": "https://v.redd.it/mvt38b3ka1vh1/CMAF_96.mp4"
+      },
+      "typeHint": "VIDEO"
+     },
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678648+0000",
+      "url": "https://v.redd.it/mvt38b3ka1vh1"
+     },
+     "permalink": "/r/buildinpublic/comments/1x415a8/someone_called_my_game_ai_slop_heres_what_ai_is/",
+     "postHint": "HOSTED_VIDEO",
+     "postTitle": "Someone Called My Game AI Slop. Here's What AI Is NOT Doing - The Hard Work Behind It.",
+     "score": 34,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 75,
+       "width": 140
+      },
+      "url": "https://external-preview.redd.it/N3VlMzB2emphMXZoMR6huHUMFXDvhWiXebrcqD8drkuB4Rgsoa8YaHoeo9vU.png?width=140&height=75&format=jpg&auto=webp&s=5682afc0f78ebfc071f73723fcbc421230ea6dd3"
+     },
+     "upvoteRatio": 0.7575757575757576,
+     "url": "https://v.redd.it/mvt38b3ka1vh1"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?width=50&height=50&auto=webp&s=db7b0086476866716cd9ca2b26ee0474f5bb862d"
+      },
+      "id": "t2_102x7rjep9",
+      "name": "Active_Yesterday_763",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69-headshot.png?auto=webp&s=042fe2c1732f6da9aa639bf6b01504a305a46271"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/45d238e4-2a7a-49e2-a847-06585849de69.png"
+      }
+     },
+     "commentCount": 2,
+     "content": {
+      "markdown": "Some background: I came home after 11 years away to redo the backyard I grew up in, and I couldn’t picture what it should look like.\n\n**What I tried first:**\n\n* **ChatGPT and Gemini:** one image per prompt. To compare ten ideas I’d have to write ten prompts, and half of them moved my fence or changed the door. Going one image at a time was just hard.\n* **Design apps (Canva, Planner 5D, SmartDraw):** blank canvases. You draw the yard yourself, and most want a monthly subscription for something you do once.\n* **A landscape designer:** LawnStarter puts the average US design fee at about $4,200, before anything gets built.\n\n**So I built YardPreview.** Upload a photo of your yard, pick a few styles, and about ten minutes later you get 15 to 50 designs of your own yard, plants matched to your climate zone, and a one-page plan a landscaper can quote from. It’s $29 to $69, paid once.\n\n**What was harder than I expected:**\n\n* Getting the AI to leave the house alone. Early versions kept moving windows and redrawing fences, so there are now checks and free redos.\n* Making every image look like the same yard: same camera, same light, a real walkway, no walls appearing out of nowhere. I review renders by eye.\n* Rate limits from the image model, which taught me to queue renders instead of firing them all at once.\n\n**What I’d love feedback on:**\n\n1. Does one-time pricing at $29–$69 feel right, or would you expect a free try/demo first?\n2. I know its a wrapper but with work to solve the problems. Is it even a problem?\n3. Is the landing page clear about what you get?\n4. Would you trust AI designs enough to show a landscaper?\n\nYou can check it out on yardpreviews. com (Kept the dot and com separate cause reddit is not allowing me to post)."
+     },
+     "createdAt": "2026-11-04T19:17:36.725000+0000",
+     "domain": "self.buildinpublic",
+     "id": "t3_1xnx4l4",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678633+0000",
+      "url": "https://www.reddit.com/r/buildinpublic/comments/1xnx4l4/im_a_marketer_not_a_developer_i_built_an_ai/"
+     },
+     "permalink": "/r/buildinpublic/comments/1xnx4l4/im_a_marketer_not_a_developer_i_built_an_ai/",
+     "postTitle": "I’m a marketer, not a developer. I built an AI backyard design tool because ChatGPT kept redrawing my house.",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/buildinpublic/comments/1xnx4l4/im_a_marketer_not_a_developer_i_built_an_ai/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/ad29e9f2-ba7e-4413-83e0-03653f9771ed-headshot.png?width=50&height=50&auto=webp&s=6d982a262884e706b13534b0d9089beb661a48d0"
+      },
+      "id": "t2_302m9g3g",
+      "name": "yadavnikhil012",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/ad29e9f2-ba7e-4413-83e0-03653f9771ed-headshot.png?auto=webp&s=c23e7739c0d77c24291fff8866ceea80e3351702"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/ad29e9f2-ba7e-4413-83e0-03653f9771ed.png"
+      }
+     },
+     "commentCount": 6,
+     "content": {
+      "markdown": "I've been designing with AI tools (Claude, Cursor, Codex) for most of this year. And It was just generating slop. Being a design myself, I would spend so much tokens just fixing the design.\n\nThen I realised the problem was me. I was prompting with unclear prompts with adjectives (\"clean\", \"editorial\", \"playful\") and expecting the model to guess my taste. It can't. It has never seen what I actually like.\n\nSo I changed my process to start from references, the same way I would before AI:\n\n**1. Collect all the time, without organising.**  \nScreenshots, Dribbble shots, X posts, random websites. I dump everything into one library and don't sort it when I save. I've got 600 references in there now.\n\n**2. Pull a small set for each project.**  \nBefore starting, I ask the agent to search my library for something like \"warm editorial landing pages with big serif type.\" I get back 20–30 references, then remove anything that doesn't fit until I'm left with maybe 6–8.\n\n**3. Make the curated set the brief.**  \nThe agent looks at those images and writes down what they share: type scale, spacing, colour temperature, how imagery is used. I edit that down. That becomes the design brief, instead of adjectives.\n\n**4. Then generate, and compare against the references.**  \nEvery iteration is checked against the reference set, not against \"does this look good.\" It's much easier to say \"the spacing is tighter than the refs\" than \"make it more premium.\"\n\nWhat surprised me:\n\n* The biggest change came from curating the references, not from any prompt tweak.\n* Removing references mattered more than adding them.\n* I stopped getting \"AI-looking\" output almost immediately. \n\nFull disclosure: I built a small Mac app (Moody) that keeps the library local and lets agents search it. \n\nCurious how others do this. Do you give AI tools visual references, or mostly text prompts? And if you use references, how do you keep them from turning into a mess?\n\n"
+     },
+     "createdAt": "2026-09-25T08:55:34.966000+0000",
+     "domain": "self.buildinpublic",
+     "id": "t3_1wpr9cl",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:31.678767+0000",
+      "url": "https://www.reddit.com/r/buildinpublic/comments/1wpr9cl/my_design_workflow_has_changed_a_lot_this_year/"
+     },
+     "permalink": "/r/buildinpublic/comments/1wpr9cl/my_design_workflow_has_changed_a_lot_this_year/",
+     "postTitle": "My design workflow has changed a lot this year: references first, then AI",
+     "score": 2,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "/buildinpublic is now open."
+       },
+       "emoji": {
+        "name": "partyparrot",
+        "url": "https://emoji.redditmedia.com/rk1bpelv1guz_t5_3nqvj/partyparrot"
+       }
+      },
+      "id": "t5_34ital",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "buildinpublic",
+      "prefixedName": "r/buildinpublic",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_34ital/styles/bannerBackgroundImage_bdgigq4bptef1.png?frame=1&auto=webp&s=248b7c9cbf7b0baaa35a57144d597b4a0cf846fb",
+       "icon": "https://styles.redditmedia.com/t5_34ital/styles/communityIcon_8soma9yaptef1.png?width=64&frame=1&auto=webp&s=f6d2cf80d7ff4ba6c006152efb58c157528b9410"
+      },
+      "subscribersCount": 141397,
+      "title": "buildinpublic",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 1,
+     "url": "https://www.reddit.com/r/buildinpublic/comments/1wpr9cl/my_design_workflow_has_changed_a_lot_this_year/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wiLFwic2VjdGlvbl8yX3BpcGVsaW5lXzlfdXh0c191bml0XCI6XCIwXCJ9IiwiZXhwZXJpZW5jZV9zZWxlY3Rpb24iOiJwb3N0c192MiIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9keW5hbWljXzFfcG9zdF9zZWFyY2giOiI3In0=",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

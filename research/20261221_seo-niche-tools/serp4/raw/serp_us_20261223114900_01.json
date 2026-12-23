@@ -1,0 +1,916 @@
+{
+ "batch_id": "batch_8f58f3b56a7bee52e14290c0",
+ "error_count": 0,
+ "next_steps_guidance": [
+  "Report the returned business results and any known charges from customer_cost_micros_usd. Omitted charges are unknown, not zero.",
+  "Do not automatically retry or expand the call set. Further billable actions still need a matching quote and covering authorization."
+ ],
+ "results": [
+  {
+   "call_id": "s0",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "2.4309 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-5bac329dd33f",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "2.2754 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai kitchen design",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai kitchen design",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20kitchen%20design&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:04 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "images",
+         "people_also_ask"
+        ],
+        "se_results_count": 90,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "I Tried 10+ AI Design Tools to Make Over My Kitchen",
+          "description": "May 5, 2026 — The most user-friendly tool I tried was VisualizeAI. It works by uploading an existing photo, sketch, or floor plan into a straightforward ... Read more",
+          "url": "https://google.com/goto?url=CAESeQHEIkXXhXq03YPMsaoCDvIPWhd0wa0lTvNKWBeJs2uixuYTLnZh-fWmYCaga7zWV9dk6Ki6oqiY3Rc2NlJt2_ldiC2yEuonpMNjr-MXaI2y85m5oY0zD0WdBxiL0T_tOZ89oizwcTOFS6nRrJFNIB9XVYEw_zVuiIc&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://www.apartmenttherapy.com › ... › Kitchens"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Kitchen Design Tool | Create Your Kitchen in 3D",
+          "description": "Use Planner 5D's AI kitchen design tool to create kitchen layouts, test styles and view your ideas in 3D. Start designing your kitchen online for free.",
+          "url": "https://google.com/goto?url=CAESaQHEIkXX40cawxLWBFTAeSIZUxmRCMXbhTJwI-mL9QYTRjFaAfX3O7yURgWkud_-k7uKi69CHf1Fw-9EXjwzhLLVQtY9abIl32AjrFsVKiJWqi1y-pRmLuNnVhBEcx9_lbQU3O1zyunVcQ&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://planner5d.com › AI"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI kitchen design app in 2026 (actually ... - Remodel AI",
+          "description": "Apr 27, 2026 — Remodel AI gives 3 free kitchen designs at full quality, no credit card, no watermark. Upload one photo of your kitchen, pick a style",
+          "url": "https://google.com/goto?url=CAESdgHEIkXXLRVl0cKoqopHgbBYpRycVyOrUAKn0tLAZwC6lHFiPz7fZPfsjjuOwThq5g0ZeTIO4BV5bFkQBB64GD4WdzpQrG3BAM_Frz3NGbd7BgrX7sVVBqF6LdaMbMq6nWPfrmVn9oPVL6oNE4Qch4hQQcd08WQ&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://www.remodelai.io › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Kitchen Design Free From a Photo - RoomsGPT",
+          "description": "Use AI kitchen design free from a photo. Preview cabinets, countertops, backsplash, lighting, and layout ideas in 61+ styles with no signup required.",
+          "url": "https://google.com/goto?url=CAEScAHEIkXXlUF_H01hJnNMVu1Q_qz0Z2kg0rQV-77H7wJ4TKsKdfFaVa0UneOUMRkwciqBYLAn1RmGIpIZdfLlD5D882fELjNs9cLeHnRyU2IIZbZEbdRtpgihItS2xhJStDlXqLWQm6eImo4PNkxG1KA&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://www.roomsgpt.io › AI Interior Design"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Kitchen Design Tool [Free]",
+          "description": "AI kitchen design generator uses innovative technology to create layout ideas, styles, and visuals for your space.",
+          "url": "https://google.com/goto?url=CAESgwEBxCJF1_NMA4L-hmuoBUq_PBnCxgOEoT0O1EAEKaA0i6s6B_c8jCZTY1rbUskap5sqT7Mmo7JlLlBDZHhkVL7MwYzC3XSJwR4B2kYBD9uSoifrxkQkIusbaM5tiLQXQI6GN9s-yhDts0Vkg2EcLSq3-R4V8t4Nr_HzJPtK1HoofQjXiw&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://www.smilekitchens.com › the-complete-guide-to..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI for kitchen renovation ideas - sharing it in case someone ...",
+          "description": "We developed a free AI tool for kitchen, bathroom, and exterior design that delivers optimal results from three key perspectives: Aesthetic ... Read more",
+          "url": "https://google.com/goto?url=CAESpQEBxCJF1y-M3vvcDvOQI5bx8aDXIEiHrwG2NaGzk0AuHwN71BKmablDC_u2GAPLZVyDTrfEoB02auwX7dfubsuztT60QcsypECxSUt6KZfXXxr5eTMG9_IEecUq0DszrogZ0tm74mJ7nwmJL0w45iLBKqcHXyzc4c8PgyAWuo9sBA_zEJNb0ZU0PBbtPwijncRcLqENdBe4Igd-tJsZhthdkdgkrec&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "20+ comments  ·  3 years ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Kitchen Design Tool – Redesign Your Kitchen from a Photo",
+          "description": "AI kitchen design from your own photo. Upload it and our kitchen AI shows new cabinets, colors and countertops in 18 styles in seconds. First design free.",
+          "url": "https://google.com/goto?url=CAESVwHEIkXX6EZCUu-KYqY5v4_rTn_Hop614bbFvSLfuX-KcGIOXh5oi8Q2tCme4CTIyfOmWl6pVfOOAJ1fvwyTCW_ZDYSYP3YTrCe-413rgOIZaJXXY_y1gQ&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://kitchendesign.io"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Will Kitchen Design Survive the AI Revolution?",
+          "description": "Is my job as a kitchen designer in jeopardy or will I live to design for another day? Will Kitchen Design Survive the AI Revolution? Kitchen ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXrUkUdXcoE60Sc_V7eEuDVK4Z8sK6XrZA8TF0UaU0DnmIEPOGbywrl8vQ4htXlLz7-V_wuhsHeeULxhho3HPVJHVucW01_kK8KrxIJrpaPlozhL0L5RpZ0ld-OhwZbFwE2i8l9w&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "6.6K+ views  ·  1 year ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 12,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Kitchen Design Tool for Your Own Photo",
+          "description": "Preview a kitchen redesign from your own photo. Compare cabinet colors, backsplash, flooring, or a full redesign in the KitchenGPT design tool.",
+          "url": "https://google.com/goto?url=CAESbgHEIkXXwfEJzB49Ficymgl8ccjpJsl5p-0iMmI62tFWJvuIKpKkwPBfc0JX_fK-QMq5HhcFS-8QMnwXUZ23kBTN4sPNywuoO6aRLGmuHENMgfEK_w3gXyuqQwDPVzfTGGlutrM6GQeX_XIntMhu&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://kitchengpt.io › Features"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 13,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI Kitchen Design Tools 2026: 5 Tested, 14 Compared",
+          "description": "Nov 30, 2026 — We ran MeltFlex, ChatGPT, Gemini, REimagineHome and VisualizeAI on the same two kitchen photos and scored 28 renders.",
+          "url": "https://google.com/goto?url=CAESdQHEIkXXGRdeVvdUO6bhEH0stxxxHjHVn6Vjhm75nq6ln5rYwd4e1w6k4D4r7h95ZauqdOCRI1TLbwj0IZlQ-fyarYBHFyJEW621iT9aVHNxAr7Di4aoxRQJGgSZaVtc3QUmXK73bEZkvPh2pDeJ0_1cJwtxrA&gsessionid=t5GzkpvoYMWEwYzyyrVpWbh5Y_kLhTnZCpxZHSU3m8byHynmq7Tvqw",
+          "breadcrumb": "https://www.meltflexai.com › Blog"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_b5682c66f3b2457f9b90a071eebbab53fa265f0932dcaed00735023f08b5c124",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s1",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "8.5709 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-25ecebcb8207",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "8.4700 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "floor plan ai",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "floor plan ai",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=floor%20plan%20ai&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:10 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "ai_overview",
+         "people_also_ask",
+         "images"
+        ],
+        "se_results_count": 88,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Floor Plan AI",
+          "description": "Design detailed floor plans online for free. Plan layouts, rooms, and spaces with smart tools. Create your perfect floor plan easily on Floor Plan AI.",
+          "url": "https://google.com/goto?url=CAESVAHEIkXX7WjGwC12Su6bfLJ3Fto0_QJ2eDmXYcSlzmUurbNGx8jTID4NLBUs0wj-3jOK6sqj_VMLhaQ-4nqoRacT6nqr5se4e5EaaDLINSMzgETxGA&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://floor-plan.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Floor Plan Generator – Create 2D & 3D Plans",
+          "description": "Generate custom floor plans with AI for free without login. Use templates, text prompts or reference images and customize dimensions, shapes and drawing ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXftGqLJPxaZSw4AtCnbU9icy0dk8EcJ5E-OmyQrMfGxrP6c3n31JSKEglUwRhLRW6KLjlkBJv8Wgk00zJKZVa0IdlZb6GfSvDKOTRBxiXTLbkD-VZuYmf8bNAGW-Hv4GtmJ4T9g&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://home-design.ai › floor-plan-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Floor Plan AI Generator – Create 2D Plans & 3D Models",
+          "description": "Floor plan AI generator and 3D model creator. Create 2D plans or downloadable GLB 3D models from a sentence. Free trial with Google sign-in.",
+          "url": "https://google.com/goto?url=CAESVgHEIkXXYO9sJHL2h2dYlxXXtgFgLTIH2TWQJPsObkx5HP0l_H0k7P_fjLWpNa0PqhOmMX8vqJU2RUxj4Ril77TwKJuPbk80m9V0zdT6F2kNXUQIs5rd&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://floorplanai.net"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Floor Plan Generator – Best AI Interior Design Tool Online",
+          "description": "Create stunning layouts in minutes with our AI floor plan generator and interior design tool. Easy, fast, and free to use – no design skills needed.",
+          "url": "https://google.com/goto?url=CAESbwHEIkXX2whwN7Ms0Fw1Kgih5MGeDlZkyETMJJJTZ_YcpaHMIxTRsrcAaC79Ci8-udESmnnOm9LUGXLMek9N8t7d8QxSTnbz7ae1llqwCQOTEvohLpFsr5Js2d8TVVEJTsMsvkcz0VgUGuwnqMlgLQ&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://planner5d.com › AI"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Floor Plan Generation: Is it Actually Helpful?",
+          "description": "Can AI Actually Generate a Usable Floor Plan ? I Put It to the Test Try this feature in Rayon: https://rayon.design/r. Read more",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXE2unqaiPKxhEDk-59Ry4ZC4P5Ki3yU1_gcb5kI6-KV5fMTwfR3g4Sgaa9onC_fTly4BQIM_f6jlFm9im3VzQWClV8dNcjJHMmdV5nosEpGBI6Sn1N2qUF51tuabMYKQf6cKwkQ&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "21.1K+ views  ·  2 months ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Floor Plan Generator – 2D & 3D Layouts",
+          "description": "Generate 2D floor plans from text, room dimensions, or home specs with our AI floor plan generator. Customize layouts and export in JPG, PDF, DXF, or DWG.",
+          "url": "https://google.com/goto?url=CAESaAHEIkXX_S3ZeK_eeY1AbQsrXZz3wrAXv2vuQSyk4zjqcA_DEZ8NS_bghlAeU7tXzE1fZmUYsyiR3n3gtdSVyVvU0IWpevhy5KTIVSH9m-xyOEQpO0b_wSLyur_IzuRLA3JuMFCmThXy&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://floor-plan.ai › floor-plan-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free Online Floor Plan Maker Powered by AI",
+          "description": "Create your floor plans online for free with Edraw.AI, an intuitive platform with a vast collection of ready-made templates and rich AI tools. Read more",
+          "url": "https://google.com/goto?url=CAESdwHEIkXXwJ1eFbHWAEJ8WycGoB-qF11A9ZO2qZFriGZ-OzlEA8BvYVf1eebf_pMnafsrtBHcwZ8-IUJKyH375YfNEpXwbsjvrGJaYEQtnrHwSDsieOnS4rl1f5jioRGY4-h7oD9uAlxLN5a5IzfunJsCCY0llx46&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://www.edraw.ai › feature › online-floor-plan-maker"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best free AI floor plan apps 2026 (we tested 9 - Remodel AI",
+          "description": "May 1, 2026 — Tested 9 free AI floor plan apps in 2026: Planner 5D, RoomSketcher, Magicplan, HomeStyler, Floorplanner, SketchUp Free, plus AI photo ...",
+          "url": "https://google.com/goto?url=CAESeAHEIkXX9XzT2dHzJgRvIT6Q1Dc7tPntQ5lf-Di1vynertIsM_FQ6QBc2hyN_nQJZD6WWoy6fMtvpjxn5HDPmuYloXc5Z0n0YkH5r_ki7U2XYDbGMiPQKiYZd01jp0gGbnMzVyb4iXjf-5dvNNQNTSEyn1tZThOzew&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://www.remodelai.io › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 12,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Floor Plan Maker - Create 2D & 3D Layouts Online for Free",
+          "description": "A Floor Plan Maker is an AI-powered design platform that helps you create floor plans, visualize spaces, and bring your design ideas to life. You can also ... Read more",
+          "url": "https://google.com/goto?url=CAESWAHEIkXXQ9PCZEvAe-dfiuXlLNPnjBhg-tDtTZNIz7yKyajCod5KDPB3RfSNw3UdO94vwXwOiJ_jAJSDspYsHG0_fj1KrJ5ANnIt-S4NElIUd608W6kCMIo&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://floorplanmaker.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 13,
+          "page": 1,
+          "domain": "google.com",
+          "title": "9 AI Floor Plan Generators Compared for 2027",
+          "description": "Dec 5, 2026 — AI floor plan generator or plan reader? 9 tools sorted by what you start from: a text brief, a plan image or PDF, or a room scan.",
+          "url": "https://google.com/goto?url=CAESegHEIkXXNUJhIWHXLHvu5nE0SKg1zoo7-ENx05v16q5qVFJ7jDCEJLYzisDphEmcJSWqNfg8q1oqGdcwSg4LdVHAKXOTXVblzDl0F88yKjrMNmxbE2TXEf6ngycaIiPlPai3WNl1CIgZi5D6ZORePlfZ8IEadVxKq5Bs&gsessionid=UNyDcOHeyYU-kJ_3h91wjZp-Qo05ZBmnAhAtOhxjSJk_k7eLUotFbg",
+          "breadcrumb": "https://homeplannerapp.com › Blog › Comparisons"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_03a412d9249b50e2b72ffce4f3cc1a96d71a0e5d00f1c1422277a4caa4d9122b",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s2",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "4.5859 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-51a39136d252",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "4.5131 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai landscape design",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai landscape design",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20landscape%20design&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:06 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "related_searches"
+        ],
+        "se_results_count": 76,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Landscape Design – Free Yard Generator from Photo",
+          "description": "Landscape Design AI is an easy-to-use AI landscape design tool that transforms your photos into realistic outdoor designs in seconds. No design skills required. Read more",
+          "url": "https://google.com/goto?url=CAESWgHEIkXXjBcjxaDePw440F99DZUsECXLE5dwPS-3uj_Eqd4py6i-iHTQgsjhnIVkHKvT1eMWBqvVdRa2XqziY8GL86PBqoISvRDESo0sHPfC13isTl-zVi1_3g&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://landscape-design.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Landscape Design Generator Online",
+          "description": "Free AI landscape design generator. Upload a photo or sketch of any outdoor space and generate photorealistic landscape renders in seconds.",
+          "url": "https://google.com/goto?url=CAESYgHEIkXXKtFG70LZ92KDYQx_Hd5Zymf5nSqJkYZsN2wN4D2PhwFxJjJihgcuQSEgI83tslz-SJWeaQ_x6WVQOQ9UmX-_TISe6EEBmiT9Qlxna3JsGK7tFgSJe16FVNJEQPxM&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://gendo.ai › ai-landscape-design"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Landscape Design — Yard, Patio & Interior",
+          "description": "Upload a yard, patio, or room photo → get AI designs in minutes. Best quality includes a DIY planning list (outdoor) or materials sheet (interior).",
+          "url": "https://google.com/goto?url=CAESXQHEIkXXILSmlU2f9FTi8noebw06j3J8bRHf28oIvEuLX8ZZXksq5Tp27TUPJ8W87pyeaYFIseM8Nlso-nsWFRo-Xd331Wvi7c3JuKzQ41h2pirW9b4fal0ol48eIg&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://www.ai-yard-design.com"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI landscape design apps in 2026: test garden ...",
+          "description": "Apr 15, 2026 — We tested 6 AI landscape design apps. Which can redesign your yard from a photo, which builds from scratch, and which is free. Read more",
+          "url": "https://google.com/goto?url=CAESeQHEIkXXDYobTfCh0F8gr8ah0TNIXhPhvXIKshIEELHZgOHAUURBN13s5onYziG2v3T-oU-DAel-EgHmG63HG6R1Axnwulxnur-hI-hZ6ajaTi6Pxw6R5n5CLNUC3chND6iAsdt_NIqWHk94b839ZxToWkL_KDo8_QI&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://www.remodelai.io › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Ai for landscape design",
+          "description": "called Ogrovision. It's an AI tool that turns photos of your yard into realistic garden designs, just from a short prompt. No subscriptions, ...",
+          "url": "https://google.com/goto?url=CAESjAEBxCJF17px4YjHdMKr0kQsfwE4uJvZA4CuOU_lxaCTlIcJ9UoFPBDUaYAvABBnKjhme55PIFf3Kd5E4XaHE6jTpcn0zddNV9LVXK4qrFeWYJfxtiua8vjwntAfeefVqAreV_FDH8ZkEldy5gxoZkoJDBGi9d1afWvDbqKIH3NJADcFo7nCzJWtSj4gyw&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "30+ comments  ·  1 year ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Landscape Design Generator - VisualGPT",
+          "description": "Try our free AI landscape design tool to plan yards and patios online. Upload a photo, pick your style, and get instant 3D layouts - no design skills required.",
+          "url": "https://google.com/goto?url=CAESZgHEIkXXzJ90nJn7BT60gdjavnqG1xgruYuiMt7haJhKbSIhM1fBTApRbFCgHrVY_khBGG0XAriN9ysE1s9O-1Y6We-7m-Bj-h08MgottqNkNViQ9NNi-VlDvXjvcfi5-11q21wFPg&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://visualgpt.io › ai-landscape-design"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Landscape Design Generator",
+          "description": "AI landscape design generator, free to try. Redesign gardens, backyards, front yards, patios, and entrances with professional landscaping styles.",
+          "url": "https://google.com/goto?url=CAESXgHEIkXXjCHJ7Rv74oeGorshpu7-pJvlPOC84YdOVjCTvLaIo_IhBggZrksyvdj5GBnJJ1L4tFW0yCoJoBl1je2ImXs3inhf8IuRVh-93ph0MvNLUjp8MDPn5afXjHU&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://mnml.ai › app › landscape-ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Garden Design: Intelligent Choices",
+          "description": "Jan 26, 2026 — Home gardeners will find numerous garden design sites that utilize AI. This article provides a brief description of how they work and outlines ...",
+          "url": "https://google.com/goto?url=CAESfQHEIkXXJTG9cV2DXSO6v_9nnNMGkF_gIbgtN9b4j58vbGBSdGmRsasO0z7ESCZWd9RZgXdLOMpbr32G6HHuudTLoNOEVca0Dp5ERvYcyi3s87MmV7z7LRsmc9hhzcb80NwmzWZhj9FXvN8nEZPSwVijnaPYSjyOqyKkhb2F&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://extension.psu.edu › ai-garden-design-intelligent-c..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Neighborbrite - Free AI Landscape Design",
+          "description": "Transform your yard with AI Powered Design. Designed for everyone who wants a beautiful garden with a simple tap. 4.8/5582 ratings. Read more",
+          "url": "https://google.com/goto?url=CAESWAHEIkXXRVEee7tAJstK0RdsfHgSZT30dNQEz-ZKShXhtT-PYkj7NQQcFjXelZEvD9WIzCttiGhk-q9kBWuoRx2Ny8R1XmtWdb8upRLnWD3xBCl8AVkTavc&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "https://neighborbrite.com"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Landscape Design Workflow | Nano Banana Pro ...",
+          "description": "In this video, I walk you through my full AI-assisted landscape architecture workflow, using Nano Banana, Gemini, and other AI tools—from an ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXbeG42tX2UJg9rjn6ve9ao4Qrd7UqwGbb7zJ1QZ7UKYSTy6yuAXTlPq4THn0sZru5XiXq6Kyk71WUMipNUPn26GSBylj5AwwfU9OLPOJRLx0Sry4SgbhFJCi3nKgSKyzslN_hCA&gsessionid=b2DOGbThOpgqhinC9QNi453z7Rojo_B0pMLsV6Y2Vu11pkMJX81S5Q",
+          "breadcrumb": "130.3K+ views  ·  11 months ago"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_ca5728264f6963d0fef490a513ef4fa647bfbfb6772b07f8e8731ccaf49bdb67",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s3",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "3.6819 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-3cd2fdbf446b",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.5884 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "image to dwg",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "image to dwg",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=image%20to%20dwg&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:05 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "people_also_ask",
+         "ai_overview",
+         "video"
+        ],
+        "se_results_count": 90,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert JPG to DWG Online",
+          "description": "Convert JPG to DWG online instantly with reaConverter ! Transform images into editable CAD drawings with precision. Fast, secure, and free — no software ...",
+          "url": "https://google.com/goto?url=CAEScAHEIkXXG_SSwZgqqXMq8zCLCRquh3OQVmrCoLLQGa9T4n1iQy2kRnwXPSCthzC-GLk1F62GDuCAvgitfeS9-al3BFKMZW_mkDui5i4d0PvU5FPeZcy-i8XKdgdYDts0Gl8uUCBM_g9tXmljhknPJOQ&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://online.reaconverter.com › convert › jpg-to-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "JPG to DXF — CAD Converter",
+          "description": "Convert JPG to DXF for free on convertio.co. Transform raster images into AutoCAD-compatible DXF drawings — ideal for CNC, laser cutting, and engineering.",
+          "url": "https://google.com/goto?url=CAESWwHEIkXXkzAcXFjkxZBDN0B63sWy74hg9lhkOGWFv5EM-nM_YIC3YmxRP2yru1BhtQqVq1VK4oT0g20oTDP_MGy-woc-gWS4na9YwztLSQhVYr2ZgY2s6cYjLdg&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://convertio.co › jpg-dxf"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert to DWG - Convert CAD files",
+          "description": "Convert files into the DWG format, a popular CAD file format, with this free online converter. Upload your file from different sources to create a CAD DWG file ... Read more",
+          "url": "https://google.com/goto?url=CAESawHEIkXXOvBcI7LyokiNiW5ST3pTd8gGkpvjbW9dGV7GUSyuQd5EJpse-hjqoyB0PERSKuqUehOp3WZIZX44Bfms91vURh7Hn3vuug4nvqRYS-87IexcJ_EtW6XqP7s-S1nMO37f4GHrfOUv&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://cad.online-convert.com › convert-to-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert Photos to CAD Drawings — DXF, DWG, SVG & PDF",
+          "description": "Turn any photo into clean, CAD-ready vector drawings with AI — for design, fabrication, illustration and IP work. Start with 3 free conversions.",
+          "url": "https://google.com/goto?url=CAESUgHEIkXXSO-f7qOL5_4wrWTs84KNNnx8upyOgtLqwy2PQhFhsw9OoRxm3OSa6BGRqUA8A0E3BG5YoTENO2MVkjapbgDoQ4DiEdatEg2l3kqcUKM&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://photocad.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Image to DWG: Convert a Picture to a DWG File (2026)",
+          "description": "Nov 27, 2026 — Turn any image, picture or JPG into an editable DWG file. Compare tracers, converters and AI, and get a dimensioned DWG that AutoCAD opens ...",
+          "url": "https://google.com/goto?url=CAESZgHEIkXX8SEjZkGW4y8DfdqEx82xoPVjX2IgfM32BMESrqeG3VpwkKEfhBliE4BaZ4cYZINfGiGWwrb3Tk7l9tuTz3hZtHEZKAdSCI0XV6A_fWeKcS4-xaVxfMKKbS_X4pw22P4YWw&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://techdrawai.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert an image to CAD format",
+          "description": "Aug 7, 2025 — Yes, it's possible. Since PNG/JPEG images are not CAD geometry, you'll need to trace or convert the logo into vector lines first, then clean up ... Read more",
+          "url": "https://google.com/goto?url=CAESlwEBxCJF1ySdOjHf8ef0fnT4DpDSm1lHFYBp00KuFv8ApHzdJDuqx4KCigVXMb3JFOz2Ygts2xAkXBTaV0o2FiFkeH-IO4jy9mNKgrwVmR6qzzRPGAVZ1KYHuRar4v-_oscXX6G9sdnhpAEPDIkt-5AOJOaFkrivqrlXw9kkCEZRtRM7oB0l9sqpOw4Ccl35J7tx11AfV03r&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://forums.autodesk.com › autocad-forum › td-p"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "how to convert image to AutoCAD dwg file",
+          "description": "HI!!! how to convert image to AutoCAD dwg file link : https://convertio.co/ar/ BE MY FRIEND: Join my Patreon Channel: ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXX6K3Q-Z3-T_Zicx6_Zh3aPv0BYln9-RX0jvZLe3bhaMfjnOD14PdV_kw5nB_0R44SEv7t-fvmNvMeDZASI5Kz9fggNAwwFC95b0xfvKV4pb21iIXzscOr3R_s69bIt47_OJP4iA&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "660+ views  ·  6 months ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "JPG to DWG Converter with OCR & Object Recognition",
+          "description": "Convert JPG to DWG with Scan2CAD. Scales accurately, converts text and works offline. Includes batch processing. Free 14-day trial for Windows & macOS.",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXdxqXTGFpDRH-9_sgc9CjPDw6Tv3KPWwIIJ4BSzbpdLs9_jdZtMOWtDOPD2BwbvF37m34hipuXwOuk5OCGimXsz7gyLAKzUH6EYOIT8WJGa2WlKaSk95tgDTNUwMwDJZh94w&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://www.scan2cad.com › convert-jpg-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 12,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Image to DWG – Turn Pictures into DWG Online",
+          "description": "Turn a floor plan photo, PNG, or JPG into an editable DWG online. AI detects walls, doors, windows and rooms into 4 named CAD layers, native to AutoCAD.",
+          "url": "https://google.com/goto?url=CAESYAHEIkXXwGc64rqViPxBwfa9faj9Qw7yhnOWqQka6_kNId8Xc0rBOQ8w_r5YzWA6WtGzx6T20x59cBrJ5Uv9ZVA9sHOaVfMoiaww5o9F3WN7OtN3AQRJS0zvLj_sjtonFQ&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "https://floor-plan.ai › image-to-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 13,
+          "page": 1,
+          "domain": "google.com",
+          "title": "How to Convert JPG Logo Image To Autocad with Adobe ...",
+          "description": "How to Convert JPG Logo Image To Autocad with Adobe Illustrator | JPG To DWG.",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXyGZueJWs1KMNS2QPzJNfyTGm36spxsoapErQ0A1ob6iqrDXVzDvDXoRcuMyi1qoadZXsk90EOcvYu9nfHEDW-PmKh5TUmnu1uaMs9PNUn_tZ245t_sXp8spegWBuQEIEH-t6IQ&gsessionid=K_Mftc9ybRKE6qK5a6TE3BXxgoYwEKfFAFehF7KfBvvCMjj8XEuG_g",
+          "breadcrumb": "13.6K+ views  ·  5 years ago"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_dc2d4945200ad791f81a03961ab9011fb6271b558de7fe9b8eedfb1412188fc2",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s4",
+   "customer_cost_micros_usd": 4000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "4.9091 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12230349-2439-0121-0000-3e43d6a10a0b",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "4.8687 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "jpg to dwg",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "jpg to dwg",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=jpg%20to%20dwg&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-23 03:49:06 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "ai_overview",
+         "video"
+        ],
+        "se_results_count": 87,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert JPG to DWG Online",
+          "description": "Convert JPG to DWG online instantly with reaConverter ! Transform images into editable CAD drawings with precision. Fast, secure, and free — no software ...",
+          "url": "https://google.com/goto?url=CAEScAHEIkXXp7nP9o1PzCGTKzMB8r3Dv6cFaQ_4MBEgq1jwTF7QE1Dx67wC9hZxiMDjhy8LNmrH6Zgd4X9XCKJErL5Q9Xmb4DCgQ9Tv6y3jJ3bUAe2U-mW57fxZ1FiJSSfmhOPYGQrC89h6u3x0D68Dr0s&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://online.reaconverter.com › convert › jpg-to-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "JPG to DXF — CAD Converter",
+          "description": "Convert JPG to DXF for free on convertio.co. Transform raster images into AutoCAD-compatible DXF drawings — ideal for CNC, laser cutting, and engineering.",
+          "url": "https://google.com/goto?url=CAESWwHEIkXXEWeN-6D4afk2ZBPnavUYRxTtSRFWHw-c2YlVE0ZyFIt2v6Z0Glvahdny4_7N7OuNue5tEtAsD5fTpv111pDmMJASpBymYqZKP9RH_gBGHfXG_ryybzU&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://convertio.co › jpg-dxf"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert to DWG - Convert CAD files",
+          "description": "Convert files into the DWG format, a popular CAD file format, with this free online converter. Upload your file from different sources to create a CAD DWG file ... Read more",
+          "url": "https://google.com/goto?url=CAESawHEIkXXh3ppwSLY9OQ0lMh47-16pyA_-xESG8RLtWVHHAL1Bq_LzgzMpmLgf7oL29P8CiPPchD_phlc4BKXehYbRSbZP_RHfjcOE6MMy5iVfRyMJi0A_P0TEXMm47hBrpLHXo314PJOmNtP&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://cad.online-convert.com › convert-to-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Image to DWG: Convert a Picture to a DWG File (2026)",
+          "description": "Nov 27, 2026 — Turn any image, picture or JPG into an editable DWG file. Compare tracers, converters and AI, and get a dimensioned DWG that AutoCAD opens ...",
+          "url": "https://google.com/goto?url=CAESZgHEIkXXmMa8RYay59qsn9s1ExBi7DC7QYCb0UOb6YoTVu1H_zuSik5dvOd1PVfJvN-k3YguIZzfqt7mb47Vsvou3n8mSneN33msDTRaHV59ZaeLhltUKaLp114N7lCM8mCIwPHu8g&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://techdrawai.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "PhotoCAD: Convert Photos to CAD Drawings — DXF, DWG ...",
+          "description": "Turn any photo into clean, CAD-ready vector drawings with AI — for design, fabrication, illustration and IP work. Start with 3 free conversions.",
+          "url": "https://google.com/goto?url=CAESUgHEIkXXuDJcB6YVvo1oyeVW2SMkpJ_dwZqMWYIANXLmt5sX7Y1XcGAQ30TcvtmgZQW_V1XqGBzxzFEKbbdsEj_bBdbklqXYw99hQs_Ti38QqA8&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://photocad.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "jpg to cad dwg converter",
+          "description": "In this video you will learn about how to convert any jpg file in dwg file and make it totally work in autocad.",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXAmxtLxgIl9IhYrGBZFYYtxi2Yd_oy22x8Oov_s3XfjiNheJM1JcVCqePNUFX2_WjmxQEgyvI9LsgX0QsrzEYhoqEqGub5P5q7e3nPD3rBW_AqcaDD2UWnyN6wiZF_dQnDquJUQ&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "5.3K+ views  ·  9 months ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Convert JPG to DWG Free Online",
+          "description": "1 Upload your JPG file Drag and drop ・ 2 Convert to DWG ・ automatically. 3 Download Save your new DWG file instantly.",
+          "url": "https://google.com/goto?url=CAESegHEIkXX5aTBOwJ9zvrvMn02cn7tqD9tbUJqdzfLMvPolwlhQlVZ7fBvdLFDv2GQ4JNf-9MUyT1WpbHHvmuQD54rmaNrqWNkyIB_aEg5E1HjhfoU2GA_vR9ZFwafgWdfI39DKy0dEK9cWbqYs69siBi8s5XaKLIMhxpU&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://sharkfoto.com › ... › Image › Image Converter"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "How to Convert JPG to DWG for AutoCAD",
+          "description": "Print2CAD 2024 AI is a standalone program that converts TIFF/JPEG files to DWG using optical character recognition and raster-to-vector technology. It works ... Read more",
+          "url": "https://google.com/goto?url=CAEShAEBxCJF1595L85404Saa3YDMPh0CZfuwyynwwfeHsDyAN4Hg3gF17mT22CrIx7jsJNBJ98fYh24-sAag00EP9R-_LqQOc5gyGdVk2gNejQNdmhiN_X_7sTPhvVSHsvHF5x1UIfrQDDwLgxw91lcKTa5Kb7k_bndjAViOFgT83K_QJByDa0&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://www.facebook.com › fb-answers › how-to-conv..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "JPG to DWG Converter with OCR & Object Recognition",
+          "description": "Convert JPG to DWG with Scan2CAD. Scales accurately, converts text and works offline. Includes batch processing. Free 14-day trial for Windows & macOS.",
+          "url": "https://google.com/goto?url=CAESZwHEIkXX1mYpaTnw-b1Z47XkSPg6S2g95BGSMxAHgvXsgZ0IChUXW7LBCxXC-xN41O8qkyC21LnrfFFimNocAkr0J52c7ddkMn2jSCxGlHcEdI_FkcyWF1Te99x2qchlO9G5CnQF_vw&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "https://www.scan2cad.com › convert-jpg-dwg"
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 12,
+          "page": 1,
+          "domain": "google.com",
+          "title": "How to Convert JPG Logo Image To Autocad with Adobe ...",
+          "description": "How to Convert JPG Logo Image To Autocad with Adobe Illustrator | JPG To DWG.",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXXCzJqSRE62lXSNHsBQfYDVAiHZYjxy50jhIox8eq41NUeAUmoz8lNUU6LNcUW-sHeKhDtygoYwijCcehx0aBQ_fe5IzBHdgsr_U53Lhs7Q0isKII5_FzrKTkQI8KlFw1RyK43g&gsessionid=2XSHTtRgdF3N6W2VHiQCqCIVZLWFtSZsrrtBsklMBKpuz0fc7mXDTA",
+          "breadcrumb": "13.6K+ views  ·  5 years ago"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_101507243ad4e1d4d8d2582180fd62ef2b3956f6ceed57027a3ef9816a889291",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  }
+ ],
+ "session_id": "ses_5ad36300-12d1-44a5-9425-c1f8488bf8d5",
+ "success_count": 5,
+ "total_count": 5
+}

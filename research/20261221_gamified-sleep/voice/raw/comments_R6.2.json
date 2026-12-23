@@ -1,0 +1,415 @@
+{
+ "code": 200,
+ "request_id": "31ccf609-567b-4854-a87e-13e1f691e475",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:57",
+ "time_stamp": 1797850257,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/31ccf609-567b-4854-a87e-13e1f691e475?sign=12490696777d4bc2001b85db6ef504cc45d695149b71dfda7d2f9ea63d0932a0",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1u8m8qn",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 16,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 6,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "id": "t2_bnf29np4",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "JadounBhai",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN184MzU4MzU_rare_cc5071a9-7553-49ec-aa85-19920b85bbf2.png"
+        }
+       },
+       "content": {
+        "markdown": "I've tried this app called wonderwake (iOS) and it's amazing.\nIt really helped me in resetting my sleep cycle back to normal again.\nIt has some cool features like :-\n1. Gradually increasing alarm volume.\n2. Nature sounds and gentle wake-up melodies.\n3. Sleep tracking and bedtime guidance.\n4. Stronger backup alarms if you don't wake up.",
+        "preview": "I've tried this app called wonderwake (iOS) and it's amazing. It really helped me in resetting my sleep cycle back to normal again. It has some cool features like :- 1. Gradually increasing alarm volume. 2. Nature sounds and gentle wake-up melodies. 3. Sleep tracking and bedtime guidance. 4. Stronge",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I've tried this app called wonderwake (iOS) and it's amazing. It really helped me in resetting my sleep cycle back to normal again. It has some cool features like :-\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Gradually increasing alarm volume.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Nature sounds and gentle wake-up melodies.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Sleep tracking and bedtime guidance.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Stronger backup alarms if you don't wake up.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":true}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-11-11T05:29:34.024000+0000",
+       "id": "t1_19sgkzt1303fn",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/19sgkzt1303fn/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "id": "t2_vse211mb1",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Horror_Status826",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I’ve tried several like calm, lune, and tenthirty. For my situation, tenthirty helped the most. ",
+        "preview": "I’ve tried several like calm, lune, and tenthirty. For my situation, tenthirty helped the most.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve tried several like calm, lune, and tenthirty. For my situation, tenthirty helped the most.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-18T03:00:01.449000+0000",
+       "id": "t1_osb6kzo",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/osb6kzo/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_ic56fo/styles/profileIcon_uuz31rtfw96h1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=a5ca71af9b5f5de184f466554e83ad45d7e85576"
+        },
+        "id": "t2_2g5sfho4ci",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SomniaApp",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_ic56fo/styles/profileIcon_uuz31rtfw96h1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=aa0b4d5e6adb24cd0b96d32c292c693c3780d79f"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Hi there, I used to look for a sleep app that actually met most of my needs yk smart alarm or something to help me wake up and sleep and notify me when I should stop taking caffeine but couldn't find one but I recently got into app coding and made one so people who were like me could find atleast something instead of having to code a whole app for their needs its been a week since I used my app and to be honest I am proud of what it has become its on playstore rn and you can check it out: [https://play.google.com/store/apps/details?id=com.getsomnia.app](https://play.google.com/store/apps/details?id=com.getsomnia.app)",
+        "preview": "Hi there, I used to look for a sleep app that actually met most of my needs yk smart alarm or something to help me wake up and sleep and notify me when I should stop taking caffeine but couldn't find one but I recently got into app coding and made one so people who were like me could find atleast so",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi there, I used to look for a sleep app that actually met most of my needs yk smart alarm or something to help me wake up and sleep and notify me when I should stop taking caffeine but couldn't find one but I recently got into app coding and made one so people who were like me could find atleast something instead of having to code a whole app for their needs its been a week since I used my app and to be honest I am proud of what it has become its on playstore rn and you can check it out: \"},{\"e\":\"link\",\"t\":\"https://play.google.com/store/apps/details?id=com.getsomnia.app\",\"u\":\"https://play.google.com/store/apps/details?id=com.getsomnia.app\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-06-26T19:38:49.879000+0000",
+       "id": "t1_otzrwyp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/otzrwyp/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/15d4aee6-4e26-46f5-b210-2ff8293ab348-headshot.png?width=50&height=50&auto=webp&s=1571b8cbc5ec3da80bf65d7bc422ac7f67f816a7"
+        },
+        "id": "t2_d1puupav",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "anluferov",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/15d4aee6-4e26-46f5-b210-2ff8293ab348-headshot.png?auto=webp&s=38dff6d07a3db56b9a5cfc56524f99fd2ba3c2f8"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/15d4aee6-4e26-46f5-b210-2ff8293ab348.png"
+        }
+       },
+       "content": {
+        "markdown": "if the racing mind thing is the main issue, worth knowing CBT-I is actually the evidence-based approach here, not just white noise or a tracker. main pieces are stimulus control (retraining your brain to associate bed with sleep instead of lying there awake and frustrated) and sleep restriction (temporarily tightening your sleep window so you build up enough sleep pressure to actually drop off fast). it targets why your mind won't shut off, not just masking it with sound.\n\nactually building an app around this myself, it's called Zomni, walks you through the real CBT-I protocol instead of just tracking or playing rain sounds. if you try it and something feels off or missing, genuinely would love the feedback.",
+        "preview": "if the racing mind thing is the main issue, worth knowing CBT-I is actually the evidence-based approach here, not just white noise or a tracker. main pieces are stimulus control (retraining your brain to associate bed with sleep instead of lying there awake and frustrated) and sleep restriction (tem",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"if the racing mind thing is the main issue, worth knowing CBT-I is actually the evidence-based approach here, not just white noise or a tracker. main pieces are stimulus control (retraining your brain to associate bed with sleep instead of lying there awake and frustrated) and sleep restriction (temporarily tightening your sleep window so you build up enough sleep pressure to actually drop off fast). it targets why your mind won't shut off, not just masking it with sound.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"actually building an app around this myself, it's called Zomni, walks you through the real CBT-I protocol instead of just tracking or playing rain sounds. if you try it and something feels off or missing, genuinely would love the feedback.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-07-02T09:34:44.336000+0000",
+       "id": "t1_ov33uz1",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/ov33uz1/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_4j8bdx/styles/profileIcon_snoo05e92b50-af95-45f4-9191-fe6be6f1846c-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=f42f118e1c10a61e8df7e7594ce562c42b9a6958"
+        },
+        "id": "t2_c0ky31hs",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "PlinkDoggo",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_4j8bdx/styles/profileIcon_snoo05e92b50-af95-45f4-9191-fe6be6f1846c-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=d0c9ead4aba57a375c54806c5a9a16ca342a715e"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/05e92b50-af95-45f4-9191-fe6be6f1846c.png"
+        }
+       },
+       "content": {
+        "markdown": "I used this one called Mochi I’ll add the link I hope that’s allowed, but it Bascially rebuilds my sleep habits with me and uses these characters in the app to understand the impact of my sleep stages, like I can also journal and do the windows activites and it lets me add friends to stay consistent \n\nI can’t paste the link but it’s called “Mochi Sleep Companion” on the iOS app AppStore it’s free",
+        "preview": "I used this one called Mochi I’ll add the link I hope that’s allowed, but it Bascially rebuilds my sleep habits with me and uses these characters in the app to understand the impact of my sleep stages, like I can also journal and do the windows activites and it lets me add friends to stay consistent",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I used this one called Mochi I\\u2019ll add the link I hope that\\u2019s allowed, but it Bascially rebuilds my sleep habits with me and uses these characters in the app to understand the impact of my sleep stages, like I can also journal and do the windows activites and it lets me add friends to stay consistent\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I can\\u2019t paste the link but it\\u2019s called \\u201cMochi Sleep Companion\\u201d on the iOS app AppStore it\\u2019s free\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-08-21T21:40:45.240000+0000",
+       "id": "t1_p53vvzp",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/p53vvzp/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_v6kdmjn8",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Ok-Advertising-1245",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/ddc96ffd-0662-47a8-9d67-ce5213fcee11.png"
+        }
+       },
+       "content": {
+        "markdown": "I personally feel good with DreamTime",
+        "preview": "I personally feel good with DreamTime",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I personally feel good with DreamTime\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": true,
+         "translatedLanguage": "en-US"
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-09-12T14:23:53.763000+0000",
+       "id": "t1_p9cu9i9",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": true,
+       "languageCode": "it",
+       "permalink": "/r/sleephackers/comments/1u8m8qn/sleep_app_recommendations/p9cu9i9/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1u8m8qn",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED",
+     "VIDEO"
+    ],
+    "id": "t5_25z7g2",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "sleephackers",
+    "prefixedName": "r/sleephackers"
+   },
+   "title": "Sleep App recommendations?"
+  }
+ }
+}

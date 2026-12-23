@@ -1,0 +1,427 @@
+{
+ "code": 200,
+ "request_id": "9600c8c4-ffe7-4593-85b9-41b955c4e7d8",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:36",
+ "time_stamp": 1797850236,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/9600c8c4-ffe7-4593-85b9-41b955c4e7d8?sign=dc51ec9a3f3bd23529ef1aa037dd2c7464b21619578f0ad776603950b7c98129",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1sdh7t9",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 10,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 6,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"a\":\":lily:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/h38y72bv0uy51_t5_3kv8c/lily\"}]",
+        "template": {
+         "backgroundColor": "transparent",
+         "id": "f9ceb75a-24ff-11eb-8127-0eb6d548ad47"
+        },
+        "text": ":lily:",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/509031bc-922a-44d9-bc53-59a33dee2e0a-headshot.png?width=50&height=50&auto=webp&s=b03244fa36b906cb39ba876d412635e262ed7437"
+        },
+        "id": "t2_372qv11p",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Bakakura",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/509031bc-922a-44d9-bc53-59a33dee2e0a-headshot.png?auto=webp&s=db82df5e84751a039105010fc87f3fc40e0fe1ae"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/509031bc-922a-44d9-bc53-59a33dee2e0a.png"
+        }
+       },
+       "content": {
+        "markdown": "I replaced forest with a physical analog kitchen timer. Never been happier. I understand if you need to use your phone during work and the other apps on it distract you so using forest helps you avoid distractions, but if all you need is a focus timer then using a regular good old timer and keeping my phone out of sight (like inside your bag or under the table - secure, within reach for emergencies, but out of sight) has helped me a lot more in cutting down screen time. Forest is actually causing dopamine spikes now. An app designed to make you use your phone less is using the same techniques used by addictive apps - that was the real last straw for me.",
+        "preview": "I replaced forest with a physical analog kitchen timer. Never been happier. I understand if you need to use your phone during work and the other apps on it distract you so using forest helps you avoid distractions, but if all you need is a focus timer then using a regular good old timer and keeping ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I replaced forest with a physical analog kitchen timer. Never been happier. I understand if you need to use your phone during work and the other apps on it distract you so using forest helps you avoid distractions, but if all you need is a focus timer then using a regular good old timer and keeping my phone out of sight (like inside your bag or under the table - secure, within reach for emergencies, but out of sight) has helped me a lot more in cutting down screen time. Forest is actually causing dopamine spikes now. An app designed to make you use your phone less is using the same techniques used by addictive apps - that was the real last straw for me.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-04-06T11:47:11.960000+0000",
+       "id": "t1_oeliqbj",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/oeliqbj/",
+       "score": 16,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/655bd1c1-2ab3-4b75-9930-8fed1645fa4b-headshot.png?width=50&height=50&auto=webp&s=2381ad513d164f791c74612141c5ce8de71ed390"
+        },
+        "id": "t2_l18shizbe",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SlipperyWaterSlid3",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/655bd1c1-2ab3-4b75-9930-8fed1645fa4b-headshot.png?auto=webp&s=11331df74d0c5facfa92c1bc430ccbffcaf64872"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/655bd1c1-2ab3-4b75-9930-8fed1645fa4b.png"
+        }
+       },
+       "content": {
+        "markdown": "I replaced Forest with Focus Friend",
+        "preview": "I replaced Forest with Focus Friend",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I replaced Forest with Focus Friend\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-04-06T01:09:27.243000+0000",
+       "id": "t1_oej9p06",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/oej9p06/",
+       "score": 13,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_2bksw60sbd",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "BlackberryJumpy6751",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "is that a one-time purchase or still stuck in a sub? i ditched those gamified timers bc the constant micro-transactions were way more distracting than the actual work.",
+        "preview": "is that a one-time purchase or still stuck in a sub? i ditched those gamified timers bc the constant micro-transactions were way more distracting than the actual work.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"is that a one-time purchase or still stuck in a sub? i ditched those gamified timers bc the constant micro-transactions were way more distracting than the actual work.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-04-06T10:07:12.494000+0000",
+       "id": "t1_oel5s8c",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/oel5s8c/",
+       "score": 5,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oej9p06"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_130wo6jwa3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "LamiaNoctalis",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "It can be entirely free as long as you don't want extra skins or some special decor. Otherwise there is a subscription and a life time purchase option",
+        "preview": "It can be entirely free as long as you don't want extra skins or some special decor. Otherwise there is a subscription and a life time purchase option",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It can be entirely free as long as you don't want extra skins or some special decor. Otherwise there is a subscription and a life time purchase option\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-04-06T22:02:45.471000+0000",
+       "id": "t1_oeoydfc",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/oeoydfc/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oel5s8c"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/f58b5cad-cece-4e5c-a7ce-e5d82b747f9c-headshot.png?width=50&height=50&auto=webp&s=1dfb7f80efba2fccf8cbaebd07e395519fced330"
+        },
+        "id": "t2_3oi62fz8",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "WtfsaidtheDuck",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/f58b5cad-cece-4e5c-a7ce-e5d82b747f9c-headshot.png?auto=webp&s=7e48b9140c64167b0a7c4e65928ea7b5c3283aaa"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/f58b5cad-cece-4e5c-a7ce-e5d82b747f9c.png"
+        }
+       },
+       "content": {
+        "markdown": "What would your replacement of Sleeptown be?",
+        "preview": "What would your replacement of Sleeptown be?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"What would your replacement of Sleeptown be?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-04-07T15:34:48.111000+0000",
+       "id": "t1_oetjpl6",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/oetjpl6/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "id": "t2_q6snm86",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "etervio",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/e4c3ed0d-2faa-403b-8097-aae5b7f79aab.png"
+        }
+       },
+       "content": {
+        "markdown": "I recommend using Focus Friend. It's 100% free and zero ads, you can use all features and the only limitations are regarding decorations you can buy (the \"game\" part is you have a Bean who knits and you decorate its house). Indeed, they've openly stated that they want to keep the app features totally free and Pro is meant to fund that completely free experience for those who can't or don't want to pay. And as for Pro, there's a subscription but also a lifetime plan (which equals to like 3 annual subscription or so) and for me the best part is one of the developers is active on Reddit, which makes you feel heard. I paid for that Lifetime Pro straight away because I loved the concept and they're actively developing the app and the fact that the developer is on Reddit and listens to users' demands and asks for opinions is such a positive point to me. I recommend trying it out and if you like it, consider paying for Pro to support not only that app but also that view. And it's for both Android and iOS btw",
+        "preview": "I recommend using Focus Friend. It's 100% free and zero ads, you can use all features and the only limitations are regarding decorations you can buy (the \"game\" part is you have a Bean who knits and you decorate its house). Indeed, they've openly stated that they want to keep the app features totall",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I recommend using Focus Friend. It's 100% free and zero ads, you can use all features and the only limitations are regarding decorations you can buy (the \\\"game\\\" part is you have a Bean who knits and you decorate its house). Indeed, they've openly stated that they want to keep the app features totally free and Pro is meant to fund that completely free experience for those who can't or don't want to pay. And as for Pro, there's a subscription but also a lifetime plan (which equals to like 3 annual subscription or so) and for me the best part is one of the developers is active on Reddit, which makes you feel heard. I paid for that Lifetime Pro straight away because I loved the concept and they're actively developing the app and the fact that the developer is on Reddit and listens to users' demands and asks for opinions is such a positive point to me. I recommend trying it out and if you like it, consider paying for Pro to support not only that app but also that view. And it's for both Android and iOS btw\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-04-09T09:35:26.432000+0000",
+       "id": "t1_of5o4wg",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/forestapp/comments/1sdh7t9/from_pro_user_of_forest_sleeptownwaterdo/of5o4wg/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_1sdh7t9",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_3kv8c",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "forestapp",
+    "prefixedName": "r/forestapp"
+   },
+   "title": "From Pro user of Forest, SleepTown,WaterDo."
+  }
+ }
+}

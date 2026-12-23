@@ -1,0 +1,622 @@
+{
+ "code": 200,
+ "request_id": "b8b794b2-3610-4183-a109-3d2051fc796d",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:38",
+ "time_stamp": 1797999998,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/b8b794b2-3610-4183-a109-3d2051fc796d?sign=bb564463083e4b776abfb3b1647cc266c676aeb2a07834381f557f1ed52bd175",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1kb4a8q",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:41a51fee,::0:ex:(+\"\"0T:$:F9B"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 59,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 42,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 24,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7f06e46f-bd0b-4930-a113-a6323da2fe8b-headshot.png?width=50&height=50&auto=webp&s=1b4aa3e2c07569e9c9e0887398d66b67d3ae7bc8"
+        },
+        "id": "t2_i128u",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "ctrl-brk",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7f06e46f-bd0b-4930-a113-a6323da2fe8b-headshot.png?auto=webp&s=8d8d7dfb225608961daa09d8060b75da35754921"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7f06e46f-bd0b-4930-a113-a6323da2fe8b.png"
+        }
+       },
+       "content": {
+        "markdown": "Pics or it didn't happen",
+        "preview": "Pics or it didn't happen",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Pics or it didn't happen\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T01:18:13.947000+0000",
+       "id": "t1_mprj4cm",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprj4cm/",
+       "score": 10,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 18,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "![img](rppkhzm2mvxe1)\n\nBefore",
+        "preview": "Before",
+        "richtext": "{\"document\":[{\"id\":\"rppkhzm2mvxe1\",\"e\":\"img\"},{\"c\":[{\"t\":\"Before\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "richtextMedia": [
+         {
+          "height": 1640,
+          "id": "rppkhzm2mvxe1",
+          "large": {
+           "dimensions": {
+            "height": 190,
+            "width": 320
+           },
+           "url": "https://preview.redd.it/rppkhzm2mvxe1.jpeg?width=320&auto=webp&s=d3c3cd2a7b9e6f31f169a81e6c2bd4b720ccf19c"
+          },
+          "medium": {
+           "dimensions": {
+            "height": 128,
+            "width": 216
+           },
+           "url": "https://preview.redd.it/rppkhzm2mvxe1.jpeg?width=216&auto=webp&s=1268d7724c9fda2d5d06eab01bfd11a4c3b24553"
+          },
+          "mimetype": "image/jpeg",
+          "small": {
+           "dimensions": {
+            "height": 64,
+            "width": 108
+           },
+           "url": "https://preview.redd.it/rppkhzm2mvxe1.jpeg?width=108&auto=webp&s=b8ecc686ffc3c0d61730efd0fa1ac7a7a3eb93f6"
+          },
+          "status": "VALID",
+          "url": "https://i.redd.it/rppkhzm2mvxe1.jpeg",
+          "width": 2761,
+          "xlarge": {
+           "dimensions": {
+            "height": 380,
+            "width": 640
+           },
+           "url": "https://preview.redd.it/rppkhzm2mvxe1.jpeg?width=640&auto=webp&s=d9d4308a22f7ef70e30c55aab6c8a6bcc98a4593"
+          },
+          "xxlarge": {
+           "dimensions": {
+            "height": 570,
+            "width": 960
+           },
+           "url": "https://preview.redd.it/rppkhzm2mvxe1.jpeg?width=960&auto=webp&s=4b5db04f84c2fe5afd1f39b4aa701a4754872f32"
+          },
+          "xxxlarge": {
+           "dimensions": {
+            "height": 641,
+            "width": 1080
+           },
+           "url": "https://preview.redd.it/rppkhzm2mvxe1.jpeg?width=1080&auto=webp&s=3f603317262bbcf427e9a5857ecc1ff7b19f615c"
+          }
+         }
+        ],
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-04-30T01:36:54.179000+0000",
+       "id": "t1_mprmdu3",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "und",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprmdu3/",
+       "score": 19,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprj4cm"
+     },
+     {
+      "childCount": 12,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "![img](xd7q6pobnvxe1)\n\nLook I'm no landscaper but this shit looks a lot better lol",
+        "preview": "Look I'm no landscaper but this shit looks a lot better lol",
+        "richtext": "{\"document\":[{\"id\":\"xd7q6pobnvxe1\",\"e\":\"img\"},{\"c\":[{\"t\":\"Look I'm no landscaper but this shit looks a lot better lol\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "richtextMedia": [
+         {
+          "height": 480,
+          "id": "xd7q6pobnvxe1",
+          "large": {
+           "dimensions": {
+            "height": 240,
+            "width": 320
+           },
+           "url": "https://preview.redd.it/xd7q6pobnvxe1.jpeg?width=320&auto=webp&s=b105e1eda6fca387d895e712b43e0b851dd20716"
+          },
+          "medium": {
+           "dimensions": {
+            "height": 162,
+            "width": 216
+           },
+           "url": "https://preview.redd.it/xd7q6pobnvxe1.jpeg?width=216&auto=webp&s=d8c9ea1591da362c8e93422ed5249b3d8ea622c5"
+          },
+          "mimetype": "image/jpeg",
+          "small": {
+           "dimensions": {
+            "height": 81,
+            "width": 108
+           },
+           "url": "https://preview.redd.it/xd7q6pobnvxe1.jpeg?width=108&auto=webp&s=e756a566111445df23b4463deeb1787fe7abacf6"
+          },
+          "status": "VALID",
+          "url": "https://i.redd.it/xd7q6pobnvxe1.jpeg",
+          "width": 640,
+          "xlarge": {
+           "dimensions": {
+            "height": 480,
+            "width": 640
+           },
+           "url": "https://preview.redd.it/xd7q6pobnvxe1.jpeg?width=640&auto=webp&s=5173193e47c99ed82d61c2bd71563b234159d89f"
+          }
+         }
+        ],
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-04-30T01:43:54.313000+0000",
+       "id": "t1_mprnmtz",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mprnmtz/",
+       "score": 35,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprmdu3"
+     },
+     {
+      "childCount": 5,
+      "depth": 3,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_b5z2h/styles/profileIcon_snoo92386ede-808d-42c5-9a88-56a56d71e349-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=18ac6d620346d2e6a99ea5dd862ff2440ea15930"
+        },
+        "id": "t2_117rke",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "dudevan",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_b5z2h/styles/profileIcon_snoo92386ede-808d-42c5-9a88-56a56d71e349-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=05cb4275a5a393d1559fd59320f69e6ef8428794"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/92386ede-808d-42c5-9a88-56a56d71e349.png"
+        }
+       },
+       "content": {
+        "markdown": "Looks like the same plants but one is with lights. The large bushes in the back and the small ones in the front look the same, so what exactly did it change?",
+        "preview": "Looks like the same plants but one is with lights. The large bushes in the back and the small ones in the front look the same, so what exactly did it change?",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Looks like the same plants but one is with lights. The large bushes in the back and the small ones in the front look the same, so what exactly did it change?\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T08:46:18.685000+0000",
+       "id": "t1_mpt4lvt",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpt4lvt/",
+       "score": 7,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mprnmtz"
+     },
+     {
+      "childCount": 4,
+      "depth": 4,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Well for starters there was no mulch there was no barrier there was no plants really planted in the garden under the bushes it was just big ugly bushes. That kind of hurt to say that there was nothing added lol I just spent over $400 on perennials and bushes but all over the place. Lol I also brought the beds completely out to the walkway which added a dramatic effect I did the same on the right side of the house and I also made a strip in the middle of my yard I'll take a better picture this morning lol",
+        "preview": "Well for starters there was no mulch there was no barrier there was no plants really planted in the garden under the bushes it was just big ugly bushes. That kind of hurt to say that there was nothing added lol I just spent over $400 on perennials and bushes but all over the place. Lol I also brough",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"Well for starters there was no mulch there was no barrier there was no plants really planted in the garden under the bushes it was just big ugly bushes. That kind of hurt to say that there was nothing added lol I just spent over $400 on perennials and bushes but all over the place. Lol I also brought the beds completely out to the walkway which added a dramatic effect I did the same on the right side of the house and I also made a strip in the middle of my yard I'll take a better picture this morning lol\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T09:31:06.297000+0000",
+       "id": "t1_mpt8r0u",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpt8r0u/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mpt4lvt"
+     },
+     {
+      "childCount": 3,
+      "depth": 5,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_b5z2h/styles/profileIcon_snoo92386ede-808d-42c5-9a88-56a56d71e349-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=18ac6d620346d2e6a99ea5dd862ff2440ea15930"
+        },
+        "id": "t2_117rke",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "dudevan",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_b5z2h/styles/profileIcon_snoo92386ede-808d-42c5-9a88-56a56d71e349-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=05cb4275a5a393d1559fd59320f69e6ef8428794"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/92386ede-808d-42c5-9a88-56a56d71e349.png"
+        }
+       },
+       "content": {
+        "markdown": "It’s what I can see in the pictures man :D make an after photo during the day in the same spot.",
+        "preview": "It’s what I can see in the pictures man :D make an after photo during the day in the same spot.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"It\\u2019s what I can see in the pictures man :D make an after photo during the day in the same spot.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T10:11:55.282000+0000",
+       "id": "t1_mptcsvl",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mptcsvl/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mpt8r0u"
+     },
+     {
+      "childCount": 2,
+      "depth": 6,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "![img](g4bl7o82byxe1)\n\nHere's the daytime picture I could not figure for the life of me how to turn it in the correct position lol",
+        "preview": "Here's the daytime picture I could not figure for the life of me how to turn it in the correct position lol",
+        "richtext": "{\"document\":[{\"id\":\"g4bl7o82byxe1\",\"e\":\"img\"},{\"c\":[{\"t\":\"Here's the daytime picture I could not figure for the life of me how to turn it in the correct position lol\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "richtextMedia": [
+         {
+          "height": 4000,
+          "id": "g4bl7o82byxe1",
+          "large": {
+           "dimensions": {
+            "height": 568,
+            "width": 320
+           },
+           "url": "https://preview.redd.it/g4bl7o82byxe1.jpeg?width=320&auto=webp&s=c4f831d026994863c3dcce632a365581f195ec26"
+          },
+          "medium": {
+           "dimensions": {
+            "height": 383,
+            "width": 216
+           },
+           "url": "https://preview.redd.it/g4bl7o82byxe1.jpeg?width=216&auto=webp&s=0e482864ab5655b471535c221c190ee856f22548"
+          },
+          "mimetype": "image/jpeg",
+          "small": {
+           "dimensions": {
+            "height": 191,
+            "width": 108
+           },
+           "url": "https://preview.redd.it/g4bl7o82byxe1.jpeg?width=108&auto=webp&s=ea43b87b3ef05b1b0759d0a35d5b8de02a4bdbc9"
+          },
+          "status": "VALID",
+          "url": "https://i.redd.it/g4bl7o82byxe1.jpeg",
+          "width": 2252,
+          "xlarge": {
+           "dimensions": {
+            "height": 1136,
+            "width": 640
+           },
+           "url": "https://preview.redd.it/g4bl7o82byxe1.jpeg?width=640&auto=webp&s=79737973af807735db731ec9147ec9de1f58323d"
+          },
+          "xxlarge": {
+           "dimensions": {
+            "height": 1705,
+            "width": 960
+           },
+           "url": "https://preview.redd.it/g4bl7o82byxe1.jpeg?width=960&auto=webp&s=0694fec19bc07ebb42ae7c556b2a86661d6fd93d"
+          },
+          "xxxlarge": {
+           "dimensions": {
+            "height": 1918,
+            "width": 1080
+           },
+           "url": "https://preview.redd.it/g4bl7o82byxe1.jpeg?width=1080&auto=webp&s=cb8a8bedc14839ba08a30b2fac3e5f1e62b27555"
+          }
+         }
+        ],
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-04-30T10:40:32.994000+0000",
+       "id": "t1_mptfwaw",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mptfwaw/",
+       "score": 6,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mptcsvl"
+     },
+     {
+      "childCount": 1,
+      "depth": 7,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "I was definitely expecting more given your post not gonna lie. Needing ChatGPT to do what you did is wild.",
+        "preview": "I was definitely expecting more given your post not gonna lie. Needing ChatGPT to do what you did is wild.",
+        "richtext": "{\"document\":[{\"c\":[{\"t\":\"I was definitely expecting more given your post not gonna lie. Needing ChatGPT to do what you did is wild.\",\"e\":\"text\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-04-30T15:18:11.093000+0000",
+       "id": "t1_mpuqja5",
+       "initiallyCollapsedReason": "LOW_SCORE",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/mpuqja5/",
+       "score": -5,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_mptfwaw"
+     },
+     {
+      "childCount": 1,
+      "depth": 8,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:b489a824,::8:d1:t1_mpuqja5",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mpuqja5"
+     },
+     {
+      "childCount": 6,
+      "depth": 3,
+      "more": {
+       "count": 6,
+       "cursor": "commenttree:7fdecaaa,::3:ex:(+%H_2",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mprnmtz"
+     },
+     {
+      "childCount": 5,
+      "depth": 2,
+      "more": {
+       "count": 5,
+       "cursor": "commenttree:b2dac021,::2:ex:(+\"AuQ",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mprmdu3"
+     },
+     {
+      "childCount": 5,
+      "depth": 1,
+      "more": {
+       "count": 5,
+       "cursor": "commenttree:4da81cb8,::1:ex:(+\";/L",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_mprj4cm"
+     },
+     {
+      "childCount": 17,
+      "depth": 0,
+      "more": {
+       "count": 17,
+       "cursor": "commenttree:6ed806e6,::0:ex:(+\"\"0T:C:'Ec?s^",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1kb4a8q",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "ANIMATED",
+     "STATIC",
+     "EXPRESSION",
+     "VIDEO"
+    ],
+    "id": "t5_3b9u5",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "OpenAI",
+    "prefixedName": "r/OpenAI"
+   },
+   "title": "ChatGPT Helped Me Landscape My Yard, and I’m Honestly Blown Away by the Results"
+  }
+ }
+}

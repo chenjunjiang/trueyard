@@ -1,0 +1,482 @@
+{
+ "batch_id": "batch_73a7b5f8a870df7ed323080c",
+ "error_count": 0,
+ "next_steps_guidance": [
+  "Report the returned business results and any known charges from customer_cost_micros_usd. Omitted charges are unknown, not zero.",
+  "Do not automatically retry or expand the call set. Further billable actions still need a matching quote and covering authorization."
+ ],
+ "results": [
+  {
+   "call_id": "s5",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "6.9510 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-ee86a4782c38",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "6.4804 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai whiteboard",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai whiteboard",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20whiteboard&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:21 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "video",
+         "images",
+         "related_searches"
+        ],
+        "se_results_count": 91,
+        "pages_count": 1,
+        "items_count": 7,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "https://t.co/b8lrcF2cTW",
+          "description": null,
+          "url": "https://google.com/goto?url=CAESVQHEIkXXBWQCkBLwUk9N9nw5zb5KqzUlygcGhlQMvLgjPDffMKmKfmnUFswOII-355Jn8ZsVuL-6auN3ifBmjFGsgzJZcKVRYeKMmumAVbzs0AqUnWo&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://t.co › ..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Create AI Whiteboard Explainer Videos in Minutes | MotioAI",
+          "description": "Share your videos with friends, family, and the world.",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXhM6nK4K7EBUcx5U4chTObwfSjPo49NQHOJu_1bTdo9MO9AV0WNGWXXIN0DM64d7oIcEwrDzbIhkOWR7rrL5DLgslNci-wNnLJ75PKcsKwePRVi2ruRAwl-SucwS8JoJ-C1Q&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://www.youtube.com · May 25, 2026"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Whiteboards Explained: What They Are and How ...",
+          "description": "AI whiteboards use advanced tech like handwriting recognition and voice commands to boost collaboration, streamline tasks, and enhance productivity.",
+          "url": "https://google.com/goto?url=CAESZgHEIkXXA1Nw66Kft3ofqrem-pl9ojUAxZztxXbDKct58yvCWblXY2TTh1TtpLjsw4PPAcVaWUmwr05veWHghZHePolu6fVkrPugrfDC9ge9Jjo2atBnUduLY7lZRimQZ65ynGlKgw&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://www.pageon.ai › blog › whiteboard-ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "3 Best Free AI Whiteboard Tools 2026",
+          "description": "Apr 7, 2026 — AI-powered whiteboard tools promise to enhance this by auto-organizing scattered ideas, suggesting connections between concepts, and converting ...",
+          "url": "https://google.com/goto?url=CAESfQHEIkXX4tOW30K8uKUpswHtKwBO9QrUPJFje4oCJQChJ_iVZq5xpMrX7QY7BU_kIS-mlUqnQ35-_8I2eoCadtNKBGLdTQ6fwrI8jIvml3QgJBJaxGP-dAawHD2BfjGRofAgX0vu3LAoHUQYr24UPAGxvDuqS8botcx25Mpw&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://brightseotools.com › Ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Top Whiteboard AI AI Websites & AI Tools",
+          "description": "Check out the Best ai Whiteboard AI tools, and a list based on top ai Whiteboard AI tools: Miro, Oreate AI, Whimsical, Boardmix, Heptabase.",
+          "url": "https://google.com/goto?url=CAEShgEBxCJF1-Or3_9Qaq_tDHfLZoggz0_8SbvlV3XIZ65hlPdQHfn_gy9S1U0glONC1qbFFprluCylJyIkTzctxEEUF5m4bECBs0TCQzeoU6m43Ln42oNg_csSp0LtIl7coAPqP1RX3-2o6JOZHcFUFdvOIjWsPMPlHq1DW79nc7l3nGztjtzRLQ&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://www.toolify.ai › Best-AI-Tools-Category › Top-A..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Whiteboard AI",
+          "description": "Create beautiful visual documents in seconds - using gestures and voice, powered by AI. Import a board Any board type Your boards. Create your first board to ...",
+          "url": "https://google.com/goto?url=CAESVAHEIkXXyB9NyoOfd_hVyATA-xCRAGsah-d43rT-L3NF3APHEo7ywjs43yS2aZ7p1ZAoAQpVtYKCwq0u4baCldeeOBmD9tQCfqR2k4x1GkWXiCdKwQ&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://app.whtbrd.ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI-Whiteboard.com — Domain For Sale | Atom",
+          "description": "AI-Whiteboard.com is a verified domain available for purchase. Buy now or pay in installments. Free transaction support, no extra fees. +1 (847) 597-0044 ...",
+          "url": "https://google.com/goto?url=CAESWAHEIkXXRQyEgOpm8jRk6qlnYpBQUNFs4QYkF5bfBnBTFpdRBWEn-7LnuPvalKrZi6eu_S-cQnyd31lkFGW3WjaRmucH1IUW1fibsQTBFq4v2as6m5YTEtc&gsessionid=p5G4dYn_rYEghhuBq3OP62JRKT7J_glwlkCaT25PM3KiHchZXROKMA",
+          "breadcrumb": "https://ai-whiteboard.com › Premium Domains"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_9e6118ea56f819398517ef1b8defe98eb18bb9c5c50e610e480c6d83111615fb",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s6",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "7.1362 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-9097de6fd60c",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "7.0781 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "math homework help",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "math homework help",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=math%20homework%20help&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:22 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "ai_overview",
+         "find_results_on",
+         "video",
+         "perspectives",
+         "related_searches"
+        ],
+        "se_results_count": 85,
+        "pages_count": 1,
+        "items_count": 7,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "11 Free Math Solver Apps & Websites for Instant Help",
+          "description": "Jan 24, 2024 — Math problem solving websites like Mathway, Photomath, and Microsoft Math Solver not only provide accurate answers but also deliver step-by-step ... Read more",
+          "url": "https://google.com/goto?url=CAESkwEBxCJF1yK4SBV3bOnsOCklkyLc-h33zS0h18cZfxbp4ERitr6MClNwJCQxH655kVLiaAiQkUwMwj-j_NLY2Lqf92rSkittgf7Idth3FCIPFTZfQmywU9xAgqshiz24i7bbtPooC5ORpxzqmJFX72bamWlcmYy87kpsOpvjNj56WNLnee5FyccEXBU_jiglGohI1t0&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://educationise.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "MathHelpTutor.com: Home",
+          "description": "Our online tutorial service gives your child the chance to master fundamental mathematics concepts to help in their school grades and future opportunities. Read more",
+          "url": "https://google.com/goto?url=CAESWAHEIkXXeEhcIylbGVcjMM_3bkVFNlEl3_o1JZ-N2soWIHWY3ohI1YE9zHpF_uQRSrlW8O-ubaMzLiNgdVJWzQa1MmD1xUCSzCOG04truSDolf-3419dRDk&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://mathhelptutor.com"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Math Tutor: Interactive Online Tutoring",
+          "description": "Master complex concepts with Mathos AI, your intelligent online math tutor. Enjoy personalized, interactive AI tutoring 24/7.",
+          "url": "https://google.com/goto?url=CAESXQHEIkXXAdFYxfinLHJj-CDOpzbyML7RgUk-vXDSE1JzB83gjOgVh1fFLxjxWCXt6s0V2oTw4-P3N2lqynRZtmA0JGahNkFwS0bYvt7USSeoyXedVz0XYf9Tu7munQ&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://www.mathos.ai › app › tutor"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Math Homework Help: Steps, Examples and Study Tips",
+          "description": "Learn a practical approach to math homework, check an equation step by step and find appropriate help when you get stuck.",
+          "url": "https://google.com/goto?url=CAESbwHEIkXXCis5ph2LNUZRiAsHMGvkdXXQeC5VeTQynrxQ-vAuuVkCJwLlyDdCH_xS8LO2_vMX9dWO9nqWtX9RjYIktqOX4oO7HiB6lU2kGr4JKOAHpFE5lPIaDwmjqT9vwx3GZsM8B-asSLfYnsChNQ&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://ace-myhomework.com › math › math-homework..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Maths Practice - MathHelp.com - 1000+ Online Maths Lessons",
+          "description": "MathHelp.com - http://www.mathhelp.com/ - offers comprehensive maths practice with over 1000 online maths lessons featuring a personal maths ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXtoyYgU7s1-JTd56Oj5l-ML0Yarzvel6HW_nRRsfiKDA5_H7JpYvMZDYs6YViQ8oHUKSLnRldmkSkJciQjiHA7O8XKW3pza7H2swDJWCSWYiwF2jXqeSGOHffOC0_i_HPhVE&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://www.youtube.com · Jun 7, 2010"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "10 Best Math Homework Helpers (2026): AI Tools for Step- ...",
+          "description": "Aug 27, 2026 — AI can help with math homework by solving problems, explaining each step, checking answers, and helping students understand the methods behind ... Read more",
+          "url": "https://google.com/goto?url=CAESkwEBxCJF1xW4ADgWquwFHYbuKay4b7yCCbMBPcEHE7Cs_-YHi4uaVz7gUF0ZKKNb7lC0islC39A9rg3CLS2Au62CWMhhpWaU9M04hyJNHcQOUNiBjgKTZzaLFiKyr9DbgXlfPj82HS5L0yiSYfOz_BBZuAtnl2aGACSqSCV08zIL0o1VQwLhxBE-jI1kp3wCY-S8aag&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://ai.tenorshare.com › comparisons-and-reviews"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Math Problem Solver Online: How to Solve ...",
+          "description": "Jun 29, 2023 — Want to entrust your “solve my math problem” issue to the professional? There are so many companies that offer expert staff!",
+          "url": "https://google.com/goto?url=CAEScwHEIkXXlawOwIMC-BJVTY_eUR6K-tgSqjkpr4tT1THa9uFNr0zi4nBdtxtp-CoAb5OmE9bNMPJ2KZNQ1roF1-u7paD9ibzmH-5agrA6_1CH3XENuOiX1jWXK3WMKFFjFzyvJry_BrJwHhv4WBUBwKiBXW0&gsessionid=YYEz0rR3qPNrxF_s_8NGURl3vkOi7vulPMjn9GkzyxGxRegn-VD3fQ",
+          "breadcrumb": "https://domyassignments.com › blog › math-problem-s..."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_4cf28ad275c675caf9b7f1dcb3efa41bf13852bb334846eeb833f53b8d2f3afd",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s7",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "4.9504 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-6c711738d97b",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.5639 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai video generator free",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai video generator free",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20video%20generator%20free&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:18 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "product_considerations",
+         "related_searches"
+        ],
+        "se_results_count": 104,
+        "pages_count": 1,
+        "items_count": 9,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "description": "Generate AI videos free — from a text prompt or a still image. Use the latest models including Seedance 2.5, Kling 3.0 Turbo, and Hailuo 2.3.",
+          "url": "https://google.com/goto?url=CAESZAHEIkXXSKdHikSsgu14NlwamaeLqB_7GYYRvhf8uk8A5IQQ5I7Gj4W2NujZTyVCFhDdcIvDoR4jNJe4cybtU4NElNXGS2_AUQY0dw21N3ZOmuax5SMAdVdAGEXPmCVIv1yiovs&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://leonardo.ai › ai-video-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Video Generator: Text to Video AI Tool",
+          "description": "With Canva AI's Create a Video Clip, turn text prompts into stunning AI-generated videos in just one click. Add cinematic visuals and synchronized audio— ... Read more",
+          "url": "https://google.com/goto?url=CAEScAHEIkXXlP0MtY_YjbRYt8l-0QYQvrHGUvXmbWrJBUIK2Nrq78TruWwjeoYHR8QkFogb04pTO6zo0Goc9PkWRgE7I7WnSzMAS8AAhLiCvh7FN2gLtr7hQC2EeP5Qlxjpz1M5AODf_cgPu7vl-2MWR7k&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://www.canva.com › Video Editor"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator",
+          "description": "Generate AI videos with simple text prompts using an AI video generator by invideo AI. It generates scripts, adds clips, subtitles, music, and transitions.",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXGXta02p0CVXiKhjCo6hXCEPhrLstBpOtP5rcyev4XXfAATVps6vhCF00U-MvbDG-5SpJPaAx1u8F5sIv8uHbtVKyDgvL3UYSmGyIw-mvR1jOb17HAbI1R7z-cMc7a294qUDyyw&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://invideo.io › make › ai-video-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator - Text to Video & Image to Video",
+          "description": "Krea's free AI video generator turns text and images into video, no credit card required. Start with free video models, then upgrade for Kling 4, Seedance 2.5, ... Read more",
+          "url": "https://google.com/goto?url=CAESbQHEIkXX4x8QpDDZehrdLbw4g4bV8mM-4VBjECpoFiyNVPRorH2_-28z8UtlhcsfzpWXorzlJP81yG7mMbrdkgPSf4CKxb3mIwsr4izHOuatG3kfOkxoszMyqR9M4m8cbrxLkswIR46UCzfghzw&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://www.krea.ai › features › ai-video-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator",
+          "description": "Generate AI videos with full creative control. Sign up free. Turn a prompt, image, or existing clip into an AI-generated video in a few simple steps.",
+          "url": "https://google.com/goto?url=CAESXAHEIkXX5EheAZ5iKW1SKDICjqbGq1Xcd3_O6fLUlfWnP3pTTTjNLoaPlgvmO7m7SmqN0EfGeJ8yEfyjvrmszOLQoRx-QxU478aMUY5mHGQXJW84JYaZ32GFs3Ed&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://higgsfield.ai › ai-video"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator | Adobe Firefly",
+          "description": "The free Adobe Firefly AI video generator turns a text prompt or an image into a high-quality video clip with the Adobe video model and other leading partner ... Read more",
+          "url": "https://google.com/goto?url=CAEShQEBxCJF110CKtcu9aFbnpICLsC_2NSyT5ud54kfYuRSPjId3lGt2hnnyrO-IAbMKt0hrjNHsEpp_1PTcsCbO2ngJ4LWfmzGFfP4IO_g_YARa7sCmBY_nSwHtKxn4GBpLTcr6E_Jxp2N8jSYxBLzBTwA8y3-UGKEPB1ayTcozp4FVeuD6hvv&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://www.adobe.com › products › firefly › features"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator — Text to Video & Image to Video",
+          "description": "The best free video AI generator — turn text into video or bring photos to life. Powered by Google Veo, Seedance, and Kling AI models.",
+          "url": "https://google.com/goto?url=CAESYAHEIkXXMOQ8RtdhKF3fdCDdrHnvpLWveoe2mrg9CRm9B1Mr46nJFADmGGTKGQQTH7EEsugUzj8k7c8FEBFU5R6E6QCGGpVhEC6ZAz8hprwCMhJ9289mvKhCTcJipueKKA&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://pixlr.com › video-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Video Generator",
+          "description": "Try Runway for free. The Free plan includes 125 one-time credits. Each model charges per image, per second or per 6 seconds of conversation with a Character.",
+          "url": "https://google.com/goto?url=CAESawHEIkXX1I4eKop7JPSkLMD48448MQhLISGi7aqrGUfJzIPCveXzQyhRcuT32mMigwRe6J0p9_gVAGTTZxAB7sHfwq5NlHrwdtHAAPHqDp_1q1MOiBPXINc6M5ElhjtV_eDv58Q2dwafDfye&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://runway.com › Product"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Video Generator – Text & Image to Video",
+          "description": "Create AI videos free online, no credit card. Text or image to video with Renderforest, Kling 4.0, Seedance 2.5 and Gemini Omni Flash, edited in one place.",
+          "url": "https://google.com/goto?url=CAESbQHEIkXXo_EoiI_B0c6ge9jdHgso7PtjG1Z49VGqPpGYqdU-eoWc_M2E43ZlkSuVyB6CExEwFO624K_2G72Sp19cbKg-BJ_i0tMqWJA9wz2quec4VLYmPnwy3Nusgf68QXudhG4YgkGdLkWS0IY&gsessionid=3Q_Jb7dzI8IVtm07mDtBbg3WdreEu6c8zWNMu6mQ-t2vai1fD0cRoQ",
+          "breadcrumb": "https://www.renderforest.com › AI Tools"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_566b68eb2856c7a84d28f299d8afe837e1fe994a295de743675deb42c7f1dadc",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  }
+ ],
+ "session_id": "ses_c60a0664-7c64-4e3c-b920-1d79a35c4df5",
+ "success_count": 3,
+ "total_count": 3
+}

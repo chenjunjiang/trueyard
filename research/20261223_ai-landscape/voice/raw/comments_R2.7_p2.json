@@ -1,0 +1,505 @@
+{
+ "code": 200,
+ "request_id": "ee5a195a-40db-4f00-9e38-0091112d7313",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:42",
+ "time_stamp": 1798000002,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/ee5a195a-40db-4f00-9e38-0091112d7313?sign=4ea64ddf010a7642a6b95935783343457f804e58ebebd3109765b1f441ea4fc4",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1o7x1xg",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:39b86860,::0:ex:(D7pUv:C:$+g(lf"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 41,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 30,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "i’d go wood-chip paths, natural local rock for pond borders instead of the expensive concrete pavers, over time the garden beds can be filled out with a lot more variety, but start with a lot of what you know will grow well.. hopefully your parents are retired with a lot of time on their hands",
+        "preview": "i’d go wood-chip paths, natural local rock for pond borders instead of the expensive concrete pavers, over time the garden beds can be filled out with a lot more variety, but start with a lot of what you know will grow well.. hopefully your parents are retired with a lot of time on their hands",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"i\\u2019d go wood-chip paths, natural local rock for pond borders instead of the expensive concrete pavers, over time the garden beds can be filled out with a lot more variety, but start with a lot of what you know will grow well.. hopefully your parents are retired with a lot of time on their hands\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T05:07:02.148000+0000",
+       "id": "t1_njqx5td",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqx5td/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_5v0j5xsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "codethatmatters",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "thanks for the feedback, this is helpful. Yes they are retired lol spend a lot of time doing gardening XD",
+        "preview": "thanks for the feedback, this is helpful. Yes they are retired lol spend a lot of time doing gardening XD",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"thanks for the feedback, this is helpful. Yes they are retired lol spend a lot of time doing gardening XD\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:25:34.642000+0000",
+       "id": "t1_njqz935",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqz935/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqx5td"
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_2e19o7s3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Epsilon_ride",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Maintaining a pond is a pain in the arse.\n\nPretty easy to get started on everything except the timber structure and the pond. Then if you want to spend the $, get a timber structure. And if you're absolutely desperate for a pond then do that too I guess.\n\nYou would probably be better to start by getting rid of the random clutter, maintaining the grass and pressure washing the path. Incrimentally making improvements from that.",
+        "preview": "Maintaining a pond is a pain in the arse. Pretty easy to get started on everything except the timber structure and the pond. Then if you want to spend the $, get a timber structure. And if you're absolutely desperate for a pond then do that too I guess. You would probably be better to start by getti",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Maintaining a pond is a pain in the arse.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Pretty easy to get started on everything except the timber structure and the pond. Then if you want to spend the $, get a timber structure. And if you're absolutely desperate for a pond then do that too I guess.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"You would probably be better to start by getting rid of the random clutter, maintaining the grass and pressure washing the path. Incrimentally making improvements from that.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:01:50.598000+0000",
+       "id": "t1_njqwkg2",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqwkg2/",
+       "score": 0,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_5v0j5xsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "codethatmatters",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "very true, could get some easy wins by cleaning it up a bit. What's the biggest pain about maintaining a pond?",
+        "preview": "very true, could get some easy wins by cleaning it up a bit. What's the biggest pain about maintaining a pond?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"very true, could get some easy wins by cleaning it up a bit. What's the biggest pain about maintaining a pond?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:26:39.818000+0000",
+       "id": "t1_njqzdgj",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqzdgj/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqwkg2"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_2e19o7s3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Epsilon_ride",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "You'll be doing things like maintaining the filter, testing the water, cleaning the pond etc. If you really want one and are happy to do regular yard work, you can go for it.",
+        "preview": "You'll be doing things like maintaining the filter, testing the water, cleaning the pond etc. If you really want one and are happy to do regular yard work, you can go for it.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You'll be doing things like maintaining the filter, testing the water, cleaning the pond etc. If you really want one and are happy to do regular yard work, you can go for it.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-10-16T05:32:52.211000+0000",
+       "id": "t1_njr01xe",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njr01xe/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqzdgj"
+     },
+     {
+      "childCount": 24,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?width=50&height=50&auto=webp&s=cc42b2ece592c2f4eb24628b10f9b796d0744463"
+        },
+        "id": "t2_5dx46",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nikopoleous",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?auto=webp&s=ae39b7593ea5ee9fed0d95faeff81811e6f635f3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c.png"
+        }
+       },
+       "content": {
+        "markdown": "AI is lazy and unimaginative. I lose respect for anyone who tells me they willingly used AI.",
+        "preview": "AI is lazy and unimaginative. I lose respect for anyone who tells me they willingly used AI.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"AI is lazy and unimaginative. I lose respect for anyone who tells me they willingly used AI.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T04:46:15.052000+0000",
+       "id": "t1_njquq6c",
+       "initiallyCollapsedReason": "LOW_SCORE",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njquq6c/",
+       "score": -5,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 11,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Congratulations. You’ve completely ignored OP’s questions and failed to contribute to the conversation in any meaningful way.",
+        "preview": "Congratulations. You’ve completely ignored OP’s questions and failed to contribute to the conversation in any meaningful way.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Congratulations. You\\u2019ve completely ignored OP\\u2019s questions and failed to contribute to the conversation in any meaningful way.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T04:46:58.681000+0000",
+       "id": "t1_njqut8i",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqut8i/",
+       "score": 9,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njquq6c"
+     },
+     {
+      "childCount": 10,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?width=50&height=50&auto=webp&s=cc42b2ece592c2f4eb24628b10f9b796d0744463"
+        },
+        "id": "t2_5dx46",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nikopoleous",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://cf.preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?auto=webp&s=ae39b7593ea5ee9fed0d95faeff81811e6f635f3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c.png"
+        }
+       },
+       "content": {
+        "markdown": "Congratulations, you're just as unimaginative as OP. Truly a feat.",
+        "preview": "Congratulations, you're just as unimaginative as OP. Truly a feat.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Congratulations, you're just as unimaginative as OP. Truly a feat.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-16T04:48:56.829000+0000",
+       "id": "t1_njqv1nn",
+       "initiallyCollapsedReason": "LOW_SCORE",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": true,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1o7x1xg/i_used_ai_to_redesign_my_parents_garden_are_these/njqv1nn/",
+       "score": -6,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_njqut8i"
+     },
+     {
+      "childCount": 10,
+      "depth": 3,
+      "more": {
+       "count": 10,
+       "cursor": "commenttree:e586dbab,::3:d1:t1_njqv1nn",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_njqv1nn"
+     },
+     {
+      "childCount": 12,
+      "depth": 1,
+      "more": {
+       "count": 12,
+       "cursor": "commenttree:2d1bc945,::1:ex:(D7rz0",
+       "isTooDeepForCount": false
+      },
+      "parentId": "t1_njquq6c"
+     }
+    ]
+   },
+   "id": "t3_1o7x1xg",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "I used AI to redesign my parents garden.. are these results actually realistic?"
+  }
+ }
+}

@@ -1,0 +1,861 @@
+{
+ "batch_id": "batch_758b89551eca4df9e0a193ec",
+ "error_count": 0,
+ "next_steps_guidance": [
+  "Report the returned business results and any known charges from customer_cost_micros_usd. Omitted charges are unknown, not zero.",
+  "Do not automatically retry or expand the call set. Further billable actions still need a matching quote and covering authorization."
+ ],
+ "results": [
+  {
+   "call_id": "s0",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "9.8932 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-6d56e834b3ab",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "9.8202 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "grok video generator",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "grok video generator",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=grok%20video%20generator&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:11 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "ai_overview",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 94,
+        "pages_count": 1,
+        "items_count": 9,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Grok Video AI",
+          "description": "Feb 20, 2026 — Grok Video AI is a fast, creator-focused tool that turns text or images into realistic videos, excelling at human motion, templates, and quick, ... Read more",
+          "url": "https://google.com/goto?url=CAESagHEIkXX7w3QIoPpZR9cgJUrI8v9cZ0iYikdjYgYqm6U5bmeCKTPjjdn5jB3XCdna68m4T4aSscgI82ksUrcnzKZPSec6YRvuVgku28203Hry83f_-khN3rPoBAAM7sLh4QstR9XB_Fpd9w&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "https://www.superwebtricks.com › grokvideo-ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Grok Imagine Video Generator Review - HitPaw Online",
+          "description": "Grok Imagine, the AI video generator by xAI, lets you turn text prompts or images into short, high-quality videos in seconds. With creative modes like Normal, ...",
+          "url": "https://google.com/goto?url=CAESdwHEIkXXLcAwvquLFX27Vb_K1L2NEznl9TZgyTqdDC8ktRMZzI-j1wEbczAJJ94FYPFkyDfDdSWVY2ryloUyM4p_PUj2Ixp-3wmra0A3_zTgkwbFDturcYj-8EIpykKbB10IVyNBSWgJPDMzz5gYGGf4MYD-_j51&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "https://online.hitpaw.com › learn › grok-video-generator"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Grock AI | Unlimited Videos & Animations (No Cost!)",
+          "description": "Grock AI, the revolutionary platform that lets you create unlimited, high-quality videos, animations, and realistic talking avatars",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXINXUHxr-Lg67DVLnYiDhAMYf0UwK-FEym7wat3Cb6E9OtwoDmn9cWK4ErUb1n_rh136MLZdVSl8tNraoEbPvqpuW8QRDyM3HGCqZWqpKZVhtXXVCoWqfw7yex3kC7C_mKmA&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "https://www.youtube.com · Oct 4, 2025"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Grok imagine - Video Generator",
+          "description": "Create amazing videos from text or image with Grok Imagine. Powered by Grok Video Generator, make Viral videos in seconds. Free trial available.",
+          "url": "https://google.com/goto?url=CAESeAHEIkXXPTZzcx_48P2L5w639un7m0cE9yeWfMvnSQ__p56-rkcbOKiJnU_2SNFPT25YUuSDAngZ-0gWEXt4yaYQkNsrU1p_QVeps4FW9pmaoK4oKx9YkWQGPuQbfXUdCKQLwwr6FNb9Eh59AXcgyEVF5Bqg7DTxBg&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "https://www.gptdemo.net › tool › free-grok-video-gene..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Create Image To Video Using Grok (Step-by-Step AI Video ...",
+          "description": "Want to turn a single image into a cinematic AI video? In this tutorial, I'll show you exactly how to use Grok to transform still images ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXZsqaHoxRnEmXwDLd6G1UmA3BZCqTibL5l8FjivKDIxgRQhDLoTCs07TyOAwzfxlJW2P2IL2ZLi7OS6F7sSICRPZbcqfTh156lYCqi5OKx2u-JesTdYKM-0_RUlK5rR7UGZE&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "1.8K+ views  ·  4 months ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Generate AI videos in One Minute, How to Use Grok AI for Free",
+          "description": "Learn how to use Grok AI for free in this step-by-step guide. I break down exactly how to access it, what you need, and how to start using it ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXeId7SxLg8g-5yRSEA1i_9PA2uGxwICozTFGnOncIMU4JX8_elph1psm0EgoqvtjZ6Igj0nk6lLaTfKiE0OVrKKQYHGaQNmSj7wCeFll5I-c8vd27t7i1zN1DAuVBZ9BDiKw&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "570+ views  ·  7 months ago"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Can Grok Make Videos? Free, From Images, With Sound ...",
+          "description": "Jul 12, 2026 — Quick answer: Yes, Grok can make videos. xAI's video model, Grok Imagine, turns a text prompt or a still image into a clip of 1 to 15 ... Read more",
+          "url": "https://google.com/goto?url=CAESbwHEIkXXtvjLcQ4pIRQ0L9yTCmVpAl6y5h_7owMomFr_BM-JiIx_xEip7QH1_dSbdivWZH6RCnGWeV55GFDcRVPzfinagtVFXRM3VepuyctNUFZqXRHtjodu17PgF8b2TOIxHiAGu1FB_PyXjDTwWQ&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "https://aicreatoru.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Grok's video generator is free (for now).",
+          "description": "Aug 7, 2025 — Grok's video generator is free (for now). Elon Musk announced that the chatbot's controversial image-to-video feature has expanded to Android ... Read more",
+          "url": "https://google.com/goto?url=CAESiAEBxCJF1-JMieXZ0_bk0EvQp6zi_a8W-oFDQAi7nAcfYKzhqpkBTXSIacpgGq1To9ehJmn-0by_lAZ6MuD4p62jhPCg7ELJp-RpSkFRDwDNMjbXqxH_rtCGLMw2SqbDzHR_KV2BmLRyqs5L0wsj1XA7Mm5Lv9GQe9brg5n8T4HL6SQtK20gk_VB&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "https://www.theverge.com › news › groks-video-genera..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "How to Generate AI Videos with Grok, Muse AI & Veo ...",
+          "description": "Discover how to access Grok AI, Google Veo and Muse AI completely FREE using just ONE platform! In this step-by-step tutorial, I'll show you ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXX1b0HLZHsvydwIhF4YtK2VpvAQoVKqdpDB1DO1jqdOfTFu77zG7ZJGUrqzc1z2ETnWVuEog32xEXJWeduFO1-VeGRBR65UMhBwOlR_Y3RqjIDN5S8wzY9Xo-62iPvsIvF_Vo&gsessionid=oLjewaNVqX-unsPZbB520kp9Cs5SbWVLAAzpC4wZdPsIe_C0A0c3iA",
+          "breadcrumb": "70+ views  ·  1 month ago"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_703b1cb835e1a7a29e2ed2d4208dfd0ae4655ad36e6437d9dcff29e6fb684f91",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s1",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "2.3870 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-9a0f9fb63451",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "2.0721 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "chemistry ai",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "chemistry ai",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=chemistry%20ai&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:04 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "related_searches"
+        ],
+        "se_results_count": 86,
+        "pages_count": 1,
+        "items_count": 10,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI tool streamlines drug synthesis - Utah Chemistry",
+          "description": "Mar 25, 2026 — The new system acts as a high-tech filter that can screen tens of thousands of chemical structures to predict how the pieces will come together ... Read more",
+          "url": "https://google.com/goto?url=CAESiQEBxCJF1w8R6Ooxg5hI6ZXIppkdU0bGLznCc0pJr3xjv7_ef3OmPfLoVfRLGGQiADHkzR5DedixeH2IJITMzYzBXwMTlv02CN_OaaBtrPFUHKZmmcFxVnEw7Yt4oFdna76LRJofyxs2gugNCv6wlIv81wFlP92onF4GZM20U3XhNz_mVL6ffbeTjw&gsessionid=BjzgD9ULBR53mGGbvYyyD5dBdT21rrqX6Op427vLU006GX3GcAPFFA",
+          "breadcrumb": "https://www.chemistry.utah.edu › research › ai-tool-stre..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Chemistry AI - Problem Solver - App Store",
+          "description": "Jan 21, 2026 — Chemistry Solver AI is your comprehensive chemistry learning companion, designed to help high school and college students excel in chemistry.",
+          "url": "https://google.com/goto?url=CAEShAEBxCJF1wm9neQ7FN_-f5MDUhvGNCcArUWtCuldHGsHzz-5s39wErchXjuUGa45HBzvgHYV-K5-UTuBpFKb3Qaadebw3qIOKjRivHeEdbCrIWzn1VU6MPxJ4buK98wwuCWzV3EyawQFqCrXheHrkXKyd9xAPu57CTtMfHzbT5pDJa1FR7s&gsessionid=BjzgD9ULBR53mGGbvYyyD5dBdT21rrqX6Op427vLU006GX3GcAPFFA",
+          "breadcrumb": "https://apps.apple.com › app › chemistry-ai-problem-so..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "play.google.com",
+          "title": "Chemistry AI Problem Solver - Apps on Google Play",
+          "description": "Nov 20, 2026 — Take a photo of a chemistry problem or type it in, then get a clear AI step-by-step solution that helps you learn. A focused chemistry solver ...",
+          "url": "https://play.google.com/store/apps/details?id=com.frayabe.chemistryproblemsolver",
+          "breadcrumb": "https://play.google.com › store › apps › details › id=com..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Chemistry Tutor - Asktutor.ai",
+          "description": "The chemistry ai solver provides step by step guidance and detailed explanations, so each idea lands with clarity. Before exams, you can quickly tackle ... Read more",
+          "url": "https://google.com/goto?url=CAESZQHEIkXXq_jIcpWYXQY6irCFVTVK4EXlmt49pn5db2CXzOOq4ZbL2VuWZWJ1f4SEqaukEDm5_44Es2a_SEaLjcn36AKBEiIpdnRKF3g8HIZYS4Hqofn33biz5QPpeFd22JTua6Gu&gsessionid=BjzgD9ULBR53mGGbvYyyD5dBdT21rrqX6Op427vLU006GX3GcAPFFA",
+          "breadcrumb": "https://asktutor.ai › ai-chemistry-tutor"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "play.google.com",
+          "title": "Chemistry AI: Homework & Quiz",
+          "description": "Apr 7, 2026 — Your camera-based chemistry solver, photo scanner, and OCR-powered homework helper for on-the-go problem solving. - Step-by-Step Explanations: ... Read more",
+          "url": "https://play.google.com/store/apps/details?id=com.gistdev.chemistryai&hl=en_AU",
+          "breadcrumb": "https://play.google.com › store › apps › details › id=com..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Virtual lab finds the right AI tool for each chemistry problem",
+          "description": "Mar 22, 2021 — Chemical engineering researchers have now developed a virtual laboratory that can be used to determine the artificial intelligence (AI) tools",
+          "url": "https://google.com/goto?url=CAESfgHEIkXXPe0L5TpmxZMsTCjVIFRBmZMUFgitANEXrI8BTkpS5EPWDgXCZhMf20UkJgvnppc90g2_B-zY0Fl7PCtqNZy94xKozmEZ8J--x-mPLO_1lTpGR8dxzGofSSRVTaAbfepf-uVSfBCc_jihXcVSDdhIJljBYiW5YGHJnQ&gsessionid=BjzgD9ULBR53mGGbvYyyD5dBdT21rrqX6Op427vLU006GX3GcAPFFA",
+          "breadcrumb": "https://phys.org › Chemistry › Materials Science"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "play.google.com",
+          "title": "Chemistry AI: Solver & Table - Apps on Google Play",
+          "description": "Easy Chem is a powerful AI chemistry solver on Android. Scan any problem, balance chemical equations instantly, and master the periodic table with interactive ... Read more",
+          "url": "https://play.google.com/store/apps/details?id=com.yorgisoftware.EasyChemistry&hl=en",
+          "breadcrumb": "https://play.google.com › store › apps › details › id=com..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "chromewebstore.google.com",
+          "title": "Chemistry AI - Chrome Web Store",
+          "description": "Apr 23, 2025 — Chemistry AI is an AI-powered Chrome extension that helps you solve chemistry problems directly in your browser.",
+          "url": "https://chromewebstore.google.com/detail/chemistry-ai/mcaooaejdibajigoefpdfjnnbodmhmpo",
+          "breadcrumb": "https://chromewebstore.google.com › chemistry-ai › mc..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Artificial Intelligence Predicts Outcomes of Chemical ...",
+          "description": "Dec 4, 2017 — An AI built by IBM could help organic chemists find new ways to synthesize drugs.",
+          "url": "https://google.com/goto?url=CAESiQEBxCJF15g3psWxCftuJeLecfahSi2eVEJvYj9O2JLH8KMj-UXlcwUQ3gFbSCnZZPJve1eOAIEdgXS6xUvJpKYTRr-GIMRuHIhH7TovsBaWBRLZrRoT7km1c3crjYrPXWp3UH8aP2CIHWgsKKyoaF7Kqm6sTv_OlJipl1ev1CKPi7iDsAcZZRUjLg&gsessionid=BjzgD9ULBR53mGGbvYyyD5dBdT21rrqX6Op427vLU006GX3GcAPFFA",
+          "breadcrumb": "https://spectrum.ieee.org › artificial-intelligence-learns-c..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 10,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Chemistry Solver",
+          "description": "AI-powered chemistry solver that handles complex problems with detailed solutions. Solve reactions, equations, and stoichiometry with explanations. Interface. Read more",
+          "url": "https://google.com/goto?url=CAESawHEIkXXCroNy-yQSg81H9wV_Ix2nYbRD9gf5bi-u8g7z8ayCV9OZBXIuWM36FswJ30PJJKkpld6GKHGWBAaKI4aFksitSJlGIY1cgHIrqEfSlqt9GuVsKcprwejnQgbd3l6abxGLqNp-VcG&gsessionid=BjzgD9ULBR53mGGbvYyyD5dBdT21rrqX6Op427vLU006GX3GcAPFFA",
+          "breadcrumb": "https://flowith.io › tools › ai-chemistry-solver"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_ecabb3171bc50770efcd16a20c0a76c83e02bfa549d9357c01a5f3bea2705403",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s2",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "7.6198 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-00ea5d2cd42d",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "7.4490 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "humanizador de ia",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "humanizador de ia",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=humanizador%20de%20ia&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:09 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "organic",
+         "ai_overview",
+         "related_searches"
+        ],
+        "se_results_count": 88,
+        "pages_count": 1,
+        "items_count": 9,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 1,
+          "page": 1,
+          "domain": "google.com",
+          "title": "TextToHuman: Free AI Humanizer - Humanize AI Text Instantly",
+          "description": "TextToHuman is a free AI to human text converter. brings text rewriting, AI detection, and plagiarism checks to your iPhone or Android.",
+          "url": "https://google.com/goto?url=CAESVgHEIkXXKE41BQ1UsS55nX49d66QAAYOP1QV9rLL8ZYelwx5n9_P1G7Z7dYjQcp-aSU06HF9E0x28HEE8S1al8-XroRwxM3X8_ELTBS7nFpvY7h3rIP1&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://texttohuman.com"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Humanizer - #1 Humanize AI Text Tool - Unlimited ...",
+          "description": "Our tool converts ChatGPT, Gemini, Bing, or any other AI text to human-like text without altering and changing its meaning and context.",
+          "url": "https://google.com/goto?url=CAESXQHEIkXXiC6GbeWA6jY-tx_dJr7GIQd8ytjO0pWl3AOXXVEtACwFfTdMAEewQFvOuk235Li-qnA8tjMLv9c_BiuYtQynwQUExzRbp9x8WZd99vP23VB61RQIWtFakQ&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://www.humanizeaitext.org"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Humanizer Español & Text Rewriter",
+          "description": "AI Humanizer Español: reescribe textos IA en contenido natural y humano para blogs, emails y redes sociales. Simple, rápido y fiable.",
+          "url": "https://google.com/goto?url=CAESXAHEIkXXzIyrvIGvfa593Xs19IXWorBXZ8uegBDTUdCC0AWyb6qxi0Ldutz90lgu8Zgb7khL4JM1s-bRHo82pElKU4DixJAWXLBAr-Cy6Pfg-OgVfjDd4GGZM9xA&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://ai-humanizer.space › ..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Herramienta de humanización de IA para convertir texto ...",
+          "description": "Humanize AI es una herramienta en línea diseñada para convertir texto generado por inteligencia artificial en texto similar al humano. Reescribe el contenido ... Read more",
+          "url": "https://google.com/goto?url=CAESaAHEIkXXO9cGL8PWkOcDY5XvPuIFQFl9EsNZEL7hoNIJrIKrjEfLWmlcN9MARINDESuYU3-SpYejQ-pyuITZsyHQxa_iYsnusEZdpEGkV8qKSmayE_StvTXICU544JNT5aytHOnYte9p&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://www.toolify.ai › humanize-ai"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Turn AI Texts into Authentic Human Works - Humanize.io",
+          "description": "In this video, I show you how to humanize your AI-created texts. If you scan them, you'll realize they're not human-made. 100% UNDETECTABLE + ...",
+          "url": "https://google.com/goto?url=CAEScAHEIkXX-jcFLZPleWRqjsFsUVzXIaF1Ke8q7kqaGbb9SMhlBpPPZv2gshDGN5XFVnvvCf2Oc3s8R8stj9YthxXWPdW3KQ-_IQDIN_AsbhWR7lN7wa3xUMHQYq1r7NOT4MrPhxIb1aAZcoOwD-lHdOs&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://www.youtube.com · Jun 19, 2025"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Free AI Humanizer - Humanize AI Text Online, No Sign-Up",
+          "description": "Sep 18, 2026 — Humanize AI text for free. Paste ChatGPT, Claude, or Gemini text, choose a voice, and get natural, human-sounding writing in seconds.",
+          "url": "https://google.com/goto?url=CAESagHEIkXXdrmbXokZt7DU9hAULGk9oQXONu16MELEtMubTUbSc0_l23MVbHXEtrq1SXJDFQdW2zTkXULHyMKaLmUfpOQ_uBTv0PkuSvEjNMX5AKQJ-q4RPvwE9gDdx5W0Ym0WeEwJc-HZWvg&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://paragraph-generator.com › ai-humanizer"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Humanizar Texto - Humanizador de IA Gratuito",
+          "description": "Humanizar Texto es un humanizador de IA gratis que transforma textos generados por IA como ChatGPT y Copilot en contenido más humano y natural.",
+          "url": "https://google.com/goto?url=CAESbgHEIkXX2pOLdlb9OGmKWlyUPbtflO7yEhOOkS7m0iRM3JVROEuSYCoH8uLtTtr7Nd1ZkspMrR2iYfCZq3nCLj0-EMOK0LrcWOqQ4aSaCbQIXLLYWErHpnXDBUYX7kBV7RWX9PFi17ggnEFmcjhm&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://www.reescribirtextos.net › h..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "TOP 5 BEST AI FOR HUMANIZING TEXTS",
+          "description": "Cuáles son las mejores herramientas de inteligencia artificial para humanizar textos? Ranking 2026. Más vídeos (por categorías): ...",
+          "url": "https://google.com/goto?url=CAEScAHEIkXXIGBZGwO2CvA0dtm1AN4SuvdVYMDcFgtH5PtRyWsbWrgZQX4QodGhkNcWGhZIAQXnoPNPAeG7Dm7NAYXrGwAM2xV4qFBIvNRitFvc_J5kTRkqT5FlP3cuTgzDEbZ-hUzcSENg1pVUodcP6RI&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://www.youtube.com · Mar 12, 2025"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Humanizer & AI Humanizer Detector | iahumanizer",
+          "description": "Usa iahumanizer para humanizar texto de IA, mejorar el flujo y la legibilidad, y revisar señales de estilo de IA antes de publicar o enviar. Reescribe y detecta ... Read more",
+          "url": "https://google.com/goto?url=CAESWAHEIkXX1h5ezZabwDChstfwxY6WqLT-41_oh3x6_c4TQeG7DhhH_22rc09oLJvDtzWtPwxcEPMULQ9UiJxmzKrzkRxyTgSFQrVLu-OXmTDNhHDJbiyX0pM&gsessionid=ywV4EGQMPT5zYlzKuyDHIVA0W8Bb9O77-HS8fj8nRygseO1hzDXZRQ",
+          "breadcrumb": "https://iahumanizer.com › ..."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_10770576596a1985ce0143ae37c962c0c03aeee30d070cb23337aae8c2b7f4b3",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s3",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "2.3613 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-68f19ac28934",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "2.3170 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai math tutor",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai math tutor",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20math%20tutor&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:04 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 83,
+        "pages_count": 1,
+        "items_count": 9,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI Study Tools for Math: Solve and Learn Faster",
+          "description": "May 28, 2026 — Stop just copying answers. Learn how to use AI math tools for step-by-step mastery and long-term retention using the Socratic method.",
+          "url": "https://google.com/goto?url=CAEScgHEIkXX_6JHu-_ZXeA58W_l_KTX1NkKUpJe4wL1JZ7vdDBMkrqz6g94yWXYLvq1KxAHgqy7ICW0qJyrVtrO-KrnFJiaWnwC0DotkSv7-nbPIw5G1HULjGBoWF2aVNXdue-YtYjG6fujHybWnYn3rCSsiQ&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://studycardsai.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 3,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Math Tutor by LearnFast.ai - Master Mathematics with ...",
+          "description": "LearnFast.ai's Math Tutor helps students of all levels master math with personalized tutoring, step-by-step explanations, image analysis, and visual aids.",
+          "url": "https://google.com/goto?url=CAESZgHEIkXXJFgHon4l76zQl5wqYxTVVX1hUgXZXGsOgjzZQzbxU8Uqmwytkbup-Ty6Egl13uy7o62J4S5gyys9_h6uMlL7_5YlLdBTQ9_rTbY_gC-y-6K9CufKOQjYwG_C28vrUs_uIQ&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://learnfast.ai › features › math-tutor"
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Stuck on Maths Homework? Free AI Solves It Step by Step",
+          "description": "Free AI solves it — and shows every step, so you actually understand it. Microsoft Math Solver free — photo, type or draw the problem; step-by- ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXAI1n8zMKRVj6XSQ8Y3l6X-LmV7ub26xsrvwCt1lukSmTA29pC9suxXQxisXXqyOa0SqWPlZy5z6hgMUfXUyqZi8I9KAolykSBi0TW6t7cYy04CovgnmEEO1_Gj9AlLQI6sM&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://www.youtube.com · Nov 22, 2026"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI Math Tutors for Homework (Instant Steps + Reviews)",
+          "description": "Feb 12, 2026 — Ace your math homework with our AI-powered virtual assistant. Get instant explanations, step-by-step solutions, and personalized guidance ...",
+          "url": "https://google.com/goto?url=CAESkgEBxCJF13OefiDcvdlTIxqA3KOp0jnfe3Bgyq0GaFRdOp4NIkzEvEW8zp487loMKDGwwo6UCcq2hSMAIm4jibuZjhN27lvpcUkiwSTtcn4NmsTdbPy8Md4Jx6Wf_rG0uA8hZLJjPNCQmz0lIupFjlg6q30eCLPT2grDUn1qxCr-47tXHLNW4_fKyyUxmtNhVINJ0w&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://www.jetlearn.com › blog › best-ai-math-tutors-f..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "7 Best Free AI Math Tutors for Students in 2026",
+          "description": "Jan 19, 2026 — 7 Best AI Math Tutors · 1. AI Blaze · 2. Nerd AI · 3. Flexi AI · 4. Thetawise AI · 5. Mathos AI · 6. Julius AI · 7. Sizzle AI. Read more",
+          "url": "https://google.com/goto?url=CAESZgHEIkXXkFss3lvPtQuy69UzDQWLKDRuUxevv4eFoui3m_PxXKkQgIcqpGDbqnjrwAjspvNybilnw-qdC1npvdHGTnkDUuSL16AiEUpiuZkeefjfvHCKDaGnuYJnEzTTWA8qGEgkjg&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://blaze.today › blog › ai-math-tutors"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI to Assist Mathematical Reasoning (Day 1)",
+          "description": null,
+          "url": "https://google.com/goto?url=CAESZwHEIkXXwusgYydGSaRH_8SQltivgZY7v8S3VLYYNr8lDacLxEcZNU1ZmCt9bCcjbdGSR4EJ1jyUCRYWtEum2yna3xmM3hp3xYkC6WHT_FtXksEQEz1eiO8rnD0w2RmwFzm7PeNw_CI&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://www.youtube.com · Jul 10, 2023"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "AI Math Tutor",
+          "description": "AI Math Tutor is a chatbot app developed by MessengerX.io which serves as an educational AI tool that simplifies math for students. Read more",
+          "url": "https://google.com/goto?url=CAESeAHEIkXXgVEgDnj7rcZgBMunWi_4UMulsN0sqn46mCU2rHQYyoQd0NgLnaRHapA2X23hHlu9HnC7Gee-mH556WYdTQnLN3L6mAADp3E1V0ONvGRsw4FImvuLRuIRdzJab4zfUPZTIL6AijPTj2houB0mbDMv_-aFyQ&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://easywithai.com › AI Educational Tools"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 10,
+          "page": 1,
+          "domain": "google.com",
+          "title": "11 Best AI Math Tutors of 2026: Your Guide to Smarter Studying",
+          "description": "Jul 1, 2026 — The 11 Best AI Math Tutors of 2026 · 1. TutorAI: Best Overall Learning Partner · 2. Khan Academy: Best for Free, Curriculum-Aligned Learning · 3 ... Read more",
+          "url": "https://google.com/goto?url=CAESmgEBxCJF18lDphwYIKSGd9njSadLfi7Fm1Lt6vUS6b2jmyIM5E3_RqHk5_Lcc-U7ou4zTH5z6oAS_gOQXOVK0Fe-f8rZwBEIczVJG79UKWPNwizS3dneaddNmS2sL8JZNIeK0kGAyWGWQp5-UPb0SBZ7SozN0SdcBuelXnyQT8bCRYvHuFRb-DYiaKDaS_T9BC5TTOwC9yOdocfs&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://tutoraisolver.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 9,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Struggling with Math? Let AI Solve It Step by Step | AI Math Solver",
+          "description": "Math problems can be difficult but finding the right solution does not have to be. Our AI Math Solver is designed to help students solve ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXtAuSdcfCd995xQUytVmc-m89H1pxUcbArVjUPCwqrmcCsz5yer9BelxpWz_TrDH3PoUjTwQOVu4ErvWRNtCE8znAi62zYP4ynS9Xo4avzlhe80ra8EvOhO7uK0TyfcmZRC8&gsessionid=xNCWhUDAIDotCseOAEo_xTH_BYM6vM_VR4IaDJshOWMS0u2a1gsu0A",
+          "breadcrumb": "https://www.youtube.com · Oct 14, 2026"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_9f3ab0f43d5cdafe45c49f1bae9ec6a17ee5e7e5449dfb164f709c45d4be6894",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  },
+  {
+   "call_id": "s4",
+   "customer_cost_micros_usd": 2000,
+   "data": {
+    "version": "0.1.20261210",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "10.9679 sec.",
+    "cost": 0.002,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+     {
+      "id": "12210342-2439-0121-0000-ba6cdb499a22",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "10.8355 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+       "v3",
+       "serp",
+       "google",
+       "organic",
+       "live",
+       "regular"
+      ],
+      "data": {
+       "api": "serp",
+       "function": "live",
+       "se": "google",
+       "se_type": "organic",
+       "depth": 10,
+       "keyword": "ai tutor",
+       "language_code": "en",
+       "location_code": 2840,
+       "device": "desktop",
+       "os": "windows"
+      },
+      "result": [
+       {
+        "keyword": "ai tutor",
+        "type": "organic",
+        "se_domain": "google.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "check_url": "https://www.google.com/search?q=ai%20tutor&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "datetime": "2026-12-21 03:42:12 +00:00",
+        "spell": null,
+        "refinement_chips": null,
+        "item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "video",
+         "related_searches"
+        ],
+        "se_results_count": 85,
+        "pages_count": 1,
+        "items_count": 8,
+        "items": [
+         {
+          "type": "organic",
+          "rank_group": 1,
+          "rank_absolute": 2,
+          "page": 1,
+          "domain": "google.com",
+          "title": "What Is AI Tutor? Mindko (Formerly College Tools)",
+          "description": "Dec 23, 2025 — An AI tutor is a software-based learning assistant built on artificial intelligence technology, designed to provide academic guidance, subject- ... Read more",
+          "url": "https://google.com/goto?url=CAESagHEIkXXNH1p23zy8VBRwCJmopCMpT--jHn71c34AhPNPcmvB_26CzTAGTbSmVibsBFFY68ShSBmkgmaJiJiYO3YjnMGnK7rkd0npRHuOBAgUTGeMW0CQHkS-CIKoEl7cq6SRtvjnEwyVCk&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://www.mindko.com › Blog"
+         },
+         {
+          "type": "organic",
+          "rank_group": 2,
+          "rank_absolute": 4,
+          "page": 1,
+          "domain": "google.com",
+          "title": "What Is an AI Tutor? Are They Better or Worse?",
+          "description": "May 13, 2025 — AI tutors are designed to simulate the back-and-forth dynamic of real conversations. They use massive databases of academic content and previous ... Read more",
+          "url": "https://google.com/goto?url=CAESjAEBxCJF1_OwRzxmKtzBP0GwxWUlS_ogY0gLnY-1zF8XQMbbSWnfqWGTerOSXYCvORqrlYwIX043lhGQyfCiO1lWKHIw2EXTpPDg7Tg5_RXD6GHaVcKEARxFAid2ThgUfsJPY4wYdTGfQ2tzrP2EiK4f3fM5x8SBxf3Sgp2f-L1Ng-0MQfuOI789hhH-SQ&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://www.total-tutors.com › post › what-is-an-ai-tutor..."
+         },
+         {
+          "type": "organic",
+          "rank_group": 3,
+          "rank_absolute": 5,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI Tutor Tools in 2026: Secrets Reddit & Harvard ...",
+          "description": "Edcafe AI is the best AI tutors for students to create customized teaching resources. It helps teachers generate reading passages based on vocabulary words,",
+          "url": "https://google.com/goto?url=CAESegHEIkXXsLoi14vKb7yYb0peq2EVzZXF9tTsL1s-4OpgLG6MSPBxlS7R7lMjykUFqINhRH7SSIH8vlkHRJ78niBF59voca5tKLX25Us6BEOl55XT3xial5T1rL0WNwmfbJEyb6N1gUhh2P6BBi1MvzGr0qjIjNKb8B0P&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://www.allaboutai.com › Best Ai Tools › Productivity"
+         },
+         {
+          "type": "organic",
+          "rank_group": 4,
+          "rank_absolute": 6,
+          "page": 1,
+          "domain": "google.com",
+          "title": "5 Best AI Tutors for Students in 2026",
+          "description": "Nov 13, 2026 — Boterview's AI tutor comes with a complete course, so it knows what you are studying and what comes next.",
+          "url": "https://google.com/goto?url=CAESXgHEIkXXsHGsbyOdqzjGAl6_3yOVl-TFFMm7NcHgxblppamqNrOh6zjH5fq3_EBvO1z6Y_MU8ztyMYCtabl6Omg4_J7LJTjRS7Ekp_Q_-6U1VONDrDnjHlnsU5c3KHE&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://boterview.com › ai-tutor"
+         },
+         {
+          "type": "organic",
+          "rank_group": 5,
+          "rank_absolute": 7,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best 8 AI Tutors in 2026",
+          "description": "Jun 30, 2026 — An AI Tutor is a software tool that uses artificial intelligence to help a learner understand material, practice skills, get feedback, or work ...",
+          "url": "https://google.com/goto?url=CAESaQHEIkXXUtKsoELeFuO9xZem_Ra3ZESAAB9nkNILYJjI2SVsda6UTK2WIIk3dL_n3unVaWmc_2Y7OikNMRhS_pulk4yCqmoreQwsCSGgAUdZI3k1ciDOkEqW91apUUDb4Q7CFZDMrxuVbA&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://airmore.ai › ai-review › best-ai-tutors"
+         },
+         {
+          "type": "organic",
+          "rank_group": 6,
+          "rank_absolute": 8,
+          "page": 1,
+          "domain": "google.com",
+          "title": "What Is an AI Tutor and Why Parents Should Care - XReady Lab",
+          "description": "An AI tutor is not just another homework bot. It's a digital coach that explains tough topics step by step, adjusts to your child's pace, and gives feedback ...",
+          "url": "https://google.com/goto?url=CAESbQHEIkXXhaPo7BPWPF2gt7xY4b_cNLfuxIlOarUoFcN6Apus6hqHiNaMm5k-gzjjJqUHCIEoyU73oYEMq9zpJXmlFYnpfDJ9tWVwWZlOuT7PyHScDKrhidJfvD6840TtAWjL2hdp3TY4JavsfHM&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://xreadylab.com › blog › what-is-an-ai-tutor"
+         },
+         {
+          "type": "organic",
+          "rank_group": 7,
+          "rank_absolute": 9,
+          "page": 1,
+          "domain": "google.com",
+          "title": "Best AI Tutors 2025 - Top 8 Picks for Personalized Learning",
+          "description": "Aug 7, 2025 — Explore the 8 best AI tutors platforms for 2025 - see why VEGA AI tops the list and how you can build a branded, 24 ⁄ 7 AI tutor in minutes.",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXT9BWUeWtwxfaIvpv9waf52tGNn6WoET5lITS9uWfO8KFI6mHjquwo71R9DPEcUhsBMYb3KQNB8XyqwZm9ADHAgFs_DAZQWW5-AMNvNnafZ1c9XujAT-di5L7MKRMI_vWTP4&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://www.myvega.ai › blog › best-ai-tutors"
+         },
+         {
+          "type": "organic",
+          "rank_group": 8,
+          "rank_absolute": 11,
+          "page": 1,
+          "domain": "google.com",
+          "title": "5 practical ways to make AI your personal tutor",
+          "description": "Are you using AI to learn or just to get answers? In this video, I'll show you 5 practical ways to turn ChatGPT into your personal tutor ...",
+          "url": "https://google.com/goto?url=CAESZwHEIkXXVT-CayZoipAO2WZpWWxdGNA0O1M7jKQI_kED-G5NwxDd1sACpPT31ydm0s16KaPqE2xzmc3XIyaIG6QdR_1P9LtCa9oXXZg0qWTMzt5zy8QXLol1rlR_u5uuTabf-BiNOKM&gsessionid=yS1AZ5KBJEjTzfz7PcMk0tq3xXN-WdYs2JE-2xATND_Ryd8ki2GBDA",
+          "breadcrumb": "https://www.youtube.com · Nov 23, 2026"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "request_id": "imc_ff67b90fa28b50c770e94d9bcfe79b3db3751747f3a23326131357b23b3bf5b2",
+   "successful": true,
+   "tool": "post_dataforseo_serp_google_organic_live_regular",
+   "upstream_status": 200
+  }
+ ],
+ "session_id": "ses_4bbfbc2e-c26e-490d-9d78-31f558624c7b",
+ "success_count": 5,
+ "total_count": 5
+}

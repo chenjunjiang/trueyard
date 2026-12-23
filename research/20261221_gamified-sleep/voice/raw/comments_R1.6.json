@@ -1,0 +1,384 @@
+{
+ "code": 200,
+ "request_id": "6ddbd472-337a-42f9-a432-a0e5e967fc18",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:39",
+ "time_stamp": 1797850239,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/6ddbd472-337a-42f9-a432-a0e5e967fc18?sign=2a69b5ef1f0ed79e999da52bd53cbd6be88ab049502d697906867939650b3177",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_jytbii",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 6,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 6,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 4,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_34qdej/styles/profileIcon_snoo3ae51f95-702d-433a-8d80-84be9531ca63-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=07b110ca49d3f151cd27c13d246204ab123d46ff"
+        },
+        "id": "t2_5t7mpnw5",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "youdumbonion",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_34qdej/styles/profileIcon_snoo3ae51f95-702d-433a-8d80-84be9531ca63-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=530bcd8a05b192e69e463f5c8a79c14214313e73"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/3ae51f95-702d-433a-8d80-84be9531ca63.png"
+        }
+       },
+       "content": {
+        "markdown": "heyo!\n\nA0- YESSSS!!! its awesome it helped me fix my terrible sleep schedule in just one week (personal exp because gamification works best for me... i even use the Waterdo app for theirs).\n\nA1- I am on an Android (Xiaomi phone) and the battery decreases by 10%-15% when I wake up.\n\nA2- Although i havent unlocked much, i think the buildings dont have any kind of animation yet.\n\nA3- I wanna know that too, but as far as the app suggests, being late will add a demolished building if you break your goal. (Saw a demolished building in the town of a circle member)\n\nA4- Nah, you can sleep up to two are before, and wake up to two hour before.\n\nA5-  No, i havent seen such an update yet. There are 90 normal buildings and the wonders of the world that you can construct while in a circle group( you can dm me to know about our circle), I dunno how many of the wonders are there.\n\nA6- I havent tried it, but if sleeptown doesnt really shut down all the background apps, it just prevents you to navigate into one, so u can access spotify through notif bar.\n\nHope that helped. Cheers",
+        "preview": "heyo! A0- YESSSS!!! its awesome it helped me fix my terrible sleep schedule in just one week (personal exp because gamification works best for me... i even use the Waterdo app for theirs). A1- I am on an Android (Xiaomi phone) and the battery decreases by 10%-15% when I wake up. A2- Although i haven",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"heyo!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A0- YESSSS!!! its awesome it helped me fix my terrible sleep schedule in just one week (personal exp because gamification works best for me... i even use the Waterdo app for theirs).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A1- I am on an Android (Xiaomi phone) and the battery decreases by 10%-15% when I wake up.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A2- Although i havent unlocked much, i think the buildings dont have any kind of animation yet.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A3- I wanna know that too, but as far as the app suggests, being late will add a demolished building if you break your goal. (Saw a demolished building in the town of a circle member)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A4- Nah, you can sleep up to two are before, and wake up to two hour before.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A5-  No, i havent seen such an update yet. There are 90 normal buildings and the wonders of the world that you can construct while in a circle group( you can dm me to know about our circle), I dunno how many of the wonders are there.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A6- I havent tried it, but if sleeptown doesnt really shut down all the background apps, it just prevents you to navigate into one, so u can access spotify through notif bar.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Hope that helped. Cheers\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2020-11-22T11:01:52.909000+0000",
+       "id": "t1_gd79y4n",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/gd79y4n/",
+       "score": 4,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Thank You\n\nI decided to get premium after reading your answer. I also have a terrible sleep schedule. Hopefully gamification will motivate me to fix my evening routine & go to bed on time.",
+        "preview": "Thank You I decided to get premium after reading your answer. I also have a terrible sleep schedule. Hopefully gamification will motivate me to fix my evening routine & go to bed on time.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Thank You\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I decided to get premium after reading your answer. I also have a terrible sleep schedule. Hopefully gamification will motivate me to fix my evening routine \\u0026 go to bed on time.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2020-11-22T16:14:00.197000+0000",
+       "id": "t1_gd8ap1e",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/gd8ap1e/",
+       "score": 5,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_gd79y4n"
+     },
+     {
+      "childCount": 2,
+      "depth": 1,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"e\":\"text\",\"t\":\"Snooze Sniper \"},{\"a\":\":building_77:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/jmycxblo1l361_t5_2475jq/building_77\"},{\"a\":\":building_82:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/9pqwf247rk361_t5_2475jq/building_82\"},{\"a\":\":building_75:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/50qfdrz6rk361_t5_2475jq/building_75\"}]",
+        "template": {
+         "backgroundColor": "#46D160",
+         "id": "a49d4f12-3553-11eb-93b1-0ec4ca27ad75"
+        },
+        "text": "Snooze Sniper :building_77::building_82::building_75:",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2hw47v/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=e9bfe5124cf8d4893741ba6860ba31f677e15a32"
+        },
+        "id": "t2_4ew3t2gs",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SuperRoby",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2hw47v/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fd8c6d61c8e1415162336f54075cde87ea8dc301"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6.png"
+        }
+       },
+       "content": {
+        "markdown": "I concur and agree! I'll just fill in a couple of points :)\n\n2) No, the buildings do not have any type of animation. And the Wonders are more like decorations than buildings, they do not give out coins.  \n3) You have a limit of maximum 10 minutes past your wake-up goal, anything beyond that will result in a collapsed building.  \n4) No, the time you go to sleep at (or wake up at) doesn't affect any of your goals.   \n5) A few buildings, Wonders and town decorations have been added in the past, but I believe the team is now mainly focused on Forest (given the latest Google Play payment update and all the related issues). I haven't seen new buildings being added in at least 10 months.  \n\n\nAll in all this app was useful for me because I have a bad tendency of staying on my phone and going to bed too late, and the Circles are an added motivation to keep my goals. Worth it or not depends mainly on how much you need the app to keep you off your devices :)",
+        "preview": "I concur and agree! I'll just fill in a couple of points :) 2) No, the buildings do not have any type of animation. And the Wonders are more like decorations than buildings, they do not give out coins. 3) You have a limit of maximum 10 minutes past your wake-up goal, anything beyond that will result",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I concur and agree! I'll just fill in a couple of points :)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"2) No, the buildings do not have any type of animation. And the Wonders are more like decorations than buildings, they do not give out coins.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"3) You have a limit of maximum 10 minutes past your wake-up goal, anything beyond that will result in a collapsed building.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"4) No, the time you go to sleep at (or wake up at) doesn't affect any of your goals.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"5) A few buildings, Wonders and town decorations have been added in the past, but I believe the team is now mainly focused on Forest (given the latest Google Play payment update and all the related issues). I haven't seen new buildings being added in at least 10 months.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"All in all this app was useful for me because I have a bad tendency of staying on my phone and going to bed too late, and the Circles are an added motivation to keep my goals. Worth it or not depends mainly on how much you need the app to keep you off your devices :)\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2020-11-22T15:47:38.844000+0000",
+       "id": "t1_gd87rmy",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/gd87rmy/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_gd79y4n"
+     },
+     {
+      "childCount": 1,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": ">All in all this app was useful for me because I have a bad tendency of staying on my phone and going to bed too late, and the Circles are an added motivation to keep my goals.\n\nSame here, I have devestated my sleep cycle. Thanks for clearing my doubts. I just purchased premium.",
+        "preview": "All in all this app was useful for me because I have a bad tendency of staying on my phone and going to bed too late, and the Circles are an added motivation to keep my goals. Same here, I have devestated my sleep cycle. Thanks for clearing my doubts. I just purchased premium.",
+        "richtext": "{\"document\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"All in all this app was useful for me because I have a bad tendency of staying on my phone and going to bed too late, and the Circles are an added motivation to keep my goals.\"}],\"e\":\"par\"}],\"e\":\"blockquote\"},{\"c\":[{\"e\":\"text\",\"t\":\"Same here, I have devestated my sleep cycle. Thanks for clearing my doubts. I just purchased premium.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2020-11-22T16:10:06.639000+0000",
+       "id": "t1_gd8a98q",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/gd8a98q/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_gd87rmy"
+     },
+     {
+      "childCount": 0,
+      "depth": 3,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"e\":\"text\",\"t\":\"Snooze Sniper \"},{\"a\":\":building_77:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/jmycxblo1l361_t5_2475jq/building_77\"},{\"a\":\":building_82:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/9pqwf247rk361_t5_2475jq/building_82\"},{\"a\":\":building_75:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/50qfdrz6rk361_t5_2475jq/building_75\"}]",
+        "template": {
+         "backgroundColor": "#46D160",
+         "id": "a49d4f12-3553-11eb-93b1-0ec4ca27ad75"
+        },
+        "text": "Snooze Sniper :building_77::building_82::building_75:",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_2hw47v/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=e9bfe5124cf8d4893741ba6860ba31f677e15a32"
+        },
+        "id": "t2_4ew3t2gs",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SuperRoby",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_2hw47v/styles/profileIcon_snoo-nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fd8c6d61c8e1415162336f54075cde87ea8dc301"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzhkM2EzYTgzYmRlNWRhZDA2ZDQzNjY5NGUzZTIyYWMzZTY0ZDU3N18xMDAwMDUx_rare_9e82908a-5381-47c4-9937-7ea1e673b4b6.png"
+        }
+       },
+       "content": {
+        "markdown": "You're welcome! I hope it'll help you too :)\nI managed to get to a 120 day streak during the first quarantine and exam session period (you can see my post in this sub). Being the leader of an active circle was super helpful to keep me accountable!",
+        "preview": "You're welcome! I hope it'll help you too :) I managed to get to a 120 day streak during the first quarantine and exam session period (you can see my post in this sub). Being the leader of an active circle was super helpful to keep me accountable!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"You're welcome! I hope it'll help you too :) I managed to get to a 120 day streak during the first quarantine and exam session period (you can see my post in this sub). Being the leader of an active circle was super helpful to keep me accountable!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2020-11-22T16:15:20.519000+0000",
+       "id": "t1_gd8aujr",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/gd8aujr/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_gd8a98q"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_8dlb9y6q",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Entire_Palpitation21",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "1. In my case, it uses about 40%-50% of my battery every night. They encourage you to plug the phone at night to prevent this, but this causes the battery to stay at 100% all the time, damaging it in the long run. This reduces the lifespan of the battery by some years and that's why I stopped using the app, but if you regularly change to a new phone every 1 or 2 years this shouldn't be a problem.\n2. I'm not sure, but I think they don't.\n3. Up to 10 minutes.\n4. No, wake up time always stays the same unless you change it manually.\n5. Not lately, but they used to.\n6. I think you can, as long as you don't shift the focus from Sleeptown to another app, everything's ok. If you handle an app through the home screen it won't destroy your building.",
+        "preview": "In my case, it uses about 40%-50% of my battery every night. They encourage you to plug the phone at night to prevent this, but this causes the battery to stay at 100% all the time, damaging it in the long run. This reduces the lifespan of the battery by some years and that's why I stopped using the",
+        "richtext": "{\"document\":[{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"In my case, it uses about 40%-50% of my battery every night. They encourage you to plug the phone at night to prevent this, but this causes the battery to stay at 100% all the time, damaging it in the long run. This reduces the lifespan of the battery by some years and that's why I stopped using the app, but if you regularly change to a new phone every 1 or 2 years this shouldn't be a problem.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm not sure, but I think they don't.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Up to 10 minutes.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"No, wake up time always stays the same unless you change it manually.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Not lately, but they used to.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"I think you can, as long as you don't shift the focus from Sleeptown to another app, everything's ok. If you handle an app through the home screen it won't destroy your building.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":true}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2023-01-30T16:03:07.573000+0000",
+       "id": "t1_j6ihwni",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": false,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/SleepTown/comments/jytbii/is_sleep_town_as_good_as_forest_and_is_the/j6ihwni/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_jytbii",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "VIDEO"
+    ],
+    "id": "t5_2475jq",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "SleepTown",
+    "prefixedName": "r/SleepTown"
+   },
+   "title": "Is Sleep Town as good as Forest? And is the premium worth it?"
+  }
+ }
+}

@@ -1,0 +1,561 @@
+{
+ "code": 200,
+ "request_id": "6d8b1bf4-bceb-42c7-90b7-ac3834617a56",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:34",
+ "time_stamp": 1797999994,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/6d8b1bf4-bceb-42c7-90b7-ac3834617a56?sign=861e9f45e49710f940949afc5322efe1ca0e5c9a121287c506331cb7533116e2",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1toafj1",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 10,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 9,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_eme7pu/styles/profileIcon_qck3ow5zf35f1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=be75ee4ef3caec6785430eb16daae9fa001d75e1"
+        },
+        "id": "t2_1qvbjh97uq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "DL-Fiona",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_eme7pu/styles/profileIcon_qck3ow5zf35f1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=360720e322fc7cbc0168fdb88a1a89270797a538"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I'm a landscape designer from the UK and also run a training business ([www.digitallandscapes.co](http://www.digitallandscapes.co)) plus teach AI for a couple of colleges here (including London College of Garden Design and KLC).\n\nBasically if you're presenting a specific design, AI won't do it for you. It will make nice pictures, but that is not design.\n\nYou can turn sketches into something that looks nice using things like Gemini/NanoBanana and Mid Journey. Those are two of my favourites for fluffy tasks like that.\n\nIf you want to present a specific design then you'll need to create a 3D model and ideally render it, then post-process in AI. I use SketchUp and VRay but the software could be anything.\n\nThose two use cases are completely different IMO. Design is highly complex and involves presenting and detailing very specific things. Maybe in early stage concepts the sketch > visual thing works OK, but generally it's not what you want to be doing",
+        "preview": "I'm a landscape designer from the UK and also run a training business (www.digitallandscapes.co) plus teach AI for a couple of colleges here (including London College of Garden Design and KLC). Basically if you're presenting a specific design, AI won't do it for you. It will make nice pictures, but ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm a landscape designer from the UK and also run a training business (\"},{\"e\":\"link\",\"t\":\"www.digitallandscapes.co\",\"u\":\"http://www.digitallandscapes.co\"},{\"e\":\"text\",\"t\":\") plus teach AI for a couple of colleges here (including London College of Garden Design and KLC).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Basically if you're presenting a specific design, AI won't do it for you. It will make nice pictures, but that is not design.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"You can turn sketches into something that looks nice using things like Gemini/NanoBanana and Mid Journey. Those are two of my favourites for fluffy tasks like that.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you want to present a specific design then you'll need to create a 3D model and ideally render it, then post-process in AI. I use SketchUp and VRay but the software could be anything.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Those two use cases are completely different IMO. Design is highly complex and involves presenting and detailing very specific things. Maybe in early stage concepts the sketch \\u003e visual thing works OK, but generally it's not what you want to be doing\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-26T16:04:55.231000+0000",
+       "id": "t1_onzun80",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/onzun80/",
+       "score": 5,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/84a69d3f-cebe-4438-97c0-a0e48f944217-headshot.png?width=50&height=50&auto=webp&s=c79d825a6c807fae8313d0134d0a249341bf02ed"
+        },
+        "id": "t2_wdkfe",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "sandysadie",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/84a69d3f-cebe-4438-97c0-a0e48f944217-headshot.png?auto=webp&s=0db6633b1c3235f6c5cf537147b3463d196cea7e"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/84a69d3f-cebe-4438-97c0-a0e48f944217.png"
+        }
+       },
+       "content": {
+        "markdown": "Nothing like that exists (yet) ",
+        "preview": "Nothing like that exists (yet)",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Nothing like that exists (yet)\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-05-26T16:11:55.817000+0000",
+       "id": "t1_onzw7nu",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/onzw7nu/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 3,
+      "depth": 0,
+      "node": {
+       "authorFlair": {
+        "template": {
+         "backgroundColor": "transparent",
+         "id": "f71c9bfe-516c-11f1-a125-36d57d4d6a2c"
+        },
+        "text": "Landscape Designer",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/9a2086fd-cd9c-4452-a5ad-8c3475ff8093-headshot.png?width=50&height=50&auto=webp&s=f751226d5b40372e488df3caf021aa5dac9ea934"
+        },
+        "id": "t2_3m02l",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "0niongirl",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/9a2086fd-cd9c-4452-a5ad-8c3475ff8093-headshot.png?auto=webp&s=f44d3d9eb5a0e917f0e9d98ec54293873dd8421c"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/9a2086fd-cd9c-4452-a5ad-8c3475ff8093.png"
+        }
+       },
+       "content": {
+        "markdown": "Not affiliated in any way but I prefer Real Landscape Architect the full LA version. You can do plan view and renders and 3D videos. The plant list is robust and you can add your own in. There's a pricing component that you can set in your designs for materials, etc. The development team are really responsive too to help if you run into anything from how tos, to bugs ( which I've found little of). \n\nEdited to say, I just realized you were asking for AI solutions. This doesn't do AI yet as far as I know but it's a solid program worth checking out if you're a professional.",
+        "preview": "Not affiliated in any way but I prefer Real Landscape Architect the full LA version. You can do plan view and renders and 3D videos. The plant list is robust and you can add your own in. There's a pricing component that you can set in your designs for materials, etc. The development team are really ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Not affiliated in any way but I prefer Real Landscape Architect the full LA version. You can do plan view and renders and 3D videos. The plant list is robust and you can add your own in. There's a pricing component that you can set in your designs for materials, etc. The development team are really responsive too to help if you run into anything from how tos, to bugs ( which I've found little of).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Edited to say, I just realized you were asking for AI solutions. This doesn't do AI yet as far as I know but it's a solid program worth checking out if you're a professional.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2026-05-26T16:01:12.605000+0000",
+       "id": "t1_onzttj6",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/onzttj6/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_eme7pu/styles/profileIcon_qck3ow5zf35f1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=be75ee4ef3caec6785430eb16daae9fa001d75e1"
+        },
+        "id": "t2_1qvbjh97uq",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "DL-Fiona",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_eme7pu/styles/profileIcon_qck3ow5zf35f1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=360720e322fc7cbc0168fdb88a1a89270797a538"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Not AI though?",
+        "preview": "Not AI though?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Not AI though?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-26T16:04:21.557000+0000",
+       "id": "t1_onzuiol",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/onzuiol/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_onzttj6"
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_3757an/styles/profileIcon_snooc958f083-d65a-477a-98ea-1fd0d7091aca-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=54ab0a8faf3d8f80c53ae12060bfcd79ce4785b1"
+        },
+        "id": "t2_3gl7unnl",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Wowsa_8435",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_3757an/styles/profileIcon_snooc958f083-d65a-477a-98ea-1fd0d7091aca-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=b9e1ef13840f30c9521500731b008422f94b592f"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/c958f083-d65a-477a-98ea-1fd0d7091aca.png"
+        }
+       },
+       "content": {
+        "markdown": "I also use Real Landscape, but struggle with them not having the plants I want.  How do you add your own in?  I mean, I know where in the program you do it, but where are you getting the picture to add in?  Are there graphics packages that I could purchase... or what?",
+        "preview": "I also use Real Landscape, but struggle with them not having the plants I want. How do you add your own in? I mean, I know where in the program you do it, but where are you getting the picture to add in? Are there graphics packages that I could purchase... or what?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I also use Real Landscape, but struggle with them not having the plants I want.  How do you add your own in?  I mean, I know where in the program you do it, but where are you getting the picture to add in?  Are there graphics packages that I could purchase... or what?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-26T16:42:43.997000+0000",
+       "id": "t1_oo033vx",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/oo033vx/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_onzttj6"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_l115cfb3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Moonphasekitten",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "I use it and I’ve had to take a photo of the plant and ask ai to cut it out and enhance it. Then add the ai photo. I use natives so I’ve had to do it for almost every plant I use, it’s so time consuming and the sizes are off no matter what I set it to, that function doesn’t seem to work.  \nAlso trying to figure out how to make my renders and screenshots of the 3d look better. Ai adds a bunch of stuff and makes a mess of it, looks pretty tho 🤷🏻‍♀️",
+        "preview": "I use it and I’ve had to take a photo of the plant and ask ai to cut it out and enhance it. Then add the ai photo. I use natives so I’ve had to do it for almost every plant I use, it’s so time consuming and the sizes are off no matter what I set it to, that function doesn’t seem to work. Also trying",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I use it and I\\u2019ve had to take a photo of the plant and ask ai to cut it out and enhance it. Then add the ai photo. I use natives so I\\u2019ve had to do it for almost every plant I use, it\\u2019s so time consuming and the sizes are off no matter what I set it to, that function doesn\\u2019t seem to work.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Also trying to figure out how to make my renders and screenshots of the 3d look better. Ai adds a bunch of stuff and makes a mess of it, looks pretty tho \\ud83e\\udd37\\ud83c\\udffb\\u200d\\u2640\\ufe0f\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-11-05T00:54:36.561000+0000",
+       "id": "t1_19s5jd30dcc84",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/19s5jd30dcc84/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_oo033vx"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://styles.redditmedia.com/t5_4hdfz/styles/profileIcon_snoo419651bd-db69-49a2-8def-4bfd52837eb6-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=52ceff68cfeb2d376ded2d0ee26bdc0b6e6f749d"
+        },
+        "id": "t2_n3rjspz",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "PastaConsumer",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://styles.redditmedia.com/t5_4hdfz/styles/profileIcon_snoo419651bd-db69-49a2-8def-4bfd52837eb6-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=7498b71b1c42a082c05eff95035f042309f0b7fd"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/419651bd-db69-49a2-8def-4bfd52837eb6.png"
+        }
+       },
+       "content": {
+        "markdown": "I haven’t been able to utilize AI exactly like this, but it has sped up my ability to create renders. I like to use it to get isolated assets of specific plants and textures",
+        "preview": "I haven’t been able to utilize AI exactly like this, but it has sped up my ability to create renders. I like to use it to get isolated assets of specific plants and textures",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I haven\\u2019t been able to utilize AI exactly like this, but it has sped up my ability to create renders. I like to use it to get isolated assets of specific plants and textures\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-26T16:54:03.637000+0000",
+       "id": "t1_oo05pun",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/oo05pun/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/58a72aa0-cadd-4219-8492-02e719b60710-headshot.png?width=50&height=50&auto=webp&s=b847a4537d01ca97de8c27e301f34956abcf25d0"
+        },
+        "id": "t2_173kkbxjji",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Prestigious-Cover258",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/58a72aa0-cadd-4219-8492-02e719b60710-headshot.png?auto=webp&s=6487c29c81272c621c97c4db249788ccb3aa5cd1"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/58a72aa0-cadd-4219-8492-02e719b60710.png"
+        }
+       },
+       "content": {
+        "markdown": "Been using HomeRestyleAI for this. My workflow is pretty simple: generate the initial render from my sketch(with their sketch to render tool), then use the auto edit tool to clean up any weird artifacts or off details. Usually takes a few rounds of tweaks before it's ready.\n\nIt's not gonna replace a proper manual render obviously, but for early presentations to get client feedback? Totally does the job. Biggest thing for me is how much time it saves so I can actually move on to next steps...",
+        "preview": "Been using HomeRestyleAI for this. My workflow is pretty simple: generate the initial render from my sketch(with their sketch to render tool), then use the auto edit tool to clean up any weird artifacts or off details. Usually takes a few rounds of tweaks before it's ready. It's not gonna replace a ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Been using HomeRestyleAI for this. My workflow is pretty simple: generate the initial render from my sketch(with their sketch to render tool), then use the auto edit tool to clean up any weird artifacts or off details. Usually takes a few rounds of tweaks before it's ready.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It's not gonna replace a proper manual render obviously, but for early presentations to get client feedback? Totally does the job. Biggest thing for me is how much time it saves so I can actually move on to next steps...\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2026-05-27T01:56:56.048000+0000",
+       "id": "t1_oo39jkw",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscapedesign/comments/1toafj1/best_ai_tools_for_realistic_garden_renderings/oo39jkw/",
+       "score": 1,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "more": {
+       "count": 1,
+       "cursor": "commenttree:3bffa823,::0:ex:(djT(R:Eq:%Kg)LRU;W'O6O",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1toafj1",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED",
+     "VIDEO"
+    ],
+    "id": "t5_523cqk",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscapedesign",
+    "prefixedName": "r/landscapedesign"
+   },
+   "title": "Best AI tools for realistic garden renderings?"
+  }
+ }
+}

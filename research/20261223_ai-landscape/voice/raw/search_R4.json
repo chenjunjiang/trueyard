@@ -1,0 +1,1060 @@
+{
+ "code": 200,
+ "request_id": "b42c01d2-6258-406e-881a-9d243e6e0067",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:25:23",
+ "time_stamp": 1797999923,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_dynamic_search_api_v1_reddit_app_fetch_dynamic_search_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/b42c01d2-6258-406e-881a-9d243e6e0067?sign=4ad4e7f97cb6e7414f2b5a1bdc1cc944bd95abaefbd9282910382799855335a1",
+ "router": "/api/v1/reddit/app/fetch_dynamic_search",
+ "params": {
+  "query": "ai yard design safe",
+  "search_type": "post",
+  "need_format": "true"
+ },
+ "data": {
+  "children": [
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+      },
+      "id": "t2_j1tss",
+      "name": "gutenworgen",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfYzRkMjZkOGUyOTZkNGNiY2RhOWM4ZjgzYjhmNTkzMjZiN2MxNmIwY18xNw_rare_0e627d2f-0c22-4a83-a1b2-92276471795a.png"
+      }
+     },
+     "commentCount": 52,
+     "createdAt": "2026-12-20T21:42:02.758000+0000",
+     "domain": "self.AIDangers",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Warning shots\"}]",
+      "template": {
+       "backgroundColor": "#EC1313",
+       "id": "d953a76e-355e-11f0-a3a5-125ccee22b5e",
+       "isEditable": false
+      },
+      "text": "Warning shots",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_1yppuhr",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514708+0000",
+      "url": "https://www.reddit.com/r/AIDangers/comments/1yppuhr/for_those_working_in_the_ai_industry_who_are/"
+     },
+     "permalink": "/r/AIDangers/comments/1yppuhr/for_those_working_in_the_ai_industry_who_are/",
+     "postTitle": "For those working in the AI industry who are leaving their positions over the lack of adequate AI safety guardrails, and warning that things could go seriously wrong in the near future: What are you personally doing to prepare for that possibility?",
+     "score": 29,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "[**AI Ends Pub (Discord: https://discord.gg/3fcY5jFh4R)** ](https://discord.gg/3fcY5jFh4R)  \n[Everyone is welcome. Grab a drink, find a table and join us in discussions about AI Risk. Let's try to enjoy our time together and we might all learn something as a side effect.](https://discord.gg/3fcY5jFh4R)"
+       },
+       "emoji": {
+        "name": "pub-sign-128",
+        "url": "https://emoji.redditmedia.com/h7l812hfssvf1_t5_ehtf3y/pub-sign-128"
+       }
+      },
+      "id": "t5_ehtf3y",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "AIDangers",
+      "prefixedName": "r/AIDangers",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_ehtf3y/styles/bannerBackgroundImage_5azug9gkmu1f1.jpeg?frame=1&auto=webp&format=pjpg&s=c429636e05cde20fe17bf0df53f679382dd43990",
+       "icon": "https://styles.redditmedia.com/t5_ehtf3y/styles/communityIcon_m0ah280pjewf1.png?width=64&frame=1&auto=webp&s=c56d3a80caf515514a9b1d8f49a365e826d98663",
+       "primaryColor": "#FF0000"
+      },
+      "subscribersCount": 94771,
+      "title": "AIDangers",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8372093023255814,
+     "url": "https://www.reddit.com/r/AIDangers/comments/1yppuhr/for_those_working_in_the_ai_industry_who_are/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/5f393de1-ffaf-47bb-9c17-b1a24bbf3b55-headshot.png?width=50&height=50&auto=webp&s=f77cdc2184bb55729eb412612e64b9230373ab53"
+      },
+      "id": "t2_37kmqvjx",
+      "name": "OrangeBanana300",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/5f393de1-ffaf-47bb-9c17-b1a24bbf3b55-headshot.png?auto=webp&s=853800503d95fcc9e025749a2e1263455b4bc6e0"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/5f393de1-ffaf-47bb-9c17-b1a24bbf3b55.png"
+      }
+     },
+     "commentCount": 91,
+     "content": {
+      "markdown": "A fellow gardener I was chatting with started extolling the merits of using AI for garden planning/design. This is someone who holds a garden design qualification! \n\nI had to hold my tongue because I disagree with using AI on the grounds that it's not environmentally friendly! I see myself as a steward of the planet and want to tread as lightly upon the earth as possible. \n\nI've been lightly mocked by other horticulturists in the past for expressing this view. But I don't think I'm in the wrong. We know AI data centres - aside from their carbon footprint - use huge amounts of water. I thought there would be more \"eco warriors\" in the gardening community...\n\n"
+     },
+     "createdAt": "2026-09-04T18:29:11.556000+0000",
+     "domain": "self.Horticulture",
+     "flair": {
+      "template": {
+       "backgroundColor": "#DADADA",
+       "id": "6b610574-4d73-11ed-988b-8aabcaf52d84",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "DARK",
+      "type": "text"
+     },
+     "id": "t3_1w7cllx",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514727+0000",
+      "url": "https://www.reddit.com/r/Horticulture/comments/1w7cllx/are_we_ok_with_ai/"
+     },
+     "permalink": "/r/Horticulture/comments/1w7cllx/are_we_ok_with_ai/",
+     "postTitle": "Are we OK with AI?",
+     "score": 81,
+     "subreddit": {
+      "id": "t5_2qor7",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "Horticulture",
+      "prefixedName": "r/Horticulture",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qor7/styles/bannerBackgroundImage_hi10v4aehl2c1.jpg?frame=1&auto=webp&format=pjpg&s=940754c524f44123beb84448d5644c59de9e620a",
+       "legacyPrimaryColor": "#46D160",
+       "primaryColor": "#0266B3"
+      },
+      "subscribersCount": 88017,
+      "title": "Horticulture ",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.7288135593220338,
+     "url": "https://www.reddit.com/r/Horticulture/comments/1w7cllx/are_we_ok_with_ai/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 50,
+        "width": 50
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/737424f6-610f-4dbf-a114-4942c072439a-headshot.png?width=50&height=50&auto=webp&s=c76969541a35a173f4ea055e3ae9bcbb3a01a142"
+      },
+      "id": "t2_qjfqxo3z",
+      "name": "Just-Grocery-2229",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://preview.redd.it/snoovatar/avatars/737424f6-610f-4dbf-a114-4942c072439a-headshot.png?auto=webp&s=2f9575424557b377205263b556bf2ece7e17b7bf"
+      },
+      "profile": {
+       "isNsfw": false
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/737424f6-610f-4dbf-a114-4942c072439a.png"
+      }
+     },
+     "commentCount": 316,
+     "createdAt": "2026-12-19T18:37:59.807000+0000",
+     "domain": "reddit.com",
+     "flair": {
+      "template": {
+       "backgroundColor": "#E718E0",
+       "id": "a15784ba-653f-11ef-9c1a-1ea8240527ff",
+       "isEditable": false
+      },
+      "text": "News",
+      "textColor": "LIGHT",
+      "type": "text"
+     },
+     "gallery": {
+      "items": [
+       {
+        "id": "1123904737",
+        "media": {
+         "height": 1666,
+         "id": "y8urbri99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 413,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/y8urbri99k8i1.png?width=320&auto=webp&s=6037d5cb85ce1d458552a5e3fec0e2166d29e6a0"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 278,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/y8urbri99k8i1.png?width=216&auto=webp&s=77d2dcb94f04a27bf3347ac647cf324aef98f129"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 139,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/y8urbri99k8i1.png?width=108&auto=webp&s=080f1c0a7ec5bc092d5fac7db7768dbbbef55b51"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/y8urbri99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 826,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/y8urbri99k8i1.png?width=640&auto=webp&s=439fc4b9b35e8b932a6066cf229b6660c44ef908"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1239,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/y8urbri99k8i1.png?width=960&auto=webp&s=93ed02923e63eee0123d00d877827c70983d1463"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1394,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/y8urbri99k8i1.png?width=1080&auto=webp&s=e8dd2500bbad0b1b927fc73fad7b60347065b9d0"
+         }
+        }
+       },
+       {
+        "id": "1123904738",
+        "media": {
+         "height": 1977,
+         "id": "4gsv0ti99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 490,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/4gsv0ti99k8i1.png?width=320&auto=webp&s=1b09a505c5989f1470c39d1fde8c859d63c3910e"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 331,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/4gsv0ti99k8i1.png?width=216&auto=webp&s=ea6e35955be0e65281b6927eacaaf7e90f0536de"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 165,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/4gsv0ti99k8i1.png?width=108&auto=webp&s=989114b3a2c8706b609fa4af2c8e94c837076661"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/4gsv0ti99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 980,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/4gsv0ti99k8i1.png?width=640&auto=webp&s=e0cd0160537e58d2e575a1142bab17ccc3398122"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1471,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/4gsv0ti99k8i1.png?width=960&auto=webp&s=af12dfc63179f2986f29235eb9cb468cd8128400"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1655,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/4gsv0ti99k8i1.png?width=1080&auto=webp&s=79c93410e36a671a55d2bee55bd3c91e7094c4b4"
+         }
+        }
+       },
+       {
+        "id": "1123904739",
+        "media": {
+         "height": 2151,
+         "id": "o80octi99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 533,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/o80octi99k8i1.png?width=320&auto=webp&s=8ef8e8817549b4b1c888bb6b0e386c2251d60186"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 360,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/o80octi99k8i1.png?width=216&auto=webp&s=414fc62f9d2f2bd39347221eb853d79423103735"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 180,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/o80octi99k8i1.png?width=108&auto=webp&s=36fd005b41a55297370b03ba0d6b29aa32a39de7"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/o80octi99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 1067,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/o80octi99k8i1.png?width=640&auto=webp&s=776d2fcc58d6a07a0a330a21b7765f9563c6e54e"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1600,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/o80octi99k8i1.png?width=960&auto=webp&s=a755ec0b86d5abe2bc5b99562e02c15df2e8c376"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1800,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/o80octi99k8i1.png?width=1080&auto=webp&s=8baaaf334dc9352221c13d886433c6b9a6389c94"
+         }
+        }
+       },
+       {
+        "id": "1123904740",
+        "media": {
+         "height": 2168,
+         "id": "0yc7fxi99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 537,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/0yc7fxi99k8i1.png?width=320&auto=webp&s=befdba1de97cc2f6734439f7669e615ba448b1ed"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 363,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/0yc7fxi99k8i1.png?width=216&auto=webp&s=83d862e0a507652ed3d872f27997798e8274e35b"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 181,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/0yc7fxi99k8i1.png?width=108&auto=webp&s=112dcbf02daa5206b841e7184a632e773b8171c6"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/0yc7fxi99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 1075,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/0yc7fxi99k8i1.png?width=640&auto=webp&s=89eeb242aab3b919379282fddd6b9a29d43b7897"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1613,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/0yc7fxi99k8i1.png?width=960&auto=webp&s=883a546bdb7146cbd9987092268a9581ae160628"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1815,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/0yc7fxi99k8i1.png?width=1080&auto=webp&s=cfe4fa986505b389f018e237758199e80471f817"
+         }
+        }
+       },
+       {
+        "id": "1123904741",
+        "media": {
+         "height": 1804,
+         "id": "m76r3ui99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 447,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/m76r3ui99k8i1.png?width=320&auto=webp&s=8537db738ec3ef47a5af4bf32a9bf7864ae656a0"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 302,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/m76r3ui99k8i1.png?width=216&auto=webp&s=4384ff5139571c44b3b2030e95540cd2f1a7a711"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 151,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/m76r3ui99k8i1.png?width=108&auto=webp&s=47193fce3b0bb98f88e640d77da7ee045cab8495"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/m76r3ui99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 895,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/m76r3ui99k8i1.png?width=640&auto=webp&s=60987e91c7ab33ee61d38338fb16e70b198561de"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1342,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/m76r3ui99k8i1.png?width=960&auto=webp&s=ef7e5cbc3c80e0f899f8b37e214a741c70ef5038"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1510,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/m76r3ui99k8i1.png?width=1080&auto=webp&s=bcb1f24df5453afc0f2d76bdf3f3d9b473ad129f"
+         }
+        }
+       },
+       {
+        "id": "1123904742",
+        "media": {
+         "height": 1936,
+         "id": "lp8n7si99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 480,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/lp8n7si99k8i1.png?width=320&auto=webp&s=0d187ed9490436f514d5652ff9694434b779898f"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 324,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/lp8n7si99k8i1.png?width=216&auto=webp&s=81828e222ee01973ec1da3399cf945d1596a676a"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 162,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/lp8n7si99k8i1.png?width=108&auto=webp&s=37fa249632fd1226694a344de74fb19273bf1e03"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/lp8n7si99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 960,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/lp8n7si99k8i1.png?width=640&auto=webp&s=2dc1b6a668653b83bd3344dcbe2308a48c86fc87"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1440,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/lp8n7si99k8i1.png?width=960&auto=webp&s=1c3481c7626c8e8afaaf041f387ae9c40437b8c0"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1620,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/lp8n7si99k8i1.png?width=1080&auto=webp&s=6e8996f303f4800ef22d613500039d68ece49113"
+         }
+        }
+       },
+       {
+        "id": "1123904743",
+        "media": {
+         "height": 1651,
+         "id": "ijhikui99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 409,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/ijhikui99k8i1.png?width=320&auto=webp&s=c973b9487838a49c34a7d13f8c3c044caba776de"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 276,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/ijhikui99k8i1.png?width=216&auto=webp&s=9dcac3146a88c77b2903fd0d181948dfa126d2cc"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 138,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/ijhikui99k8i1.png?width=108&auto=webp&s=00b301b4f4ad39eb4fd27c5b92094675ea08f70a"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/ijhikui99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 819,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/ijhikui99k8i1.png?width=640&auto=webp&s=650b2dcd85d07ecf7200d03fece80321b7a9ed1d"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1228,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/ijhikui99k8i1.png?width=960&auto=webp&s=5344df81a981f469d5d28b559e54ff3237ce252d"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1382,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/ijhikui99k8i1.png?width=1080&auto=webp&s=b85749854f400c9f9110370b6724924aa8f16c57"
+         }
+        }
+       },
+       {
+        "id": "1123904744",
+        "media": {
+         "height": 1752,
+         "id": "x48psri99k8i1",
+         "large": {
+          "dimensions": {
+           "height": 434,
+           "width": 320
+          },
+          "url": "https://preview.redd.it/x48psri99k8i1.png?width=320&auto=webp&s=bbe4034182ef0f9e4101f76a8f98ed110ebd78f6"
+         },
+         "medium": {
+          "dimensions": {
+           "height": 293,
+           "width": 216
+          },
+          "url": "https://preview.redd.it/x48psri99k8i1.png?width=216&auto=webp&s=136d35a67c16d00bd1e3e767fe3a0fa50ba63d54"
+         },
+         "mimetype": "image/png",
+         "small": {
+          "dimensions": {
+           "height": 146,
+           "width": 108
+          },
+          "url": "https://preview.redd.it/x48psri99k8i1.png?width=108&auto=webp&s=86a511e339c4c31044be4c4e0d4cd4136ad3d635"
+         },
+         "status": "VALID",
+         "url": "https://i.redd.it/x48psri99k8i1.png",
+         "userId": "t2_qjfqxo3z",
+         "width": 1290,
+         "xlarge": {
+          "dimensions": {
+           "height": 869,
+           "width": 640
+          },
+          "url": "https://preview.redd.it/x48psri99k8i1.png?width=640&auto=webp&s=9f565c909e0481d386bf54a007dbcda5d02593cd"
+         },
+         "xxlarge": {
+          "dimensions": {
+           "height": 1303,
+           "width": 960
+          },
+          "url": "https://preview.redd.it/x48psri99k8i1.png?width=960&auto=webp&s=c59260486225b22a9e6c7394c4bad9167ea42469"
+         },
+         "xxxlarge": {
+          "dimensions": {
+           "height": 1466,
+           "width": 1080
+          },
+          "url": "https://preview.redd.it/x48psri99k8i1.png?width=1080&auto=webp&s=3853692fde54c0f6591cca16e1ebaa4bb3c11f7a"
+         }
+        }
+       }
+      ]
+     },
+     "id": "t3_1youia2",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": false,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514746+0000",
+      "url": "https://www.reddit.com/gallery/1youia2"
+     },
+     "permalink": "/r/GeminiAI/comments/1youia2/another_top_ai_safety_researcher_has_quit_warning/",
+     "postTitle": "Another top AI safety researcher has quit, warning of an \"AI Chernobyl\": \"We urgently need to slow AI development.\" ... \"Models are getting better at hiding their deception. It’s like doing airplane safety but the plane may be trying to trick you.\"",
+     "score": 429,
+     "subreddit": {
+      "id": "t5_8dtwz9",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "GeminiAI",
+      "prefixedName": "r/GeminiAI",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_8dtwz9/styles/bannerBackgroundImage_eejrhbvlzhgc1.png?frame=1&auto=webp&s=7be8de636ac5c09824daa59c1d3450f41d08a132",
+       "icon": "https://styles.redditmedia.com/t5_8dtwz9/styles/communityIcon_lwbmwcdzdt0c1.png?width=64&frame=1&auto=webp&s=9b231fe96a06c040a44d1aebfcaab4406b7ca20e"
+      },
+      "subscribersCount": 442994,
+      "title": "GeminiAI",
+      "type": "PUBLIC"
+     },
+     "thumbnail": {
+      "dimensions": {
+       "height": 140,
+       "width": 140
+      },
+      "url": "https://preview.redd.it/y8urbri99k8i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=e2befd1a439a4b8fc35eba056020ac324b3be063"
+     },
+     "upvoteRatio": 0.8215892053973014,
+     "url": "https://www.reddit.com/gallery/1youia2"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_18naxyg2sq",
+      "name": "SoftStage3907",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 73,
+     "createdAt": "2026-12-19T14:12:14.734000+0000",
+     "domain": "self.AskReddit",
+     "id": "t3_1yoom2f",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514708+0000",
+      "url": "https://www.reddit.com/r/AskReddit/comments/1yoom2f/how_seriously_should_we_take_the_increasingly/"
+     },
+     "permalink": "/r/AskReddit/comments/1yoom2f/how_seriously_should_we_take_the_increasingly/",
+     "postTitle": "How seriously should we take the increasingly frequent warnings about the dangers of AI, and what, if anything, should ordinary people realistically do to prepare?",
+     "score": 99,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "​Credit"
+       },
+       "emoji": {
+        "name": "donkey_right",
+        "url": "https://emoji.redditmedia.com/5atpv9pyenjf1_t5_2qh1i/donkey_right"
+       }
+      },
+      "id": "t5_2qh1i",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "AskReddit",
+      "prefixedName": "r/AskReddit",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qh1i/styles/bannerBackgroundImage_uwn8b44ze84i1.png?frame=1&auto=webp&s=4220ab53c1c242c02f84d54ffa2d2ea4ace88a3c",
+       "icon": "https://styles.redditmedia.com/t5_2qh1i/styles/communityIcon_h44moa88i84i1.png?width=64&frame=1&auto=webp&s=5325fe89c87da8dbf513ce31001e940dd3f0cb1a",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/LSHrisQApf1H5F8nWShTx3_KjTOMc3R_ss3kx3XAyXQ.png"
+       },
+       "legacyPrimaryColor": "#222222",
+       "primaryColor": "#D4EAFF"
+      },
+      "subscribersCount": 60457451.0,
+      "title": "Ask Reddit...",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.8721804511278195,
+     "url": "https://www.reddit.com/r/AskReddit/comments/1yoom2f/how_seriously_should_we_take_the_increasingly/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "id": "t2_0",
+      "name": "[deleted]"
+     },
+     "commentCount": 59,
+     "content": {
+      "markdown": "\n\nSo I just gotta say… I never thought an AI would be the reason my yard looks like it belongs in a damn home magazine.\n\nI’ve spent the past few days working nonstop on my yard, and every single step of the way, ChatGPT was right there guiding me. I uploaded pics, described my vision (which was all over the place at first), and this thing gave me ideas on flower bed layouts, what plants stay green year-round, what flowers bloom in the summer, even how wide to make the beds so it looks balanced.\n\nI asked about which bushes to pair together, whether certain bricks would look tacky or classic, and if I should reuse some of my existing plants—and it gave me REAL advice, not just generic “do what makes you happy” nonsense. I'm talking about recommendations backed by climate zones, plant size expectations, color contrasts, seasonal changes, like, it knew its shit.\n\nThe before and after is actually wild. My yard used to look like a random patch of grass with some half-dead bushes. Now? Full beds, clean edging, bold azaleas and camellias, proper symmetry, and a front yard that makes people slow down when they pass by. And I enjoyed the process for once.\n\nBottom line: if you’re stuck on how to upgrade your yard and you don’t want to drop hundreds on a landscaping consult, ChatGPT is that secret weapon. I'm honestly still staring at my yard in disbelief like, “Damn… I did that? \n\nAnyone else use AI for stuff like this yet?\n\n"
+     },
+     "createdAt": "2025-04-30T01:10:20.637000+0000",
+     "domain": "self.OpenAI",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Question\"}]",
+      "template": {
+       "backgroundColor": "#EDEFF1",
+       "id": "cf21cb9e-2710-11ee-96be-3a516f63c833",
+       "isEditable": false
+      },
+      "text": "Question",
+      "textColor": "DARK",
+      "type": "richtext"
+     },
+     "id": "t3_1kb4a8q",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514857+0000",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/"
+     },
+     "permalink": "/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/",
+     "postTitle": "ChatGPT Helped Me Landscape My Yard, and I’m Honestly Blown Away by the Results",
+     "score": 71,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "[https://www.openai.com/](https://openai.com/) \\- [https://help.openai.com/](https://help.openai.com/en)"
+       },
+       "emoji": {
+        "name": "OpenAIWhite",
+        "url": "https://emoji.redditmedia.com/jifa286wo3db1_t5_3b9u5/OpenAIWhite"
+       }
+      },
+      "id": "t5_3b9u5",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "OpenAI",
+      "prefixedName": "r/OpenAI",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3b9u5/styles/mobileBannerImage_pdc36s5k2xhe1.png?frame=1&auto=webp&s=e8702e128de7d61c93aa96be8002370dad238c20",
+       "icon": "https://styles.redditmedia.com/t5_3b9u5/styles/communityIcon_sls3rtre3qxg1.png?width=64&frame=1&auto=webp&s=dbe06e723355824aed8a1e0170f0f6f21689d6d5",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/F8gBTHiacymSSUpFks8fsisubZAPLsPrR5vxAwdjLoU.png"
+       },
+       "legacyPrimaryColor": "#A5A4A4",
+       "primaryColor": "#A0A0A0"
+      },
+      "subscribersCount": 2937185.0,
+      "title": "OpenAI",
+      "type": "PUBLIC"
+     },
+     "suggestedCommentSort": "BLANK",
+     "upvoteRatio": 0.9176470588235294,
+     "url": "https://www.reddit.com/r/OpenAI/comments/1kb4a8q/chatgpt_helped_me_landscape_my_yard_and_im/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "id": "t2_16jvfd",
+      "name": "hanasato",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+      },
+      "profile": {
+       "isNsfw": false
+      }
+     },
+     "commentCount": 13,
+     "content": {
+      "markdown": "Is anyone else getting flagged non stop today?\n\nRunning Opus 5.5 and my company does andscape design.  \n\nI am getting hit left and right and have never had these problems before and I am constantly working on these projects.\n\nJust basic landscape design agents running on a few different properties for planning and site prep.  Normal projects for me on some complex soft scape and hardscape design planning.\n\nOne was just a request around specific native plants for a customer and level 1 eco region plants.\n\nI even got shut down on follow up questions when responding to 3 simple questions about the planting direction using the recommended answers!\n\nTrying to optimize a few workflows and the first few were for \"reasoning extraction\" when I asked for an explanation and design narrative around the plants it picked and how they work together haha.\n\nNothing I haven't done 50 times in the last few weeks.\n\nSomething just feels off today, but maybe it's just me as I haven't seen anyone else posting about this.  And I am not new to using Claude by any means."
+     },
+     "createdAt": "2026-11-22T22:10:03.676000+0000",
+     "domain": "self.ClaudeCode",
+     "flair": {
+      "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+      "template": {
+       "backgroundColor": "#718096",
+       "id": "594f63e4-990b-11f0-bb51-2e3f52d6bff1",
+       "isEditable": false
+      },
+      "text": "Discussion",
+      "textColor": "LIGHT",
+      "type": "richtext"
+     },
+     "id": "t3_1y31e5c",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514901+0000",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y31e5c/nonstop_safe_guards_shutting_down_garden_design/"
+     },
+     "permalink": "/r/ClaudeCode/comments/1y31e5c/nonstop_safe_guards_shutting_down_garden_design/",
+     "postTitle": "Non-stop safe guards shutting down Garden Design!",
+     "score": 1,
+     "subreddit": {
+      "communityStatus": {
+       "description": {
+        "markdown": "**you are out of usage credits.**"
+       },
+       "emoji": {
+        "name": "claude",
+        "url": "https://emoji.redditmedia.com/d9f9cte1i8sf1_t5_dp6k3k/claude"
+       }
+      },
+      "id": "t5_dp6k3k",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "ClaudeCode",
+      "prefixedName": "r/ClaudeCode",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_dp6k3k/styles/bannerBackgroundImage_7zwfmzulgifh1.png?frame=1&auto=webp&s=2654266afa2fe176581118a1a04ea0faf3e4b660",
+       "icon": "https://styles.redditmedia.com/t5_dp6k3k/styles/communityIcon_g3ehwz8f4sbf1.jpg?width=64&frame=1&auto=webp&s=1a0ef8c90f8c9c03f074eb17b42f4304aff151df",
+       "legacyPrimaryColor": "#FF4500",
+       "primaryColor": "#CD7E5C"
+      },
+      "subscribersCount": 553763,
+      "title": "ClaudeCode",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.6,
+     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y31e5c/nonstop_safe_guards_shutting_down_garden_design/"
+    }
+   },
+   {
+    "post": {
+     "authorInfo": {
+      "accountType": "USER",
+      "iconSmall": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "id": "t2_87giy",
+      "name": "there-will-be-bears",
+      "newIcon": {
+       "dimensions": {
+        "height": 256,
+        "width": 256
+       },
+       "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+      },
+      "snoovatarIcon": {
+       "dimensions": {
+        "height": 600,
+        "width": 380
+       },
+       "url": "https://i.redd.it/snoovatar/avatars/1ff52387-8201-415c-b3eb-7bb8f71eec28.png"
+      }
+     },
+     "commentCount": 43,
+     "content": {
+      "markdown": "Just like the title says.\n\nWill landscape architecture still exist as a career in ten, or even five years? What makes it AI-proof, especially when AI is being incorporated more into design-related careers?"
+     },
+     "createdAt": "2026-10-07T01:38:32.823000+0000",
+     "domain": "self.LandscapeArchitecture",
+     "id": "t3_1wzk7n9",
+     "isArchived": false,
+     "isCommercialCommunication": false,
+     "isContestMode": false,
+     "isLocked": false,
+     "isNsfw": false,
+     "isPollIncluded": false,
+     "isScoreHidden": false,
+     "isSelfPost": true,
+     "isSpoiler": false,
+     "isStickied": false,
+     "isTranslatable": false,
+     "isTranslated": false,
+     "languageCode": "en",
+     "outboundLink": {
+      "expiresAt": "2026-12-23T09:25:23.514698+0000",
+      "url": "https://www.reddit.com/r/LandscapeArchitecture/comments/1wzk7n9/how_aiproof_is_landscape_architecture/"
+     },
+     "permalink": "/r/LandscapeArchitecture/comments/1wzk7n9/how_aiproof_is_landscape_architecture/",
+     "postTitle": "How AI-proof is landscape architecture?",
+     "score": 7,
+     "subreddit": {
+      "id": "t5_2s566",
+      "isNsfw": false,
+      "isQuarantined": false,
+      "name": "LandscapeArchitecture",
+      "prefixedName": "r/LandscapeArchitecture",
+      "styles": {
+       "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2s566/styles/bannerBackgroundImage_8nrkjldkf6051.jpg?frame=1&auto=webp&format=pjpg&s=a018cacae8313b9ca4f1a51ecaf415ad8727e5e8",
+       "icon": "https://styles.redditmedia.com/t5_2s566/styles/communityIcon_ybjo5yapf6051.jpg?width=64&frame=1&auto=webp&s=92b1cf1259b88f2f24ca1c61179ba0b4f804c1f9",
+       "legacyIcon": {
+        "url": "https://b.thumbs.redditmedia.com/GMkac3W6VUMZ_-PQb7cFB_qSe8tTCywSMLPuJRXgTiI.png"
+       },
+       "legacyPrimaryColor": "#46D160",
+       "primaryColor": "#D2EAAE"
+      },
+      "subscribersCount": 72054,
+      "title": "Discussions on the Professional Practice of Landscape Architecture",
+      "type": "PUBLIC"
+     },
+     "upvoteRatio": 0.7692307692307693,
+     "url": "https://www.reddit.com/r/LandscapeArchitecture/comments/1wzk7n9/how_aiproof_is_landscape_architecture/"
+    }
+   }
+  ],
+  "pageInfo": {
+   "startCursor": "",
+   "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiMVwiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIyXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfMTBfcXVlcnlfc3VnZ2VzdGlvbnNcIjpcIjRcIixcInNlY3Rpb25fMl9waXBlbGluZV84X2R5bmFtaWNfMV9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdHNfdjIiLCJleHBlcmllbmNlX3ZlcnNpb24iOiJkZWZhdWx0Iiwic2VjdGlvbl8yX3BpcGVsaW5lXzhfZHluYW1pY18xX3Bvc3Rfc2VhcmNoIjoiNyJ9",
+   "hasNextPage": true,
+   "hasPreviousPage": false
+  }
+ }
+}

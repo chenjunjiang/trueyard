@@ -1,0 +1,470 @@
+{
+ "code": 200,
+ "request_id": "251e17f1-4304-41bc-acf6-7968c41aa095",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-22 20:26:55",
+ "time_stamp": 1798000015,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/251e17f1-4304-41bc-acf6-7968c41aa095?sign=8111c82ee336983f811f06c7918b8d6cb0ccc65a748545b9b333cc8b2329c93d",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_1ol4o11",
+  "sort_type": "TOP",
+  "need_format": "true",
+  "after": "commenttree:0cba1413,::0:ex:(FHwmE"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 101,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 80,
+     "hasNextPage": true
+    },
+    "trees": [
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/62b05ec0-1862-4ae9-bcb8-d280d66f84fb-headshot.png?width=50&height=50&auto=webp&s=0c942df3fcdf75e8cbd05f26234026b1c6a77fd5"
+        },
+        "id": "t2_12og5s",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "RandoReddit16",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/62b05ec0-1862-4ae9-bcb8-d280d66f84fb-headshot.png?auto=webp&s=cfbb49171524daadef12cf59222e9d7bcdb23b24"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/62b05ec0-1862-4ae9-bcb8-d280d66f84fb.png"
+        }
+       },
+       "content": {
+        "markdown": "The main problem with all of these 3D design tools is they never take into account proper spacing, positioning and sizing. This is also something that many untrained people don't understand..... If the app can't also give you a 2d product of plant spacing, then it is kind of pointless.... Also things like cu ft calculations, edging, etc.",
+        "preview": "The main problem with all of these 3D design tools is they never take into account proper spacing, positioning and sizing. This is also something that many untrained people don't understand..... If the app can't also give you a 2d product of plant spacing, then it is kind of pointless.... Also thing",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The main problem with all of these 3D design tools is they never take into account proper spacing, positioning and sizing. This is also something that many untrained people don't understand..... If the app can't also give you a 2d product of plant spacing, then it is kind of pointless.... Also things like cu ft calculations, edging, etc.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:23:51.010000+0000",
+       "id": "t1_nmfthsf",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfthsf/",
+       "score": 60,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_1xx3s1r502",
+        "name": "GreenGardenGremlin"
+       },
+       "content": {
+        "markdown": "Yes, I don’t think AI will fully get to that point anytime soon. But the biggest issue I see with DIY projects is there is never a master plan. A few trips to the nursery and the garden ends up looking disjointed, with nice plants but no real “style”. I think the real value with tools like this one is providing a vision people can slowly build towards while staying within their budget. We do also provide a plant list with quantities to make the planting easier.",
+        "preview": "Yes, I don’t think AI will fully get to that point anytime soon. But the biggest issue I see with DIY projects is there is never a master plan. A few trips to the nursery and the garden ends up looking disjointed, with nice plants but no real “style”. I think the real value with tools like this one ",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Yes, I don\\u2019t think AI will fully get to that point anytime soon. But the biggest issue I see with DIY projects is there is never a master plan. A few trips to the nursery and the garden ends up looking disjointed, with nice plants but no real \\u201cstyle\\u201d. I think the real value with tools like this one is providing a vision people can slowly build towards while staying within their budget. We do also provide a plant list with quantities to make the planting easier.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:37:49.679000+0000",
+       "id": "t1_nmfvw4x",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfvw4x/",
+       "score": 10,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfthsf"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "id": "t2_5fsm0tms",
+        "name": "m4a785m"
+       },
+       "content": {
+        "markdown": "I agree with you. Having a tool like yours for inspiration is great when you don't know where to start from",
+        "preview": "I agree with you. Having a tool like yours for inspiration is great when you don't know where to start from",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I agree with you. Having a tool like yours for inspiration is great when you don't know where to start from\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-11-01T02:58:18.229000+0000",
+       "id": "t1_nmh7viw",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmh7viw/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfvw4x"
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?width=50&height=50&auto=webp&s=cc42b2ece592c2f4eb24628b10f9b796d0744463"
+        },
+        "id": "t2_5dx46",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Nikopoleous",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c-headshot.png?auto=webp&s=ae39b7593ea5ee9fed0d95faeff81811e6f635f3"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/7d836abb-2d20-4a03-a579-281f8507202c.png"
+        }
+       },
+       "content": {
+        "markdown": "Not everything should be automated.",
+        "preview": "Not everything should be automated.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Not everything should be automated.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:31:29.574000+0000",
+       "id": "t1_nmfut6c",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfut6c/",
+       "score": 37,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "id": "t2_f3ryp",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "Stan2112",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Or intelligent (artificial or otherwise).  Just say no to slop.",
+        "preview": "Or intelligent (artificial or otherwise). Just say no to slop.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Or intelligent (artificial or otherwise).  Just say no to slop.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-11-03T21:54:57.762000+0000",
+       "id": "t1_nmydsqw",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmydsqw/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmfut6c"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_1tpfw24ikk",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "lastprofilegotgot",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Fuck AI forever.",
+        "preview": "Fuck AI forever.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Fuck AI forever.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T21:51:39.743000+0000",
+       "id": "t1_nmfy8ep",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmfy8ep/",
+       "score": 33,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_5e0f3",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "SpaceSick",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "Using AI for anything outdoors related just seems so wrong to me, considering that AI is absolutely accelerating our descent into climate destruction.",
+        "preview": "Using AI for anything outdoors related just seems so wrong to me, considering that AI is absolutely accelerating our descent into climate destruction.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Using AI for anything outdoors related just seems so wrong to me, considering that AI is absolutely accelerating our descent into climate destruction.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2025-10-31T22:26:05.753000+0000",
+       "id": "t1_nmg3prr",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmg3prr/",
+       "score": 28,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 0,
+      "depth": 1,
+      "node": {
+       "authorInfo": {
+        "id": "t2_5fsm0tms",
+        "name": "m4a785m"
+       },
+       "content": {
+        "markdown": "So is it ok for interior mockups?",
+        "preview": "So is it ok for interior mockups?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"So is it ok for interior mockups?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2025-11-01T02:59:01.323000+0000",
+       "id": "t1_nmh7yxb",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "languageCode": "en",
+       "permalink": "/r/landscaping/comments/1ol4o11/new_ai_landscape_design_tool_would_love_your/nmh7yxb/",
+       "score": -2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_nmg3prr"
+     },
+     {
+      "childCount": 72,
+      "depth": 0,
+      "more": {
+       "count": 72,
+       "cursor": "commenttree:d85ceaee,::0:ex:(FHwmE:Ep:I4.(*C3M>?WB",
+       "isTooDeepForCount": false
+      }
+     }
+    ]
+   },
+   "id": "t3_1ol4o11",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "ANIMATED"
+    ],
+    "id": "t5_2qndi",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "landscaping",
+    "prefixedName": "r/landscaping"
+   },
+   "title": "New AI Landscape Design tool. Would love your honest feedback."
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+  "title": "面向海外用户的 AI 消费级产品机会挖掘报告",
+  "subtitle": "美国/英语市场 · 2026-06 至 2026-11 数据 · 三个高增长新站深度拆解",
+  "date": "2026-12-21",
+  "plan": "第 1 步由 DataForSEO 前十竞品 + Toolify 11 月增长榜筛选 50 个候选并核查域名年龄；第 2 步与第 5 步通过中转站 Similarweb 逐页读取 3 个高增长新站的全套数据与出站流量；第 3 步与第 4 步通过 AIsa（DataForSEO）查 34 个词的美国搜索量、KD、CPC 及 8 个核心词的谷歌前十实测（累计 AIsa 实花约 $0.05）。缺口：未跑 TrustMRR 站内检索与 TikHub 短视频抓取。",
+  "names": {
+    "ahaboard.ai": "AhaBoard（AI 白板家教）",
+    "vidogrid.ai": "VidoGrid（多模型视频/生图站）",
+    "cleverhumanizer.ai": "CleverHumanizer（AI 去 AI 味）"
+  },
+  "product_order": [
+    "ahaboard.ai",
+    "vidogrid.ai",
+    "cleverhumanizer.ai"
+  ],
+  "verdict": [
+    {
+      "k": "值得做",
+      "v": "交互式 AI 白板学习/学科家教（对标 AhaBoard，上线 2 个月预估月流水 $5.8万-$8.1万，美国市场渗透仅 4.1%）"
+    },
+    {
+      "k": "先做",
+      "v": "ai whiteboard / chemistry ai / ai tutor（工具页 + 短视频破圈）；或做西语切口 humanizador de ia（KD 22，前十有 2 个干净新站）"
+    },
+    {
+      "k": "对标",
+      "v": "ahaboard.ai（产品与变现首选）、vidogrid.ai（YouTube 推广样板）、cleverhumanizer.ai（多语种 SEO 样板）"
+    }
+  ],
+  "headline": "三个近两年暴涨的新站跑出了三种完全不同的路子：**首选做「交互式 AI 白板/学科家教」**（对标 AhaBoard，上线 2 个月预估月流水约 $5.8万-$8.1万，但在美国仅占 4.1% 流量，英语区几乎空白）；纯靠 SEO 冷启动则优先切 **humanizador de ia（西语去 AI 味）** 与 **chemistry ai / ai whiteboard**，避开 KD 70+ 的英语大词。",
+  "heroes": [
+    {
+      "type": "visits",
+      "domain": "ahaboard.ai",
+      "accent": true
+    },
+    {
+      "type": "revenue",
+      "domain": "ahaboard.ai",
+      "accent": true
+    },
+    {
+      "type": "revenue",
+      "domain": "vidogrid.ai"
+    },
+    {
+      "type": "new_sites",
+      "keyword": "humanizador de ia"
+    }
+  ],
+  "next_steps": [
+    "首选方向（高付费 + 独立开发者最易做出差异化）：做英文/美国市场的「交互式 AI 白板家教」，对标 ahaboard.ai（单次停留近 10 分钟，Stripe 出站占 38.6%，估月流水 $5.8万-$8.1万，但目前 70% 流量在台湾和印尼，美国仅 4.1%）。先切 chemistry ai（量 6,600、KD 21、前十有新站）和 ai whiteboard（KD 1、CPC $13.74、上涨 +40%）两个工具页，再配合 TikTok/Threads/YouTube 短演示视频拉品牌词。",
+    "次选方向（纯 SEO 最容易出单的冷启动切口）：不做英语 ai humanizer（KD 74，全是大站），改做美国西语及拉美市场的 humanizador de ia（美国月量 4,400、全球 59 万、KD 22、谷歌前十有 2 个干净新站），用 cleverhumanizer.ai 的 /es 路线切入，再按订阅制补齐变现。",
+    "谨慎对待的方向（多模型视频聚合站）：vidogrid.ai 虽然 2 个月做到 145 万访问、估月流水 $3.3万-$4.6万，但 97.7% 社媒流量靠 YouTube 达人推广、品牌词占 75%、英语大词 ai video generator free 前十全是巨头（0 个新站），且底层视频 API 成本高，没有稳定海外达人/视频内容能力不要硬碰。",
+    "下一步动作：选定上面 1 个方向后，立刻进入「Sinyi 痛点挖掘」，去 Reddit、YouTube 评论区抓学生对 AI 家教/白板或西语用户对 Humanizer 的真实抱怨，再定 MVP 功能与定价。"
+  ],
+  "products_lead": "从 50 个候选站中筛出 4 个近两年注册且仍在涨的新站，挑选体量最大的 1 个（cleverhumanizer.ai）和上线 2 个月刚爆发的 2 个（ahaboard.ai、vidogrid.ai）做全维度拆解。",
+  "peers_note": "同类对比中 deevid.ai 近 3 个月环比下降 11% 已淘汰；raphael.app 近 3 个月涨 48% 达 233 万/月，但属于常规免费生图站，本次优先拆更具差异化的白板家教与多模型视频站。",
+  "products": {
+    "ahaboard.ai": {
+      "trend": {
+        "says": "2026-10-20 注册，10 月访问约 4,125，11 月暴涨至约 85.4 万（+20592%），单次访问停留约 9 分 38 秒、人均 6 页，属于刚起量且粘性极高的产品。",
+        "means": "产品形态（边讲边在白板上画图解步骤）击中了学生刚需，上线即爆发，目前仍在极早期窗口期。"
+      },
+      "geo": {
+        "says": "流量高度集中在台湾（41.3%）和印尼（28.9%），印度 7.8%，美国仅占 4.1%，马来西亚 3.2%。",
+        "means": "它在英语/美国市场几乎还没铺开，而美国教育订阅客单价远高于东南亚，直接把同形态产品做好英文体验和北美社媒分发，空间巨大。"
+      },
+      "channels": {
+        "says": "直接访问 50.8%、自然搜索 39.2%，但自然搜索中品牌词高达 92%，外链里 threads.com 占 19.4%，社媒里 YouTube 占 48.3%、Facebook 31.7%、Instagram 18.9%。",
+        "means": "它不是靠 SEO 起来的，而是靠 Threads、YouTube、IG 的产品演示视频带火品牌名，用户看完再去搜名字。你跟进时也要把「白板边画边讲」做成 15 秒强视觉短视频去北美社媒发。"
+      },
+      "pages": {
+        "says": "首页占 57.2%、台湾页 /zh-TW 占 21.7%（涨 51 倍以上），并已开始布局 /physics-ai、/ai-homework-helper、/ai-math-tutor、/chemistry-ai 等英文学科 SEO 工具页，目前点击还很小（50 到 340）。",
+        "means": "它的英文学科工具页刚起步还没吃满流量，你可以抢先围绕 chemistry ai、ai whiteboard、ai tutor 做出更强的免费试用落地页承接自然搜索。"
+      }
+    },
+    "vidogrid.ai": {
+      "trend": {
+        "says": "2026-10-02 注册，10 月访问约 2.4 万，11 月飙升至约 145 万（+5827%），属于典型的借新视频模型热度一炮而红。",
+        "means": "用户对「一个账号用完 Veo、Grok、GPT Image 等所有模型」的聚合需求非常真实，起量速度极快。"
+      },
+      "geo": {
+        "says": "巴西 16.8%（+1219%）、印度 13.9%、美国 9.9%（+5000%以上）、墨西哥 6.0%、西班牙 5.8%（+2522%），拉美和南亚合计超 4 成。",
+        "means": "低客单价地区占比偏高，免费额度如果放太宽会迅速被薅穿 API 成本，必须严控免费并发或设门槛。"
+      },
+      "channels": {
+        "says": "直接访问 60.0%、自然社媒 17.0%（其中 YouTube 独占 97.7%）、自然搜索 14.3% 且品牌词占 75%（含拼写变体超 95%），付费搜索为 0%。",
+        "means": "纯靠 YouTube AI 测评/教程博主带货起量，几乎没有自然非品牌 SEO。独立开发者如果没有 YouTube 达人合作或自制视频能力，很难复制它的爆发。"
+      },
+      "pages": {
+        "says": "首页吃掉 97.5% 点击，其余零星流量落在 /app/video-gen/grok、/app/video-gen/muse、/app/video-gen/veo 等具体模型页面。",
+        "means": "如果切视频方向，不要去卷通用大词，而是盯紧刚发布的新模型（如 Grok/Veo 下一代）第一时间上线专属落地页抢窗口期。"
+      }
+    },
+    "cleverhumanizer.ai": {
+      "trend": {
+        "says": "2025-11-21 注册，2026-06 约 70 万，2026-07 起量后连续 5 个月爬升，11 月达约 1,185 万（近 3 月比前 3 月 +430%，最近一月 +38%）。",
+        "means": "AI 去 AI 味与检测是长期刚需，不是一阵风，体量天花板极高。"
+      },
+      "geo": {
+        "says": "菲律宾 29.1%、美国 19.5%（+46%）、印度 15.1%（+49%）、巴基斯坦 2.9%、加拿大 2.3%（+61%），学生群体特征明显。",
+        "means": "欧美加上菲律宾/印度学生盘子很大，但直接付费转化偏难，所以它选择了免费策略。"
+      },
+      "channels": {
+        "says": "自然搜索 44.8%、直接访问 30.8%、付费搜索 14.6%，自然搜索中品牌词仅占 9%，91% 为非品牌词。",
+        "means": "最标准的 SEO 驱动型工具站，新手完全能学它的页面结构，但它在英语主词上也烧了 14.6% 的付费搜索和大量外链（背靠 cleverfiles.com）。"
+      },
+      "pages": {
+        "says": "英文首页（67%）和 /ai-detector（17%）是基本盘，但涨得最猛的是西语页 /es（+207%）、/es/ai-detector（+166%）、葡语页 /pt-br（+1313%）以及新上的 PDF/图片小工具页（涨 51 倍以上）。",
+        "means": "英语主词已被大站锁死，但小语种（西语、葡语）的同功能工具页仍在高速放量且难度低得多，这是独立开发者用 SEO 切入的最佳缝隙。"
+      }
+    }
+  },
+  "why": {
+    "lead": "结合 DataForSEO 历史月搜索量走势与 Similarweb 渠道结构，三个站的起量动因完全不同：AhaBoard 靠台湾/印尼社媒视频引爆白板演示；VidoGrid 靠 YouTube 达人借新视频模型热度导流；CleverHumanizer 靠多语种 SEO 矩阵吃开学季需求。",
+    "trend_words": [
+      "ai whiteboard",
+      "humanizador de ia",
+      "chemistry ai",
+      "ai video generator free"
+    ],
+    "points": [
+      {
+        "text": "ai whiteboard 的美国月搜索量在 2026-10 至 2026-11 连续拉升（从 140 涨到 320，同比 +40%），同时 CPC 高达 $13.74，说明教育/协作白板类需求正在起势且广告主极愿出价。",
+        "refs": [
+          "trend:ai whiteboard"
+        ]
+      },
+      {
+        "text": "西语词 humanizador de ia 与学科词 chemistry ai 在 2026-09 至 2026-10 开学季出现明显放量（分别从 1,600 跳升至 6,600），与 CleverHumanizer 和 AhaBoard 的放量节奏高度吻合。",
+        "refs": [
+          "trend:humanizador de ia",
+          "trend:chemistry ai"
+        ]
+      },
+      {
+        "text": "免费 AI 视频词 ai video generator free 在 2026-10 至 2026-11 从 7.4 万跳升至 9.05 万（同比 +39%），配合新模型发布带动了 VidoGrid 的爆发。",
+        "refs": [
+          "trend:ai video generator free"
+        ]
+      }
+    ]
+  },
+  "dist_lead": "对比三站的关键词与着陆页可以清晰看出：做 SEO 要看 CleverHumanizer 的多语种工具页拆分，做产品破圈与高客单变现要看 AhaBoard 的白板交互体验。",
+  "dist_notes": {
+    "ahaboard.ai": "92% 搜索靠品牌词，英文学科 SEO 页（/physics-ai、/chemistry-ai）刚起步，给后来者在英语搜索留出了窗口。",
+    "vidogrid.ai": "97.5% 流量集中在首页，本质是 YouTube 达人带货 + 模型专题页承接。",
+    "cleverhumanizer.ai": "英文主词 KD 90+ 极卷，但西语 /es 与葡语 /pt-br 增长 2 到 13 倍，KD 降到 22 到 42。"
+  },
+  "words_lead": "基于三个对标站的非品牌词与着陆页扩词，用 DataForSEO 查了 34 个词的美国搜索量、KD 与 CPC，并对 8 个高潜力词做了谷歌前十新站实测。",
+  "words": [
+    {
+      "keyword": "humanizador de ia",
+      "page": "工具页（西语）",
+      "verdict": "进得去",
+      "why": "美国月量 4,400（全球 59 万）、KD 22、走势上涨，谷歌前十有 2 个 2025-2026 年干净新站（ai-humanizer.space 排第 3）"
+    },
+    {
+      "keyword": "ai whiteboard",
+      "page": "工具页",
+      "verdict": "进得去",
+      "why": "KD 仅 1、CPC 高达 $13.74、搜索量连续上涨（+40%），谷歌前十有干净新站 ai-whiteboard.com，且前列多为泛内容页"
+    },
+    {
+      "keyword": "chemistry ai",
+      "page": "工具页",
+      "verdict": "进得去",
+      "why": "美国月量 6,600、KD 21、CPC $2.34，谷歌前十有 2025-05 新站 asktutor.ai 排第 4，其余多为 App Store/Play 链接，网页工具竞争弱"
+    },
+    {
+      "keyword": "ai tutor",
+      "page": "工具页",
+      "verdict": "进得去",
+      "why": "美国月量 6,600、CPC $6.49 商业价值极高，谷歌前十有 2025-06 干净新站 airmore.ai 且 0 个纯工具页，适合交互工具页切入"
+    },
+    {
+      "keyword": "grok video generator",
+      "page": "工具页",
+      "verdict": "挤满",
+      "why": "KD 仅 7、CPC $6.78、前十有新站 aicreatoru.com，但属于单模型热点词、搜索量震荡下滑，只适合做矩阵副页而非主产品"
+    },
+    {
+      "keyword": "ai math tutor",
+      "page": "工具页",
+      "verdict": "太卷",
+      "why": "CPC 高达 $7.49 但谷歌前十 0 个新站，纯靠 SEO 难挤进，需走 AhaBoard 的社媒演示视频路线"
+    },
+    {
+      "keyword": "math homework help",
+      "page": "工具页",
+      "verdict": "太卷",
+      "why": "月量 6,600、季节性 +29%，但谷歌前十 0 个新站，全被老牌教育站占据"
+    },
+    {
+      "keyword": "ai video generator free",
+      "page": "工具页",
+      "verdict": "太卷",
+      "why": "月量 7.4 万且涨 39%，但谷歌前十 0 个新站，全是 Canva、Adobe、Runway、Leonardo 等巨头"
+    }
+  ],
+  "serp_words": [
+    "humanizador de ia",
+    "ai whiteboard",
+    "chemistry ai",
+    "ai tutor",
+    "grok video generator",
+    "ai math tutor",
+    "ai video generator free"
+  ],
+  "serp_open": "us:humanizador de ia",
+  "serp_lead": "KD 只是第三方估算，以下 7 个词均通过美国谷歌前十实测并核查了域名注册与历史存档，剔除了疑似老域名重注册站点。",
+  "serp_notes": {
+    "us:humanizador de ia": "前十出现 2 个干净新站（ai-humanizer.space 2026-05 注册直接排第 3），说明西语去 AI 味窗口仍在敞开。",
+    "us:ai whiteboard": "前十不仅有 2025 年新站 ai-whiteboard.com，而且排前面的多是目录站和视频，网页工具竞争极低。",
+    "us:chemistry ai": "2025-05 注册的 asktutor.ai 排第 4，前十充斥着 App 商店页面，说明网页端即开即用的化学 AI 工具供给不足。",
+    "us:ai tutor": "前十全是文章与榜单（0 个工具页），且有 2025-06 新站 airmore.ai 挤进第 5，用交互式白板家教工具页有降维打击机会。",
+    "us:grok video generator": "有 2025-10 新站 aicreatoru.com，但属于热点模型词，只适合快速上线蹭波段。",
+    "us:ai math tutor": "0 个近两年新站，搜索端已被老站占满，必须用差异化交互 + 社媒破圈。",
+    "us:ai video generator free": "0 个新站，前十清一色巨头，新手绝不能在英语视频大词上硬拼 SEO。"
+  },
+  "revenue_lead": "通过 Similarweb 出站流量里的 Stripe 结账页跳转次数，结合各站公开最低付费档定价，估算两个付费新站的月流水区间（D 级估算，仅作量级参考）。",
+  "gaps": [
+    "AIsa 平台上的 Similarweb 接口当前返回未发布，因此流量、国家、渠道、关键词、着陆页和出站流量均通过你已登录的中转站 Similarweb 逐页读取并转录。",
+    "尚未跑 TrustMRR 站内检索（缺 A 级实盘支付验证参照）与 TikHub 短视频检索（起量月 TikTok 爆款视频出处未补），如决定切入某个方向可在痛点挖掘阶段一起补齐。",
+    "AhaBoard 与 VidoGrid 均在 2026-10 才注册、11 月才起量，2 个月平均出站流量会低估其 11 月真实单月流水；且两者均为订阅制，续费不再经过结账页，实际收入可能高于区间估算。",
+    "谷歌前十排名会随时间变化，选定具体关键词动工前建议隔 1 至 2 周复查一次。"
+  ]
+}

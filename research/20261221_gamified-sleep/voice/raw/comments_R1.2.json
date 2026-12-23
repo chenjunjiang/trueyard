@@ -1,0 +1,528 @@
+{
+ "code": 200,
+ "request_id": "2778a1b3-4385-4f52-949b-4c018a25e441",
+ "message": "Request successful. This request will incur a charge.",
+ "message_zh": "请求成功，本次请求将被计费。",
+ "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+ "time": "2026-12-21 02:50:38",
+ "time_stamp": 1797850238,
+ "time_zone": "America/Los_Angeles",
+ "docs": "https://api.tikhub.io/#/Reddit-APP-API/fetch_post_comments_api_v1_reddit_app_fetch_post_comments_get",
+ "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+ "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+ "cache_url": "https://cache.tikhub.io/api/v1/cache/public/2778a1b3-4385-4f52-949b-4c018a25e441?sign=e24cb0b4e5d41bc0e830576d451c2d008153bbeda7b1269423dd2e844c1b7cd6",
+ "router": "/api/v1/reddit/app/fetch_post_comments",
+ "params": {
+  "post_id": "t3_d1k3s6",
+  "sort_type": "TOP",
+  "need_format": "true"
+ },
+ "data": {
+  "postInfoById": {
+   "commentCount": 8,
+   "commentForest": {
+    "pageInfo": {
+     "commentCount": 8,
+     "hasNextPage": false
+    },
+    "trees": [
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_ooodhsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "jesus-says-fuck-you",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18yMDAxMzU_rare_e4b93aa7-0ad1-49e8-aea6-76ec37b6b29f.png"
+        }
+       },
+       "content": {
+        "markdown": "I got it but it’s a little restrictive for me. You have to wake up at the same time everyday, but my schedule doesnt allow me to have the same sleep hours everyday. Otherwise it looks really cute!",
+        "preview": "I got it but it’s a little restrictive for me. You have to wake up at the same time everyday, but my schedule doesnt allow me to have the same sleep hours everyday. Otherwise it looks really cute!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I got it but it\\u2019s a little restrictive for me. You have to wake up at the same time everyday, but my schedule doesnt allow me to have the same sleep hours everyday. Otherwise it looks really cute!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2019-09-09T02:37:37.398000+0000",
+       "id": "t1_ezmt5qt",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/ezmt5qt/",
+       "score": 6,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"a\":\":starburst:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/w2a8h510fwx31_t5_3kv8c/starburst\"},{\"a\":\":spacetree:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/4ta5r4v9pj541_t5_3kv8c/spacetree\"}]",
+        "template": {
+         "backgroundColor": "transparent",
+         "id": "a1121dee-03dd-11ea-85cc-0e6112e220f1"
+        },
+        "text": ":starburst::spacetree:",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "id": "t2_3inhfu67",
+        "isBlocked": false,
+        "isCakeDayNow": true,
+        "isPremiumAvatarTreatment": false,
+        "name": "bobomcdonut",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+        },
+        "profile": {
+         "isNsfw": false
+        }
+       },
+       "content": {
+        "markdown": "yeah. i would really like to give sleeptown a try but i work shifts ):",
+        "preview": "yeah. i would really like to give sleeptown a try but i work shifts ):",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"yeah. i would really like to give sleeptown a try but i work shifts ):\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2020-02-03T04:47:06.013000+0000",
+       "id": "t1_fgeoy5f",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/fgeoy5f/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_ezmt5qt"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "id": "t2_ooodhsj",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "jesus-says-fuck-you",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfNmFjYjhmYjgyODgwZDM5YzJiODQ0NmY4Nzc4YTE0ZDM0ZWU2Y2ZiN18yMDAxMzU_rare_e4b93aa7-0ad1-49e8-aea6-76ec37b6b29f.png"
+        }
+       },
+       "content": {
+        "markdown": "Same here.  I work day shifts and evening shifts. Plus I have kids every two weeks in my house.",
+        "preview": "Same here. I work day shifts and evening shifts. Plus I have kids every two weeks in my house.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Same here.  I work day shifts and evening shifts. Plus I have kids every two weeks in my house.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "RTJSON"
+       },
+       "createdAt": "2020-02-03T05:34:29.378000+0000",
+       "id": "t1_fges4dg",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/fges4dg/",
+       "score": 1,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_fgeoy5f"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "id": "t2_0",
+        "name": "[deleted]"
+       },
+       "content": {
+        "markdown": "Sleep? What's that? ;P",
+        "preview": "Sleep? What's that? ;P",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Sleep? What's that? ;P\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2019-09-09T05:13:12.969000+0000",
+       "id": "t1_eznhfbw",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/eznhfbw/",
+       "score": 5,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 2,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1e8ad6b7-2c2f-4583-a649-af15e0260a94-headshot.png?width=50&height=50&auto=webp&s=ac5a066a3f836228c53497cc42a66f6b30a7d1d2"
+        },
+        "id": "t2_hyrwz",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "iRngrhawk",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1e8ad6b7-2c2f-4583-a649-af15e0260a94-headshot.png?auto=webp&s=5dbd72a3ae2ec9269595f906ad5d5c8e0442f4c4"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/1e8ad6b7-2c2f-4583-a649-af15e0260a94.png"
+        }
+       },
+       "content": {
+        "markdown": "I have it. I just use it to ensure I go to bed on time. Just got it yesterday though. Oddly though, /r/sleeptown had 3 posts that have vanished in 24 hours. Any reason why that subreddit is empty?",
+        "preview": "I have it. I just use it to ensure I go to bed on time. Just got it yesterday though. Oddly though, /r/sleeptown had 3 posts that have vanished in 24 hours. Any reason why that subreddit is empty?",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I have it. I just use it to ensure I go to bed on time. Just got it yesterday though. Oddly though, \"},{\"e\":\"r/\",\"l\":true,\"t\":\"sleeptown\"},{\"e\":\"text\",\"t\":\" had 3 posts that have vanished in 24 hours. Any reason why that subreddit is empty?\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2019-09-10T11:45:50.976000+0000",
+       "id": "t1_ezsz0dg",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/ezsz0dg/",
+       "score": 3,
+       "voteState": "NONE"
+      }
+     },
+     {
+      "childCount": 1,
+      "depth": 1,
+      "node": {
+       "authorFlair": {
+        "richtext": "[{\"a\":\":cedar:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/g7cc8r5zewx31_t5_3kv8c/cedar\"}]",
+        "template": {
+         "backgroundColor": "transparent",
+         "id": "4280c26e-8a91-11e9-bdea-0ef50c6b25e8"
+        },
+        "text": ":cedar:",
+        "textColor": "DARK"
+       },
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "id": "t2_3caqa86q",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "chilliboomba",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/20929577-9e62-4472-bba4-e8cc51b34e25.png"
+        }
+       },
+       "content": {
+        "markdown": "Pretty sure everything's still there.",
+        "preview": "Pretty sure everything's still there.",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Pretty sure everything's still there.\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2019-09-10T12:02:12.400000+0000",
+       "id": "t1_ezszyr7",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/ezszyr7/",
+       "score": 2,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_ezsz0dg"
+     },
+     {
+      "childCount": 0,
+      "depth": 2,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 50,
+          "width": 50
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1e8ad6b7-2c2f-4583-a649-af15e0260a94-headshot.png?width=50&height=50&auto=webp&s=ac5a066a3f836228c53497cc42a66f6b30a7d1d2"
+        },
+        "id": "t2_hyrwz",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "iRngrhawk",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://preview.redd.it/snoovatar/avatars/1e8ad6b7-2c2f-4583-a649-af15e0260a94-headshot.png?auto=webp&s=5dbd72a3ae2ec9269595f906ad5d5c8e0442f4c4"
+        },
+        "profile": {
+         "isNsfw": false
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/1e8ad6b7-2c2f-4583-a649-af15e0260a94.png"
+        }
+       },
+       "content": {
+        "markdown": "Weird. It’s not showing for me. I’ll have to figure it out",
+        "preview": "Weird. It’s not showing for me. I’ll have to figure it out",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Weird. It\\u2019s not showing for me. I\\u2019ll have to figure it out\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2019-09-10T12:42:35.816000+0000",
+       "id": "t1_ezt2jmm",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/ezt2jmm/",
+       "score": 3,
+       "voteState": "NONE"
+      },
+      "parentId": "t1_ezszyr7"
+     },
+     {
+      "childCount": 0,
+      "depth": 0,
+      "node": {
+       "authorInfo": {
+        "accountType": "USER",
+        "iconSmall": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "id": "t2_3hd73fuc",
+        "isBlocked": false,
+        "isCakeDayNow": false,
+        "isPremiumAvatarTreatment": false,
+        "name": "FruitSnoot",
+        "newIcon": {
+         "dimensions": {
+          "height": 256,
+          "width": 256
+         },
+         "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+        },
+        "snoovatarIcon": {
+         "dimensions": {
+          "height": 600,
+          "width": 380
+         },
+         "url": "https://i.redd.it/snoovatar/avatars/1eaeecef-6d6c-4cae-bfac-1f691077ad94.png"
+        }
+       },
+       "content": {
+        "markdown": "I really wish I could use it. It looks decent and I'm sure it helps a tonne if people, but I don't have the kind of lifestyle it seems to be designed for. I have recommended it to a few people though!",
+        "preview": "I really wish I could use it. It looks decent and I'm sure it helps a tonne if people, but I don't have the kind of lifestyle it seems to be designed for. I have recommended it to a few people though!",
+        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I really wish I could use it. It looks decent and I'm sure it helps a tonne if people, but I don't have the kind of lifestyle it seems to be designed for. I have recommended it to a few people though!\"}],\"e\":\"par\"}]}",
+        "translationInfo": {
+         "isTranslated": false
+        },
+        "typeHint": "TEXT"
+       },
+       "createdAt": "2019-09-09T19:20:31.510000+0000",
+       "id": "t1_ezqanpd",
+       "isAdminTakedown": false,
+       "isArchived": false,
+       "isCommercialCommunication": false,
+       "isGildable": true,
+       "isInitiallyCollapsed": false,
+       "isLocked": false,
+       "isRemoved": false,
+       "isSaved": false,
+       "isScoreHidden": false,
+       "isStickied": false,
+       "isTranslatable": false,
+       "permalink": "/r/forestapp/comments/d1k3s6/anyone_here_use_sleeptown_app/ezqanpd/",
+       "score": 2,
+       "voteState": "NONE"
+      }
+     }
+    ]
+   },
+   "id": "t3_d1k3s6",
+   "subreddit": {
+    "allowedMediaInComments": [
+     "GIPHY",
+     "STATIC",
+     "VIDEO"
+    ],
+    "id": "t5_3kv8c",
+    "isQuarantined": false,
+    "moderation": {
+     "isShowCommentRemovalReasonPrompt": true
+    },
+    "name": "forestapp",
+    "prefixedName": "r/forestapp"
+   },
+   "title": "Anyone here use SleepTown app?"
+  }
+ }
+}
