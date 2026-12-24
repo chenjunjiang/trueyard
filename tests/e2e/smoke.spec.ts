@@ -134,6 +134,15 @@ test("T8-A 真实 HTTP 生产服务冒烟：全站公开页、SEO/GEO 与 API �
       401
     );
     assert.equal((await fetch(`${baseUrl}/api/cron/reconcile`)).status, 401);
+
+    // 校验自定义 404 页面与真实健康检查端点（无 DB 连接时必须返回 503，绝不假绿）
+    const notFoundRes = await fetch(`${baseUrl}/non-existent-yard-route-404`);
+    assert.equal(notFoundRes.status, 404);
+    const notFoundHtml = await notFoundRes.text();
+    assert.match(notFoundHtml, /Start Free Preview/);
+
+    const healthRes = await fetch(`${baseUrl}/api/health`);
+    assert.equal(healthRes.status, 503);
   } finally {
     proc.kill("SIGTERM");
   }

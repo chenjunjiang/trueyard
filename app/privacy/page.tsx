@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "Privacy Policy & Homeowner Photo Protection — TrueYard",
   description:
     "How TrueYard protects your house photos: EXIF GPS stripping, zero AI model training with BytePlus/Gemini processors, 7-day/180-day auto-cleanup, and 1-click CCPA deletion.",
+  alternates: {
+    canonical: "/privacy",
+  },
 };
 
 export default function PrivacyPage() {

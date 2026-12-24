@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "Terms of Use & Visual Inspiration Disclaimer — TrueYard",
   description:
     "TrueYard terms of use: visual inspiration and USDA plant reference disclaimer (not a construction blueprint), one-time HD Design Allowance terms, and acceptable use.",
+  alternates: {
+    canonical: "/terms",
+  },
 };
 
 export default function TermsPage() {

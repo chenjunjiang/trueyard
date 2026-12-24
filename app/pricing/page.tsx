@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "Pricing — One-Time Yard Packs, Zero Subscriptions | TrueYard",
   description:
     "Start with 1 free preview on your own yard photo. Unlock Starter Pack ($9.99 · 15 HD designs) or Complete Yard Pack ($19.99 · 40 HD designs + 4-Style Compare + USDA Plant List PDF). One-time payment, zero subscriptions, 14-day unused refund.",
+  alternates: {
+    canonical: "/pricing",
+  },
 };
 
 function CheckIcon() {

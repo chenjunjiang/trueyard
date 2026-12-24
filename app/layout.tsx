@@ -6,6 +6,9 @@ const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://trueyardai.com").r
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: {
+    canonical: "/",
+  },
   title: "TrueYard — AI Landscape Design That Keeps Your House & Fence Intact",
   description:
     "Upload one photo of your yard and preview realistic backyard or front yard ideas tailored to your US ZIP code and USDA plant zone. Free 1st preview. One-time payment, zero subscriptions.",
