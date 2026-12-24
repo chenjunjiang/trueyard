@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import {
+  extractTrustedClientIp,
   generateSixDigitOtp,
   hashClientKey,
   hashOtpCode,
@@ -111,18 +112,6 @@ async function defaultSendOtpEmail(input: {
   if (error) {
     throw new Error(`Resend failed: ${error.message}`);
   }
-}
-
-/** 从请求头中提取客户端真实 IP（兼容 Vercel / Cloudflare 代理头）。 */
-function extractClientIp(req: Request): string {
-  const cfIp = req.headers.get("cf-connecting-ip")?.trim();
-  if (cfIp) return cfIp;
-  const xff = req.headers.get("x-forwarded-for");
-  if (xff) {
-    const first = xff.split(",")[0]?.trim();
-    if (first) return first;
-  }
-  return req.headers.get("x-real-ip")?.trim() || "unknown";
 }
 
 /**
@@ -240,7 +229,7 @@ export async function POST(req: Request): Promise<Response> {
   }
 
   try {
-    const result = await handleOtpSendRequest(body, { ip: extractClientIp(req) });
+    const result = await handleOtpSendRequest(body, { ip: extractTrustedClientIp(req) });
     return Response.json(result.body, { status: result.status });
   } catch {
     return Response.json(

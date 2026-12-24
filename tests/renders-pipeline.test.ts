@@ -119,6 +119,7 @@ function createInMemoryPipelineStore() {
       if (user) {
         user.free_preview_used = false;
       }
+      ledger.freeCostMicros = Math.max(0, ledger.freeCostMicros - 30_000);
     }
     return true;
   }
@@ -214,16 +215,20 @@ function createInMemoryPipelineStore() {
         return { ok: true, renderId: id };
       },
       async createFreeRenderAtomic(params) {
-        const count = ipCounts.get(params.clientIpHash) ?? 0;
-        if (count >= params.maxFreePerIp24h) {
-          return { ok: false, reason: "RATE_LIMITED" };
-        }
         const user = users.get(params.userId);
         if (!user || user.free_preview_used) {
           return { ok: false, reason: "FREE_PREVIEW_USED" };
         }
+        const count = ipCounts.get(params.clientIpHash) ?? 0;
+        if (count >= params.maxFreePerIp24h) {
+          return { ok: false, reason: "RATE_LIMITED" };
+        }
+        if (ledger.freeCostMicros + 30_000 > limitMicros) {
+          return { ok: false, reason: "DAILY_BUDGET_CAP" };
+        }
         user.free_preview_used = true;
         ipCounts.set(params.clientIpHash, count + 1);
+        ledger.freeCostMicros += 30_000;
         const id = randomUUID();
         const now = new Date();
         renders.set(id, {
@@ -524,7 +529,7 @@ test("分层日熔断：免费层超 $10/天 仅拦免费预览（503），绝�
       uploadToken: createUploadToken(paidSrcKey),
       zipCode: "78704",
       spaceType: "front_yard",
-      styleSlug: "modern-minimalist",
+      styleSlug: "modern",
     },
     paidSession,
     deps
@@ -742,7 +747,7 @@ test("Worker 成功流剥离 EXIF、静默重试 1 次后保存 2K + 768px 水�
       uploadToken: createUploadToken(failPaidKey),
       zipCode: "90210",
       spaceType: "garden",
-      styleSlug: "mediterranean-drought",
+      styleSlug: "mediterranean",
     },
     failPaidUser,
     store.makeCreateRenderDeps()

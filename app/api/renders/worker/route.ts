@@ -23,6 +23,12 @@ import {
 /** Vercel Fluid Compute 最大运行时间 300s，保障长耗时生图与静默重试不被实例回收打断。 */
 export const maxDuration = 300;
 
+/** 免费层建单时已预占的单次生图预算（微美元），与 /api/renders 保持一致。 */
+const FREE_RENDER_RESERVE_MICROS = Math.max(
+  1,
+  Number(process.env.FREE_RENDER_RESERVE_MICROS || 30_000)
+);
+
 export interface WorkerDeps {
   claimQueuedRender: (renderId: string) => Promise<RenderRow | null>;
   getObjectBuffer: (key: string) => Promise<Buffer>;
@@ -227,7 +233,15 @@ export async function processRenderJob(
     ]);
 
     // 4. 记入分层日费用账本并更新任务为 succeeded（校验 deleted_at IS NULL）
-    await deps.recordDailyCost(render.is_free_preview ? "free" : "paid", generated.costMicros);
+    // 免费层建单时已预占 FREE_RENDER_RESERVE_MICROS（默认 30_000），此处仅补记超出预占的差额，杜绝双倍计费
+    if (render.is_free_preview) {
+      const deltaMicros = Math.max(0, generated.costMicros - FREE_RENDER_RESERVE_MICROS);
+      if (deltaMicros > 0) {
+        await deps.recordDailyCost("free", deltaMicros);
+      }
+    } else {
+      await deps.recordDailyCost("paid", generated.costMicros);
+    }
     const marked = await deps.markRenderSucceeded({
       renderId: render.id,
       sourceR2Key: cleanSourceKey,

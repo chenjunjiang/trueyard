@@ -1,7 +1,6 @@
-import { NextResponse } from "next/server";
-import { getSessionFromRequest, type SessionPayload } from "@/lib/auth";
-import { getSql } from "@/lib/db";
-import { createSignedGetUrl } from "@/lib/r2";
+import { getSessionFromRequest, type SessionPayload } from "../../../lib/auth.ts";
+import { getSql } from "../../../lib/db.ts";
+import { createSignedGetUrl } from "../../../lib/r2.ts";
 
 interface OrderDbRow {
   id: string;
@@ -164,9 +163,9 @@ export async function GET(req: Request) {
   const session = getSessionFromRequest(req);
   try {
     const result = await handleGetProjects(session);
-    return NextResponse.json(result.body, { status: result.status });
+    return Response.json(result.body, { status: result.status });
   } catch {
-    return NextResponse.json(
+    return Response.json(
       { code: "INTERNAL_ERROR", message: "Unable to load your projects right now." },
       { status: 500 }
     );

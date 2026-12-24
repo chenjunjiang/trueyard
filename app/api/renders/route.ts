@@ -83,6 +83,21 @@ export interface CreateRenderDeps {
 }
 
 const ALLOWED_SPACE_TYPES = new Set<SpaceType>(["backyard", "front_yard", "patio", "garden"]);
+/** 严格对齐 app/studio/page.tsx 的 12 种风格白名单，封死任意文本 Prompt 注入。 */
+export const ALLOWED_STYLE_SLUGS = new Set<string>([
+  "native-cottage",
+  "modern-gravel",
+  "clean-curb-appeal",
+  "drought-desert",
+  "family-lawn",
+  "shade-woodland",
+  "farmhouse",
+  "mediterranean",
+  "japanese-zen",
+  "coastal",
+  "pollinator-garden",
+  "modern",
+]);
 const DEFAULT_MAX_FREE_PER_IP_24H = Number(process.env.FREE_IP_DAILY_LIMIT || 3);
 const FREE_UPLOAD_SOURCE_KEY_RE = /^free\/tmp\/[0-9a-f-]{36}\.(jpg|png|webp)$/;
 const FREE_RENDER_RESERVE_MICROS = Math.max(
@@ -227,10 +242,49 @@ function createDefaultDbDeps(
       const utcDate = getUtcDateKey();
 
       return withTransaction(async (client) => {
-        // 原子校验并预占当日免费层预算，防止并发免费请求穿透 $10/天 熔断上限
         if (limitMicros <= 0) {
+          await client.query("ROLLBACK");
           return { ok: false as const, reason: "DAILY_BUDGET_CAP" as const };
         }
+
+        // 1. 先原子锁定用户 1 次免费预览资格（未通过立即 ROLLBACK，绝不消耗日预算）
+        const userLock = await client.query<{ id: string }>(
+          `
+          UPDATE users
+          SET free_preview_used = TRUE
+          WHERE id = $1
+            AND free_preview_used = FALSE
+            AND deleted_at IS NULL
+          RETURNING id
+          `,
+          [params.userId]
+        );
+        if (!userLock.rows.length) {
+          await client.query("ROLLBACK");
+          return { ok: false as const, reason: "FREE_PREVIEW_USED" as const };
+        }
+
+        // 2. 再检查 IP 24 小时免费限流窗口（超限立即 ROLLBACK，回滚用户锁且不消耗日预算）
+        if (params.clientIpHash) {
+          const guardRes = await client.query<{ free_count: number; expired: boolean }>(
+            `
+            SELECT free_count, (window_start < NOW() - INTERVAL '24 hours') AS expired
+            FROM abuse_guards
+            WHERE key_hash = $1
+            FOR UPDATE
+            `,
+            [params.clientIpHash]
+          );
+          if (guardRes.rows.length) {
+            const { free_count, expired } = guardRes.rows[0];
+            if (!expired && Number(free_count) >= params.maxFreePerIp24h) {
+              await client.query("ROLLBACK");
+              return { ok: false as const, reason: "RATE_LIMITED" as const };
+            }
+          }
+        }
+
+        // 3. 前两项全部通过后，最后才原子预占当日免费层预算（超限立即 ROLLBACK，回滚用户锁）
         await client.query(
           `
           INSERT INTO daily_cost_ledger (utc_date, free_cost_micros, paid_cost_micros)
@@ -250,42 +304,8 @@ function createDefaultDbDeps(
           [utcDate, FREE_RENDER_RESERVE_MICROS, limitMicros]
         );
         if (!budgetReserve.rows.length) {
+          await client.query("ROLLBACK");
           return { ok: false as const, reason: "DAILY_BUDGET_CAP" as const };
-        }
-
-        // 检查 IP 24 小时免费限流窗口
-        if (params.clientIpHash) {
-          const guardRes = await client.query<{ free_count: number; expired: boolean }>(
-            `
-            SELECT free_count, (window_start < NOW() - INTERVAL '24 hours') AS expired
-            FROM abuse_guards
-            WHERE key_hash = $1
-            FOR UPDATE
-            `,
-            [params.clientIpHash]
-          );
-          if (guardRes.rows.length) {
-            const { free_count, expired } = guardRes.rows[0];
-            if (!expired && Number(free_count) >= params.maxFreePerIp24h) {
-              return { ok: false as const, reason: "RATE_LIMITED" as const };
-            }
-          }
-        }
-
-        // 原子锁定用户 1 次免费预览资格
-        const userLock = await client.query<{ id: string }>(
-          `
-          UPDATE users
-          SET free_preview_used = TRUE
-          WHERE id = $1
-            AND free_preview_used = FALSE
-            AND deleted_at IS NULL
-          RETURNING id
-          `,
-          [params.userId]
-        );
-        if (!userLock.rows.length) {
-          return { ok: false as const, reason: "FREE_PREVIEW_USED" as const };
         }
 
         if (params.clientIpHash) {
@@ -401,12 +421,12 @@ export async function handleCreateRender(
       },
     };
   }
-  if (!styleSlug || styleSlug.length > 64) {
+  if (!ALLOWED_STYLE_SLUGS.has(styleSlug)) {
     return {
       status: 400,
       body: {
         code: "INVALID_STYLE_SLUG",
-        message: "Please select a landscape style.",
+        message: "Please select a valid landscape style.",
       },
     };
   }
@@ -655,8 +675,7 @@ export async function POST(req: Request): Promise<Response> {
     );
   }
 
-  const forwarded = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "";
-  const realIp = req.headers.get("x-real-ip")?.trim() || forwarded || "unknown";
+  const realIp = authMod.extractTrustedClientIp(req);
   const clientIpHash = authMod.hashClientKey(`render_free:${realIp}`);
 
   const result = await handleCreateRender(

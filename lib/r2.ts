@@ -320,6 +320,54 @@ export async function deleteObjectKeys(keys: string[]): Promise<number> {
   return deleted;
 }
 
+/** 列出指定前缀下早于 olderThanMs（毫秒）的对象键，用于清理 free/tmp/ 孤儿临时文件。 */
+export async function listObjectsOlderThan(
+  prefix: string,
+  olderThanMs: number
+): Promise<string[]> {
+  if (!prefix || prefix === "/") {
+    throw new Error("Refusing to list storage objects with empty or root prefix.");
+  }
+  const cutoffMs = Date.now() - Math.max(0, olderThanMs);
+  const results: string[] = [];
+
+  if (isVercelBlobMode()) {
+    let cursor: string | undefined;
+    do {
+      const page = await blobList({ prefix, cursor, limit: 1000 });
+      for (const blob of page.blobs) {
+        const uploadedAtMs = new Date(blob.uploadedAt).getTime();
+        if (Number.isFinite(uploadedAtMs) && uploadedAtMs < cutoffMs) {
+          results.push(blob.pathname);
+        }
+      }
+      cursor = page.hasMore ? page.cursor : undefined;
+    } while (cursor);
+    return results;
+  }
+
+  const { client, bucket } = getR2Client();
+  let continuationToken: string | undefined;
+  do {
+    const list = await client.send(
+      new ListObjectsV2Command({
+        Bucket: bucket,
+        Prefix: prefix,
+        ContinuationToken: continuationToken,
+      })
+    );
+    for (const item of list.Contents ?? []) {
+      if (!item.Key || !item.LastModified) continue;
+      if (item.LastModified.getTime() < cutoffMs) {
+        results.push(item.Key);
+      }
+    }
+    continuationToken = list.IsTruncated ? list.NextContinuationToken : undefined;
+  } while (continuationToken);
+
+  return results;
+}
+
 /** 按前缀列出并彻底清空私有存储对象（用于用户 DELETE 二次确认永久删图）。 */
 export async function deleteObjectsByPrefix(prefix: string): Promise<number> {
   if (!prefix || prefix === "/") {

@@ -1,6 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { getSql, markRenderFailedAndRefundCredit } from "../../../../lib/db.ts";
-import { deleteObjectKeys } from "../../../../lib/r2.ts";
+import { deleteObjectKeys, listObjectsOlderThan } from "../../../../lib/r2.ts";
 
 export interface ExpiredFreeRenderRecord {
   id: string;
@@ -17,6 +17,7 @@ export interface ReconcileDeps {
   markRenderFailedAndRefundCredit: (renderId: string, errorCode: string) => Promise<boolean>;
   findExpiredUnpaidRenders: () => Promise<ExpiredFreeRenderRecord[]>;
   findReferencedKeys?: (keys: string[], excludeRenderIds: string[]) => Promise<Set<string>>;
+  listOrphanTmpObjects?: (prefix: string, olderThanMs: number) => Promise<string[]>;
   deleteR2Objects: (keys: string[]) => Promise<number>;
   markRendersDeleted: (renderIds: string[]) => Promise<number>;
 }
@@ -27,6 +28,7 @@ export interface ReconcileSummary {
   staleRefunded: number;
   expiredRendersCleaned: number;
   r2ObjectsDeleted: number;
+  cleanedOrphanTmpCount: number;
 }
 
 /** 校验 CRON_SECRET（支持 Authorization: Bearer <secret> 或 x-cron-secret 头，恒定时间比对）。 */
@@ -114,6 +116,7 @@ function createDefaultReconcileDeps(): ReconcileDeps {
       }
       return referenced;
     },
+    listOrphanTmpObjects: listObjectsOlderThan,
     deleteR2Objects: deleteObjectKeys,
     async markRendersDeleted(renderIds) {
       if (!renderIds.length) return 0;
@@ -186,12 +189,33 @@ export async function handleReconcile(
     expiredRendersCleaned = await deps.markRendersDeleted(expiredIds);
   }
 
+  // 3. 清理超过 24 小时且未被未删除 renders 引用的 free/tmp/ 孤儿临时对象
+  let cleanedOrphanTmpCount = 0;
+  if (deps.listOrphanTmpObjects) {
+    const TWENTY_FOUR_HOURS_MS = 24 * 60 * 60 * 1000;
+    const oldTmpKeys = (
+      await deps.listOrphanTmpObjects("free/tmp/", TWENTY_FOUR_HOURS_MS)
+    ).filter((k) => k.startsWith("free/tmp/"));
+
+    if (oldTmpKeys.length > 0) {
+      const referencedTmpKeys = deps.findReferencedKeys
+        ? await deps.findReferencedKeys(oldTmpKeys, [])
+        : new Set<string>();
+      const orphanKeys = oldTmpKeys.filter((k) => !referencedTmpKeys.has(k));
+      if (orphanKeys.length > 0) {
+        cleanedOrphanTmpCount = await deps.deleteR2Objects(orphanKeys);
+        r2ObjectsDeleted += cleanedOrphanTmpCount;
+      }
+    }
+  }
+
   return {
     ok: true,
     staleFound: staleRows.length,
     staleRefunded,
     expiredRendersCleaned,
     r2ObjectsDeleted,
+    cleanedOrphanTmpCount,
   };
 }
 

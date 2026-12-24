@@ -2,6 +2,8 @@ import { timingSafeEqual } from "node:crypto";
 import {
   buildSessionCookieHeader,
   createSessionToken,
+  extractTrustedClientIp,
+  hashClientKey,
   hashOtpCode,
   isValidEmailFormat,
   normalizeEmail,
@@ -10,6 +12,9 @@ import { getSql } from "../../../../lib/db.ts";
 
 /** 单个验证码最大允许错误尝试次数，达到即锁定。 */
 const MAX_OTP_ATTEMPTS = 5;
+
+/** 同一 IP + Email 在 1 小时内默认最多核销 OTP 次数（防滚动爆破）。 */
+const DEFAULT_OTP_VERIFY_HOURLY_LIMIT = 20;
 
 const SIX_DIGIT_RE = /^\d{6}$/;
 
@@ -33,7 +38,12 @@ export interface UpsertedUser {
   free_preview_used: boolean;
 }
 
+export interface OtpVerifyMeta {
+  ip?: string;
+}
+
 export interface OtpVerifyDeps {
+  checkVerifyRateLimit?: (keyHash: string, now: Date) => Promise<{ allowed: boolean }>;
   findLatestActiveOtp?: (normalizedEmail: string, now: Date) => Promise<OtpRecord | null>;
   incrementOtpAttempts?: (otpId: string) => Promise<number>;
   consumeOtp?: (otpId: string, now: Date) => Promise<boolean>;
@@ -57,6 +67,39 @@ function hashesMatchTimingSafe(hashA: string, hashB: string): boolean {
   const bufB = Buffer.from(hashB, "utf8");
   if (bufA.length !== bufB.length) return false;
   return timingSafeEqual(bufA, bufB);
+}
+
+/** 默认 IP + Email 1 小时核销限频实现：基于 abuse_guards 原子计数防滚动爆破。 */
+async function defaultCheckAndRecordVerifyRateLimit(
+  keyHash: string,
+  now: Date
+): Promise<{ allowed: boolean }> {
+  const limit = Math.max(
+    1,
+    Number(process.env.OTP_VERIFY_HOURLY_LIMIT || DEFAULT_OTP_VERIFY_HOURLY_LIMIT)
+  );
+  const sql = getSql();
+  const windowCutoffIso = new Date(now.getTime() - 60 * 60 * 1000).toISOString();
+  const nowIso = now.toISOString();
+
+  const rows = await sql`
+    INSERT INTO abuse_guards (key_hash, free_count, window_start)
+    VALUES (${keyHash}, 1, ${nowIso}::timestamptz)
+    ON CONFLICT (key_hash)
+    DO UPDATE SET
+      free_count = CASE
+        WHEN abuse_guards.window_start < ${windowCutoffIso}::timestamptz THEN 1
+        ELSE abuse_guards.free_count + 1
+      END,
+      window_start = CASE
+        WHEN abuse_guards.window_start < ${windowCutoffIso}::timestamptz THEN ${nowIso}::timestamptz
+        ELSE abuse_guards.window_start
+      END
+    RETURNING free_count
+  `;
+
+  const currentCount = rows.length ? Number(rows[0].free_count) : 1;
+  return { allowed: currentCount <= limit };
 }
 
 /** 默认查询最新未核销且未过期的 OTP 记录。 */
@@ -137,7 +180,8 @@ async function defaultUpsertUser(normalizedEmail: string): Promise<UpsertedUser>
  */
 export async function handleOtpVerifyRequest(
   body: unknown,
-  deps: OtpVerifyDeps = {}
+  deps: OtpVerifyDeps = {},
+  meta: OtpVerifyMeta = {}
 ): Promise<OtpVerifyResult> {
   if (!body || typeof body !== "object") {
     return { status: 401, body: INVALID_OR_EXPIRED_ERROR };
@@ -159,6 +203,21 @@ export async function handleOtpVerifyRequest(
 
   const normalizedEmail = normalizeEmail(email);
   const now = (deps.now ?? (() => new Date()))();
+
+  if (deps.checkVerifyRateLimit) {
+    const ip = meta.ip?.trim() || "unknown";
+    const verifyKeyHash = hashClientKey(`otp_verify:${ip}:${normalizedEmail}`);
+    const rateLimit = await deps.checkVerifyRateLimit(verifyKeyHash, now);
+    if (!rateLimit.allowed) {
+      return {
+        status: 429,
+        body: {
+          code: "RATE_LIMITED",
+          message: "Too many verification attempts. Please wait an hour and try again.",
+        },
+      };
+    }
+  }
 
   const findOtp = deps.findLatestActiveOtp ?? defaultFindLatestActiveOtp;
   const otp = await findOtp(normalizedEmail, now);
@@ -219,7 +278,11 @@ export async function POST(req: Request): Promise<Response> {
   }
 
   try {
-    const result = await handleOtpVerifyRequest(body);
+    const result = await handleOtpVerifyRequest(
+      body,
+      { checkVerifyRateLimit: defaultCheckAndRecordVerifyRateLimit },
+      { ip: extractTrustedClientIp(req) }
+    );
     return Response.json(result.body, {
       status: result.status,
       headers: result.headers,

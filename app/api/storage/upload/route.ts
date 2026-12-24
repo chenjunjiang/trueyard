@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import sharp from "sharp";
 import {
   ALLOWED_UPLOAD_MIME_TYPES,
   MAX_UPLOAD_BYTES,
@@ -8,7 +8,9 @@ import {
 
 export const runtime = "nodejs";
 
-/** Vercel Blob 私有模式短时签名直传接收端点（校验 HMAC 签名、MIME 与 20MB 上限）。 */
+const ALLOWED_SHARP_IMAGE_FORMATS = new Set(["jpeg", "png", "webp"]);
+
+/** Vercel Blob 私有模式短时签名直传接收端点（校验 HMAC 签名、MIME、精确字节长度与真实图片魔数）。 */
 export async function PUT(req: Request) {
   try {
     const url = new URL(req.url);
@@ -19,21 +21,35 @@ export async function PUT(req: Request) {
     const sig = url.searchParams.get("sig") || "";
 
     if (!ALLOWED_UPLOAD_MIME_TYPES.has(contentType)) {
-      return NextResponse.json({ code: "UNSUPPORTED_FILE_TYPE" }, { status: 400 });
+      return Response.json({ code: "UNSUPPORTED_FILE_TYPE" }, { status: 400 });
     }
     if (!Number.isFinite(expectedLen) || expectedLen <= 0 || expectedLen > MAX_UPLOAD_BYTES) {
-      return NextResponse.json({ code: "FILE_TOO_LARGE" }, { status: 400 });
+      return Response.json({ code: "FILE_TOO_LARGE" }, { status: 400 });
     }
 
     const extra = `${contentType}|${expectedLen}`;
     if (!verifyStorageAction("put", key, exp, sig, extra)) {
-      return NextResponse.json({ code: "INVALID_OR_EXPIRED_UPLOAD_URL" }, { status: 403 });
+      return Response.json({ code: "INVALID_OR_EXPIRED_UPLOAD_URL" }, { status: 403 });
     }
 
     const arrayBuffer = await req.arrayBuffer();
     const buffer = Buffer.from(arrayBuffer);
     if (buffer.length === 0 || buffer.length > MAX_UPLOAD_BYTES) {
-      return NextResponse.json({ code: "FILE_TOO_LARGE" }, { status: 400 });
+      return Response.json({ code: "FILE_TOO_LARGE" }, { status: 400 });
+    }
+    if (buffer.length !== expectedLen) {
+      return Response.json({ code: "LENGTH_MISMATCH" }, { status: 400 });
+    }
+
+    let detectedFormat: string | undefined;
+    try {
+      const metadata = await sharp(buffer).metadata();
+      detectedFormat = metadata.format;
+    } catch {
+      return Response.json({ code: "INVALID_IMAGE_PAYLOAD" }, { status: 400 });
+    }
+    if (!detectedFormat || !ALLOWED_SHARP_IMAGE_FORMATS.has(detectedFormat)) {
+      return Response.json({ code: "INVALID_IMAGE_PAYLOAD" }, { status: 400 });
     }
 
     await putObjectBuffer({
@@ -42,8 +58,8 @@ export async function PUT(req: Request) {
       contentType,
     });
 
-    return NextResponse.json({ ok: true, key }, { status: 200 });
+    return Response.json({ ok: true, key }, { status: 200 });
   } catch {
-    return NextResponse.json({ code: "UPLOAD_FAILED" }, { status: 500 });
+    return Response.json({ code: "UPLOAD_FAILED" }, { status: 500 });
   }
 }

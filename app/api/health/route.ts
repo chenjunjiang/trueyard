@@ -1,4 +1,3 @@
-import { NextResponse } from "next/server";
 import { getSql } from "../../../lib/db.ts";
 
 export interface HealthCheckDeps {
@@ -42,7 +41,7 @@ export async function handleHealthCheck(deps: HealthCheckDeps = {}): Promise<{
 
 export async function GET() {
   const result = await handleHealthCheck();
-  return NextResponse.json(result.body, {
+  return Response.json(result.body, {
     status: result.status,
     headers: { "Cache-Control": "no-store" },
   });

@@ -189,6 +189,43 @@ export function hashOtpCode(code: string): string {
   return createHash("sha256").update(code.trim()).digest("hex");
 }
 
+/**
+ * 从可信反代头提取客户端真实 IP：
+ * 优先读取 Vercel 平台写入的 x-vercel-forwarded-for（取最右端 IP），
+ * 其次 x-real-ip，最后 x-forwarded-for（取最右端 IP）。
+ * 严禁信任客户端可任意伪造的 cf-connecting-ip 或 x-forwarded-for 最左端。
+ */
+export function extractTrustedClientIp(req: Request): string {
+  const vercelXff = req.headers.get("x-vercel-forwarded-for");
+  if (vercelXff) {
+    const parts = vercelXff
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    if (parts.length > 0) {
+      return parts[parts.length - 1];
+    }
+  }
+
+  const realIp = req.headers.get("x-real-ip")?.trim();
+  if (realIp) {
+    return realIp;
+  }
+
+  const xff = req.headers.get("x-forwarded-for");
+  if (xff) {
+    const parts = xff
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    if (parts.length > 0) {
+      return parts[parts.length - 1];
+    }
+  }
+
+  return "unknown";
+}
+
 /** 对客户端 IP 或设备指纹键做 SHA-256 哈希，供 abuse_guards 限流表使用。 */
 export function hashClientKey(input: string): string {
   return createHash("sha256").update(input.trim()).digest("hex");

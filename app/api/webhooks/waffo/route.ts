@@ -457,17 +457,47 @@ export async function handleWaffoWebhook(
         ? (data.metadata as Record<string, unknown>)
         : {};
 
-    const userId =
+    const metaUserId =
       (typeof metadata.userId === "string" && metadata.userId.trim()) ||
       (typeof data.userId === "string" && data.userId.trim()) ||
-      decoded?.userId ||
       "";
-    const planCodeRaw = metadata.planCode ?? data.planCode ?? decoded?.planCode;
-    const renderIdRaw =
+    const metaPlanCode =
+      typeof metadata.planCode === "string" && metadata.planCode.trim()
+        ? metadata.planCode.trim()
+        : typeof data.planCode === "string" && data.planCode.trim()
+          ? data.planCode.trim()
+          : "";
+    const metaRenderId =
       (typeof metadata.renderId === "string" && metadata.renderId.trim()) ||
       (typeof data.renderId === "string" && data.renderId.trim()) ||
-      decoded?.renderId ||
       null;
+
+    // 服务端签发编码的 orderMerchantExternalId（decoded）为最高权威源；
+    // 若 payload/metadata 携带 userId 或 planCode 且与 decoded 冲突，立即拒绝入账防套利篡改
+    if (decoded) {
+      if (metaUserId && metaUserId !== decoded.userId) {
+        return {
+          status: 400,
+          body: {
+            code: "ORDER_METADATA_MISMATCH",
+            message: "Webhook userId conflicts with server-issued orderMerchantExternalId.",
+          },
+        };
+      }
+      if (metaPlanCode && metaPlanCode !== decoded.planCode) {
+        return {
+          status: 400,
+          body: {
+            code: "ORDER_METADATA_MISMATCH",
+            message: "Webhook planCode conflicts with server-issued orderMerchantExternalId.",
+          },
+        };
+      }
+    }
+
+    const userId = decoded?.userId || metaUserId;
+    const planCodeRaw = decoded?.planCode ?? (metaPlanCode || undefined);
+    const renderIdRaw = decoded?.renderId ?? metaRenderId;
 
     if (!morOrderId || !isValidUuid(userId) || !isValidPlanCode(planCodeRaw)) {
       return {

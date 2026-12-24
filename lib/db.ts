@@ -200,6 +200,19 @@ export async function markRenderFailedAndRefundCredit(
         `,
         [row.user_id]
       );
+      const reserveMicros = Math.max(
+        1,
+        Number(process.env.FREE_RENDER_RESERVE_MICROS || 30_000)
+      );
+      const utcDate = getUtcDateKey();
+      await client.query(
+        `
+        UPDATE daily_cost_ledger
+        SET free_cost_micros = GREATEST(0, free_cost_micros - $2)
+        WHERE utc_date = $1::date
+        `,
+        [utcDate, reserveMicros]
+      );
     }
     return true;
   });

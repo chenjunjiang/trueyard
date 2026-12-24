@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { createUploadToken, hashClientKey } from "../../../lib/auth.ts";
+import { createUploadToken, extractTrustedClientIp, hashClientKey } from "../../../lib/auth.ts";
 import { getSql } from "../../../lib/db.ts";
 import {
   ALLOWED_UPLOAD_MIME_TYPES,
@@ -66,18 +66,6 @@ async function defaultCheckAndRecordUploadIpRateLimit(
 
   const currentCount = rows.length ? Number(rows[0].free_count) : 1;
   return { allowed: currentCount <= limit };
-}
-
-/** 从请求头中提取客户端真实 IP（兼容 Vercel / Cloudflare 代理头）。 */
-function extractClientIp(req: Request): string {
-  const cfIp = req.headers.get("cf-connecting-ip")?.trim();
-  if (cfIp) return cfIp;
-  const xff = req.headers.get("x-forwarded-for");
-  if (xff) {
-    const first = xff.split(",")[0]?.trim();
-    if (first) return first;
-  }
-  return req.headers.get("x-real-ip")?.trim() || "unknown";
 }
 
 /**
@@ -189,7 +177,7 @@ export async function POST(req: Request): Promise<Response> {
     const result = await handleUploadUrlRequest(
       body,
       { checkAndRecordIpRateLimit: defaultCheckAndRecordUploadIpRateLimit },
-      { ip: extractClientIp(req) }
+      { ip: extractTrustedClientIp(req) }
     );
     return Response.json(result.body, { status: result.status });
   } catch {
