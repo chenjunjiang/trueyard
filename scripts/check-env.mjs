@@ -6,13 +6,6 @@ const REQUIRED_PROD = [
   "DATABASE_URL",
   "SESSION_SECRET",
   "CRON_SECRET",
-  "R2_ENDPOINT",
-  "R2_ACCESS_KEY_ID",
-  "R2_SECRET_ACCESS_KEY",
-  "R2_BUCKET_NAME",
-  "QSTASH_TOKEN",
-  "QSTASH_CURRENT_SIGNING_KEY",
-  "QSTASH_NEXT_SIGNING_KEY",
   "RESEND_API_KEY",
   "RESEND_FROM_EMAIL",
   "WAFFO_MERCHANT_ID",
@@ -23,17 +16,30 @@ const REQUIRED_PROD = [
 ];
 
 const RECOMMENDED = [
+  "QSTASH_TOKEN",
+  "QSTASH_CURRENT_SIGNING_KEY",
+  "QSTASH_NEXT_SIGNING_KEY",
   "NEXT_PUBLIC_TURNSTILE_SITE_KEY",
   "TURNSTILE_SECRET_KEY",
   "NEXT_PUBLIC_GA_ID",
   "NEXT_PUBLIC_POSTHOG_KEY",
 ];
 
+const hasStorage = Boolean(
+  process.env.BLOB_READ_WRITE_TOKEN?.trim() ||
+    (process.env.R2_ENDPOINT?.trim() &&
+      process.env.R2_ACCESS_KEY_ID?.trim() &&
+      process.env.R2_SECRET_ACCESS_KEY?.trim() &&
+      process.env.R2_BUCKET_NAME?.trim())
+);
 const hasImageProvider = Boolean(
   process.env.BYTEPLUS_API_KEY?.trim() || process.env.GEMINI_API_KEY?.trim()
 );
 
 const missingRequired = REQUIRED_PROD.filter((k) => !process.env[k]?.trim());
+if (!hasStorage) {
+  missingRequired.push("BLOB_READ_WRITE_TOKEN (or Cloudflare R2 keys)");
+}
 if (!hasImageProvider) {
   missingRequired.push("BYTEPLUS_API_KEY (or GEMINI_API_KEY)");
 }

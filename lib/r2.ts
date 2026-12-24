@@ -1,3 +1,4 @@
+import { createHmac, timingSafeEqual } from "node:crypto";
 import {
   CopyObjectCommand,
   DeleteObjectsCommand,
@@ -8,6 +9,14 @@ import {
   S3Client,
 } from "@aws-sdk/client-s3";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
+import {
+  copy as blobCopy,
+  del as blobDel,
+  get as blobGet,
+  head as blobHead,
+  list as blobList,
+  put as blobPut,
+} from "@vercel/blob";
 import sharp from "sharp";
 
 export const ALLOWED_UPLOAD_MIME_TYPES = new Set([
@@ -29,7 +38,7 @@ interface R2Config {
 let cachedClient: S3Client | null = null;
 let cachedEndpoint = "";
 
-function requireR2Config(): R2Config {
+function readR2Config(): R2Config | null {
   const accountId = process.env.R2_ACCOUNT_ID?.trim();
   const endpoint =
     process.env.R2_ENDPOINT?.trim() ||
@@ -39,11 +48,65 @@ function requireR2Config(): R2Config {
   const bucket = process.env.R2_BUCKET_NAME?.trim() || "";
 
   if (!endpoint || !accessKeyId || !secretAccessKey || !bucket) {
-    throw new Error(
-      "Cloudflare R2 is not fully configured. Set R2_ENDPOINT (or R2_ACCOUNT_ID), R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, and R2_BUCKET_NAME."
-    );
+    return null;
   }
   return { endpoint, accessKeyId, secretAccessKey, bucket };
+}
+
+function isVercelBlobMode(): boolean {
+  return !readR2Config() && Boolean(process.env.BLOB_READ_WRITE_TOKEN?.trim());
+}
+
+function requireR2Config(): R2Config {
+  const cfg = readR2Config();
+  if (!cfg) {
+    throw new Error(
+      "Object storage is not configured. Configure Cloudflare R2 (R2_ENDPOINT/R2_ACCESS_KEY_ID/R2_SECRET_ACCESS_KEY/R2_BUCKET_NAME) or Vercel Blob (BLOB_READ_WRITE_TOKEN)."
+    );
+  }
+  return cfg;
+}
+
+function getStorageSigningSecret(): string {
+  const secret = process.env.SESSION_SECRET?.trim() || process.env.BLOB_READ_WRITE_TOKEN?.trim();
+  if (!secret) {
+    throw new Error("SESSION_SECRET or BLOB_READ_WRITE_TOKEN is required for signed storage URLs.");
+  }
+  return secret;
+}
+
+/** 为 Vercel Blob 私有代理端点签发短时 HMAC 签名。 */
+export function signStorageAction(
+  action: "put" | "get",
+  key: string,
+  expUnixSec: number,
+  extra = ""
+): string {
+  const payload = `${action}\n${key}\n${expUnixSec}\n${extra}`;
+  return createHmac("sha256", getStorageSigningSecret())
+    .update(payload)
+    .digest("base64url");
+}
+
+/** 校验 Vercel Blob 私有代理端点的短时 HMAC 签名与有效期。 */
+export function verifyStorageAction(
+  action: "put" | "get",
+  key: string,
+  expUnixSec: number,
+  sig: string,
+  extra = ""
+): boolean {
+  if (!key || !sig || !Number.isFinite(expUnixSec)) return false;
+  if (Math.floor(Date.now() / 1000) > expUnixSec) return false;
+  try {
+    const expected = signStorageAction(action, key, expUnixSec, extra);
+    const a = Buffer.from(sig, "utf8");
+    const b = Buffer.from(expected, "utf8");
+    if (a.length !== b.length) return false;
+    return timingSafeEqual(a, b);
+  } catch {
+    return false;
+  }
 }
 
 /** 获取 Cloudflare R2 私有桶 S3 客户端单例。 */
@@ -63,7 +126,7 @@ export function getR2Client(): { client: S3Client; bucket: string } {
   return { client: cachedClient, bucket: cfg.bucket };
 }
 
-/** 签发直传 R2 的短时预签名 PUT URL（强制白名单 MIME 与 20MB 上限）。 */
+/** 签发直传对象存储的短时预签名 PUT URL（优先 R2，未配 R2 时自动走 Vercel Blob 私有签名端点）。 */
 export async function createPresignedUploadUrl(input: {
   key: string;
   contentType: string;
@@ -76,6 +139,21 @@ export async function createPresignedUploadUrl(input: {
   if (input.contentLength <= 0 || input.contentLength > MAX_UPLOAD_BYTES) {
     throw new Error(`Invalid file size: ${input.contentLength}`);
   }
+
+  if (isVercelBlobMode()) {
+    const exp = Math.floor(Date.now() / 1000) + (input.expiresInSec ?? 300);
+    const extra = `${input.contentType}|${input.contentLength}`;
+    const sig = signStorageAction("put", input.key, exp, extra);
+    const params = new URLSearchParams({
+      key: input.key,
+      ct: input.contentType,
+      len: String(input.contentLength),
+      exp: String(exp),
+      sig,
+    });
+    return `/api/storage/upload?${params.toString()}`;
+  }
+
   const { client, bucket } = getR2Client();
   const command = new PutObjectCommand({
     Bucket: bucket,
@@ -88,11 +166,24 @@ export async function createPresignedUploadUrl(input: {
   });
 }
 
-/** 签发私有桶对象的 15 分钟短时签名 GET URL（可选触发浏览器下载文件名）。 */
+/** 签发私有对象的 15 分钟短时签名 GET URL（可选触发浏览器下载文件名）。 */
 export async function createSignedGetUrl(
   key: string,
   options?: { expiresInSec?: number; downloadFilename?: string }
 ): Promise<string> {
+  if (isVercelBlobMode()) {
+    const exp = Math.floor(Date.now() / 1000) + (options?.expiresInSec ?? DEFAULT_SIGNED_GET_EXPIRES_SEC);
+    const dl = options?.downloadFilename ? options.downloadFilename.replace(/"/g, "") : "";
+    const sig = signStorageAction("get", key, exp, dl);
+    const params = new URLSearchParams({
+      key,
+      exp: String(exp),
+      sig,
+    });
+    if (dl) params.set("dl", dl);
+    return `/api/storage/file?${params.toString()}`;
+  }
+
   const { client, bucket } = getR2Client();
   const command = new GetObjectCommand({
     Bucket: bucket,
@@ -108,8 +199,17 @@ export async function createSignedGetUrl(
   });
 }
 
-/** 读取私有桶对象为 Buffer（用于服务端剥 EXIF、调用生图与生成水印）。 */
+/** 读取私有对象为 Buffer（用于服务端剥 EXIF、调用生图与生成水印）。 */
 export async function getObjectBuffer(key: string): Promise<Buffer> {
+  if (isVercelBlobMode()) {
+    const result = await blobGet(key, { access: "private" });
+    if (!result || result.statusCode !== 200 || !result.stream) {
+      throw new Error(`Private blob not found for key: ${key}`);
+    }
+    const arrayBuffer = await new Response(result.stream).arrayBuffer();
+    return Buffer.from(arrayBuffer);
+  }
+
   const { client, bucket } = getR2Client();
   const response = await client.send(
     new GetObjectCommand({
@@ -124,13 +224,23 @@ export async function getObjectBuffer(key: string): Promise<Buffer> {
   return Buffer.from(bytes);
 }
 
-/** 上传 Buffer 到私有桶。 */
+/** 上传 Buffer 到私有存储。 */
 export async function putObjectBuffer(input: {
   key: string;
   body: Buffer;
   contentType: string;
   cacheControl?: string;
 }): Promise<void> {
+  if (isVercelBlobMode()) {
+    await blobPut(input.key, input.body, {
+      access: "private",
+      contentType: input.contentType,
+      addRandomSuffix: false,
+      allowOverwrite: true,
+    });
+    return;
+  }
+
   const { client, bucket } = getR2Client();
   await client.send(
     new PutObjectCommand({
@@ -144,12 +254,24 @@ export async function putObjectBuffer(input: {
 }
 
 /**
- * 复制 R2 对象并执行 HEAD 校验，确保 free/ 到 paid/ 迁移原子可验证。
+ * 复制对象并执行 HEAD 校验，确保 free/ 到 paid/ 迁移原子可验证。
  */
 export async function copyObjectWithVerify(
   sourceKey: string,
   destinationKey: string
 ): Promise<{ verified: boolean; contentLength: number }> {
+  if (isVercelBlobMode()) {
+    await blobCopy(sourceKey, destinationKey, {
+      access: "private",
+      addRandomSuffix: false,
+    });
+    const meta = await blobHead(destinationKey);
+    return {
+      verified: Boolean(meta.size && meta.size > 0),
+      contentLength: Number(meta.size ?? 0),
+    };
+  }
+
   const { client, bucket } = getR2Client();
   await client.send(
     new CopyObjectCommand({
@@ -170,10 +292,15 @@ export async function copyObjectWithVerify(
   };
 }
 
-/** 批量删除指定 R2 Key 列表（自动按每批 1000 个分块）。 */
+/** 批量删除指定对象键列表。 */
 export async function deleteObjectKeys(keys: string[]): Promise<number> {
   const uniqueKeys = [...new Set(keys.filter(Boolean))];
   if (!uniqueKeys.length) return 0;
+
+  if (isVercelBlobMode()) {
+    await blobDel(uniqueKeys);
+    return uniqueKeys.length;
+  }
 
   const { client, bucket } = getR2Client();
   let deleted = 0;
@@ -193,11 +320,27 @@ export async function deleteObjectKeys(keys: string[]): Promise<number> {
   return deleted;
 }
 
-/** 按前缀列出并彻底清空 R2 对象（用于用户 DELETE 二次确认永久删图）。 */
+/** 按前缀列出并彻底清空私有存储对象（用于用户 DELETE 二次确认永久删图）。 */
 export async function deleteObjectsByPrefix(prefix: string): Promise<number> {
   if (!prefix || prefix === "/") {
-    throw new Error("Refusing to delete R2 objects with empty or root prefix.");
+    throw new Error("Refusing to delete storage objects with empty or root prefix.");
   }
+
+  if (isVercelBlobMode()) {
+    let cursor: string | undefined;
+    let totalDeleted = 0;
+    do {
+      const page = await blobList({ prefix, cursor, limit: 1000 });
+      const urls = page.blobs.map((b) => b.url);
+      if (urls.length) {
+        await blobDel(urls);
+        totalDeleted += urls.length;
+      }
+      cursor = page.hasMore ? page.cursor : undefined;
+    } while (cursor);
+    return totalDeleted;
+  }
+
   const { client, bucket } = getR2Client();
   let continuationToken: string | undefined;
   let totalDeleted = 0;
