@@ -10,9 +10,11 @@ import {
 import { copyObjectWithVerify } from "../../../../../lib/r2.ts";
 import { enqueueRenderJobDefault, type SessionPayload } from "../../route.ts";
 
+export const maxDuration = 300;
+
 const DEFAULT_COMPARE4_STYLES = [
   "native-cottage",
-  "modern-minimalist",
+  "modern",
   "mediterranean-drought",
   "family-lawn-patio",
   "japanese-zen",

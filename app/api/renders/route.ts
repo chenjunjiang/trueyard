@@ -1,5 +1,8 @@
 import { Client as QStashClient } from "@upstash/qstash";
 import { verifyUploadToken } from "../../../lib/auth.ts";
+
+/** 保障未接入 QStash 时通过 Next.js after() 在 Vercel Fluid Compute 后台完整跑完生图。 */
+export const maxDuration = 300;
 import {
   checkFreeDailyBudget,
   getSql,
@@ -134,9 +137,21 @@ export async function enqueueRenderJobDefault(renderId: string): Promise<void> {
     return;
   }
 
-  // 开发期降级：未配置 QStash 时在后台触发本地 worker 处理
-  const workerMod = await import("./worker/route.ts");
-  void workerMod.processRenderJob(renderId).catch(() => {});
+  // 未配置 QStash 时通过 Next.js after() 注册到平台 waitUntil 后台执行，防止 202 返回后 Serverless 冻结
+  const runWorker = async () => {
+    const workerMod = await import("./worker/route.ts");
+    await workerMod.processRenderJob(renderId);
+  };
+  try {
+    const nextServer = await import("next/server");
+    if (typeof nextServer.after === "function") {
+      nextServer.after(runWorker);
+      return;
+    }
+  } catch {
+    // 非 Next.js 请求上下文（如单测或脚本调用）回退到异步执行
+  }
+  void runWorker().catch(() => {});
 }
 
 function createDefaultDbDeps(

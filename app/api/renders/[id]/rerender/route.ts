@@ -8,6 +8,8 @@ import {
 } from "../../../../../lib/db.ts";
 import { enqueueRenderJobDefault, type SessionPayload } from "../../route.ts";
 
+export const maxDuration = 300;
+
 export interface RerenderTargetRow extends RenderRow {
   order_status?: OrderStatus | null;
 }

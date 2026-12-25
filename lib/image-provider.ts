@@ -166,6 +166,10 @@ export class BytePlusSeedreamProvider implements ImageProvider {
         signal: AbortSignal.timeout(this.timeoutMs),
       });
     } catch (err) {
+      console.error(
+        "[image-provider][byteplus] request error:",
+        err instanceof Error ? `${err.name}: ${err.message}` : String(err)
+      );
       if (isAbortOrTimeoutError(err)) {
         throw new ImageProviderError("UPSTREAM_TIMEOUT", "byteplus", "BytePlus request timed out");
       }
@@ -173,6 +177,8 @@ export class BytePlusSeedreamProvider implements ImageProvider {
     }
 
     if (!response.ok) {
+      const errSnippet = (await response.text().catch(() => "")).slice(0, 240);
+      console.error("[image-provider][byteplus] non-ok HTTP", response.status, errSnippet);
       throw new ImageProviderError(
         "UPSTREAM_PROVIDER_ERROR",
         "byteplus",
