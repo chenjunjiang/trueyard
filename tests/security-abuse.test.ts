@@ -626,13 +626,45 @@ test("TC-02: handleGetProjects 未登录返 401，已登录仅查本人数据且
     },
     listRenders: async (uid) => {
       queriedUserIds.push(uid);
-      return [];
+      return [
+        {
+          id: "render-ok",
+          space_type: "backyard",
+          style_slug: "native-cottage",
+          zip_code: "78704",
+          usda_zone: "8b",
+          status: "succeeded",
+          order_id: ORDER_1,
+          preview_r2_key: "paid/u/ok_preview.jpg",
+          hd_r2_key: "paid/u/ok_hd.jpg",
+          created_at: new Date(nowMs).toISOString(),
+        },
+        {
+          id: "render-failed",
+          space_type: "backyard",
+          style_slug: "native-cottage",
+          zip_code: "78704",
+          usda_zone: "8b",
+          status: "failed",
+          order_id: null,
+          preview_r2_key: null,
+          hd_r2_key: null,
+          created_at: new Date(nowMs).toISOString(),
+        },
+      ];
     },
     signGetUrl: async (k) => `https://signed.example/${k}`,
   });
 
   assert.equal(res.status, 200);
   assert.deepEqual(queriedUserIds, [USER_A, USER_A], "只应查询当前登录用户本人数据");
+
+  const renders = res.body.renders as Array<{ id: string }>;
+  assert.deepEqual(
+    renders.map((r) => r.id),
+    ["render-ok"],
+    "status=failed 的历史失败记录必须被过滤，不展示在 Saved Designs 中"
+  );
 
   const orders = res.body.orders as Array<{ id: string; refundable: boolean }>;
   const byId = new Map(orders.map((o) => [o.id, o.refundable]));

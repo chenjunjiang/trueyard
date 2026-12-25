@@ -10,7 +10,8 @@
     "test": "node --test",
     "test:e2e": "node --test tests/e2e/smoke.spec.ts",
     "db:migrate": "node scripts/migrate.mjs",
-    "check:env": "node scripts/check-env.mjs"
+    "check:env": "node scripts/check-env.mjs",
+    "verify:live": "node scripts/verify-live.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.750.0",

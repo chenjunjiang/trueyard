@@ -62,6 +62,7 @@ async function defaultListRenders(userId: string): Promise<RenderDbRow[]> {
     FROM renders
     WHERE user_id = ${userId}
       AND deleted_at IS NULL
+      AND status <> 'failed'
     ORDER BY created_at DESC
     LIMIT 30
   `;
@@ -125,7 +126,9 @@ export async function handleGetProjects(
   });
 
   const mappedRenders = await Promise.all(
-    renders.map(async (r) => {
+    renders
+      .filter((r) => r.status !== "failed")
+      .map(async (r) => {
       const thumbKey = r.preview_r2_key || r.hd_r2_key;
       let thumbnailUrl: string | null = null;
       if (thumbKey) {
