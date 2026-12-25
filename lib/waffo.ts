@@ -1,3 +1,4 @@
+import { createPrivateKey, sign as cryptoSign, type KeyObject } from "node:crypto";
 import type { PlanCode } from "./db.ts";
 
 /** Waffo Pancake API 基础地址（对齐 take_test 接入规范）。 */
@@ -152,8 +153,27 @@ export function decodeOrderMerchantExternalId(
 }
 
 /**
- * 生成 Waffo Pancake 出站 API 签名请求头（100% 复用 take_test 规范）：
- * 使用 WebCrypto RSASSA-PKCS1-v1_5 + SHA-256 签署：
+ * 解析并加载 RSA 私钥（兼容 PKCS#8 PEM、PKCS#1 PEM、单行 \n 转义与裸 Base64）。
+ */
+function loadRsaPrivateKey(rawKey: string): KeyObject {
+  const normalized = rawKey.trim().replace(/^["']|["']$/g, "").replace(/\\n/g, "\n");
+  if (normalized.includes("-----BEGIN ")) {
+    return createPrivateKey(normalized);
+  }
+  const cleanB64 = normalized.replace(/[^A-Za-z0-9+/=]/g, "");
+  const wrapped = cleanB64.replace(/(.{64})/g, "$1\n").trim();
+  try {
+    return createPrivateKey(`-----BEGIN PRIVATE KEY-----\n${wrapped}\n-----END PRIVATE KEY-----`);
+  } catch {
+    return createPrivateKey(
+      `-----BEGIN RSA PRIVATE KEY-----\n${wrapped}\n-----END RSA PRIVATE KEY-----`
+    );
+  }
+}
+
+/**
+ * 生成 Waffo Pancake 出站 API 签名请求头（100% 复用 take_test 规范，同时兼容 PKCS#8 与 PKCS#1 私钥）：
+ * 使用 RSASSA-PKCS1-v1_5 + SHA-256 签署：
  * `${METHOD}\n${path}\n${nowSec}\n${sha256Base64(body)}`
  */
 export async function waffoSignHeaders(
@@ -168,25 +188,14 @@ export async function waffoSignHeaders(
   const timestampStr = String(Math.floor(nowSec));
   const payload = `${method.toUpperCase()}\n${path}\n${timestampStr}\n${bodyHash}`;
 
-  const cryptoKey = await globalThis.crypto.subtle.importKey(
-    "pkcs8",
-    pemToArrayBuffer(privateKeyPem),
-    { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" },
-    false,
-    ["sign"]
-  );
-
-  const signatureBuffer = await globalThis.crypto.subtle.sign(
-    "RSASSA-PKCS1-v1_5",
-    cryptoKey,
-    new TextEncoder().encode(payload)
-  );
+  const keyObject = loadRsaPrivateKey(privateKeyPem);
+  const signatureBuffer = cryptoSign("RSA-SHA256", Buffer.from(payload, "utf8"), keyObject);
 
   return {
     "content-type": "application/json",
     "x-merchant-id": merchantId,
     "x-timestamp": timestampStr,
-    "x-signature": Buffer.from(signatureBuffer).toString("base64"),
+    "x-signature": signatureBuffer.toString("base64"),
   };
 }
 
