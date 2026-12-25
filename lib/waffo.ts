@@ -321,6 +321,7 @@ export async function createWaffoCheckoutSession(
     method: "POST",
     headers,
     body: bodyStr,
+    signal: AbortSignal.timeout(10000),
   });
 
   if (!response.ok) {

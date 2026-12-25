@@ -172,7 +172,8 @@ export async function POST(req: Request): Promise<Response> {
   try {
     const result = await handleCheckoutRequest(body, session);
     return Response.json(result.body, { status: result.status });
-  } catch {
+  } catch (err) {
+    console.error("[checkout] failed:", err instanceof Error ? err.message : String(err));
     return Response.json(
       {
         code: "CHECKOUT_FAILED",
