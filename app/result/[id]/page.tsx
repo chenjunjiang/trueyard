@@ -121,6 +121,7 @@ function ResultPageContent() {
   const [checkoutError, setCheckoutError] = useState<string | null>(null);
 
   const [pdfBusy, setPdfBusy] = useState(false);
+  const [hdDownloading, setHdDownloading] = useState(false);
   const [rerenderBusy, setRerenderBusy] = useState(false);
   const [compareBusy, setCompareBusy] = useState(false);
   const [actionMessage, setActionMessage] = useState<string | null>(null);
@@ -374,6 +375,33 @@ function ResultPageContent() {
       setCheckoutError("Network error starting checkout. Please try again.");
     } finally {
       setCheckoutBusy(false);
+    }
+  }
+
+  async function handleDownloadHd() {
+    if (!render || hdDownloading) return;
+    setHdDownloading(true);
+    setActionError(null);
+    setActionMessage(null);
+    try {
+      // 每次点击下载现签新鲜的 15 分钟签名链接，避免页面挂起超过 15 分钟导致链接过期下载成错误 JSON
+      const refreshed = await fetchRenderOnce(render.renderId);
+      if (refreshed.kind !== "ok" || !refreshed.data.isUnlocked) {
+        setActionError("Please refresh or sign in again to download your 2K HD image.");
+        return;
+      }
+      setRender(refreshed.data);
+      const freshUrl = refreshed.data.hdDownloadUrl || refreshed.data.afterUrl;
+      if (!freshUrl) {
+        setActionError("HD image download link is unavailable. Please retry.");
+        return;
+      }
+      window.location.assign(freshUrl);
+      setActionMessage("Downloading your 2K watermark-free yard image…");
+    } catch {
+      setActionError("Unable to start HD download right now. Please try again.");
+    } finally {
+      setHdDownloading(false);
     }
   }
 
@@ -647,6 +675,33 @@ function ResultPageContent() {
   const styleTitle = formatTitleCase(render.styleSlug);
   const beforeSrc = render.beforeUrl || "/samples/sample-fence-before.jpg";
   const afterSrc = render.afterUrl || "/samples/sample-fence-after.jpg";
+
+  // 态 2A：支付刚完成跳回，等待 Webhook 1-3 秒落库解锁（不闪现旧付费墙）
+  if (!render.isUnlocked && isCheckoutSuccess && !unlockPollExhausted) {
+    return (
+      <div className={styles.page}>
+        <header className={styles.siteHeader}>
+          <div className={styles.headerInner}>
+            <Link className={styles.brand} href="/">
+              <span className={styles.brandMark} />
+              TrueYard
+            </Link>
+            <span className={styles.quotaPill}>Confirming Payment…</span>
+          </div>
+        </header>
+
+        <main className={styles.centerWrap}>
+          <div className={styles.stateCard}>
+            <h1 className={styles.stateTitle}>Payment received — unlocking your 2K HD design</h1>
+            <p className={styles.stateSub}>
+              Removing the preview watermark and preparing your printable USDA Zone {render.usdaZone}{" "}
+              Plant Guide PDF. This usually takes 2–4 seconds…
+            </p>
+          </div>
+        </main>
+      </div>
+    );
+  }
 
   // 态 2：免费付费墙态（768px 轻水印 + 前 2 条植物 + 锁态渐隐 + 吸底购买条）
   if (!render.isUnlocked) {
@@ -950,25 +1005,14 @@ function ResultPageContent() {
             >
               Try Another Style
             </Link>
-            {render.hdDownloadUrl ? (
-              <a
-                className={styles.primaryBtn}
-                href={render.hdDownloadUrl}
-                download
-                rel="noopener noreferrer"
-              >
-                Download 2K HD Image
-              </a>
-            ) : (
-              <a
-                className={styles.primaryBtn}
-                href={afterSrc}
-                download
-                rel="noopener noreferrer"
-              >
-                Download 2K HD Image
-              </a>
-            )}
+            <button
+              type="button"
+              className={styles.primaryBtn}
+              disabled={hdDownloading}
+              onClick={handleDownloadHd}
+            >
+              {hdDownloading ? "Preparing 2K HD…" : "Download 2K HD Image"}
+            </button>
           </div>
         </div>
 
